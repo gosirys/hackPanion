@@ -75,6 +75,15 @@ jobs:
             fi
           '
 
+      - name: Mirror the Chaos dataset into chaos/
+        # Sorted host text per program, read by prysm-core's ChaosDataset from
+        # $PRYSM_HACKPANION/chaos (delivered to every install by the prysm-pal sync).
+        # A program whose download fails keeps its previous file and makes this step
+        # exit 1, which the run shows, while the commit below still records what
+        # succeeded. An unreadable index (exit 2) writes nothing.
+        continue-on-error: true
+        run: python3 .config/scripts/sync-chaos.py
+
       - name: Update README submodule status table
         run: |
           TABLE="| Repository | Path | Last Updated |\n|:-----------|:-----|:-------------|"
