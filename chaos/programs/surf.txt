@@ -1336,6 +1336,7 @@ ci-1083-monitoring.dev.sdp.surf.nl
 ci-1083-moris.dev.sdp.surf.nl
 ci-1083-preview.dev.cxp.surf.nl
 ci-1084-bundle.dev.cxp.surf.nl
+ci-1084-monitoring.dev.sdp.surf.nl
 ci-1084-moris.dev.sdp.surf.nl
 ci-1084-preview.dev.cxp.surf.nl
 ci-1085-moris.dev.sdp.surf.nl
@@ -1827,9 +1828,12 @@ ci-1220-search.dev.cxp.surf.nl
 ci-1221-moris.dev.sdp.surf.nl
 ci-1221-preview.dev.cxp.surf.nl
 ci-1221-search.dev.cxp.surf.nl
+ci-1222-moris.dev.sdp.surf.nl
 ci-1222-preview.dev.cxp.surf.nl
 ci-1222-search.dev.cxp.surf.nl
+ci-1223-moris.dev.sdp.surf.nl
 ci-1223-search.dev.cxp.surf.nl
+ci-1224-moris.dev.sdp.surf.nl
 ci-1224-preview.dev.cxp.surf.nl
 ci-1224-search.dev.cxp.surf.nl
 ci-1225-preview.dev.cxp.surf.nl
@@ -2332,6 +2336,7 @@ ci-1398-search.dev.cxp.surf.nl
 ci-1399-record-harvester.dev.cxp.surf.nl
 ci-1399-search.dev.cxp.surf.nl
 ci-14-chat.cxp.dev.sdp.surf.nl
+ci-14-cocos-student-gallery.dev.sdp.surf.nl
 ci-14-edurep-mcp.dev.cxp.surf.nl
 ci-14-edusources.dev.cxp.surf.nl
 ci-14-import-service.dev.cxp.surf.nl
@@ -2622,6 +2627,7 @@ ci-1498-search.dev.cxp.surf.nl
 ci-1499-record-harvester.dev.cxp.surf.nl
 ci-1499-search.dev.cxp.surf.nl
 ci-15-chat.cxp.dev.sdp.surf.nl
+ci-15-cocos-student-gallery.dev.sdp.surf.nl
 ci-15-edurep-mcp.dev.cxp.surf.nl
 ci-15-edusources.dev.cxp.surf.nl
 ci-15-import-service.dev.cxp.surf.nl
@@ -2878,6 +2884,7 @@ ci-16-chat.cxp.dev.sdp.surf.nl
 ci-16-edurep-mcp.dev.cxp.surf.nl
 ci-16-edusources.dev.cxp.surf.nl
 ci-16-import-service.dev.cxp.surf.nl
+ci-16-sram-s3.dev.sdp.surf.nl
 ci-16-wiki.dev.sdp.surf.nl
 ci-160-anatomytool.dev.sdp.surf.nl
 ci-160-citation.dev.cxp.surf.nl
@@ -3220,6 +3227,7 @@ ci-184-nkph2-api.dev.sdp.surf.nl
 ci-184-nkph2.dev.sdp.surf.nl
 ci-184-ori-dashboards.dev.sdp.surf.nl
 ci-184-prompt-library.dev.sdp.surf.nl
+ci-184-svaii-configuratie.dev-int.sdp.surf.nl
 ci-184-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-184-waterstof-api.dev.sdp.surf.nl
 ci-184-waterstof.dev.sdp.surf.nl
@@ -3229,6 +3237,7 @@ ci-185-nkph2-api.dev.sdp.surf.nl
 ci-185-nkph2.dev.sdp.surf.nl
 ci-185-ori-dashboards.dev.sdp.surf.nl
 ci-185-prompt-library.dev.sdp.surf.nl
+ci-185-svaii-configuratie.dev-int.sdp.surf.nl
 ci-185-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-185-waterstof-api.dev.sdp.surf.nl
 ci-185-waterstof.dev.sdp.surf.nl
@@ -3620,6 +3629,7 @@ ci-222-admin.dev.cxp.surf.nl
 ci-222-anatomytool.dev.sdp.surf.nl
 ci-222-citation.dev.cxp.surf.nl
 ci-222-crc-frontend.dev.sdp.surf.nl
+ci-222-ori-dashboards.dev.sdp.surf.nl
 ci-222-prompt-library.dev.sdp.surf.nl
 ci-222-retrieve.dev.cxp.surf.nl
 ci-222-svaii-formulier.dev-int.sdp.surf.nl
@@ -5101,11 +5111,21 @@ ci-442-mcp.dev.cxp.surf.nl
 ci-442-prompt-library.dev.sdp.surf.nl
 ci-442-student-gallery.dev.sdp.surf.nl
 ci-442-text-extraction.dev.cxp.surf.nl
+ci-443-avans.dev.sdp.surf.nl
+ci-443-edusources.dev.sdp.surf.nl
+ci-443-han.dev.sdp.surf.nl
+ci-443-kb.dev.sdp.surf.nl
 ci-443-mcp.dev.cxp.surf.nl
 ci-443-prompt-library.dev.sdp.surf.nl
+ci-443-student-gallery.dev.sdp.surf.nl
 ci-443-text-extraction.dev.cxp.surf.nl
+ci-444-avans.dev.sdp.surf.nl
+ci-444-edusources.dev.sdp.surf.nl
+ci-444-han.dev.sdp.surf.nl
+ci-444-kb.dev.sdp.surf.nl
 ci-444-mcp.dev.cxp.surf.nl
 ci-444-prompt-library.dev.sdp.surf.nl
+ci-444-student-gallery.dev.sdp.surf.nl
 ci-444-text-extraction.dev.cxp.surf.nl
 ci-445-mcp.dev.cxp.surf.nl
 ci-445-prompt-library.dev.sdp.surf.nl
@@ -6195,6 +6215,7 @@ ci-650-edugenai-api.dev.sdp.surf.nl
 ci-650-edugenai-chat.dev.sdp.surf.nl
 ci-650-edugenai-user-manual.dev.sdp.surf.nl
 ci-650-monitoring.dev.sdp.surf.nl
+ci-650-prompt-library.dev.sdp.surf.nl
 ci-650-vocabulary.dev.cxp.surf.nl
 ci-651-backstage.dev.sdp.surf.nl
 ci-651-edugenai-api.dev.sdp.surf.nl
@@ -11275,6 +11296,7 @@ penguin10.dcache.surf.nl
 penguin11.dcache.surf.nl
 penguin12.dcache.surf.nl
 penguin13.dcache.surf.nl
+penguin14.dcache.surf.nl
 penguin2.dcache.surf.nl
 penguin5.dcache.surf.nl
 penguin6.dcache.surf.nl
@@ -11973,6 +11995,7 @@ swallow5.dcache.surf.nl
 swallow5.hts.surf.nl
 swallow6.dcache.surf.nl
 swallow6.hts.surf.nl
+swallow7.dcache.surf.nl
 swallow9.dcache.surf.nl
 swallow9.hts.surf.nl
 swift.surf.nl
@@ -13527,14 +13550,17 @@ waterstof.playground.sdp.surf.nl
 waterstof.test.sdp.surf.nl
 weasel1.dcache.surf.nl
 weasel10.dcache.surf.nl
+weasel11.dcache.surf.nl
 weasel3.dcache.surf.nl
 weasel5.dcache.surf.nl
 weasel6.dcache.surf.nl
 weasel8.dcache.surf.nl
+weasel9.dcache.surf.nl
 web.exp.sram.lab.surf.nl
 web.surf.nl
 webapp.sram.surf.nl
 webdav-agh-2.dcache.surf.nl
+webdav-cert.dcache.surf.nl
 webdav-harica.dcache.surf.nl
 webdav.exp.scz.lab.surf.nl
 webdav.exp.sram.lab.surf.nl
@@ -13595,6 +13621,7 @@ wolf12.dcache.surf.nl
 wolf14.dcache.surf.nl
 wolf15.dcache.surf.nl
 wolf16.dcache.surf.nl
+wolf17.dcache.surf.nl
 wolf18.dcache.surf.nl
 wolf19.dcache.surf.nl
 wolf3.dcache.surf.nl

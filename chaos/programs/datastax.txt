@@ -953,6 +953,7 @@ kube-dash.dev.cloud-tools.datastax.com
 kube-dash.ingress.us-east-2.dev.apps.paas.datastax.com
 kube-dash.ingress.us-east-2.prod.apps.paas.datastax.com
 kube-dash.ingress.us-east-2.test.apps.paas.datastax.com
+kube-dash.prod.cloud-tools.datastax.com
 kube-dash.test.cloud-tools.datastax.com
 labs-public.datastax.com
 labs-test.datastax.com

@@ -4835,6 +4835,8 @@ automation-c640.mgh.harvard.edu
 automation.d3.harvard.edu
 automation1.mgh.harvard.edu
 automationcontroller2.mgh.harvard.edu
+automizesql-d.huhs.harvard.edu
+automizesql.huhs.harvard.edu
 automount-test-33.unix.fas.harvard.edu
 automount-test.unix.fas.harvard.edu
 autoprovdev.iam.huit.harvard.edu
@@ -6083,6 +6085,8 @@ bhl-6180.mcb.harvard.edu
 bhp.sph.harvard.edu
 bhppt.mclean.harvard.edu
 bhsed.cfa.harvard.edu
+bhsonds.cfa.harvard.edu
+bhsonds.gws.cfa.harvard.edu
 bhsounds.cfa.harvard.edu
 bhsounds.gws.cfa.harvard.edu
 bhspare.cfa.harvard.edu
@@ -19129,6 +19133,7 @@ ctxepprodb01.tch.harvard.edu
 ctxfront.rc.fas.harvard.edu
 ctxlmr01.tch.harvard.edu
 ctxmikectest.tch.harvard.edu
+ctxprod04.rc.fas.harvard.edu
 ctxstudio.rc.fas.harvard.edu
 cua.harvard.edu
 cuba.deas.harvard.edu
@@ -21290,6 +21295,7 @@ devcollab.gse.harvard.edu
 devconbbireports.hks.harvard.edu
 devconbireports.hks.harvard.edu
 devcredi.gse.harvard.edu
+devdecisiontask.gse.harvard.edu
 devdmcredi.gse.harvard.edu
 devdspace.gse.harvard.edu
 devdten.gse.harvard.edu
@@ -84831,6 +84837,7 @@ neurodegeneration.mgh.harvard.edu
 neurodei.hms.harvard.edu
 neurodiscovery.harvard.edu
 neurodoor.nmr.mgh.harvard.edu
+neurodoor2.nmr.mgh.harvard.edu
 neuroevents.bwh.harvard.edu
 neurofin-l7680.med.harvard.edu
 neurogenetic.mgh.harvard.edu
@@ -108213,11 +108220,13 @@ uhall.fas.harvard.edu
 uhs-ad1.uhs.harvard.edu
 uhs-ad2.uhs.harvard.edu
 uhs-ad3.uhs.harvard.edu
+uhs-automiz22.huhs.harvard.edu
 uhs-automiz22.university.harvard.edu
 uhs-automize.university.harvard.edu
 uhs-bdpyxis.university.harvard.edu
 uhs-carbonblack.uhs.harvard.edu
 uhs-credential.uhs.harvard.edu
+uhs-d-automiz22.huhs.harvard.edu
 uhs-d-automiz22.university.harvard.edu
 uhs-d-automize.university.harvard.edu
 uhs-d-desktop.huhs.harvard.edu

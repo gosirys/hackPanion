@@ -1172,6 +1172,8 @@ dev-cms.xc.cbre.com
 dev-core.cbre.com
 dev-costlab.cbre.com
 dev-dazzle.cbre.com
+dev-eca-gateway.cbre.com
+dev-ellisaicore.cbre.com
 dev-emailtagging.cbre.com
 dev-enterprise.serviceinsight.cbre.com
 dev-eos.cbre.com
@@ -2478,6 +2480,7 @@ in-104.nonprod.cbre.com
 in-preprod.nonprod.cbre.com
 in-qa.nonprod.cbre.com
 in-sbc1.cbre.com
+in-sbc1.in-sbc2.cbre.com
 in-sbc2.cbre.com
 in-sbc3.cbre.com
 in-uat.nonprod.cbre.com
@@ -2497,6 +2500,7 @@ inhyg-sbc2.cbre.com
 inhygsbcp025.cbre.com
 inhyxsbcp005.cbre.com
 inisghtreporting.cbre.com
+inmuxsbcp004.cbre.com
 innovations.cbre.com
 insight.cbre.com
 insightportal.cbre.com
@@ -2890,6 +2894,7 @@ marketcanvas-datadog.cbre.com
 marketcanvas-dev.cbre.com
 marketcanvas-dev2.cbre.com
 marketcanvas-dr.cbre.com
+marketcanvas-hds.cbre.com
 marketcanvas-qa.cbre.com
 marketcanvas-qa2-dr.cbre.com
 marketcanvas-qa2.cbre.com

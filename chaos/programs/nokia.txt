@@ -8798,6 +8798,7 @@ eks-1-34-14.nuke-aws.labs.cns.nokia.com
 eks-1-34-140.nuke-aws.labs.cns.nokia.com
 eks-1-34-18.nuke-aws.labs.cns.nokia.com
 eks-1-34-20.nuke-aws.labs.cns.nokia.com
+eks-1-34-22.nuke-aws.labs.cns.nokia.com
 eks-1-34-31.nuke-aws.labs.cns.nokia.com
 eks-1-34-343.nuke-aws.labs.cns.nokia.com
 eks-1-34-346.nuke-aws.labs.cns.nokia.com
@@ -10928,6 +10929,7 @@ flow-prod9.nokia.com
 flow-qa.nokia.com
 flow-qa9.nokia.com
 flow.ci.int.net.nokia.com
+flow.int.net.nokia.com
 flow9.nokia.com
 flower.rain.int.net.nokia.com
 flower.tahiti.dev-intg.software.nokia.com
@@ -14145,6 +14147,10 @@ lab-eks-557-0-1526.nuke-aws.labs.cns.nokia.com
 lab-eks-557-1-1528.nuke-aws.labs.cns.nokia.com
 lab-eks-563-0-1538.nuke-aws.labs.cns.nokia.com
 lab-eks-563-1-1540.nuke-aws.labs.cns.nokia.com
+lab-eks-569-0-1550.nuke-aws.labs.cns.nokia.com
+lab-eks-569-1-1552.nuke-aws.labs.cns.nokia.com
+lab-eks-575-0-1563.nuke-aws.labs.cns.nokia.com
+lab-eks-575-1-1565.nuke-aws.labs.cns.nokia.com
 lab-eks-581-0-1576.nuke-aws.labs.cns.nokia.com
 lab-eks-581-1-1578.nuke-aws.labs.cns.nokia.com
 lab-eks-587-0-1589.nuke-aws.labs.cns.nokia.com
@@ -14627,6 +14633,7 @@ manage.na2002-xprs.eda.nokia.com
 manage.na2003-xprs.eda.nokia.com
 manage.na2004-xprs.eda.nokia.com
 manage.na2021-xprs.ipnaas.nokia.com
+manage.na2022-xprs.ipnaas.nokia.com
 manage.na2588-xprs.eda.nokia.com
 manage.na2652-xprs.ipnaas.nokia.com
 manage.na2662-xprs.ipnaas.nokia.com

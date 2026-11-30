@@ -404,6 +404,7 @@ beh-trip-creation.w2.ecomm-qa-aks.alaskaair.com
 beh-trip-creation.w2.ecomm-test-aks.alaskaair.com
 beh-trip-creation.wc.ecomm-prod-aks.alaskaair.com
 beh-trip-creation.wc.ecomm-qa-aks.alaskaair.com
+bestflightdealapi-prod.alaskaair.com
 bestflightdealapi-qa.alaskaair.com
 bestflightdealapi-test.alaskaair.com
 beyondflights-loungecheckin.w2.ecomm-prod-aks.alaskaair.com
@@ -679,6 +680,7 @@ calendarapi.wc.ecomm-prod-aks.alaskaair.com
 calendarapi.wc.ecomm-qa-aks.alaskaair.com
 car-hotel.alaskaair.com
 careconnect.alaskaair.com
+careconnect.test.alaskaair.com
 careerrunway.alaskaair.com
 careers.alaskaair.com
 careers.bc.alaskaair.com
@@ -2286,7 +2288,10 @@ me-delayandcancellationui.qa.sdp.alaskaair.com
 me-delayandcancellationui.test.alaskaair.com
 me-delayandcancellationui.test.sdp.alaskaair.com
 me-etopsmonitor.alaskaair.com
+me-etopsmonitor.nonprod.alaskaair.com
 me-etopsmonitor.prod.alaskaair.com
+me-etopsmonitor.qa.alaskaair.com
+me-etopsmonitor.test.alaskaair.com
 me-etopsmonitorapi.alaskaair.com
 me-etopsmonitorapi.nonprod.alaskaair.com
 me-etopsmonitorapi.qa.alaskaair.com
@@ -2948,6 +2953,10 @@ smartsheet.alaskaair.com
 smartsheet.bc.alaskaair.com
 smartsuite.ah.certamq.alaskaair.com
 smartsuite.ah.prodamq.alaskaair.com
+smartsuite.ah.qaamq.alaskaair.com
+smartsuite.ah.qeamq.alaskaair.com
+smartsuite.ah.testamq.alaskaair.com
+smartsuite.ah.trainamq.alaskaair.com
 smartsuite.alaskaair.com
 smartsuite.certamq.alaskaair.com
 smartsuite.prodamq.alaskaair.com

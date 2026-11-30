@@ -882,6 +882,10 @@ oauth-aws.paytm.in
 oauth-sandbox.paytm.in
 oauth.paytmbank.com
 oauthconsumer.paytm.com
+ocl-central-monitoring-prometheus-api-nonprod.mypaytm.com
+ocl-central-monitoring-prometheus-nonprod.mypaytm.com
+ocl-central-prometheus-api-nonprod.mypaytm.com
+ocl-central-prometheus-nonprod.mypaytm.com
 ocl.risk.pai.mypaytm.com
 ocr-stg.mypaytm.com
 ocr.mypaytm.com
@@ -1267,6 +1271,7 @@ staging-pulse.mypaytm.com
 staging-transportation.paytm.com
 staging.aiagents.pi.mypaytm.com
 staging.api.movies-internal.paytm.com
+staging.devops-tools.risk.pai.mypaytm.com
 staging.lending-v2.risk.pai.mypaytm.com
 staging.ocltpap-v2.risk.pai.mypaytm.com
 staging.paytm.com

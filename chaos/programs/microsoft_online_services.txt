@@ -236118,6 +236118,8 @@ guardian-eval-staging.microsoft.com
 guardian-eval.microsoft.com
 guardian-kusto-proxy.microsoft.com
 guardian-policy-foundation.substrate-hostedagency-controlplane.npe.hostedagency.microsoft.com
+guardian-policy-foundation.substrate-hostedagency-controlplane.ppe.hostedagency.microsoft.com
+guardian-policy-foundation.substrate-hostedagency-controlplane.test.hostedagency.microsoft.com
 guardian.sharepoint.com
 guardianai-hub-dev.microsoft.com
 guardianai-hub-msit.microsoft.com
@@ -290555,10 +290557,12 @@ merkur.sharepoint.com
 merlenealertsgong.spaces.live.com
 merlin-euph.spaces.live.com
 merlin.demo.health.mai.microsoft.com
+merlin.dev.health.mai.microsoft.com
 merlin.dogfood.health.mai.microsoft.com
 merlin.glbdns2.microsoft.com
 merlin.health.mai.microsoft.com
 merlin.sharepoint.com
+merlin.test.health.mai.microsoft.com
 merlin250.spaces.live.com
 merlinavanceoaxaca.spaces.live.com
 merlindepot.sourcedepot.corp.microsoft.com
@@ -327374,6 +327378,8 @@ policy.eus2.ai.defender.microsoft.com
 policy.ks.cp.microsoft.com
 policy.neu.ai.defender.microsoft.com
 policy.npe.hostedagency.microsoft.com
+policy.ppe.hostedagency.microsoft.com
+policy.test.hostedagency.microsoft.com
 policy.weu.dev.ai.defender.microsoft.com
 policy.wus2.ai.defender.microsoft.com
 policyperformance.spaces.live.com
@@ -329780,6 +329786,7 @@ ppe.geneva.sds.microsoft.com
 ppe.gitops.startclean.microsoft.com
 ppe.gradingplatform.microsoft.com
 ppe.heatpump.aesir.office.com
+ppe.hostedagency.microsoft.com
 ppe.hrgateway.microsoft.com
 ppe.icmds.corp.microsoft.com
 ppe.idauth.mci.microsoft.com
@@ -329787,6 +329794,7 @@ ppe.ideas.ids.api.iris.microsoft.com
 ppe.identityextensions.microsoft.com
 ppe.idm-ifsanalysis.microsoft.com
 ppe.ids.api.iris.microsoft.com
+ppe.imax.microsoft.com
 ppe.indra.microsoft.com
 ppe.informa.microsoft.com
 ppe.insiderrisk.microsoft.com

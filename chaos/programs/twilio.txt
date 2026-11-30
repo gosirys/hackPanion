@@ -3425,11 +3425,13 @@ sn-sonar.corp.twilio.com
 sn-sonar.dev.twilio.com
 snce-emr-gateway.dev-us1.twilio.com
 snm-emr-gateway.classic.au1.twilio.com
+snm-emr-gateway.classic.dev-us1.twilio.com
 snm-emr-gateway.classic.ie1.twilio.com
 snm-emr-gateway.classic.stage-au1.twilio.com
 snm-emr-gateway.classic.stage-ie1.twilio.com
 snm-emr-gateway.classic.stage-us2.twilio.com
 snm-emr-gateway.sni.au1.twilio.com
+snm-emr-gateway.sni.dev-us1.twilio.com
 snm-emr-gateway.sni.dev-us2.twilio.com
 snm-emr-gateway.sni.ie1.twilio.com
 snm-emr-gateway.sni.stage-au1.twilio.com
@@ -3636,6 +3638,7 @@ tkr-airflow.stage-us1.twilio.com
 tkr-airflow.us1.twilio.com
 tls.twilio.com
 tma.corp.twilio.com
+tma.dev.twilio.com
 tmc.corp.twilio.com
 tnx-carrier.au1.twilio.com
 tnx-carrier.dev-us1.twilio.com

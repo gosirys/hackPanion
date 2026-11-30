@@ -2454,6 +2454,7 @@ confluence-azurepoc.walmart.com
 confluence-azurestage.walmart.com
 confluence-azuretest.walmart.com
 confluence-dev.walmart.com
+confluence-preprod-stage.walmart.com
 confluence-preprod-test.walmart.com
 confluence-preprod.walmart.com
 confluence-prod-t2.walmart.com
@@ -4467,6 +4468,7 @@ epi-apip-vip02-developer.api.us2.walmart.com
 epi-apip-vip02-developer.api.walmart.com
 epi-apip-vip02-developer.us.walmart.com
 epi-apip-vip02-test.walmart.com
+epi-apip-vip03-developer.api.walmart.com
 epi-apip-vip04-developer.api.stg.walmart.com
 epi-apip-vip04-developer.api.us.stg.walmart.com
 epi-apip-vip04-developer.api.us2.stg.walmart.com

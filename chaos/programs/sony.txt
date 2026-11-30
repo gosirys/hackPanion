@@ -417,6 +417,7 @@ api.dev-nova.sony.com
 api.dev.gallery.me.sony.com
 api.dev.payments.account.sony.com
 api.dev.test.payments.account.sony.com
+api.dev.www.account.sony.com
 api.dx-ai.sony.com
 api.easy-predictive-analytics.sony.com
 api.electronics.sony.com
@@ -841,6 +842,7 @@ b2bstg.sel.sony.com
 b2bstg.sony.com
 b2btest.sel.sony.com
 baas-prod-jnk1.sie.sony.com
+baas-test-jnk1.sie.sony.com
 baaslivapp002.sie.sony.com
 bach-assets.register.me.sony.com
 bach.dev.register.me.sony.com

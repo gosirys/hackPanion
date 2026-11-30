@@ -5030,11 +5030,14 @@ appo.larc.nasa.gov
 apppubbuckets3-1437995633.auto.earthdatacloud.nasa.gov
 apprentice.larc.nasa.gov
 approvedtools.nasa.gov
+apps-couchdb-unstable.gd.m20.jpl.nasa.gov
 apps-couchdb.gd.m20.jpl.nasa.gov
 apps-couchdb.sbeta.m20.jpl.nasa.gov
 apps-ldt.jpl.nasa.gov
 apps-prod-nasa.arc.nasa.gov
 apps-unstable.gd.m20.jpl.nasa.gov
+apps-untable.gd.m20.jpl.nasa.gov
+apps-worker-unstable.gd.m20.jpl.nasa.gov
 apps-worker.gd.m20.jpl.nasa.gov
 apps-worker.sbeta.m20.jpl.nasa.gov
 apps.dip-dev.amesaero.nasa.gov
@@ -50276,6 +50279,7 @@ login.gdsit.eurc.jpl.nasa.gov
 login.giss.nasa.gov
 login.gm.srl.jpl.nasa.gov
 login.gpc.gsfc.nasa.gov
+login.m20.jpl.nasa.gov
 login.mcp.nasa.gov
 login.nccs.nasa.gov
 login.ops.eurc.jpl.nasa.gov
@@ -126543,6 +126547,7 @@ www.lsg-laptop.pl.jsl.nasa.gov
 www.lunarscience.nasa.gov
 www.lws.larc.nasa.gov
 www.lws.nasa.gov
+www.lwssci.smce.nasa.gov
 www.m.apps.nasa.gov
 www.m.appstore.neacc.nasa.gov
 www.m.appstore.test.nasa.gov

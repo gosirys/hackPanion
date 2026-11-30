@@ -2193,6 +2193,7 @@ performance-8608312019-4-0ddbf.env0.qa.redislabs.com
 performance-8682294843-15-226ec.env0.qa.redislabs.com
 performance-8776547688-14-a6ad4.env0.qa.redislabs.com
 performance-pyroscope-api.dev.redislabs.com
+performance-pyroscope.dev.redislabs.com
 performancedanlargetest2.env0.qa.redislabs.com
 performancedanlargetest25.env0.qa.redislabs.com
 performancedanlargetest30.env0.qa.redislabs.com
@@ -3102,6 +3103,7 @@ splunk.demo.redislabs.com
 sq-webhook.redislabs.com
 sre-incident-report-compiler.redis.com
 sre-oncall-notifier.labs.redislabs.com
+sre-shift-schedule.redis.com
 st-wp.redislabs.com
 st.redislabs.com
 stage-search-service.redislabs.com

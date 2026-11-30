@@ -157,6 +157,7 @@ aap-gigabitservice-etau.caas-t527.telekom.de
 aap-gigabitservice-prod.caas-p541.telekom.de
 aap-infocockpit-etau.caas-t527.telekom.de
 aap-infocockpit-prod.caas-p541.telekom.de
+aap-preprod.caas-t527.telekom.de
 aap-prod-hangfire-v3-0-1.caas-p541.telekom.de
 aap-prod-v3-0-1.caas-p541.telekom.de
 aap-pushservice-etau-v1-0-1.caas-t527.telekom.de
@@ -565,6 +566,7 @@ additional.solr-backend-crmt-fuzzy-blref.caas-t04.telekom.de
 additional.solr-backend-crmt-fuzzy-blref.caas-t13.telekom.de
 additional.solr-backend-crmt-fuzzy-blst.caas-t04.telekom.de
 additional.solr-backend-crmt-fuzzy-blst.caas-t13.telekom.de
+additional.solr-backend-crmt-fuzzy-cit2.caas-t04.telekom.de
 additional.solr-backend-crmt-fuzzy-cit2.caas-t13.telekom.de
 additional.solr-backend-crmt-fuzzy-gyint.caas-t13.telekom.de
 additional.solr-backend-crmt-fuzzy-gypi.caas-t13.telekom.de
@@ -2069,6 +2071,7 @@ app2-sam.telekom.de
 app2-test.gdc-dmst02.t-systems.com
 app2000297155.trap-review.ng.telekom.net
 app2004688068.trap-review.ng.telekom.net
+app2004819140.trap-review.ng.telekom.net
 app2005081284.trap-review.ng.telekom.net
 app2010127557.trap-review.ng.telekom.net
 app2011503814.trap-review.ng.telekom.net
@@ -2149,6 +2152,7 @@ app2093686002.trap-uat-nonprod.ng.telekom.net
 app2094534697.trap-review.ng.telekom.net
 app2096238634.trap-review.ng.telekom.net
 app2097418282.trap-review.ng.telekom.net
+app2099580972.trap-review.ng.telekom.net
 app2103119918.trap-review.ng.telekom.net
 app2103316525.trap-review.ng.telekom.net
 app2104692782.trap-review.ng.telekom.net
@@ -5602,6 +5606,7 @@ care-vas-service-bff-ppe.caas-p41.telekom.de
 care-vas-service-bff-prod.caas-p41.telekom.de
 care.telekom.de
 care4mobile-test.telekom.de
+care4mobile.telekom.de
 career-explorer.telekom.de
 career.t-systems.com
 careercoach.aws.telekom.de
@@ -26782,6 +26787,7 @@ http-705abc4e-9429-4c7f-a00d-17d12ec76c22.caas-p3413.telekom.de
 http-7068dc2a-2918-443b-8beb-61723faeca08.caas-p3413.telekom.de
 http-706d852c-061f-4a70-bebb-64ab0b882fff.caas-p3413.telekom.de
 http-7083c477-9450-4839-8e86-4086718487e7.caas-p3413.telekom.de
+http-7092af17-a46b-48af-9bd0-9ec5e2e46497.caas-p3413.telekom.de
 http-70c1b28f-504b-45e1-bb14-404b34289282.caas-p3413.telekom.de
 http-711077bf-dccf-4210-bb2c-1a0b567e4250.caas-t3413.telekom.de
 http-713ecc88-ea53-41ba-b679-dcf1b62c2d56.caas-t3413.telekom.de
@@ -29458,6 +29464,7 @@ jam2.telekom.com
 jam2.telekom.de
 jano-test-app-1726756880158.trap.prod.tap.telekom.de
 jano-test-app.trap.prod.tap.telekom.de
+jans-test59.caas-t427.telekom.de
 january.hcslab.telekom.net
 jarvis-backend.ichange-dev.aws.telekom.de
 jarvis-backend.ichange-test.aws.telekom.de
@@ -31811,6 +31818,7 @@ mail-dev.api.sits.telekom.de
 mail-invoice-notification-development.aws.telekom.de
 mail-invoice-notification-hotfix.aws.telekom.de
 mail-invoice-notification-prodref.aws.telekom.de
+mail-invoice-notification-staging.aws.telekom.de
 mail-invoice-notification-test.aws.telekom.de
 mail-mmv.esa.t-systems.com
 mail-server.gcw.ng.telekom.net
@@ -45168,6 +45176,7 @@ rf-approval-renovate-pip-compile-refresh-ifpsmsqz.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ilnighjv.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-iofqwiya.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ipvvojcy.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-jiklweph.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-kdjryflt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ljfjbmjs.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lophytkp.aws.telekom.de
@@ -45191,6 +45200,7 @@ rf-approval-renovate-pip-compile-refresh-slnrznks.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-tsyvfxhl.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-tzqjmpvv.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-uaptznmv.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-uketchwt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ukqzovrx.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-uorqbhlt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-valicmea.aws.telekom.de
@@ -51125,6 +51135,7 @@ test-app-20250612-1332.trap-review.ng.telekom.net
 test-app-20250612-1718.trap-review.ng.telekom.net
 test-app-20250621-1204.trap-review.ng.telekom.net
 test-app-20250703-0818.trap-review.ng.telekom.net
+test-app-20250708-1339.trap-review.ng.telekom.net
 test-app-20250708-1423.trap-review.ng.telekom.net
 test-app-20250718-1506.trap-review.ng.telekom.net
 test-app-20250918-1134.trap-review.ng.telekom.net
@@ -51225,6 +51236,7 @@ test-application-20250622-1431-with-very-long-hostname.trap-review.ng.telekom.ne
 test-application-20250622-1523-with-very-long-hostname.trap-review.ng.telekom.net
 test-application-20250702-1543-with-very-long-hostname.trap-review.ng.telekom.net
 test-application-20250703-0818-with-very-long-hostname.trap-review.ng.telekom.net
+test-application-20250708-1339-with-very-long-hostname.trap-review.ng.telekom.net
 test-application-20250709-0641-with-very-long-hostname.trap-review.ng.telekom.net
 test-application-20250804-2155-with-very-long-hostname.trap-review.ng.telekom.net
 test-application-20250918-1134-with-very-long-hostname.trap-review.ng.telekom.net
@@ -52019,6 +52031,7 @@ tim.staging.p5x.telekom.de
 tim.telekom.de
 tim8.ipt.t-systems.com
 tim8.lab.ipt.t-systems.com
+timb-callback-adapter-central.wow-test.telekom.de
 timb-callback-adapter.ff.wow-test.telekom.de
 timb-to-quokka-dev.caas-t41.telekom.de
 timb-to-quokka-prod.caas-p41.telekom.de
@@ -57781,6 +57794,7 @@ ucupdates-r2.za01.t-systems.com
 udm-demo.telefon-einrichten.telekom.net
 udm-dev.telefon-einrichten.telekom.net
 udm-ref-k8s-00.telefon-einrichten.telekom.net
+udo.test.p5x.telekom.de
 udp-classify-test.telekom.de
 udp-classify.telekom.de
 udp-hackathon-dev.de1000.gc.telekom.de
@@ -58615,6 +58629,7 @@ unomindasystemsgmb-4186be75.shared.dih.telekom.com
 unomindasystemsgmb-6364823b.shared.dih.telekom.com
 unterlagen-bnetza.telekom.de
 uofc.mbc.prod.fixed.telekom.net
+uofc.mbc.test.fixed.telekom.net
 uofc001-gwc.ucc.prod.fixed.telekom.net
 uofc001-gwc.ucc.ref.fixed.telekom.net
 uofc001-weu.ucc.prod.fixed.telekom.net
@@ -61540,6 +61555,7 @@ www.tvpp-ta.telekom.de
 www.tvpp-tsg-ta.telekom.de
 www.uks-internet.telekom.com
 www.uofc.mbc.prod.fixed.telekom.net
+www.uofc.mbc.test.fixed.telekom.net
 www.uofc001-gwc.ucc.prod.fixed.telekom.net
 www.uofc001-gwc.ucc.ref.fixed.telekom.net
 www.uofc001-weu.ucc.prod.fixed.telekom.net

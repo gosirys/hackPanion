@@ -402,6 +402,7 @@ apiworkflow.dev.united.com
 apiworkflow.test.united.com
 apiworkflow.united.com
 app-eii.ual.com
+app.dev.ekz.aws.ual.com
 app1-qa.ual.com
 app10-oqa.ual.com
 appd.aeroproxy.ual.com
@@ -516,6 +517,8 @@ auth.united.com
 auth1.united.com
 auth2.united.com
 autodiscover.united.com
+automatedannouncement-lax.ual.com
+automatedannouncement-sfo.ual.com
 autopilot-qa.united.com
 autopilot.united.com
 av.united.com
@@ -1642,6 +1645,7 @@ gemini-prm-qa.ual.com
 gemini-prm-qai.ual.com
 gemini-prm-stage.ual.com
 gemini-prm.ual.com
+geminicloud-dev.prm.ual.com
 geminicloud-prm.ual.com
 geminicloud-qa.prm.ual.com
 geminicloud-stage.prm.ual.com

@@ -136,6 +136,7 @@ apigateway-pre.dbs.mod.gov.uk
 apigateway-pre.defencegateway.mod.uk
 apigateway.dbs.mod.gov.uk
 apiportal.defencegateway.mod.uk
+apm-rest-api-prod.mcn.ace.mod.gov.uk
 apm-rest-api-test.mcn.ace.mod.gov.uk
 app-dr.stars.iace.mod.gov.uk
 app-james-preprod.ice.mod.gov.uk
@@ -1333,6 +1334,7 @@ eusopukwdc2.ad.euso.mcn.iace.mod.gov.uk
 eusotuksdc1.ad.sit-euso.mcn.iace.mod.gov.uk
 eusotuksdc2.ad.sit-euso.mcn.iace.mod.gov.uk
 eusotuksnxten01.sit-euso.mcn.iace.mod.gov.uk
+eusotuksnxten02.sit-euso.mcn.iace.mod.gov.uk
 eusotuksnxtpt01.sit-euso.mcn.iace.mod.gov.uk
 eusotukssnowdb1.sit-euso.mcn.iace.mod.gov.uk
 eusotuksspradb1.ad.sit-euso.mcn.iace.mod.gov.uk
@@ -2046,6 +2048,7 @@ sip2.mod.gov.uk
 sit.westminster.mod.uk
 skype.mod.uk
 slot88.asems.mod.uk
+smartops-prod.mcn.ace.mod.gov.uk
 smartops-test.mcn.ace.mod.gov.uk
 smetrics.army.mod.uk
 smi3r-test.mcn.ace.mod.gov.uk
@@ -2441,6 +2444,7 @@ www.api.ocp2.azure.dso.digital.mod.uk
 www.api.ocp2.mcn.ace.mod.gov.uk
 www.api.ocp3.azure.dso.digital.mod.uk
 www.api.ocp4.azure.dso.digital.mod.uk
+www.apm-rest-api-prod.mcn.ace.mod.gov.uk
 www.apm-rest-api-test.mcn.ace.mod.gov.uk
 www.app.stars-so2.dev.iace.mod.gov.uk
 www.app.stars-so2.iace.mod.gov.uk
@@ -2610,6 +2614,7 @@ www.eusopukwdc2.ad.euso.mcn.iace.mod.gov.uk
 www.eusotuksdc1.ad.sit-euso.mcn.iace.mod.gov.uk
 www.eusotuksdc2.ad.sit-euso.mcn.iace.mod.gov.uk
 www.eusotuksnxten01.sit-euso.mcn.iace.mod.gov.uk
+www.eusotuksnxten02.sit-euso.mcn.iace.mod.gov.uk
 www.eusotuksnxtpt01.sit-euso.mcn.iace.mod.gov.uk
 www.eusotukssnowdb1.sit-euso.mcn.iace.mod.gov.uk
 www.eusotuksspradb1.ad.sit-euso.mcn.iace.mod.gov.uk
@@ -2794,6 +2799,7 @@ www.services.defencegateway.mod.uk
 www.seymour.dev.iace.mod.gov.uk
 www.seymour.mcn.ace.mod.gov.uk
 www.sip.learn.mod.uk
+www.smartops-prod.mcn.ace.mod.gov.uk
 www.smartops-test.mcn.ace.mod.gov.uk
 www.sn.euso.mcn.iace.mod.gov.uk
 www.sn.preprod-euso.mcn.iace.mod.gov.uk

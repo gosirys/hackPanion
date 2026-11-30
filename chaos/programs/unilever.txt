@@ -2447,6 +2447,7 @@ gbl-a2a-prd.api-int.unilever.com
 gbl-a2a-qas.api-int.unilever.com
 gbl-a2a.prd-int.unilever.com
 gbl-b2b-dr-qas.int.unilever.com
+gbl-hwb-qas.int.unilever.com
 gbl-hwb.prd-int.unilever.com
 gbl-ice-qas.int.unilever.com
 gbl-ice.prd-int.unilever.com
@@ -4012,6 +4013,7 @@ picasso-t.unilever.com
 picasso.unilever.com
 pickle.d1.dz.unilever.com
 pig.unilever.com
+pim-as2-dr.unilever.com
 pim-as2.unilever.com
 pim-global-dev.unilever.com
 pim-global-dr.unilever.com
@@ -4343,6 +4345,7 @@ quickwins-qa.unilever.com
 quickwins.unilever.com
 quipindia-d.unilever.com
 quipindia.unilever.com
+r1.dcodenex.unilever.com
 r1.mailing.au.unilever.com
 r10.mailing.au.unilever.com
 r11.mailing.au.unilever.com
@@ -4363,6 +4366,7 @@ r174.contactumc.unilever.com
 r175.contactumc.unilever.com
 r176.contactumc.unilever.com
 r177.contactumc.unilever.com
+r1qa.dcodenex.unilever.com
 r1qa1.dcodenexqa.unilever.com
 r2.mailing.au.unilever.com
 r27.mailing.tr.unilever.com
@@ -4958,6 +4962,7 @@ spo-bizagi-prod.unilever.com
 spotbideuprod.utms.unilever.com
 spotbidnaprod.utms.unilever.com
 sps-dev.unilever.com
+sps-pre-prod.unilever.com
 sps-preprod.unilever.com
 sps-qa.unilever.com
 sps-search-dev.unilever.com
@@ -5165,6 +5170,7 @@ temp-omnibuswebhookqa.unilever.com
 temp-sir-qa.unilever.com
 temp-sir.unilever.com
 temp-sps-dev.unilever.com
+temp-sps-pre-prod.unilever.com
 temp-sps-qa.unilever.com
 temp-unifydev.unilever.com
 temp-unifystg.unilever.com

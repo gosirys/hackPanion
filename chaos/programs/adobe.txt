@@ -13388,6 +13388,7 @@ csrvid-ewr.adobe.com
 csrvid.adobe.com
 css-dev.corp.adobe.com
 css-portal.adobe.com
+css-prod.corp.adobe.com
 css-stage.corp.adobe.com
 css.adobe.io
 css.adobeconnect.com
@@ -25021,6 +25022,7 @@ hyveeproofsmittera.dns.proofhq.com
 hywsus.corp.adobe.com
 hz-gneiss.adobe.io
 hz-telemetry.adobe.io
+hz-template-search-dev.adobe.io
 hz-template-search-edge-dev.adobe.io
 hz.adobe.com
 hzimporthtml.corp.adobe.com
@@ -27228,6 +27230,7 @@ k12inc.sc.omtrdc.net
 k8s-app-manager.corp.adobe.com
 k8s-mock-server-2.hb-fa-dev.omtrdc.net
 k8s-mock-server.hb-fa-dev.omtrdc.net
+k8s-sample-app.corp.adobe.com
 k8s.acrobat.com
 k8s.au.d2.sc.omtrdc.net
 k8s.au.sc.omtrdc.net
@@ -34895,6 +34898,7 @@ mtbank-b70-stage.adobecqms.net
 mtbank.adobecqms.net
 mtdept.adobeconnect.com
 mtdojdci.adobeconnect.com
+mtestterrakube.corp.adobe.com
 mtha.adobeconnect.com
 mtholyoke.acrobat.com
 mti-consultancy.adobeconnect.com
@@ -37291,6 +37295,8 @@ nwea.na6.acrobat.com
 nwfbr.tt.omtrdc.net
 nwg.scene7.com
 nwnetwork.adobeconnect.com
+nws-np.corp.adobe.com
+nws.corp.adobe.com
 nwt1-appneta01.corp.adobe.com
 nwuniversity.adobeconnect.com
 nwuniversity.na3.acrobat.com
@@ -38488,6 +38494,7 @@ or1010050078120.corp.adobe.com
 or1010050078128.corp.adobe.com
 or1010050078129.corp.adobe.com
 or1010050078131.corp.adobe.com
+or1010050078134.corp.adobe.com
 or1010050078136.corp.adobe.com
 or1010050078138.corp.adobe.com
 or1010050078139.corp.adobe.com
@@ -38554,6 +38561,7 @@ or1010050078241.corp.adobe.com
 or1010050078242.corp.adobe.com
 or1010050078243.corp.adobe.com
 or1010050078244.corp.adobe.com
+or1010050078250.corp.adobe.com
 or1010050079056.corp.adobe.com
 or1010050079057.corp.adobe.com
 or1010050079058.corp.adobe.com
@@ -39805,6 +39813,7 @@ or1010051086002.corp.adobe.com
 or1010051086004.corp.adobe.com
 or1010051086030.corp.adobe.com
 or1010051086031.corp.adobe.com
+or1010051086068.corp.adobe.com
 or1010051086085.corp.adobe.com
 or1010051086116.corp.adobe.com
 or1010051086153.corp.adobe.com
@@ -39866,6 +39875,7 @@ or1010051148166.corp.adobe.com
 or1010051148208.corp.adobe.com
 or1010051148220.corp.adobe.com
 or1010051148221.corp.adobe.com
+or1010051148225.corp.adobe.com
 or1010051148252.corp.adobe.com
 or1010051149009.corp.adobe.com
 or1010051149084.corp.adobe.com
@@ -47374,6 +47384,7 @@ prodnew.keysight.adobecqms.net
 prodseminars.na4.acrobat.com
 prodt.corp.adobe.com
 prodtemp.exchange.adobe.com
+producer-prod.corp.adobe.com
 product-studio.corp.adobe.com
 product.adobe.com
 product.parinars.na4.acrobat.com
@@ -58850,6 +58861,7 @@ sg-gtmstage2026.corp.adobe.com
 sg-powerapps.corp.adobe.com
 sg-sfdev.corp.adobe.com
 sg-sfdev2025.corp.adobe.com
+sg-sfdtple.corp.adobe.com
 sg-sffix.corp.adobe.com
 sg-sffix1.corp.adobe.com
 sg-sfpoc.corp.adobe.com
@@ -60757,6 +60769,7 @@ sj2.omniture.com
 sj2slu196.corp.adobe.com
 sj2slu681.corp.adobe.com
 sj2swu947.corp.adobe.com
+sj3010005220186.corp.adobe.com
 sj3010005221219.corp.adobe.com
 sj8010122072099.corp.adobe.com
 sj9010122072099.corp.adobe.com
@@ -65518,7 +65531,9 @@ surveys.adobe.com
 surveys.aware.com.au.ssl.sc.omtrdc.net
 susi2-cassandra-node.identity-stage.adobe.com
 susi2-cassandra-node.identity.adobe.com
+susi2-or2.identity-stage.adobe.com
 susi2-or2.identity.adobe.com
+susi2-va6.identity-stage.adobe.com
 susi2-va6.identity.adobe.com
 susqcyber.adobeconnect.com
 sustainablelifemedia.na4.acrobat.com
@@ -66102,6 +66117,7 @@ tardis-dpc2.omtrdc.net
 tardis-dpc3.omtrdc.net
 targer.acrobat.com
 target-com.dnantivirus2.proofhq.com
+target-insights.corp.adobe.com
 target.com.d2.sc.omtrdc.net
 target.com.ssl.d2.sc.omtrdc.net
 target.scene7.com
@@ -68441,6 +68457,7 @@ tmbc.adobeconnect.com
 tmbi.tt.omtrdc.net
 tmcwithcmt.na4.documents.adobe.com
 tmd.sc.omtrdc.net
+tme.corp.adobe.com
 tmg-mid-prod2-cus.campaign.adobe.com
 tmg.adobecqms.net
 tmi.tt.omtrdc.net
@@ -70419,6 +70436,7 @@ vendor.experiencecloud.adobe.com
 vendor.marketing.adobe.com
 vendor.sc.omtrdc.net
 vendor.ssl.sc.omtrdc.net
+vendoronboarding.adobe.com
 vendors.acrobat.com
 vendors.adobe.com
 vendors.au.d2.sc.omtrdc.net
@@ -72906,6 +72924,7 @@ www.tubemogul.com
 www.tw.adobe.com
 www.typekit.com
 www.uk.marketo.com
+www.vendoronboarding.adobe.com
 www.vpn.tubemogul.com
 www.vwfs.de.ssl.sc.omtrdc.net
 www.wb-stage62.adobecqms.net

@@ -99,11 +99,16 @@ depcrm16.lahitapiola.fi
 depcrm16dev.lahitapiola.fi
 depcrm16test.lahitapiola.fi
 dev-abc.lahitapiola.fi
+dev-api.dataarchive.lahitapiola.fi
 dev-api.lahitapiola.fi
+dev-loader.dataarchive.lahitapiola.fi
 dev-login.lahitapiola.fi
+dev-maintenance.dataarchive.lahitapiola.fi
+dev-ui.dataarchive.lahitapiola.fi
 dev.admin.rahastopalvelu.lahitapiola.fi
 dev.beta.lahitapiola.fi
 dev.chat-app.lahitapiola.fi
+dev.dataarchive.lahitapiola.fi
 dev.hakemuspalvelu.lahitapiola.fi
 dev.offermanager.lahitapiola.fi
 dev.rahastopalvelu.lahitapiola.fi

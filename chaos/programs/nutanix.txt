@@ -2731,6 +2731,8 @@ stage-iam.xi.nutanix.com
 stage-licensing-api-blue.nutanix.com
 stage-licensing-api-green.nutanix.com
 stage-licensing-api.nutanix.com
+stage-licensing-blue.nutanix.com
+stage-licensing-green.nutanix.com
 stage-licensing.nutanix.com
 stage-my.nutanix.com
 stage-pcm.nutanix.com
@@ -2796,6 +2798,7 @@ support-tool-staging.console.nutanix.com
 support-tool-staging.mcm.nutanix.com
 support-tool-staging.staging.frame.nutanix.com
 support-tool.console.nutanix.com
+support-tools-proxy-gw.corp.nutanix.com
 support-tools-stage.nutanix.com
 support-tools.corp.nutanix.com
 support-tools.nutanix.com

@@ -2,6 +2,7 @@
 00a9r1l4.stn030gru.ctr.sophos.com
 00ck3d5r.stn030bom.ctr.sophos.com
 00e2mass.cloudstation.eu-central-1.prod.hydra.sophos.com
+00k762z3.stn030bom.ctr.sophos.com
 00lyv17x.cloudstation.eu-west-1.dev.hydra.sophos.com
 00olrstg.stn100gru.ctr.sophos.com
 00uyr97x.cloudstation.eu-west-1.inf.hydra.sophos.com
@@ -288,6 +289,7 @@
 10cxvfxg.cloudstation.eu-west-1.inf.hydra.sophos.com
 10fzh8xr.cloudstation.eu-west-1.inf.hydra.sophos.com
 10gg86ma-cloudstation-eu-central-1.qa.hydra.sophos.com
+10onmy6n.cloudhub.eu-west-1.dev.hydra.sophos.com
 10rxdj18.stn100bom.ctr.sophos.com
 10u5armp.cloudstation.eu-west-1.prod.hydra.sophos.com
 10uah6uy.stn100syd.ctr.sophos.com
@@ -1044,6 +1046,7 @@
 3a5k7n5g.cloudstation.eu-west-1.dev.hydra.sophos.com
 3a71c9a0.cloudstation.eu-west-1.inf.hydra.sophos.com
 3aoxbr27.cloudstation.eu-west-1.prod.hydra.sophos.com
+3as50fq2.us-west-2.prod.o365.sophos.com
 3atffspn.cloudstation.eu-west-1.inf.hydra.sophos.com
 3aygq8cf.cloudstation.eu-west-1.prod.hydra.sophos.com
 3b06yk61.cloudstation.us-west-2.prod.hydra.sophos.com
@@ -1445,6 +1448,7 @@
 4phbty5e.cloudstation.eu-west-1.inf.hydra.sophos.com
 4pjwfete.cloudstation.eu-west-1.inf.hydra.sophos.com
 4pmf6ug6.cloudstation.eu-west-1.prod.hydra.sophos.com
+4pn61cyr.us-east-2.prod.o365.sophos.com
 4pnexhj5.cloudstation.eu-central-1.qa.hydra.sophos.com
 4pqdib62.stn100hnd.ctr.sophos.com
 4pqu77a2.cloudhub.eu-west-1.prod.hydra.sophos.com
@@ -1889,6 +1893,7 @@
 62mhzi0a.dev.hydra.sophos.com
 62n84uxw.stn100hnd.ctr.sophos.com
 62oh8be7.cloudstation.eu-west-1.inf.hydra.sophos.com
+62q1w4nb.cloudstation.us-west-2.qa.hydra.sophos.com
 62uldv3f.cloudstation.eu-central-1.qa.hydra.sophos.com
 62vi6ir7.stn030hnd.ctr.sophos.com
 630nzhau.stn030gru.ctr.sophos.com
@@ -2325,6 +2330,7 @@
 7egg6nqo.cloudstation.eu-central-1.prod.hydra.sophos.com
 7eqnfueq.cloudstation.eu-west-1.dev.hydra.sophos.com
 7eut69ey.cloudstation.eu-west-1.inf.hydra.sophos.com
+7eydgrwy.stn030bom.ctr.sophos.com
 7f5i7vqe.cloudstation.eu-west-1.dev.hydra.sophos.com
 7fcgqsim.stn000cmh.ctr.sophos.com
 7fznyjlq.cloudstation.us-west-2.prod.hydra.sophos.com
@@ -9208,6 +9214,7 @@ dq3cq5r0.cloudstation.eu-central-1.qa.hydra.sophos.com
 dqo8fldl.cloudstation.eu-west-1.dev.hydra.sophos.com
 dqpsiurx.stn030yul.ctr.sophos.com
 dqrwdoih.cloudstation.eu-west-1.inf.hydra.sophos.com
+dqzj0235.cloudhub.eu-west-1.qa.hydra.sophos.com
 dr.optix.sophos.com
 drg6lhrj.cloudstation.eu-west-1.inf.hydra.sophos.com
 drh.ddns.cyberoam.com
@@ -12485,6 +12492,7 @@ gknx509a.cloudstation.us-west-2.central.sophos.com
 gkp.ddns.cyberoam.com
 gkpxgk4l.cloudstation.eu-west-1.inf.hydra.sophos.com
 gksir7m1.cloudstation.us-west-2.qa.hydra.sophos.com
+gku035zi.stn010yul.ctr.sophos.com
 gkuvz986.cloudstation.eu-central-1.prod.hydra.sophos.com
 gkwfemkk.stn010yul.ctr.sophos.com
 glb-df-cert.hub.ca-central-1.stn010yul.ctr.sophos.com
@@ -12839,6 +12847,7 @@ gxrjxgbm.cloudstation.eu-west-1.inf.hydra.sophos.com
 gxrlitqd.stn010yul.ctr.sophos.com
 gy0rp9md.stn010yul.ctr.sophos.com
 gy2tvxeg.cloudstation.eu-west-1.inf.hydra.sophos.com
+gy6mlui2.eu-central-1.prod.o365.sophos.com
 gycjgwo7.stn030dxb.ctr.sophos.com
 gyeah2nj.cloudstation.us-east-1.qa.hydra.sophos.com
 gygkrm3b.cloudstation.eu-west-1.dev.hydra.sophos.com
@@ -19521,11 +19530,14 @@ mfr-connector-alt.ap-south-1.qa.o365.sophos.com
 mfr-connector-alt.ap-southeast-2.prod.o365.sophos.com
 mfr-connector-alt.ca-central-1.dev.o365.sophos.com
 mfr-connector-alt.ca-central-1.prod.o365.sophos.com
+mfr-connector-alt.eu-central-1.prod.o365.sophos.com
 mfr-connector-alt.eu-west-1.dev.o365.sophos.com
 mfr-connector-alt.eu-west-1.prod.o365.sophos.com
 mfr-connector-alt.me-central-1.prod.o365.sophos.com
 mfr-connector-alt.me-central-1.qa.o365.sophos.com
 mfr-connector-alt.sa-east-1.prod.o365.sophos.com
+mfr-connector-alt.us-east-2.prod.o365.sophos.com
+mfr-connector-alt.us-west-2.prod.o365.sophos.com
 mfr-connector-alt.us-west-2.qa.o365.sophos.com
 mfr-connector.ap-northeast-1.prod.o365.sophos.com
 mfr-connector.ap-northeast-1.qa.o365.sophos.com
@@ -25129,6 +25141,7 @@ r8dfrq15.stn100syd.ctr.sophos.com
 r8k8n0l8.cloudstation.eu-west-1.dev.hydra.sophos.com
 r8v9dp2e.stn010yul.ctr.sophos.com
 r8wift1e.stn030bom.ctr.sophos.com
+r9am8csu.cloudstation.us-west-2.qa.hydra.sophos.com
 r9hnxqjv.cloudstation.eu-west-1.inf.hydra.sophos.com
 r9powsxo.cloudstation.eu-west-1.dev.hydra.sophos.com
 r9uexaf9.cloudstation.eu-west-1.inf.hydra.sophos.com
@@ -28268,6 +28281,7 @@ test-byoc-2.stn030pdx.ctr.sophos.com
 test-byoc-3.dev.hydra.sophos.com
 test-byoc-3.stn010iad.ctr.sophos.com
 test-byoc-3.stn010yul.ctr.sophos.com
+test-byoc-4.stn000iad.ctr.sophos.com
 test-byoc-5.stn000iad.ctr.sophos.com
 test-byoc-6.stn010dub.ctr.sophos.com
 test-byoc-6.stn010yul.ctr.sophos.com
@@ -32000,6 +32014,7 @@ xyjb70qe.hub010pdx.ctr.sophos.com
 xyk06s4j.cloudstation.eu-west-1.prod.hydra.sophos.com
 xymybsok.cloudstation.eu-west-1.prod.hydra.sophos.com
 xyvycyx9.cloudstation.eu-west-1.inf.hydra.sophos.com
+xyx0lk5k.cloudhub.eu-west-1.prod.hydra.sophos.com
 xz0thxfv.stn100hnd.ctr.sophos.com
 xzeha3dg.cloudstation.eu-west-1.inf.hydra.sophos.com
 xznc8rmc.cloudstation.eu-west-1.prod.hydra.sophos.com

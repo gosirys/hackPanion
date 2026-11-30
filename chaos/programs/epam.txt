@@ -2960,7 +2960,9 @@ elasticsearch-v6-406.aws.radar.stage.epam.com
 elasticsearch-v6-407.aws.radar.stage.epam.com
 elasticsearch-v6-408.aws.radar.stage.epam.com
 elasticsearch-v6-410.aws.radar.stage.epam.com
+elasticsearch-v6-411.aws.radar.stage.epam.com
 elasticsearch-v6-412.aws.radar.epam.com
+elasticsearch-v6-412.aws.radar.stage.epam.com
 elasticsearch-v6-413.aws.radar.epam.com
 elasticsearch-v6-413.aws.radar.stage.epam.com
 elasticsearch-v6-414.aws.radar.epam.com
@@ -3065,6 +3067,7 @@ elasticsearch-v6-539.aws.radar.epam.com
 elasticsearch-v6-540.aws.radar.epam.com
 elasticsearch-v6-541.aws.radar.epam.com
 elasticsearch-v6-544.aws.radar.epam.com
+elasticsearch-v6-545.aws.radar.epam.com
 elasticsearch-v6-546.aws.radar.epam.com
 elasticsearch-v6-547.aws.radar.epam.com
 elasticsearch-v6-548.aws.radar.epam.com
@@ -3948,6 +3951,8 @@ gcl-api.leap-assistants.lab.epam.com
 gcp-cloud-run.lab.epam.com
 gcp-lilac-003-university.epm-mooc.projects.epam.com
 gcp-lilac-003.epm-mooc.projects.epam.com
+gcp-palm-008-alpha.epm-tmc.projects.epam.com
+gcp-palm-008.epm-tmc.projects.epam.com
 gcp-palm-009-alpha.epm-tmc.projects.epam.com
 gcp-palm-009.epm-tmc.projects.epam.com
 gcp-palm-010-alpha.epm-mooc.projects.epam.com

@@ -81,6 +81,7 @@ cacn.demo.internal.cloud.forescout.com
 cacn.dev.cloud.forescout.com
 cacn.dev.internal.cloud.forescout.com
 cacn.stg.cloud.forescout.com
+cacn.stg.internal.cloud.forescout.com
 cap001.ause.prod.internal.cloud.forescout.com
 cap001.cacn.demo.internal.cloud.forescout.com
 cap001.cacn.dev.internal.cloud.forescout.com
@@ -104,6 +105,7 @@ click.forescout.com
 cloud-es-ause.internal.cloud.forescout.com
 cloud-es-cacn.dev.internal.cloud.forescout.com
 cloud-es-cacn.internal.cloud.forescout.com
+cloud-es-cacn.stg.internal.cloud.forescout.com
 cloud-es-cind.internal.cloud.forescout.com
 cloud-es-demo.demo.internal.cloud.forescout.com
 cloud-es-eaus.demo.internal.cloud.forescout.com
@@ -499,11 +501,13 @@ www.cacn.demo.internal.cloud.forescout.com
 www.cacn.dev.cloud.forescout.com
 www.cacn.dev.internal.cloud.forescout.com
 www.cacn.stg.cloud.forescout.com
+www.cacn.stg.internal.cloud.forescout.com
 www.cind.app.cloud.forescout.com
 www.cind.app.internal.cloud.forescout.com
 www.cloud-es-ause.internal.cloud.forescout.com
 www.cloud-es-cacn.dev.internal.cloud.forescout.com
 www.cloud-es-cacn.internal.cloud.forescout.com
+www.cloud-es-cacn.stg.internal.cloud.forescout.com
 www.cloud-es-cind.internal.cloud.forescout.com
 www.cloud-es-demo.demo.internal.cloud.forescout.com
 www.cloud-es-eaus.demo.internal.cloud.forescout.com

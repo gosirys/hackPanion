@@ -353,6 +353,7 @@ corp-cold-ckms.escrow-service.us-east-1.development.cbhq.net
 corp-cold.escrow-service.us-east-1.development.cbhq.net
 corp-cold.escrow-service.us-east-1.production.cbhq.net
 corp-live-ckms.escrow-service.us-east-1.development.cbhq.net
+corp-live.escrow-service.us-east-1.development.cbhq.net
 corp-live.escrow-service.us-east-1.production.cbhq.net
 corporate.crl.coinbase.com
 corporate.es.cbhq.net
@@ -573,7 +574,9 @@ jss-admin.cbhq.net
 jss.cbhq.net
 kava-canary.rosetta-api-v2.us-east-1.development.cbhq.net
 kava-mainnet-dev.cbhq.net
+kava-mainnet-prod-k8s.cbhq.net
 kava-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+kava-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 kava-testnet-dev.cbhq.net
 kava-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 keys-beta.coinbase.com
@@ -589,6 +592,7 @@ lionheart.coinbase.com
 listing.coinbase.com
 lite.wallet.coinbase.com
 live-ckms.escrow-service.us-east-1.development.cbhq.net
+live.escrow-service.us-east-1.development.cbhq.net
 live.escrow-service.us-east-1.production.cbhq.net
 loader-10x.cbhq.net
 loader-dev.cbhq.net

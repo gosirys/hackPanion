@@ -1090,6 +1090,7 @@ api.idsem.uat.seab.gov.sg
 api.ifas-internal.judiciary.gov.sg
 api.ihp-stg.csa.gov.sg
 api.ihp.csa.gov.sg
+api.importal-uat.mof.gov.sg
 api.in-uat.mof.gov.sg
 api.in.cft.stack.gov.sg
 api.in.dev.cft.stack.gov.sg
@@ -2946,6 +2947,7 @@ cam-gut-prod.lta.gov.sg
 cam-gut-prod.nparks.gov.sg
 cam-gut-uat.lta.gov.sg
 cam-gut-uat.nparks.gov.sg
+cam-sportviz-uat.sport.gov.sg
 cam-sportviz.sport.gov.sg
 cam.edp.sla.gov.sg
 cam.edpuat.sla.gov.sg
@@ -3167,6 +3169,7 @@ cerberus.security.internal-dev.ndi.gov.sg
 cert.fscopilot.htx.gov.sg
 cert.gov.sg
 certauth.emip.gov.sg
+certs.judiciary.gov.sg
 certs.nparks.gov.sg
 certs.nyc.gov.sg
 certs.thedigitalacademy.tech.gov.sg
@@ -5453,6 +5456,7 @@ docs.developer.singpass.gov.sg
 docs.developer.tech.gov.sg
 docs.digiwork.lta.gov.sg
 docs.factory.native.gov.sg
+docs.file.gov.sg
 docs.foundry.pair.gov.sg
 docs.gto.tech.gov.sg
 docs.hsa.gov.sg
@@ -5974,6 +5978,7 @@ email.moveit.gov.sg
 email.novaping.gov.sg
 email.private.data.tech.gov.sg
 email.singaporeglobalnetwork.gov.sg
+email.sit.launchpad.tech.gov.sg
 email.sit.private-api.aibots.gov.sg
 email.uat.internal.aibots.gov.sg
 emaildemo.staging.optical.gov.sg
@@ -8732,6 +8737,7 @@ internal-ui.jumpstart.gov.sg
 internal-vapt.security.internal-dev.ndi.gov.sg
 internal.api.businessgrants.gov.sg
 internal.api.dev.aisay.ai.tech.gov.sg
+internal.book-staging.health.gov.sg
 internal.businessgrants.gov.sg
 internal.ci.ogre.gov.sg
 internal.crowdgowhere.gov.sg
@@ -10114,6 +10120,7 @@ mdas-stg.intra.mccy.gov.sg
 mdas-tb.intra.mccy.gov.sg
 mdas-uat-tb.intra.mccy.gov.sg
 mdas-uat.intra.mccy.gov.sg
+mdas-vista-prd.mccy.gov.sg
 mdas-vista-uat.mccy.gov.sg
 mdas.intra.mccy.gov.sg
 mdd-web-iqmsadminuat.cpf.gov.sg
@@ -11556,6 +11563,7 @@ origapp.schoolcockpit.moe.gov.sg
 origin.api.homes-stg.nicehomes.gov.sg
 origin.api.homes-uat.nicehomes.gov.sg
 origin.api.homes-verify-preprod.nicehomes.gov.sg
+origin.api.homes.hdb.gov.sg
 origin.content.homes-dev.nicehomes.gov.sg
 origin.content.homes-sit.nicehomes.gov.sg
 origin.content.homes-stg.nicehomes.gov.sg
@@ -11587,7 +11595,9 @@ origin.preprod.myexamduty.seab.gov.sg
 origin.preprod.myexams.seab.gov.sg
 origin.resource.homes-sit.nicehomes.gov.sg
 origin.resource.homes-stg.nicehomes.gov.sg
+origin.resource.homes-uat.nicehomes.gov.sg
 origin.resource.homes-verify-preprod.nicehomes.gov.sg
+origin.resource.homes.hdb.gov.sg
 origin.ride-dev.lta.gov.sg
 origin.ride.lta.gov.sg
 origin.smgs-dev.scholarships.gov.sg
@@ -12766,6 +12776,7 @@ private.launchpad.gov.sg
 private.nprod-internal.opus.gov.sg
 private.prod-internal.opus.gov.sg
 private.seed.hive.gov.sg
+private.sit.launchpad.tech.gov.sg
 private2.seed.hive.gov.sg
 prj.sgjourney.gov.sg
 prjourney-cf.app.optical.gov.sg
@@ -13650,6 +13661,8 @@ rtms.nparks.gov.sg
 ru87dis-uat-auth.ssg-wsg.gov.sg
 rufus.eld.gov.sg
 rule-engine.classify.singpass.gov.sg
+rule-engine.dev.classify.singpass.gov.sg
+rule-engine.stg.classify.singpass.gov.sg
 rules-stg.id.gov.sg
 rules.id.gov.sg
 rum-proxy.plumber.gov.sg
@@ -14720,6 +14733,7 @@ slack.beta.gov.sg
 slackbot.dev.seed.gov.sg
 slamobile.gov.sg
 slate.tech.lta.gov.sg
+slate.techu.lta.gov.sg
 sldemo.isomer.gov.sg
 sleepy-roe.by.gov.sg
 slf.gov.sg
@@ -17041,6 +17055,7 @@ traisi.moe.gov.sg
 transact.mpa.gov.sg
 transcribe-x-dev.ai.tech.gov.sg
 transcribe-x.ai.tech.gov.sg
+transcribe.ai.tech.gov.sg
 transcribe.gov.sg
 transfer.corenet2-ess-uat.gov.sg
 transfer.corenet2-ess.gov.sg
