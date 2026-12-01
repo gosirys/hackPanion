@@ -112,6 +112,7 @@ apis.cfa-tax.dev-west.standard.com
 apis.cfa-tax.nonprod-east.standard.com
 apis.cfa-tax.nonprod-west.standard.com
 apis.cfa-tax.prod-east.standard.com
+apis.cfa-tax.prod-west.standard.com
 apisys.standard.com
 app-dev.iaportal.standard.com
 app-nonprod.iaportal.standard.com
@@ -310,6 +311,7 @@ dev-oauth.itcat.standard.com
 dev-snaas.itcat.standard.com
 dev-spa.dcx.standard.com
 dev-vnext.itcat.standard.com
+dev.ahacq-tfg.dev-east.standard.com
 dev.ahtfg-apis.dev-east.standard.com
 dev.bes.standard.com
 dev.cfa-sps.dev-east.standard.com
@@ -498,6 +500,7 @@ id.standard.com
 idiforesightrateapihealthtestprod.standard.com
 image.message.standard.com
 infotech.net.standard.com
+int.ahacq-tfg.nonprod-east.standard.com
 int.nsot.standard.com
 int.rp2.dev.standard.com
 int1.ahtfg-apis.dev-east.standard.com
@@ -666,6 +669,7 @@ nonprod-snaas.itcat.standard.com
 nonprod-spa.dcx.standard.com
 nonprod-uat-api.pas.standard.com
 nonprod-vnext.itcat.standard.com
+nonprod.ahacq-tfg.nonprod-east.standard.com
 nonprod.ahtfg-apis.nonprod-east.standard.com
 nonprod.ahtfg-portals.nonprod-east.standard.com
 nonprod.cfa-tax.nonprod-east.standard.com
@@ -722,6 +726,9 @@ portal.sys.ecms.standard.com
 portalacc.standard.com
 portaldev.ecm.standard.com
 portalint.standard.com
+portals.ahacq-tfg.dev-east.standard.com
+portals.ahacq-tfg.nonprod-east.standard.com
+portals.ahacq-tfg.prod-east.standard.com
 portals.ahadm-tfg.dev-east.standard.com
 portals.ahadm-tfg.nonprod-east.standard.com
 portals.ahadm-tfg.prod-east.standard.com
@@ -754,10 +761,12 @@ prod-clone.nsot.standard.com
 prod-spa.dcx.standard.com
 prod-support.ahtfg-apis.nonprod-east.standard.com
 prod-support.ahtfg-portals.nonprod-east.standard.com
+prod.ahacq-tfg.prod-east.standard.com
 prod.ahtfg-apis.prod-east.standard.com
 prod.ahtfg-portals.prod-east.standard.com
 prod.cfa-sps.prod-east.standard.com
 prod.cfa-tax.prod-east.standard.com
+prod.cfa-tax.prod-west.standard.com
 prod.ecms.standard.com
 prod.nautobot.us-east-2.nsot.standard.com
 prod.nsot.standard.com
@@ -878,6 +887,7 @@ temp-uisssys.standard.com
 tesirafortex06371281.corp.standard.com
 test-6493.nsot.standard.com
 test-cyrus.nsot.standard.com
+test.ahacq-tfg.dev-east.standard.com
 test.ahtfg-apis.dev-east.standard.com
 test.corp.standard.com
 test.waf.standard.com

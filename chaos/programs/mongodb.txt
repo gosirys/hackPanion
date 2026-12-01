@@ -2311,6 +2311,7 @@ kbstatus.cake.staging.corp.mongodb.com
 kehrnel-backend.industrysolutions.prod.corp.mongodb.com
 kehrnel-backend.industrysolutions.staging.corp.mongodb.com
 kehrnel-openehr.industrysolutions.prod.corp.mongodb.com
+kernal-fde-dash-bundler.agentic-platform.staging.corp.mongodb.com
 kernal-fde-dash.agentic-platform.staging.corp.mongodb.com
 kernal-hello.agentic-platform.staging.corp.mongodb.com
 kernal-litellm.agentic-platform.staging.corp.mongodb.com
@@ -6101,6 +6102,7 @@ oncall-summary-dev.corp.mongodb.com
 oncall-summary.corp.mongodb.com
 online-archive-demo.atlas-data-lake.staging.corp.mongodb.com
 online-archive-estimator.sa-demo.staging.corp.mongodb.com
+online-archive-only-demo.atlas-data-lake.staging.corp.mongodb.com
 open-finance-next-gen.industrysolutions.prod.corp.mongodb.com
 open-finance-next-gen.industrysolutions.staging.corp.mongodb.com
 open-finance-nextgen-ui.industrysolutions.prod.corp.mongodb.com
@@ -6276,6 +6278,7 @@ processor.ts-sharding-analyzer.staging.corp.mongodb.com
 prod.corp.mongodb.com
 prodsec-ai-gateway.cloud-security.prod.corp.mongodb.com
 prodsec-ai-gateway.cloud-security.staging.corp.mongodb.com
+prodsec-cas.cloud-security.staging.corp.mongodb.com
 product-atlas.prod.corp.mongodb.com
 product-atlas.staging.corp.mongodb.com
 product-perf.prod.corp.mongodb.com
@@ -6884,6 +6887,7 @@ support-api-ci.ts-tools.staging.corp.mongodb.com
 support-api-pre-prod.ts-tools.prod.corp.mongodb.com
 support-api.corp.mongodb.com
 support-api.ts-tools.prod.corp.mongodb.com
+support-api.ts-tools.staging.corp.mongodb.com
 support-case-classifier.corp.mongodb.com
 support-dashboard.mongodb.com
 support-escalations.corp.mongodb.com

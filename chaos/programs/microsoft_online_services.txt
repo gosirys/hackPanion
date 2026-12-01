@@ -200064,6 +200064,7 @@ dev-sitemuse-consumption.microsoft.com
 dev-smoke.serviceshub.microsoft.com
 dev-sosserviceprincipal.flow.microsoft.com
 dev-spla.microsoft.com
+dev-staging.ame.test.delivery.microsoft.com
 dev-staging.api.slohub.microsoft.com
 dev-staging.onedrive.com
 dev-syn-csp-adls.smartscreen.microsoft.com
@@ -214970,6 +214971,7 @@ epcapidev30.microsoft.com
 epcapiuat.microsoft.com
 epceng1.sharepoint.com
 epcm.sharepoint.com
+epcmodernadminportaldev.pme-int.microsoft.com
 epcmperu-my.sharepoint.com
 epcmperu.sharepoint.com
 epcnvaportaldev.pme-int.microsoft.com
@@ -216750,6 +216752,9 @@ etapredicttest.data.wsd.corp.microsoft.com
 etaprod.eta.prod.core.microsoft.com
 etaprod1.eta.prod.core.microsoft.com
 etaprod2.eta.prod.core.microsoft.com
+etatest.eta.dev.core.microsoft.com
+etatest1.eta.dev.core.microsoft.com
+etatest2.eta.dev.core.microsoft.com
 etaxservices.sharepoint.com
 etb4-my.sharepoint.com
 etbcsj-my.sharepoint.com
@@ -218660,6 +218665,7 @@ evolucionarts.spaces.live.com
 evolucionconsciencia.spaces.live.com
 evoluteiq-my.sharepoint.com
 evolution.sharepoint.com
+evolution.sico.microsoft.com
 evolution1o365.sharepoint.com
 evolution21.spaces.live.com
 evolutioneduau.sharepoint.com
@@ -252009,6 +252015,7 @@ internal.burst-next-int.ingestion.marketplace.microsoft.com
 internal.burst-next.ingestion.marketplace.microsoft.com
 internal.burst.dps.mp.microsoft.com
 internal.burst.ingestion.marketplace.microsoft.com
+internal.bza.microsoft.com
 internal.cass.api.microsoft.com
 internal.certweb-int.dps.mp.microsoft.com
 internal.certweb-int.ingestion.marketplace.microsoft.com
@@ -329492,6 +329499,7 @@ ppe-fasttrackapi.corp.microsoft.com
 ppe-lrp-posit.corp.microsoft.com
 ppe-lrpi-api.corp.microsoft.com
 ppe-lrpi.corp.microsoft.com
+ppe-missioncontrol.microsoft.com
 ppe-monitoring360.microsoft.com
 ppe-msixconversionservice.microsoft.com
 ppe-onecert.core.microsoft.com
@@ -329818,6 +329826,7 @@ ppe.leeds.lens.microsoft.com
 ppe.lexseat.microsoft.com
 ppe.liquid.microsoft.com
 ppe.llmapi.microsoft.com
+ppe.loc.microsoft.com
 ppe.loki.delve.office.com
 ppe.m365tp.wd.microsoft.com
 ppe.maf.adcenter.microsoft.com
@@ -384834,6 +384843,7 @@ tigerlandtap.sharepoint.com
 tigerlillytales.spaces.live.com
 tigerlin901.spaces.live.com
 tigerlint.dev.mseceng.microsoft.com
+tigerlint.prod.mseceng.microsoft.com
 tigermailauburn-my.sharepoint.com
 tigermailauburn.sharepoint.com
 tigermailqcccuny-my.sharepoint.com

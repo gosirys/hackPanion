@@ -42,7 +42,9 @@ aidin-us-dev.sandbox.web3factory.consensys.net
 alatheiafe1.nfura.io
 alex-app-us-demo.web3factory.web3factory.consensys.net
 alex-dev.o11y.web3factory.consensys.net
+alloy-central-dev.o11y-private.web3factory.consensys.net
 alloy-central-dev.o11y.web3factory.consensys.net
+alloy-central.o11y-private.web3factory.consensys.net
 alloy-central.o11y.web3factory.consensys.net
 alloy-faro-dev.web3factory.consensys.net
 alloy-faro-o11y-dev.o11y.web3factory.consensys.net
@@ -400,9 +402,12 @@ logpush-loki-pre-6.cs.consensys.net
 logpush-loki-pre.cs.consensys.net
 logpush-loki.cs.consensys.net
 logs.soc.consensys.net
+loki-dev.o11y-private.web3factory.consensys.net
 loki-dev.o11y.web3factory.consensys.net
+loki-meta.o11y-private.web3factory.consensys.net
 loki-performance.o11y.web3factory.consensys.net
 loki-prod.o11y.web3factory.consensys.net
+loki.o11y-private.web3factory.consensys.net
 loki.o11y.web3factory.consensys.net
 loki3-dev.o11y.web3factory.consensys.net
 lootbox.consensys.net
@@ -433,7 +438,9 @@ mety.dev.support.consensys.net
 mimir-dev.o11y-private.web3factory.consensys.net
 mimir-dev.o11y.web3factory.consensys.net
 mimir-devlake-dev.o11y-private.web3factory.consensys.net
+mimir-meta.o11y-private.web3factory.consensys.net
 mimir-meta.o11y.web3factory.consensys.net
+mimir.o11y-private.web3factory.consensys.net
 mimir.o11y.web3factory.consensys.net
 mm-guide-hackathon-eu-dev.sandbox.web3factory.consensys.net
 mm-hc-api-dev.cs.web3factory.consensys.net
@@ -697,6 +704,7 @@ taurus.supplychain.consensys.net
 teku.consensys.net
 tempo-dev.o11y-private.web3factory.consensys.net
 tempo-dev.o11y.web3factory.consensys.net
+tempo-meta.o11y-private.web3factory.consensys.net
 tempo.o11y-private.web3factory.consensys.net
 tempo.o11y.web3factory.consensys.net
 tessera.consensys.net

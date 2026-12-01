@@ -55318,6 +55318,7 @@ scfsq.isus.emc.com
 scft.isus.emc.com
 scgob.dell.com
 scgob.ins.dell.com
+scgop-gsc.dell.com
 scgop-ps3.us.dell.com
 scgop.dell.com
 scgop.ins.dell.com
@@ -62792,6 +62793,8 @@ web-console.dev.dda.dell.com
 web-console.staging.dda.dell.com
 web-console.test.dda.dell.com
 web.caidentia-za1-np.kob.dell.com
+web.caidentia-zcha1.kob.dell.com
+web.caidentia-zchs1.kob.dell.com
 web.emc.com
 web.fgd.aus.amer.dell.com
 web.hwimo.lab.emc.com

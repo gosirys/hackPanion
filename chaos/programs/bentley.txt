@@ -205,6 +205,8 @@ arcadis-au-pw-cs.bentley.com
 arcadis-au-pw-ws.bentley.com
 arcadis-au-pwc-ws.bentley.com
 arcadis-au-pwc.bentley.com
+arcadis-dev-aw.bentley.com
+arcadis-qa-aw.bentley.com
 arcadis-sg-pw-cs.bentley.com
 arcadis-sg-pw-ws.bentley.com
 arcadis-sg-pw.bentley.com
@@ -295,6 +297,7 @@ avinor-pw.bentley.com
 aw-4d-security-amt.bentley.com
 awe-pw-ws.bentley.com
 awe-pw.bentley.com
+awsre-qa-aw.bentley.com
 awx.mgmt-uks.aw-sre.bentley.com
 azdot-pw-ws.bentley.com
 azdot-pw.bentley.com
@@ -4192,6 +4195,8 @@ iringtest.bentley.com
 isa-apm.bentley.com
 isa-qa-apm-amt01.bentley.com
 isa-qa-apm.bentley.com
+isa-sbx-apm-amt01-bgwebapisvc.bentley.com
+isa-sbx-apm-amt01-svc.bentley.com
 isa-sbx-apm-amt01.bentley.com
 isa-sbx-apm.bentley.com
 isbprdsba01.bentley.com
@@ -5436,6 +5441,7 @@ pr-1-collaboration-eus.bentley.com
 pr-1-correspondence-eus.bentley.com
 pr-1009-dev-api-eus.bentley.com
 pr-1013-dev-api-eus.bentley.com
+pr-1015-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -7327,6 +7333,9 @@ qa-realitydataogc-eus-staging.bentley.com
 qa-realitydataogc-eus.bentley.com
 qa-realitydataogc-neu-staging.bentley.com
 qa-realitydataogc-neu.bentley.com
+qa-realityorchestration-staging.bentley.com
+qa-realityorchestration.bentley.com
+qa-realityorchestrationfunction.bentley.com
 qa-registry.bentley.com
 qa-release-connect-projectwisewac-staging.bentley.com
 qa-release-connect-projectwisewac.bentley.com

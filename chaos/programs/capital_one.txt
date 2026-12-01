@@ -191,6 +191,7 @@ addauthuser-web-qa.capitalone.com
 addauthuser-web.capitalone.com
 addauthuser.capitalone.com
 admin-obsbox.capitalone.co.uk
+admin.api-obsbox.capitalone.co.uk
 admin.open-banking-staging.capitalone.co.uk
 admin.paribus.co
 admin.usejewel.com
@@ -751,6 +752,7 @@ auth.capitalone.com
 auth.demo.bluetarp.com
 auth.eit.bluetarp.com
 auth.paribus.co
+auth1.api-obsbox.capitalone.co.uk
 auth1.open-banking-staging.capitalone.co.uk
 authapi-eit.capitalone.com
 authapi-tc.capitalone.com
@@ -2154,6 +2156,7 @@ developer-it.capitalone.com
 developer-legacy.capitalone.com
 developer-obsbox.capitalone.co.uk
 developer-support.capitalone.com
+developer.api-obsbox.capitalone.co.uk
 developer.capitalone.co.uk
 developer.capitalone.com
 developerit-support.capitalone.com
@@ -6513,6 +6516,7 @@ webconfedge.capitalone.com
 webconfedge2.capitalone.com
 webfinance-qa.cloud.capitalone.com
 webfinance.capitalone.com
+webhook.api-obsbox.capitalone.co.uk
 webmail.bluetarp.com
 west-account.paribus.co
 west-admin.paribus.co

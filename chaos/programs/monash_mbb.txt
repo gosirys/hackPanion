@@ -191,6 +191,7 @@ adminfr-qat.console.monash.edu
 adminfr.console.monash.edu
 admissions-accel-uat.apps.monash.edu
 admissions-accel.apps.monash.edu
+admissions-automation-dev.apps.monash.edu
 adnstest1.monash.edu
 adnstest2.monash.edu
 adobe.monash.edu
@@ -3239,6 +3240,7 @@ dataignition.ocio.monash.edu
 dataload-qat.helix.monash.edu
 datamining.csse.monash.edu
 datamining.infotech.monash.edu
+dataops-test.s3.monash.edu
 dataops.mons3.monash.edu
 dataops.s3.monash.edu
 datapublisher.apps.monash.edu
@@ -9268,6 +9270,7 @@ www.admin.integration.monash.edu
 www.admin.monash.edu
 www.admissions-accel-uat.apps.monash.edu
 www.admissions-accel.apps.monash.edu
+www.admissions-automation-dev.apps.monash.edu
 www.adore-qat.helix.monash.edu
 www.adviser.adm.monash.edu
 www.afc.idmqat.monash.edu
@@ -9529,6 +9532,7 @@ www.datadashboard-staging.erc.monash.edu
 www.datadashboard.erc.monash.edu
 www.dataload-qat.helix.monash.edu
 www.datamining.monash.edu
+www.dataops-test.s3.monash.edu
 www.dataops.mons3.monash.edu
 www.dataops.s3.monash.edu
 www.datapublisher.apps.monash.edu

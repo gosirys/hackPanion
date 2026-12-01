@@ -54366,6 +54366,9 @@ obrm-qy-brm.ilb.intuit.com
 obrmq-lv-brm.ilb.intuit.com
 obrmq-qy-brm.ilb.intuit.com
 obserkeycloak.paymentprdusw2.iks2.a.intuit.com
+observabil-prd-inc-recovery-api-desired.techpiprdusw2.iks2.a.intuit.com
+observabil-prd-inc-recovery-api-stable.techpiprdusw2.iks2.a.intuit.com
+observabil-prd-inc-recovery-api.techpiprdusw2.iks2.a.intuit.com
 observabil-prd-mimir-central-store.techpiprduse2.iks2.a.intuit.com
 observabil-prd-mimir-central-store.techpiprdusw2.iks2.a.intuit.com
 observability-prd-service.curationprdusw2.iks2.a.intuit.com
@@ -64823,6 +64826,7 @@ protaxdata.api.intuit.com
 protaxengine-us-west-2.prd.api.a.intuit.com
 protaxengine.api.intuit.com
 protaxengine.prd.api.a.intuit.com
+protaxlp.intuit.com
 protaxonline-us-west-2.prd.api.a.intuit.com
 protaxonline.api.intuit.com
 protaxonline.prd.api.a.intuit.com
@@ -70306,6 +70310,7 @@ recoverquickbookspassword-ppd.a.intuit.com
 recoverquickbookspassword.intuit.com
 recoverquickbookspassword.ppd.a.intuit.com
 recoverquickbookspassword.ppd.intuit.com
+recovery-e2e.intuit.com
 recp.accountantservices.intuit.com
 recp.enews.quickbooks.com
 recruiting-data-mngr-workforce.t4iprdusw2.iks2.a.intuit.com
@@ -100328,6 +100333,8 @@ workforce-wfmgmt-stg-worker-skillevent-consmr.t4iprdusw2.iks2.a.intuit.com
 workforce-wfmgmt-stg-workflow-event-consumer.t4iprdusw2.iks2.a.intuit.com
 workforce.intuit.com
 workforce.wes.a.intuit.com
+workforceauthzsvc-e2e.beyondtrust.a.intuit.com
+workforceauthzsvc-qal.beyondtrust.a.intuit.com
 workforcedev.platform.intuit.com
 workforceperf.platform.intuit.com
 workforceqa.platform.intuit.com

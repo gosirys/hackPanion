@@ -5043,6 +5043,7 @@ apps-worker.sbeta.m20.jpl.nasa.gov
 apps.dip-dev.amesaero.nasa.gov
 apps.dip-stage.amesaero.nasa.gov
 apps.dip.amesaero.nasa.gov
+apps.gd.m20.jpl.nasa.gov
 apps.jpl.nasa.gov
 apps.jsfitdocp.k8s.fit.nasa.gov
 apps.jsfitiocp.k8s.fit.nasa.gov
@@ -26840,6 +26841,7 @@ gitlab-ee-sbx.mcp.nasa.gov
 gitlab-ftk.grc.nasa.gov
 gitlab-internal.mcp.nasa.gov
 gitlab-premium.mcp.nasa.gov
+gitlab-premium.sciencecloud.nasa.gov
 gitlab-sbx.mcp.nasa.gov
 gitlab-system-hooks.shared-services.staging.appdat.jsc.nasa.gov
 gitlab-system-hooks.staging.shared-services.appdat.jsc.nasa.gov
@@ -75051,6 +75053,7 @@ pagent3.arc.nasa.gov
 pages.appdat.jsc.nasa.gov
 pages.developer.nasa.gov
 pages.fit.nasa.gov
+pages.sciencecloud.nasa.gov
 pages.smce.nasa.gov
 pages.test.appdat.jsc.nasa.gov
 pagrawa1205w134.ndc.nasa.gov
@@ -76436,6 +76439,7 @@ portal.soc.nasa.gov
 portal.sp.iss.nasa.gov
 portal.stg-default.clps.nmc.luna.nasa.gov
 portal.uat.nasa.gov
+portal2.genai-api.jpl.nasa.gov
 portalcss.gsfc.nasa.gov
 portaldev.ivv.nasa.gov
 portaldev.nas.nasa.gov
@@ -77997,6 +78001,7 @@ rancher-test.jpl.nasa.gov
 rancher.gsfc.nasa.gov
 rancher.jpl.nasa.gov
 ranchernpui.ndc.nasa.gov
+ranchresilience.airborne.smce.nasa.gov
 random.ndc.nasa.gov
 rangemissions.gsfc.nasa.gov
 ranger.jsc.nasa.gov
@@ -78505,6 +78510,7 @@ registry.operations.luna.nasa.gov
 registry.premium.sierra.luna.nasa.gov
 registry.shared-services.appdat.jsc.nasa.gov
 registry.sierra.nasa.gov
+registry.smce.nasa.gov
 registry.staging.git.luna.nasa.gov
 registry.staging.luna.nasa.gov
 registry.test.appdat.jsc.nasa.gov
@@ -123865,6 +123871,9 @@ webvpn.ivv.nasa.gov
 webvpn.jpl.nasa.gov
 webvpn.ksc.nasa.gov
 webwork.arc.nasa.gov
+webx-www1.jpl.nasa.gov
+webx-www2.jpl.nasa.gov
+webx-www3.jpl.nasa.gov
 webx.wstf.nasa.gov
 wec-old.gsfc.nasa.gov
 wec.gsfc.nasa.gov

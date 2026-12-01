@@ -76,6 +76,7 @@ cms.rec.monespacesante.fr
 cms.recbb.monespacesante.fr
 cms.securite.monespacesante.fr
 cnam-mesdmp.monespacesante.fr
+dbeaver.factory-dev.cnam-mesdmp.monespacesante.fr
 developer.monespacesante.fr
 devsecops-registry.factory-dev.cnam-mesdmp.monespacesante.fr
 dmp-visualizer.factory-dev.cnam-mesdmp.monespacesante.fr
@@ -130,6 +131,7 @@ keycloak-black.factory-dev.cnam-mesdmp.monespacesante.fr
 keycloak.factory-dev.cnam-mesdmp.monespacesante.fr
 keycloak.factory-prod.cnam-mesdmp.monespacesante.fr
 knowage.monespacesante.fr
+locust.factory-dev.cnam-mesdmp.monespacesante.fr
 mes-rum.int.monespacesante.fr
 mes-rum.intnext.monespacesante.fr
 mes-rum.monespacesante.fr

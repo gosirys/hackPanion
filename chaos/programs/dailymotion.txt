@@ -3648,6 +3648,7 @@ harbor.ci.dailymotion.com
 harbor.dm.gg
 harbor.stg.ci.dailymotion.com
 hdd1.plus.dailymotion.com
+headlamp.k8s.dm.gg
 hell.dailymotion.com
 hello.dailymotion.com
 helmcharts-stage.gcp.dailymotion.com
@@ -6141,6 +6142,7 @@ moderation-dev.dailymotion.com
 moderation-explain.data.dailymotion.com
 moderation-internaltools-staging.k8s.dm.gg
 moderation-internaltools.k8s.dm.gg
+moderation-llm-d-g4-staging.k8s.dm.gg
 moderation-llm-d.stg.data.dailymotion.com
 moderation-static.dailymotion.com
 moderation-triton-cpu.stg.data.dailymotion.com
@@ -8228,6 +8230,7 @@ ray-api-staging.dailymotion.com
 ray-api.dailymotion.com
 ray-dev.k8s.dm.gg
 ray-internal-api-staging.k8s.dm.gg
+ray-internal-api.k8s.dm.gg
 ray-outcomes-serving-15.ci.dailymotion.com
 ray-outcomes-serving-16.ci.dailymotion.com
 ray-outcomes-serving-17.ci.dailymotion.com

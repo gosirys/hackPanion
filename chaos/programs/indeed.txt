@@ -1044,6 +1044,8 @@ argo-cd-awscmh6-appset.indeed.tech
 argo-cd-awscmh6.indeed.tech
 argo-cd-awscmh7-appset.indeed.tech
 argo-cd-awscmh7.indeed.tech
+argo-cd-awscmh8-appset.indeed.tech
+argo-cd-awscmh8.indeed.tech
 argo-cd-awscmhdev-appset.indeed.tech
 argo-cd-awscmhdev.indeed.tech
 argo-cd-awscmhdev2-appset.indeed.tech
@@ -12890,6 +12892,7 @@ verify-nginx-private.awscmh4.k8s.indeed.tech
 verify-nginx-private.awscmh5.k8s.indeed.tech
 verify-nginx-private.awscmh6.k8s.indeed.tech
 verify-nginx-private.awscmh7.k8s.indeed.tech
+verify-nginx-private.awscmh8.k8s.indeed.tech
 verify-nginx-private.awscmhdev.k8s.indeed.tech
 verify-nginx-private.awscmhdev2.k8s.indeed.tech
 verify-nginx-private.awscmhdev3.k8s.indeed.tech

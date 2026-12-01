@@ -13304,6 +13304,9 @@ service.transfersrv.vfxo.visma.com
 service.vfrvft.vfxo.stagaws.visma.com
 service.vfrvft.vfxo.testaws.visma.com
 service.vfrvft.vfxo.visma.com
+service.vfrvftmessagepublishersrvc.vfxo.stagaws.visma.com
+service.vfrvftmessagepublishersrvc.vfxo.testaws.visma.com
+service.vfrvftmessagepublishersrvc.vfxo.visma.com
 service.visma.com
 service.vt.vfxo.stagaws.visma.com
 service.vt.vfxo.testaws.visma.com
@@ -13908,6 +13911,9 @@ verify.service.transfersrv.vfxo.visma.com
 verify.service.vfrvft.vfxo.stagaws.visma.com
 verify.service.vfrvft.vfxo.testaws.visma.com
 verify.service.vfrvft.vfxo.visma.com
+verify.service.vfrvftmessagepublishersrvc.vfxo.stagaws.visma.com
+verify.service.vfrvftmessagepublishersrvc.vfxo.testaws.visma.com
+verify.service.vfrvftmessagepublishersrvc.vfxo.visma.com
 verify.service.vt.vfxo.stagaws.visma.com
 verify.service.vt.vfxo.testaws.visma.com
 verify.service.vt.vfxo.visma.com

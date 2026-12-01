@@ -26608,6 +26608,8 @@ jvs.apple.com
 k.apple.com
 k8s1-eu-north-1-api.itunes.apple.com
 k8stestv1.ls.apple.com
+kairosscheduler-prod.awuse2.sbz.apple.com
+kairosscheduler-prod.awusw2.sbz.apple.com
 kangaroo.apple.com
 karchive.info.apple.com
 kbase.info.apple.com
@@ -28920,6 +28922,9 @@ metrics-icperf.icloud.com
 metrics-mtls.icloud.com
 metrics.apple.com
 metrics.icloud.com
+metro-china-eu95.ls.apple.com
+metro-china-na63.ls.apple.com
+metro-china.ls.apple.com
 mexsvc.info.apple.com
 mfg-bot.apple.com
 mfg-data-secondary.serin.ops.apple.com
@@ -65168,6 +65173,7 @@ schedulemanager-temp.apple.com
 schedulemanager-uat.apple.com
 schedulemanager.apple.com
 schedulemanagert-old.apple.com
+scheduler.sales.apple.com
 scheduleviewer-mdn-uat.apple.com
 scheduleviewer-uat.apple.com
 scheduling-uat.trade-in-platform.apple.com

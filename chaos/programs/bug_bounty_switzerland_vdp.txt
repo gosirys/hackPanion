@@ -89,9 +89,11 @@ api-shields.retool.bugbounty.fail
 api-shields.staging.bugbounty.fail
 api-shields.test.bugbounty.fail
 api-test-orchestration-01.feature.bugbounty.fail
+api-test-orchestration-01.retool.bugbounty.fail
 api-workflows-01.bugbounty.ch
 api-workflows-01.feature.bugbounty.fail
 api-workflows-01.feature1.bugbounty.fail
+api-workflows-01.retool.bugbounty.fail
 api-workflows-01.staging.bugbounty.fail
 api-workflows-01.test.bugbounty.fail
 api-workflows-02.bugbounty.ch

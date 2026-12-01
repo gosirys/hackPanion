@@ -65188,6 +65188,16 @@ t2.updates.xfinity.com
 t200xg-as-01t.cable.comcast.com
 t200xg-as-02t.cable.comcast.com
 t200xgc-01t.cable.comcast.com
+t26-xg-as-01.cable.comcast.com
+t26-xg-as-02.cable.comcast.com
+t26-xg-as-03.cable.comcast.com
+t26-xg-as-04.cable.comcast.com
+t26-xg-as-05.cable.comcast.com
+t26-xg-as-06.cable.comcast.com
+t26-xg-as-07.cable.comcast.com
+t26-xg-as-08.cable.comcast.com
+t26-xg-as-09.cable.comcast.com
+t26-xgl.cable.comcast.com
 t2static.business.comcast.com
 t3.notifications.xfinity.com
 t3.now.xfinity.com
@@ -66065,6 +66075,7 @@ testmulti4.comcast.com
 testnaturaldisaster.cable.comcast.com
 testngtinterface.comcast.com
 testnov25.comcast.com
+testnov30.comcast.com
 testoauthclient1-dev.identity.xfinity.com
 testoauthclient1-qa.identity.xfinity.com
 testoauthclient1-st.identity.xfinity.com
@@ -73235,6 +73246,7 @@ web0.grapplex.comcast.com
 web003-xap.cmc.cable.comcast.com
 web004-xap.cmc.cable.comcast.com
 web03-gavin-cluster01-cdxoc.cable.comcast.com
+web1.alt1.np.api-business.comcast.com
 web1.grapple.comcast.com
 web1.grapplex.comcast.com
 web2.grapple.comcast.com

@@ -183,6 +183,7 @@ ah.epm-dce.projects.epam.com
 ahml-infr.projects.epam.com
 ahnl-sra.projects.epam.com
 ai-bootcamp.dial-demo.lab.epam.com
+ai-bootcamp.greenhouse.lab.epam.com
 ai-design-lab-agent.greenhouse.lab.epam.com
 ai-design-lab-poc.greenhouse.lab.epam.com
 ai-design-lab.greenhouse.lab.epam.com
@@ -2427,6 +2428,7 @@ ebb.lab.epam.com
 ebn.epam.com
 echo.qa-01.connect.epm-plx.projects.epam.com
 eci.epamcom-prestaging.dev-pub.epm-web.projects.epam.com
+ecl-mcp-staging.epm-palx.projects.epam.com
 ecs000031a5a.epam.com
 ecsa00100012.epam.com
 ecsa00100502.epam.com
@@ -5053,6 +5055,7 @@ mcp-aqa1-api.services.wstc-wcst.projects.epam.com
 mcp-bondar1-api.services.wstc-wcst.projects.epam.com
 mcp-dev.epm-edec.projects.epam.com
 mcp-dev1-api.services.wstc-wcst.projects.epam.com
+mcp-genui.ai-accelerators-uk.epma-aiml.projects.epam.com
 mcp-gitstag.epm-ces.projects.epam.com
 mcp-jira.vmai.epm-mlsr.projects.epam.com
 mcp-key.access.epm-iass.projects.epam.com

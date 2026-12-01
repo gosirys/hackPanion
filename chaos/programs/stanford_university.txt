@@ -6311,10 +6311,16 @@ aifuture2016.sites.stanford.edu
 aifuture2016.stanford.edu
 aigovlab.stanford.edu
 aigroup.stanford.edu
+aigw-api-prod.med.stanford.edu
 aigw-api-stage.med.stanford.edu
+aigw-api.med.stanford.edu
+aigw-cost-prod.med.stanford.edu
 aigw-cost-stage.med.stanford.edu
 aigw-cost-ui-stage.med.stanford.edu
+aigw-cost.med.stanford.edu
+aigw-prod.med.stanford.edu
 aigw-stage.med.stanford.edu
+aigw.med.stanford.edu
 aihc.stanford.edu
 aihealth.stanford.edu
 aihealth2021.stanford.edu
@@ -6980,6 +6986,7 @@ alumnae.gsb.stanford.edu
 alumnaegsb.stanford.edu
 alumnagsb.stanford.edu
 alumni-143.stanford.edu
+alumni-connect-api-dev.stanford.edu
 alumni-dev-acquia.gsb.stanford.edu
 alumni-dev.gsb.stanford.edu
 alumni-dev.stanford.edu
@@ -9483,6 +9490,7 @@ api.ee.stanford.edu
 api.gsb.stanford.edu
 api.library.stanford.edu
 api.llm.stanford.edu
+api.med.stanford.edu
 api.microbiome.stanford.edu
 api.pdt.stanford.edu
 api.rit.stanford.edu
@@ -42884,6 +42892,7 @@ creativity.stanford.edu
 creativitycourseguide.stanford.edu
 crebello.stanford.edu
 creddit.stanford.edu
+credential-prod.stanford.edu
 credential-qa.gsb.stanford.edu
 credential-qa1.gsb.stanford.edu
 credential-qa2.gsb.stanford.edu
@@ -292311,6 +292320,7 @@ stanzatest.stanford.edu
 stap-dev.cl.stanford.edu
 stap-uat.cl.stanford.edu
 stap.stanford.edu
+stapfunds.cl.stanford.edu
 star-laptop1.stanford.edu
 star-lord.stanford.edu
 star-project.stanford.edu

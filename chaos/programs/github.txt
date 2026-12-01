@@ -41563,13 +41563,16 @@ splunk-heclb.service.github.net
 splunk-heclb.service.prod-ae-01.github.net
 splunk-heclb.service.prod-brs-01.github.net
 splunk-heclb.service.prod-cus-01.github.net
+splunk-heclb.service.prod-inc-01.github.net
 splunk-heclb.service.prod-jpw-01.github.net
 splunk-heclb.service.prod-weu-01.github.net
 splunk.github.com
 splunk.githubapp.com
 splunkazure-api.service.azure-eastus.github.net
 splunkazure-api.service.prod-ae-01.github.net
+splunkazure-api.service.prod-brs-01.github.net
 splunkazure-api.service.prod-cus-01.github.net
+splunkazure-api.service.prod-inc-01.github.net
 splunkazure-api.service.prod-jpw-01.github.net
 splunkazure-api.service.prod-weu-01-az3.github.net
 spm.github.com

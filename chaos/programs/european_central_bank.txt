@@ -1193,6 +1193,7 @@ api.mr-243.dev.product-passport.ec.europa.eu
 api.mr-306.dev.product-passport.ec.europa.eu
 api.mr-307.dev.product-passport.ec.europa.eu
 api.mr-314.dev.product-passport.ec.europa.eu
+api.mr-340.dev.product-passport.ec.europa.eu
 api.mr-355.dev.product-passport.ec.europa.eu
 api.mr-369.dev.product-passport.ec.europa.eu
 api.mr-44.dev.product-passport.ec.europa.eu
@@ -1655,6 +1656,7 @@ auth.mr-243.dev.product-passport.ec.europa.eu
 auth.mr-306.dev.product-passport.ec.europa.eu
 auth.mr-307.dev.product-passport.ec.europa.eu
 auth.mr-314.dev.product-passport.ec.europa.eu
+auth.mr-340.dev.product-passport.ec.europa.eu
 auth.mr-355.dev.product-passport.ec.europa.eu
 auth.mr-369.dev.product-passport.ec.europa.eu
 auth.mr-44.dev.product-passport.ec.europa.eu
@@ -2178,6 +2180,8 @@ bzv-edel-01-t.int.eppo.europa.eu
 bzv-edel-02-t.int.eppo.europa.eu
 bzv-smtprelay-01.int.eppo.europa.eu
 bzv-wsus-01.int.eppo.europa.eu
+c-0e488f8b006e.mds.tech.ec.europa.eu
+c-393a49e0547c.mds.tech.ec.europa.eu
 c-50dbeed965fe.mds.tech.ec.europa.eu
 c-5389de60cd95.mds.tech.ec.europa.eu
 c-bfb553d4b131.mds.tech.ec.europa.eu
@@ -5106,6 +5110,7 @@ dt-access-10310004.mds.tech.ec.europa.eu
 dt-access-11010005.mds.tech.ec.europa.eu
 dt-access-11020005.mds.tech.ec.europa.eu
 dt-access-11030004.mds.tech.ec.europa.eu
+dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-09051006.mds.tech.ec.europa.eu
 dt-backend-only-09070104.mds.tech.ec.europa.eu
 dt-backend-only-09071010.mds.tech.ec.europa.eu
@@ -6424,6 +6429,7 @@ espr-frontend-app.mr-185.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-215.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-220.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-230.lab.product-passport.ec.europa.eu
+espr-frontend-app.mr-237.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-24.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-30.dev.product-passport.ec.europa.eu
 espr-frontend-app.mr-36.dev.product-passport.ec.europa.eu
@@ -7410,6 +7416,7 @@ food-match-japan.campaign.europa.eu
 food.ec.europa.eu
 foodqualityschemes.jrc.ec.europa.eu
 foq.youreurope.europa.eu
+fora.dr.srb.europa.eu
 forera.jrc.ec.europa.eu
 foresight.jrc.ec.europa.eu
 forest-observatory.ec.europa.eu
@@ -9065,6 +9072,7 @@ lauth.europarl.europa.eu
 lauth1.europarl.europa.eu
 law-tracker.europa.eu
 layout.frontex.europa.eu
+lb.dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb11162231.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lbswitch-poc.dev.labroni1.dgdigitmdsc.mds.tech.ec.europa.eu
 lbweb-winproxy.eea.europa.eu
@@ -12064,6 +12072,7 @@ reg.mr-243.dev.product-passport.ec.europa.eu
 reg.mr-306.dev.product-passport.ec.europa.eu
 reg.mr-307.dev.product-passport.ec.europa.eu
 reg.mr-314.dev.product-passport.ec.europa.eu
+reg.mr-340.dev.product-passport.ec.europa.eu
 reg.mr-355.dev.product-passport.ec.europa.eu
 reg.mr-369.dev.product-passport.ec.europa.eu
 reg.mr-466.lab.product-passport.ec.europa.eu
@@ -13669,6 +13678,7 @@ st.de.osha.europa.eu
 sta.jrc.ec.europa.eu
 sta.olaf.europa.eu
 sta01.olaf.europa.eu
+stackit.broker.iaas-paas.ec.europa.eu
 stag-circular.eesc.europa.eu
 stag-d10.eesc.europa.eu
 stag.eesc.europa.eu

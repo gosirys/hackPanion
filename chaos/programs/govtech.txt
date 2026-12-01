@@ -2885,6 +2885,7 @@ calculators-beta-uat.hpb.gov.sg
 calculators.beta-uat.hpb.gov.sg
 calculators.hpb.gov.sg
 caliberlink.gov.sg
+call-experience.postman-calls.gov.sg
 call.bait.gasp.gov.sg
 callback-staging.postman.gov.sg
 callback.mom.gov.sg
@@ -3106,6 +3107,7 @@ cc-mta02.csit.gov.sg
 cc-tel.gto.tech.gov.sg
 cc-tel.stg.gto.tech.gov.sg
 ccc.ecitizen.gov.sg
+ccc.hpb.gov.sg
 cccs-gov-sg.hostedon.isomer.gov.sg
 cccs.gov.sg
 ccmsapi.cpg.ces.gov.sg
@@ -3729,6 +3731,7 @@ cms.hansolo.staging.optical.gov.sg
 cms.hdbsandbox.staging.optical.gov.sg
 cms.hpb-phdh.staging.optical.gov.sg
 cms.hpb.gov.sg
+cms.hrboard01.staging.optical.gov.sg
 cms.hsabdportal.staging.optical.gov.sg
 cms.icaotd.staging.optical.gov.sg
 cms.imda.gov.sg
@@ -4838,6 +4841,7 @@ dcube5782-stg3.diygowhere.sandbox.gov.sg
 dcube5993-stg.diygowhere.sandbox.gov.sg
 dcvs.moe.gov.sg
 dcynet.mas.gov.sg
+dd.hpb.gov.sg
 ddtest-dev-api.raid.gov.sg
 ddtest-dev.raid.gov.sg
 de-rom-uat.moh.gov.sg
@@ -5795,6 +5799,7 @@ edvoice-moe-gov-sg-2f708a.origin.paas.tech.gov.sg
 edvoice.moe.gov.sg
 edxdev.iras.gov.sg
 edxgateway.iras.gov.sg
+ee.hpb.gov.sg
 eems-gwsx.intra-apps-stg.nea.gov.sg
 eems-gwsx.intra-apps.nea.gov.sg
 eems.nea.gov.sg
@@ -6618,6 +6623,7 @@ feweb.ci.esp.dev.myskillsfuture.gov.sg
 feweb.qa.esp.dev.myskillsfuture.gov.sg
 feweb.uat-esp.myskillsfuture.gov.sg
 ff.gov.sg
+ff.hpb.gov.sg
 ffdms.nparks.gov.sg
 ffdmsuat.nparks.gov.sg
 ffth-belanja-prod.sally-open.stack.gov.sg
@@ -6737,6 +6743,7 @@ fme.gis.gov.sg
 fme2.gis.gov.sg
 fme3.gis.gov.sg
 fmportal.defence.gov.sg
+fms-dev.apps.ace.gov.sg
 fms.mnd.gov.sg
 fmsprd-api.qsm.gov.sg
 fmsprd-dev-api.qsm.gov.sg
@@ -7347,6 +7354,7 @@ getsmart.uat.pa.gov.sg
 gfast.pa.gov.sg
 gfast.uat.pa.gov.sg
 gfna.tech.lta.gov.sg
+gg.hpb.gov.sg
 ggdcsmhiehns01.gdc.gov.sg
 ggdcsmhiehns02.gdc.gov.sg
 ggovkc2clzar01.gcc.gov.sg
@@ -7493,6 +7501,7 @@ gr.ras.gov.sg
 gra.gov.sg
 grace-nonprod.msf.gov.sg
 grace.msf.gov.sg
+grade-form-field.fcms.judiciary.gov.sg
 graduationsurvey.moe.gov.sg
 grafana-app.signify.gov.sg
 grafana-engage.beta.gov.sg
@@ -7744,6 +7753,7 @@ gvt-databricks-uat.data.tech.gov.sg
 gvt-edr-aws-prd.gcc.gov.sg
 gvt-edr-aws-qa.gcc.gov.sg
 gvt-gdp-aiso.prd.paas.sandbox.gov.sg
+gvt-gdp-cwp-migration.stg.paas.sandbox.gov.sg
 gvt-gdp-dp-uqd.prd.paas.sandbox.gov.sg
 gvt-gdp-dp-uqd.stg.paas.sandbox.gov.sg
 gvt-gdp-dp.prd.paas.sandbox.gov.sg
@@ -8026,6 +8036,7 @@ hero-carousel.isomer.gov.sg
 hes-uat.singstat.gov.sg
 hes.singstat.gov.sg
 hesweb.singstat.gov.sg
+hh.hpb.gov.sg
 hhnet-gcc.hpb.gov.sg
 hhnet-uat-gcc.hpb.gov.sg
 hhnet-uat.hpb.gov.sg
@@ -8470,6 +8481,7 @@ ihp-stg.csa.gov.sg
 ihp.csa.gov.sg
 ihs-api.iras.gov.sg
 ihs-apiuat.iras.gov.sg
+ii.hpb.gov.sg
 iiswebprd.ura.gov.sg
 iiswebuat.ura.gov.sg
 ilearn.learnsaf.gov.sg
@@ -10187,6 +10199,7 @@ melanite.mfa.gov.sg
 melanite.variscite.mfa.gov.sg
 melvin-test.hpb.gov.sg
 melvin-test2.hpb.gov.sg
+melvin-testing.hpb.gov.sg
 memoriesoftwocities-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh.nlb.gov.sg
@@ -10915,6 +10928,7 @@ ndp2020.life.gov.sg
 ndr.gov.sg
 nea-cf.app.optical.gov.sg
 nea-cf.staging.optical.gov.sg
+nea-gdt-itd.prd.paas.sandbox.gov.sg
 nea-gdt-itd.stg.paas.sandbox.gov.sg
 nea.gov.sg
 nea.staging.optical.gov.sg
@@ -11234,6 +11248,7 @@ ntp-international.gov.sg
 ntp.gov.sg
 ntp.nlb.gov.sg
 nuggets-stg.labs.ai.tech.gov.sg
+nuggets.ai.gov.sg
 nw-stg.nightfestival.gov.sg
 nw02.iesingapore.gov.sg
 nyc-renderer.oa.gov.sg
@@ -12086,6 +12101,7 @@ phong15sep7.diygowhere.sandbox.gov.sg
 phong16sep.diygowhere.sandbox.gov.sg
 phong2610.diygowhere.sandbox.gov.sg
 phong26nov.diygowhere.sandbox.gov.sg
+phong30nov.diygowhere.sandbox.gov.sg
 phongsep15.diygowhere.sandbox.gov.sg
 phongtest8oct.diygowhere.sandbox.gov.sg
 photo.stb.gov.sg
@@ -15299,6 +15315,7 @@ st-custom-2.diygowhere.sandbox.gov.sg
 st-custom-21jul-uat.diygowhere.sandbox.gov.sg
 st-custom-261026.diygowhere.sandbox.gov.sg
 st-custom-3-uat.diygowhere.sandbox.gov.sg
+st-custom-30nov-uat.diygowhere.sandbox.gov.sg
 st-custom-4-uat.diygowhere.sandbox.gov.sg
 st-custom-5-uat.diygowhere.sandbox.gov.sg
 st-custom-6-uat.diygowhere.sandbox.gov.sg
@@ -16329,6 +16346,7 @@ swda-others-njsdo.stg.paas.sandbox.gov.sg
 swda-sail.stg.paas.sandbox.gov.sg
 swda.gov.sg
 swe-swe.fcms-stg.judiciary.gov.sg
+sweekiat.native.gov.sg
 sweeyan.sao.gov.sg
 swim-api1.caas.gov.sg
 swim-api2.caas.gov.sg
@@ -18116,6 +18134,7 @@ vapt.isomer.gov.sg
 vapt.kampungspirit.gov.sg
 vapt.maps.gov.sg
 vapt.pair.gov.sg
+vapt.peek.gov.sg
 vapt.procurit.gov.sg
 vapt.rooster.gov.sg
 vapt.scribe.gov.sg
@@ -18725,6 +18744,7 @@ wsg.gov.sg
 wsgcorpweb-cf.app.optical.gov.sg
 wsgcorpweb-cf.staging.optical.gov.sg
 wsgcorpweb.staging.optical.gov.sg
+wsgcustom-web-alb01.stg.custom.web.gov.sg
 wshc.gov.sg
 wshi.gov.sg
 wsq.wda.gov.sg

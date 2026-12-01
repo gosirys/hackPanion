@@ -1010,6 +1010,7 @@ ca.portal.checkpoint.com
 ca.zta-sase.checkpoint.com
 ca1.cgn.portal.checkpoint.com
 ca5jg1-ertwc37bdf-fhsqkry1cib.sslvpn.checkpoint.com
+cac-devops-mcp-k8s.az.iaas.checkpoint.com
 cace1.cgn.portal.checkpoint.com
 cale-as.checkpoint.com
 cale.checkpoint.com
@@ -1092,6 +1093,7 @@ cp-integration.ca.sase.checkpoint.com
 cp-integration.eu.sase.checkpoint.com
 cp-integration.in.sase.checkpoint.com
 cp-integration.us.sase.checkpoint.com
+cpart.iaas.checkpoint.com
 cpattachments-dev.checkpoint.com
 cpattachments-stg.checkpoint.com
 cpattachments.checkpoint.com
@@ -8499,6 +8501,7 @@ smartview.kube1.iaas.checkpoint.com
 smartview.portal.checkpoint.com
 smbclouddeployment.checkpoint.com
 smbcloudmgmt.checkpoint.com
+smbcloudmgmt2.checkpoint.com
 smbcloudmgmtstg.checkpoint.com
 smbfirmwaremgmt.checkpoint.com
 smbmgmtservice.checkpoint.com

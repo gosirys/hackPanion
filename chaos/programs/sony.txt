@@ -571,6 +571,8 @@ asv.spe.sony.com
 at.readerstore.sony.com
 atlantis.test.tnt.sie.sony.com
 atlantis.tnt.sie.sony.com
+atlas-dev.spe.sony.com
+atlas.spe.sony.com
 attachments.pigeonhole.it-apps.sie.sony.com
 au.readerstore.sony.com
 au.vpn.sie.sony.com
@@ -2397,6 +2399,7 @@ extedc.spe.sony.com
 extedcidm.spe.sony.com
 extedcwaf-qa.spe.sony.com
 extedcwaf.spe.sony.com
+external-playstationtranslations.sie.sony.com
 extjbsan-dev.spe.sony.com
 extjbsan-dr.spe.sony.com
 extjbsan-qa.spe.sony.com
@@ -10922,6 +10925,7 @@ sie-inc-ed-5.general.sie.sony.com
 sie-it-devops-cloud-http.it-apps.sie.sony.com
 sie-it-devops-cloud.it-apps.sie.sony.com
 sie-it-devops-cloud.np-it-apps.sie.sony.com
+sie-itoc-awx.infra.sie.sony.com
 sie-prl-prod-01.infra.sie.sony.com
 sie-rcm.eu.sony.com
 sie-vpn.wws.sony.com
@@ -12581,6 +12585,7 @@ uslaxla3-dev-xpc01.spe.sony.com
 uslaxla3-dmz-ras01.spe.sony.com
 uslaxla3-dmz-ras02.spe.sony.com
 uslaxla3-dmz-ras03.spe.sony.com
+uslaxla3-xpc01.spe.sony.com
 uslaxns01-snip.spe.sony.com
 uslaxspe-ccm11.spe.sony.com
 uslaxspe-ccm12.spe.sony.com

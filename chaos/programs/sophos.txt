@@ -3671,6 +3671,7 @@ alerting-cloudstation-eu-west-1.qa.hydra.sophos.com
 alerting-cloudstation-us-east-1.dev.hydra.sophos.com
 alerting-cloudstation-us-east-1.inf.hydra.sophos.com
 alerting-cloudstation-us-east-1.prod.hydra.sophos.com
+alerting-cloudstation-us-east-1.qa.hydra.sophos.com
 alerting-cloudstation-us-east-2.prod.hydra.sophos.com
 alerting-cloudstation-us-west-2.dev3.hydra.sophos.com
 alerting-cloudstation-us-west-2.prod.hydra.sophos.com
@@ -3705,6 +3706,7 @@ alerting.cloudstation.eu-west-1.qa.hydra.sophos.com
 alerting.cloudstation.us-east-1.dev.hydra.sophos.com
 alerting.cloudstation.us-east-1.inf.hydra.sophos.com
 alerting.cloudstation.us-east-1.prod.hydra.sophos.com
+alerting.cloudstation.us-east-1.qa.hydra.sophos.com
 alerting.cloudstation.us-east-2.prod.hydra.sophos.com
 alerting.cloudstation.us-west-2.dev3.hydra.sophos.com
 alerting.cloudstation.us-west-2.prod.hydra.sophos.com
@@ -9885,6 +9887,7 @@ email-spam-20220426.stn100hnd.ctr.sophos.com
 email-spam-20220426.stn100syd.ctr.sophos.com
 email-spam-20220426.stn100yul.ctr.sophos.com
 email-spam-20240809-eu-west-1.dev.hydra.sophos.com
+email-spam-20260722-eu-west-1.dev.hydra.sophos.com
 email-spam-v2-eu-central-1.prod.hydra.sophos.com
 email-spam-v2-eu-west-1.dev.hydra.sophos.com
 email-spam-v2-eu-west-1.prod.hydra.sophos.com
@@ -19871,6 +19874,7 @@ msg-ms-template.cloudstation.eu-west-1.qa.hydra.sophos.com
 msg-ms-template.cloudstation.us-west-2.qa.hydra.sophos.com
 msh1md05.cloudstation.eu-central-1.prod.hydra.sophos.com
 mshfh1wx.cloudstation.us-east-1.prod.hydra.sophos.com
+msk-ui-eaa-eu-west-1.dev.hydra.sophos.com
 mslx1xpb.cloudstation.eu-west-1.dev.hydra.sophos.com
 msp1vf.ddns.cyberoam.com
 msprasad.cyberoam.com
@@ -25790,6 +25794,7 @@ s76glwij.cloudstation.eu-west-1.inf.hydra.sophos.com
 s7adbidq.cloudstation.eu-west-1.inf.hydra.sophos.com
 s7grzrmy.stn100syd.ctr.sophos.com
 s7h1j6sg.cloudstation.eu-west-1.dev.hydra.sophos.com
+s7ifsji5.cloudstation.eu-west-1.dev.hydra.sophos.com
 s7otlhup.stn100gru.ctr.sophos.com
 s7pq5g1z.cloudstation.eu-west-1.dev.hydra.sophos.com
 s7szyxq7.cloudhub.eu-west-1.prod.hydra.sophos.com
@@ -31876,6 +31881,7 @@ xkjh8kf6.stn030bom.ctr.sophos.com
 xkoovtdu.cloudstation.eu-west-1.dev.hydra.sophos.com
 xkrh37rd.stn100yul.ctr.sophos.com
 xkso3bd3.cloudstation.eu-west-1.inf.hydra.sophos.com
+xkta1sm3.cloudstation.us-east-1.qa.hydra.sophos.com
 xktjj9vb.cloudstation.us-west-2.qa.hydra.sophos.com
 xkvycsvg.cloudstation.us-east-2.prod.hydra.sophos.com
 xlab.ddns.cyberoam.com
