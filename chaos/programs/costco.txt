@@ -26,6 +26,7 @@ adt.item.costco.com
 adt.iwm.costco.com
 adt.merchhub.costco.com
 adt.nbs.costco.com
+adt.np.api.nxt.costco.com
 adt.scm.costco.com
 adtedfdatalake.costco.com
 adtedfdatalakeuswe02.costco.com
@@ -1847,6 +1848,7 @@ spt.api.iwm.costco.com
 spt.item.costco.com
 spt.iwm.costco.com
 spt.merchhub.costco.com
+spt.np.api.nxt.costco.com
 spt.scm.costco.com
 sptauth.costco.com
 sptedfdatalake.costco.com

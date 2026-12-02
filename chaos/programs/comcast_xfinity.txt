@@ -3475,6 +3475,7 @@ ap.metrics.csse.comcast.com
 ap.preprod.metrics.csse.comcast.com
 ap.sat-ng.comcast.com
 ap00-p-po-a.cdash.cable.comcast.com
+ap1.alt1.api-business.comcast.com
 ap1.alt1.np.api-business.comcast.com
 apac.pinpoint.comcast.com
 apac1-tls.msconnector.cbg.comcast.com
@@ -30995,6 +30996,7 @@ ilexccp-dev-ho-a1d.slb.comcast.com
 ilexccp-ho-1aq.slb.comcast.com
 ilexccppcc-ch2-a1i.slb.comcast.com
 ilexccpui-ch2-a1i.slb.comcast.com
+ilexdb-ch2-s01c.cable.comcast.com
 ilexdb-ch2-s01d.cable.comcast.com
 ilexdb-ch2-s1v1.cable.comcast.com
 ilexdb-ch2-s1v2.cable.comcast.com
@@ -62101,6 +62103,7 @@ solr.wcdc.prd.xfinity.com
 solr.wcdc.stg.xfinity.com
 solr.xfinity.com
 solutioning.cable.comcast.com
+solutions-dashboard.ebi.comcast.com
 solutions.cable.comcast.com
 solver-check-test.ibis.comcast.com
 sonar-thunderbolt.comcast.com
@@ -65202,6 +65205,9 @@ t2static.business.comcast.com
 t3.notifications.xfinity.com
 t3.now.xfinity.com
 t3.updates.xfinity.com
+t30-xgim-as-01.cable.comcast.com
+t30-xgim-as-02.cable.comcast.com
+t30xgimc-01.cable.comcast.com
 t31-xg-as-01.cable.comcast.com
 t31-xg-as-02.cable.comcast.com
 t31-xg-as-03.cable.comcast.com
@@ -65919,6 +65925,7 @@ testdataretention.cable.comcast.com
 testdataretentionapi-as-1d.slb.comcast.com
 testdataretentionapi-ch2-1d.slb.comcast.com
 testdataretentionservice.cable.comcast.com
+testdec1.comcast.com
 testdecisionengine.cable.comcast.com
 testdemof5.comcast.com
 testdemossh.comcast.com

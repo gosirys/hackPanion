@@ -1,5 +1,6 @@
 .mongodb.com
 0bin.corp.mongodb.com
+1password-api.infosec.prod.corp.mongodb.com
 1password-api.infosec.staging.corp.mongodb.com
 1password.corp.mongodb.com
 2a57j784csm1uc4zjvs4osqlgg9azv4.dojo.mongodb.com
@@ -49,10 +50,14 @@ ae-dbt.analytics.staging.corp.mongodb.com
 aegames.sa.staging.corp.mongodb.com
 aegis.aegis.staging.corp.mongodb.com
 aegis.cloud-security.staging.corp.mongodb.com
+aem-eds-dev.website.staging.corp.mongodb.com
+aem-eds-prod.website.prod.corp.mongodb.com
 aem-eds-proxy-dev.website.staging.corp.mongodb.com
 aem-eds-proxy-rde-1.website.staging.corp.mongodb.com
 aem-eds-proxy-staging.website.staging.corp.mongodb.com
 aem-eds-proxy.website.prod.corp.mongodb.com
+aem-eds-rde1.website.staging.corp.mongodb.com
+aem-eds-staging.website.staging.corp.mongodb.com
 afm-pushed-log-events.server-triage.staging.corp.mongodb.com
 agenda.mongodb.com
 agent-leaderboard.abx.staging.corp.mongodb.com
@@ -139,6 +144,9 @@ ainavigator.enablement.staging.corp.mongodb.com
 airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
+airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
+aisec-jet.enterprise-security.prod.corp.mongodb.com
 aisup-agent.aix.staging.corp.mongodb.com
 aix.prod.corp.mongodb.com
 aix.staging.corp.mongodb.com
@@ -1665,9 +1673,12 @@ enterprise-security.prod.corp.mongodb.com
 enterprise-security.staging.corp.mongodb.com
 enterprise-tools.prod.corp.mongodb.com
 enterprise-tools.staging.corp.mongodb.com
+entsec-agentic-ai.enterprise-security.staging.corp.mongodb.com
 entsec-asset-inventory.enterprise-security.staging.corp.mongodb.com
 entsec-grafana.enterprise-security.staging.corp.mongodb.com
 entsec.corp.mongodb.com
+entsecbot.enterprise-security.prod.corp.mongodb.com
+entsecbot.enterprise-security.staging.corp.mongodb.com
 env1.anz-nextjs-web-app.sa-demo.staging.corp.mongodb.com
 epic-visualizer.corps.prod.corp.mongodb.com
 epic-visualizer.corps.staging.corp.mongodb.com
@@ -5027,6 +5038,7 @@ mars-e2e-25538.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25539.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25540.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25541.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25542.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25543.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25544.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25545.dataplatform-dev.staging.corp.mongodb.com
@@ -5039,7 +5051,10 @@ mars-e2e-25558.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25559.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25560.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25561.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25562.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25563.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25564.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25565.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25566.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25567.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25568.dataplatform-dev.staging.corp.mongodb.com
@@ -5055,6 +5070,7 @@ mars-e2e-25581.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25582.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25583.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25592.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25598.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25599.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25600.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25601.dataplatform-dev.staging.corp.mongodb.com
@@ -5867,6 +5883,7 @@ mongo.mongodb.com
 mongodb-9.sa-demo.staging.corp.mongodb.com
 mongodb-ai-api-gateway.website.prod.corp.mongodb.com
 mongodb-ai-api-gateway.website.staging.corp.mongodb.com
+mongodb-ai-landscape.enterprise-security.staging.corp.mongodb.com
 mongodb-assistant-docs.prod.corp.mongodb.com
 mongodb-atlas-metrics.sa-demo.prod.corp.mongodb.com
 mongodb-atlas-metrics.sa-demo.staging.corp.mongodb.com
@@ -6201,6 +6218,7 @@ pft.infosec.prod.corp.mongodb.com
 pft.infosec.staging.corp.mongodb.com
 pgp.mongodb.com
 phalanx-docs-api.cloud-security.staging.corp.mongodb.com
+phalanx-poc.cloud-security.staging.corp.mongodb.com
 phalanx.cloud-security.prod.corp.mongodb.com
 phalanx.cloud-security.staging.corp.mongodb.com
 pharma-research.industrysolutions.staging.corp.mongodb.com
@@ -6286,6 +6304,7 @@ product-perf.staging.corp.mongodb.com
 product-security-chatbot.infosec.staging.corp.mongodb.com
 product.prod.corp.mongodb.com
 product.staging.corp.mongodb.com
+program-bot.wt-automation.staging.corp.mongodb.com
 program-planner.core-server.staging.corp.mongodb.com
 project-lens.bizsys.prod.corp.mongodb.com
 project-lens.bizsys.staging.corp.mongodb.com
@@ -6565,6 +6584,8 @@ saas-buster-application-api.infosec.staging.corp.mongodb.com
 saas-buster-application-dashboard.infosec.staging.corp.mongodb.com
 saas-buster-application-front.infosec.staging.corp.mongodb.com
 saas-buster-application.infosec.staging.corp.mongodb.com
+saasappsvisual.infosec.prod.corp.mongodb.com
+saasappsvisual.infosec.staging.corp.mongodb.com
 sage-helpagent.skunkworks.staging.corp.mongodb.com
 sage-ui-beta.corp.mongodb.com
 sage-ui-staging.corp.mongodb.com
@@ -6751,6 +6772,7 @@ slack-it-announce.officeit.staging.corp.mongodb.com
 slack-status-tracker.ts-amer.staging.corp.mongodb.com
 slack-support.staging.corp.mongodb.com
 slack.support.mongodb.com
+slackapproverhelper.infosec.prod.corp.mongodb.com
 slacktc.corp.mongodb.com
 slacktc.ts-apac.prod.corp.mongodb.com
 slacktc.ts-apac.staging.corp.mongodb.com
@@ -6814,6 +6836,10 @@ spa-re-example.sa-demo.staging.corp.mongodb.com
 spam-staging-web-app.cloud-ops.staging.corp.mongodb.com
 spam-testing-web-app.cloud-ops.staging.corp.mongodb.com
 spam.cloud-ops.prod.corp.mongodb.com
+specialists-ai-api.sa.prod.corp.mongodb.com
+specialists-ai-api.sa.staging.corp.mongodb.com
+specialists-bot.sa.prod.corp.mongodb.com
+specialists-bot.sa.staging.corp.mongodb.com
 specialists.sa.prod.corp.mongodb.com
 specialists.sa.staging.corp.mongodb.com
 specintake.sa.prod.corp.mongodb.com
@@ -7020,6 +7046,7 @@ tines.mongodb.com
 tls.test.corp.mongodb.com
 todo.examples.stitch.mongodb.com
 tools.mongodb.com
+tprm-agent.arc-tprm.staging.corp.mongodb.com
 tracing-dev.corp.mongodb.com
 tracing-internal.corp.mongodb.com
 tracing-mgmt.corp.mongodb.com

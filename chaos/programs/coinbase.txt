@@ -466,6 +466,8 @@ feed.exchange.coinbase.com
 filetransfer.coinbase.com
 fix-direct.prime.coinbase.com
 fix-md.prime.coinbase.com
+fix-ord-dr.sandbox.exchange.coinbase.com
+fix-ord.sandbox.exchange.coinbase.com
 fix-public.sandbox.prime.coinbase.com
 fix-public.sandbox.pro.coinbase.com
 fix.exchange.coinbase.com

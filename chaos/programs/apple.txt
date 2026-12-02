@@ -24866,6 +24866,9 @@ ihub-api-gateway-auth-it-stage.mdn.sbz.apple.com
 ihub-api-gateway-auth-it.ist.apple.com
 ihub-api-gateway-auth-uat-stage.mdn.sbz.apple.com
 ihub-api-gateway-auth-uat.ist.apple.com
+ihub-api-gateway-auth.ist.apple.com
+ihub-api-gateway-auth.mdn.sbz.apple.com
+ihub-api-gateway-auth.rno.sbz.apple.com
 ihub-api-gateway-it.apple.com
 ihub-api-gateway-stage.mdn.sbz.apple.com
 ihub-api-gateway-stage.rno.sbz.apple.com
@@ -25430,6 +25433,7 @@ ipaweb2t.apple.com
 ipawebt.apple.com
 ipcdn-web.apple.com
 ipcdn.apple.com
+ipeportal-ext.lgss.ist.apple.com
 ipgs.apple.com
 iphone-irecon.corp.apple.com
 iphone-ld.apple.com
@@ -26957,6 +26961,7 @@ lfcomponents.apple.com
 lgs-ext.apple.com
 lgs-redirect-ext.apple.com
 lgs.apple.com
+lgss-portal-service-external.awusw2.sbz.apple.com
 library-auth-service.itunes.apple.com
 library-auth.itunes.apple.com
 library-sync.music.apple.com
@@ -66426,6 +66431,7 @@ slc.astrax.apple.com
 sleepy.apple.com
 slg.apple.com
 sm-cal.apple.com
+sm-calendar-facade-aws-stage.cse.ist.apple.com
 sm-calendar-facade-isc-uat-stage.msc.sbz.apple.com
 sm-calendar-facade-pro.apple.com
 sm-calendar-facade-pro.cse.ist.apple.com

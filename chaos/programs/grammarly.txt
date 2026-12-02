@@ -61,6 +61,7 @@ antivirusskins00.wwww-13.artifactory.grammarly.io
 antivirusv.18taigame.artifactory.grammarly.io
 apex-tests.grammarly.io
 api-coda.cortex.grammarly.io
+api-mtls.temporal.grammarly.io
 api.billing.grammarly.com
 api.cortex.grammarly.io
 api.grammarly.com
@@ -68,6 +69,7 @@ api.mise-private.grammarly.com
 api.payments.grammarly.com
 api.private.entitlements.grammarly.io
 api.teams.grammarly.io
+api.temporal.grammarly.io
 apigw.research.dplane.grammarly.io
 app.grammarly.com
 applet-bundles-static.grammarly.com
@@ -761,6 +763,7 @@ tableau-server-int.grammarly.io
 tableau-server.grammarly.io
 teams.grammarly.io
 tech.grammarly.com
+temporal.grammarly.io
 test-5-30-spark.grammarly.io
 test-6-0-spark.grammarly.io
 test.grammarly.com

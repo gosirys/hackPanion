@@ -954,6 +954,7 @@ au.portal.checkpoint.com
 au.sbm.ap.portal.checkpoint.com
 au.sbm.portal.checkpoint.com
 au.zta-sase.checkpoint.com
+aue-devops-mcp-k8s.az.iaas.checkpoint.com
 aue-devops-stg-kiali.az.kube1.iaas.checkpoint.com
 aue-efapi-prod.datatube.checkpoint.com
 auth-dev.connect.checkpoint.com
@@ -8421,6 +8422,7 @@ sdpv2-gw-ws.eu.sase.checkpoint.com
 sdpv2-gw-ws.in.sase.checkpoint.com
 sdpv2-gw-ws.splinter.saseqa.checkpoint.com
 se-lordi-gw.checkpoint.com
+sea-devops-mcp-k8s.az.iaas.checkpoint.com
 search.checkpoint.com
 search.us.checkpoint.com
 search.zonealarm.com.g01.checkpoint.com
@@ -8949,6 +8951,7 @@ www.accel.checkpoint.com
 www.adfs.checkpoint.com
 www.appwiki-stg.checkpoint.com
 www.art-cd.checkpoint.com
+www.artifactory.checkpoint.com
 www.atb.checkpoint.com
 www.b2bprod.checkpoint.com
 www.b2bqa.checkpoint.com

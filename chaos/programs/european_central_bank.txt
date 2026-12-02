@@ -1194,6 +1194,7 @@ api.mr-306.dev.product-passport.ec.europa.eu
 api.mr-307.dev.product-passport.ec.europa.eu
 api.mr-314.dev.product-passport.ec.europa.eu
 api.mr-340.dev.product-passport.ec.europa.eu
+api.mr-342.dev.product-passport.ec.europa.eu
 api.mr-355.dev.product-passport.ec.europa.eu
 api.mr-369.dev.product-passport.ec.europa.eu
 api.mr-44.dev.product-passport.ec.europa.eu
@@ -1657,6 +1658,7 @@ auth.mr-306.dev.product-passport.ec.europa.eu
 auth.mr-307.dev.product-passport.ec.europa.eu
 auth.mr-314.dev.product-passport.ec.europa.eu
 auth.mr-340.dev.product-passport.ec.europa.eu
+auth.mr-342.dev.product-passport.ec.europa.eu
 auth.mr-355.dev.product-passport.ec.europa.eu
 auth.mr-369.dev.product-passport.ec.europa.eu
 auth.mr-44.dev.product-passport.ec.europa.eu
@@ -2182,11 +2184,13 @@ bzv-smtprelay-01.int.eppo.europa.eu
 bzv-wsus-01.int.eppo.europa.eu
 c-0e488f8b006e.mds.tech.ec.europa.eu
 c-393a49e0547c.mds.tech.ec.europa.eu
+c-4691ff1d7b64.mds.tech.ec.europa.eu
 c-50dbeed965fe.mds.tech.ec.europa.eu
 c-5389de60cd95.mds.tech.ec.europa.eu
 c-bfb553d4b131.mds.tech.ec.europa.eu
 c-d80b54982ab4.poc-11170846.mds.tech.ec.europa.eu
 c-e7001aa3d239.mds.tech.ec.europa.eu
+c-ece787963db4.mds.tech.ec.europa.eu
 c3m.jrc.ec.europa.eu
 c4.pages.sdlc.webcloud.ec.europa.eu
 c4hou.dke.tech.ec.europa.eu
@@ -3664,6 +3668,7 @@ daviz.eionet.europa.eu
 db-acc.ssf.tech.ec.europa.eu
 db-airmontech.jrc.ec.europa.eu
 db.ssf.tech.ec.europa.eu
+dbmgmt.trust.tech.ec.europa.eu
 dbxlite.sam.broker.iaas-paas.ec.europa.eu
 dc2closerv.pages.sdlc.webcloud.ec.europa.eu
 dcallnet.jrc.ec.europa.eu
@@ -4277,7 +4282,10 @@ dgdigitmds-aryssim2-ew1-or-d05c2.mds.tech.ec.europa.eu
 dgdigitmds-aryssim2-ew1-or-efd3d.mds.tech.ec.europa.eu
 dgdigitmds-aryssim3-ew1-or-0de3b.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-166b5c.mds.tech.ec.europa.eu
+dgdigitmds-aryssimacc-ew1-3b54bb.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-5391a4.mds.tech.ec.europa.eu
+dgdigitmds-aryssimacc-ew1-59764b.mds.tech.ec.europa.eu
+dgdigitmds-aryssimacc-ew1-5a7354.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-6b2ca7.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-6ebb30.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-741352.mds.tech.ec.europa.eu
@@ -4288,6 +4296,7 @@ dgdigitmds-aryssimacc-ew1-91d002.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-b0f0e2.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-b12ee0.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-bcc078.mds.tech.ec.europa.eu
+dgdigitmds-aryssimacc-ew1-cebf2d.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-f74b9d.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-f9170a.mds.tech.ec.europa.eu
 dgdigitmds-aryssimacc-ew1-fa6cb1.mds.tech.ec.europa.eu
@@ -5111,6 +5120,7 @@ dt-access-11010005.mds.tech.ec.europa.eu
 dt-access-11020005.mds.tech.ec.europa.eu
 dt-access-11030004.mds.tech.ec.europa.eu
 dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-access-12012046.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-09051006.mds.tech.ec.europa.eu
 dt-backend-only-09070104.mds.tech.ec.europa.eu
 dt-backend-only-09071010.mds.tech.ec.europa.eu
@@ -5680,6 +5690,7 @@ edpc2.consilium.europa.eu
 edps-edpb.acc.fpfis.tech.ec.europa.eu
 edps-edpb.prd.fpfis.tech.ec.europa.eu
 edps-edps.acc.fpfis.tech.ec.europa.eu
+edps-edps.prd.fpfis.tech.ec.europa.eu
 edps.europa.eu
 edpsnet.wip.ep.europa.eu
 edsis.eda.europa.eu
@@ -9073,6 +9084,7 @@ lauth1.europarl.europa.eu
 law-tracker.europa.eu
 layout.frontex.europa.eu
 lb.dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+lb.dt-access-12012046.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb11162231.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lbswitch-poc.dev.labroni1.dgdigitmdsc.mds.tech.ec.europa.eu
 lbweb-winproxy.eea.europa.eu
@@ -10175,6 +10187,7 @@ mve-sig2.ecb.europa.eu
 mve-web.ecb.europa.eu
 mw.errp.auto.eba.europa.eu
 mw.errp.dev.eba.europa.eu
+mw.errp.test.eba.europa.eu
 mx.aasc.europa.eu
 mx.cordis.europa.eu
 mx.esm.europa.eu
@@ -10243,6 +10256,7 @@ myc.eeas.europa.eu
 mycdnapp.idpapps.tech.ec.europa.eu
 mycdnapp1.idpapps.tech.ec.europa.eu
 mydevapp.mds.tech.ec.europa.eu
+mydevapparyaccjava.mds.tech.ec.europa.eu
 myfx.frontex.europa.eu
 myhehpro.secure.europarl.europa.eu
 myhr-test.ema.europa.eu
@@ -10262,6 +10276,7 @@ myjobaccount.eea.europa.eu
 myjobaccount.frontex.europa.eu
 mymail.curia.europa.eu
 myname.mds.tech.ec.europa.eu
+mynodeappdevaryacc.mds.tech.ec.europa.eu
 mynodejsbackend.mds.tech.ec.europa.eu
 myowa.frontex.europa.eu
 mypmo.europa.eu
@@ -12073,6 +12088,7 @@ reg.mr-306.dev.product-passport.ec.europa.eu
 reg.mr-307.dev.product-passport.ec.europa.eu
 reg.mr-314.dev.product-passport.ec.europa.eu
 reg.mr-340.dev.product-passport.ec.europa.eu
+reg.mr-342.dev.product-passport.ec.europa.eu
 reg.mr-355.dev.product-passport.ec.europa.eu
 reg.mr-369.dev.product-passport.ec.europa.eu
 reg.mr-466.lab.product-passport.ec.europa.eu
@@ -13000,6 +13016,7 @@ sftp.ecdc.europa.eu
 sftp.efca.europa.eu
 sftp.errp.auto.eba.europa.eu
 sftp.errp.dev.eba.europa.eu
+sftp.errp.test.eba.europa.eu
 sftp.esma.europa.eu
 sftp.preprod.eba.europa.eu
 sftp.qa.eba.europa.eu
@@ -13183,6 +13200,7 @@ siptrunk-epro-lab.in.ep.europa.eu
 siptrunk-epro-lab.ucafpp.ep.europa.eu
 siptrunk-epro-lahaye.in.ep.europa.eu
 siptrunk-epro-lisbon.in.ep.europa.eu
+siptrunk-epro-ljubljana.in.ep.europa.eu
 siptrunk-epro-london.in.ep.europa.eu
 siptrunk-epro-lux.ep.europa.eu
 siptrunk-epro-madrid.in.ep.europa.eu
@@ -13196,6 +13214,7 @@ siptrunk-epro-riga.in.ep.europa.eu
 siptrunk-epro-roma.in.ep.europa.eu
 siptrunk-epro-sofia.in.ep.europa.eu
 siptrunk-epro-stockholm.in.ep.europa.eu
+siptrunk-epro-tallinn.in.ep.europa.eu
 siptrunk-epro-varsovie.in.ep.europa.eu
 siptrunk-epro-vienne.in.ep.europa.eu
 siptrunk-epro-vilnius.in.ep.europa.eu

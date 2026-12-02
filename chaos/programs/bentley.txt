@@ -571,6 +571,8 @@ ce-pw-ws.bentley.com
 ce-pw.bentley.com
 cementation-pw-tmp-ws.bentley.com
 cementation-pw-tmp.bentley.com
+cementation-pw-ws.bentley.com
+cementation-pw.bentley.com
 central-api-aue.openpaths.bentley.com
 central-api-dev.openpaths.bentley.com
 central-api.openpaths.bentley.com
@@ -3416,6 +3418,8 @@ eacconsult-pw-tmp-ws.bentley.com
 eacconsult-pw-tmp.bentley.com
 eacconsult-pw-ws.bentley.com
 eacconsult-pw.bentley.com
+eami-service.bentley.com
+eami-viewer.bentley.com
 east-dev-aw.bentley.com
 eastus.openground.bentley.com
 eatonprojects-pw-tmp-ws.bentley.com
@@ -5442,6 +5446,8 @@ pr-1-correspondence-eus.bentley.com
 pr-1009-dev-api-eus.bentley.com
 pr-1013-dev-api-eus.bentley.com
 pr-1015-dev-api-eus.bentley.com
+pr-1018-dev-api-eus.bentley.com
+pr-1019-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -5461,6 +5467,7 @@ pr-603-dev-api-eus.bentley.com
 pr-604-dev-api-eus.bentley.com
 pr-605-dev-api-eus.bentley.com
 pr-606-dev-api-eus.bentley.com
+pr-607-dev-api-eus.bentley.com
 pr-610-dev-api-eus.bentley.com
 pr-624-dev-api-eus.bentley.com
 pr-627-dev-api-eus.bentley.com
@@ -7001,6 +7008,7 @@ qa-itpjobs-eus.bentley.com
 qa-itpjobs-uks.bentley.com
 qa-itscrm.bentley.com
 qa-itserp.bentley.com
+qa-itwin-developer.bentley.com
 qa-itwin-edf-eus.bentley.com
 qa-itwin-edf-iso-eus.bentley.com
 qa-itwin-edf-iso.bentley.com

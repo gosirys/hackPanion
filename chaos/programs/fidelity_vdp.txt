@@ -1162,6 +1162,7 @@ ap172035-e2.prod.aw006.c.fidelity.com
 ap172035-w2.prod.aw006.c.fidelity.com
 ap172035.prod.aw006.c.fidelity.com
 ap191325-custom-sma-goam-webserver-qa-us-east-1-e1.pr175698-qa.aw159.c.fidelity.com
+ap191325-custom-sma-goam-webserver-qa-us-east-2-e2.pr175698-qa.aw159.c.fidelity.com
 apache-dmz-preprod-useast1-cloudfront.aw139.c.fidelity.com
 apache-dmz-preprod-useast1.aw139.c.fidelity.com
 apache-dmz-preprod-useast2-cloudfront.aw139.c.fidelity.com
@@ -3492,6 +3493,7 @@ data-compliance-int.aw143.c.fidelity.com
 data-compliance-pr2.aw143.c.fidelity.com
 data-compliance-pr9.aw143.c.fidelity.com
 data-compliance-prod.aw061.c.fidelity.com
+data-compliance-varsha-86e165-copy-poc.aw143.c.fidelity.com
 david-6ae459-dev-2-partner.aw143.c.fidelity.com
 david-6ae459-dev-2.partner.aw143.c.fidelity.com
 david-6ae459-dev-3-partner.aw143.c.fidelity.com
@@ -4800,6 +4802,7 @@ esfs-2588.foundations.aw185.c.fidelity.com
 esfs-2589.foundations.aw185.c.fidelity.com
 esfs-2592.foundations.aw185.c.fidelity.com
 esfs-2593.foundations.aw185.c.fidelity.com
+esfs-2603.foundations.aw185.c.fidelity.com
 esfs-2607.foundations.aw185.c.fidelity.com
 esfs-2626.foundations.aw185.c.fidelity.com
 esfs-2628.foundations.aw185.c.fidelity.com
@@ -6535,6 +6538,7 @@ firms-service-api-pr78.aw143.c.fidelity.com
 firms-service-api-pr79.aw143.c.fidelity.com
 firms-service-api-pr80.aw143.c.fidelity.com
 firms-service-api-pr81.aw143.c.fidelity.com
+firms-service-api-pr82.aw143.c.fidelity.com
 firms-service-api-pr83.aw143.c.fidelity.com
 firms-service-api-pr87.aw143.c.fidelity.com
 firms-service-api-pr89.aw143.c.fidelity.com
@@ -6733,7 +6737,9 @@ fmx1dcc.fidelity.com
 fmx1mko.fidelity.com
 fmx1mro.fidelity.com
 fmx1rtp.fidelity.com
+fndtionsrvc-e1.prod.aw006.c.fidelity.com
 fndtionsrvc-e1.xq1.aw003.c.fidelity.com
+fndtionsrvc-e2.prod.aw006.c.fidelity.com
 fndtionsrvc-e2.xq1.aw003.c.fidelity.com
 fndtionsrvc-w2.xq1.aw003.c.fidelity.com
 fndtionsrvc.xq1.aw003.c.fidelity.com
@@ -6825,9 +6831,14 @@ foundation6800mro.fidelity.com
 foundation6800mroproxy.fidelity.com
 foundationsdev4-foundation-test.aw185.c.fidelity.com
 foundationsdev5-foundation-test.aw185.c.fidelity.com
+foundationservice-arc.prod.aw006.c.fidelity.com
+foundationservice-e1.prod.aw006.c.fidelity.com
 foundationservice-e1.xq1.aw003.c.fidelity.com
+foundationservice-e2.prod.aw006.c.fidelity.com
 foundationservice-e2.xq1.aw003.c.fidelity.com
+foundationservice-w2.prod.aw006.c.fidelity.com
 foundationservice-w2.xq1.aw003.c.fidelity.com
+foundationservice.prod.aw006.c.fidelity.com
 foundationservice.xq1.aw003.c.fidelity.com
 foundationservices-uat.fidelity.com
 foundationservices.fidelity.com
@@ -8945,6 +8956,7 @@ matcher-pr156.aw143.c.fidelity.com
 matcher-pr157.aw143.c.fidelity.com
 matcher-pr158.aw143.c.fidelity.com
 matcher-pr160.aw143.c.fidelity.com
+matcher-pr162.aw143.c.fidelity.com
 matcher-pr163.aw143.c.fidelity.com
 matcher-pr166.aw143.c.fidelity.com
 matcher-pr167.aw143.c.fidelity.com
@@ -11334,6 +11346,7 @@ pr121.referrals.aw143.c.fidelity.com
 pr122-partner.aw143.c.fidelity.com
 pr122.api.integrations-service.aw143.c.fidelity.com
 pr122.api.lookalike-service.aw143.c.fidelity.com
+pr122.api.scruffy-service.aw144.c.fidelity.com
 pr122.internal.api.lookalike-service.aw143.c.fidelity.com
 pr122.internal.metrics.aw143.c.fidelity.com
 pr122.metrics.aw143.c.fidelity.com
@@ -12128,6 +12141,7 @@ pr293.internal.api.marketplace.aw143.c.fidelity.com
 pr294-partner.aw143.c.fidelity.com
 pr294.api.marketplace.aw143.c.fidelity.com
 pr294.internal.api.marketplace.aw143.c.fidelity.com
+pr295-partner.aw143.c.fidelity.com
 pr296.api.marketplace.aw143.c.fidelity.com
 pr296.internal.api.marketplace.aw143.c.fidelity.com
 pr297.api.marketplace.aw143.c.fidelity.com

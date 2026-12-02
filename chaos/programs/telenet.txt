@@ -621845,6 +621845,7 @@
 78s.telenet.be
 78ss.telenet.be
 793.access.telenet.be
+79885.webapp.gigacom-stage.awsnprd.external.telenet.be
 79d13.webapp.gigacom-stage.awsnprd.external.telenet.be
 7access.telenet.be
 7bd.access.telenet.be
@@ -967271,6 +967272,7 @@ api.integration.cma.08ac2.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.09cdc.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.0f6dd.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.1259d.cust-comm-dev.awsnprd.external.telenet.be
+api.integration.cma.1283a.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.1b601.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.1f49b.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.212ec.cust-comm-dev.awsnprd.external.telenet.be
@@ -967285,6 +967287,7 @@ api.integration.cma.3bdd2.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.3f1c9.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.41b00.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.43938.cust-comm-dev.awsnprd.external.telenet.be
+api.integration.cma.4c97a.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.505c5.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.52ded.cust-comm-dev.awsnprd.external.telenet.be
 api.integration.cma.55de8.cust-comm-dev.awsnprd.external.telenet.be
@@ -968378,6 +968381,7 @@ cma.08ac2.cust-comm-dev.awsnprd.external.telenet.be
 cma.09cdc.cust-comm-dev.awsnprd.external.telenet.be
 cma.0f6dd.cust-comm-dev.awsnprd.external.telenet.be
 cma.1259d.cust-comm-dev.awsnprd.external.telenet.be
+cma.1283a.cust-comm-dev.awsnprd.external.telenet.be
 cma.1b601.cust-comm-dev.awsnprd.external.telenet.be
 cma.1f49b.cust-comm-dev.awsnprd.external.telenet.be
 cma.212ec.cust-comm-dev.awsnprd.external.telenet.be
@@ -968392,6 +968396,7 @@ cma.3bdd2.cust-comm-dev.awsnprd.external.telenet.be
 cma.3f1c9.cust-comm-dev.awsnprd.external.telenet.be
 cma.41b00.cust-comm-dev.awsnprd.external.telenet.be
 cma.43938.cust-comm-dev.awsnprd.external.telenet.be
+cma.4c97a.cust-comm-dev.awsnprd.external.telenet.be
 cma.505c5.cust-comm-dev.awsnprd.external.telenet.be
 cma.52ded.cust-comm-dev.awsnprd.external.telenet.be
 cma.55de8.cust-comm-dev.awsnprd.external.telenet.be
@@ -2307090,6 +2307095,7 @@ ocm-sfn-mvp.musti.cust-comm-dev.awsnprd.external.telenet.be
 ocm-sfn-mvp.xdb.cust-comm-dev.awsnprd.external.telenet.be
 ocm-sfn-poc.musti.mora-dev.awsnprd.external.telenet.be
 ocm.01159.cust-comm-dev.awsnprd.external.telenet.be
+ocm.01c65.cust-comm-dev.awsnprd.external.telenet.be
 ocm.03134.cust-comm-dev.awsnprd.external.telenet.be
 ocm.03cf4.cust-comm-dev.awsnprd.external.telenet.be
 ocm.040af.cust-comm-dev.awsnprd.external.telenet.be
@@ -2307269,6 +2307275,7 @@ ocm.c2e89.cust-comm-dev.awsnprd.external.telenet.be
 ocm.c3e7b.cust-comm-dev.awsnprd.external.telenet.be
 ocm.c49a0.cust-comm-dev.awsnprd.external.telenet.be
 ocm.c5b3d.cust-comm-dev.awsnprd.external.telenet.be
+ocm.c5c1e.cust-comm-dev.awsnprd.external.telenet.be
 ocm.c64e8.cust-comm-dev.awsnprd.external.telenet.be
 ocm.c87ca.cust-comm-dev.awsnprd.external.telenet.be
 ocm.ca92a.cust-comm-dev.awsnprd.external.telenet.be
@@ -2310038,6 +2310045,7 @@ wiremock.cma.08ac2.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.09cdc.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.0f6dd.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.1259d.cust-comm-dev.awsnprd.external.telenet.be
+wiremock.cma.1283a.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.1b601.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.1f49b.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.212ec.cust-comm-dev.awsnprd.external.telenet.be
@@ -2310052,6 +2310060,7 @@ wiremock.cma.3bdd2.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.3f1c9.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.41b00.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.43938.cust-comm-dev.awsnprd.external.telenet.be
+wiremock.cma.4c97a.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.505c5.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.52ded.cust-comm-dev.awsnprd.external.telenet.be
 wiremock.cma.55de8.cust-comm-dev.awsnprd.external.telenet.be

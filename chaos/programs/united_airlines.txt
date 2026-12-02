@@ -431,6 +431,7 @@ appsync-airtrackr-egn.prd.bbt.aws.ual.com
 appsync-airtrackr-egn.prd.ual.com
 appsync-green.collab.dev.ebi.aws.ual.com
 appsync-green.collab.qa.ebi.aws.ual.com
+appsync-volare-qa1.ual.com
 appsync.collab.dev.ebi.aws.ual.com
 appsync.collab.qa.ebi.aws.ual.com
 appsync.dev.epo.aws.ual.com
@@ -1614,6 +1615,7 @@ gateway.dev.fcm.aws.ual.com
 gateway.dev.ffv.aws.ual.com
 gateway.dev.fgl.aws.ual.com
 gateway.dev.fka.aws.ual.com
+gateway.dev.foq.aws.ual.com
 gateway.dev.ucd.aws.ual.com
 gateway.prd.eyh.aws.ual.com
 gateway.prd.fbj.aws.ual.com
@@ -4043,6 +4045,7 @@ us-east-1.gateway.dev.fcm.aws.ual.com
 us-east-1.gateway.dev.ffv.aws.ual.com
 us-east-1.gateway.dev.fgl.aws.ual.com
 us-east-1.gateway.dev.fka.aws.ual.com
+us-east-1.gateway.dev.foq.aws.ual.com
 us-east-1.gateway.dev.ucd.aws.ual.com
 us-east-1.gateway.prd.eyh.aws.ual.com
 us-east-1.gateway.prd.fgl.aws.ual.com
@@ -4069,6 +4072,7 @@ us-east-2.gateway.dev.fcm.aws.ual.com
 us-east-2.gateway.dev.ffv.aws.ual.com
 us-east-2.gateway.dev.fgl.aws.ual.com
 us-east-2.gateway.dev.fka.aws.ual.com
+us-east-2.gateway.dev.foq.aws.ual.com
 us-east-2.gateway.dev.ucd.aws.ual.com
 us-east-2.gateway.prd.eyh.aws.ual.com
 us-east-2.gateway.prd.fgl.aws.ual.com
@@ -4290,6 +4294,7 @@ volare-odev.ual.com
 volare-oqa.ual.com
 volare-preprod.ual.com
 volare-qa.ual.com
+volare.appsync.qa.use2.aws.ual.com
 volare.dev.arl.aws.ual.com
 volare.prd.arl.aws.ual.com
 volare.qa.arl.aws.ual.com

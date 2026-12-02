@@ -151749,6 +151749,9 @@ aw1-pbxserver-sjc1.zoom.us
 aw1-pbxserver.zoom.us
 aw1-rag-dataconnector-temporal-frontend.zoom.us
 aw1-rag-dataconnector-temporal-ui.zoom.us
+aw1-rag-serving-useast1.cloud.zoom.us
+aw1-rag-serving-useast2.cloud.zoom.us
+aw1-rag-serving.cloud.zoom.us
 aw1-s1-xmpp-on-premise-nginx.zoom.us
 aw1-s1xops-ngxsrv3.zoom.us
 aw1-s1xops-ngxsrv4.zoom.us
@@ -159371,6 +159374,7 @@ cmk-zrfui5fkcrlkhvcn.o55gwqpclwgh.zoomonprem.com
 cmk-zrhtjd4aeltwmieo.zoomsandbox-us.zoomonprem.com
 cmk-zrj7dpdbe433mwmb.2pz7zk7mzphm.zoomonprem.com
 cmk-zrjdacrudefusbty.63zfhx-onmicrosoft-com.onprem.zoomdev.us
+cmk-zrmgnrkjoojtzjav.tonetest.zoomonprem.com
 cmk-zrroaul4lid2bwob.zoomsandbox-us.zoomonprem.com
 cmk-zrz4wrkcbtk4n3yi.2pz7zk7mzphm.onprem.zoomdev.us
 cmk-zs75q7kdzqo25m7u.63zfhx-onmicrosoft-com.onprem.zoomdev.us
@@ -159776,6 +159780,7 @@ colors.wistia.com
 colortokens.zoom.us
 colossill1.wistia.com
 colossus.wistia.com
+colostorage-platform.cloud.zoomdev.us
 colouaic-i.cloud.zoomdev.us
 colpal.zoom.us
 colsd.zoom.us
@@ -160486,11 +160491,17 @@ core-ed.zoom.us
 core-identity.devcoloknovvucci-va.zoomdev.us
 core-identity.devcoloknovvucci-va2.zoomdev.us
 core-identity.devcoloknovvucci.zoomdev.us
+core-identity.goociknovvucci-va.zoom.us
+core-identity.goociknovvucci-va2.zoom.us
+core-identity.goociknovvucci.zoom.us
 core-k8sin.zoom.us
 core-tech.wistia.com
 core.devcoloknovvucci-va.zoomdev.us
 core.devcoloknovvucci-va2.zoomdev.us
 core.devcoloknovvucci.zoomdev.us
+core.goociknovvucci-va.zoom.us
+core.goociknovvucci-va2.zoom.us
+core.goociknovvucci.zoom.us
 core.wistia.com
 core.zoom.us
 core1.wistia.com
@@ -160694,6 +160705,7 @@ cover.wistia.com
 coverage-dev-deva-va1-infra.zoomdev.us
 coverage-dev-deva-va2-nws.zoomdev.us
 coverage-dev-devb-va1-infra.zoomdev.us
+coverage-dev-ds01-va1-web.zoomdev.us
 coverage-dev-int-va1-nws.zoomdev.us
 coverage-dev-main-oh1-infra.zoomdev.us
 coverage-dev-main-oh1-web.zoomdev.us
@@ -167719,6 +167731,8 @@ edge-zcp-meta-main.zoom.us
 edge-zcp-meta-neweng-oh1.zoom.us
 edge-zcp-meta-neweng-va1.zoom.us
 edge-zcp-meta-neweng.zoom.us
+edge-zcp-meta-prerelease-oh1.zoom.us
+edge-zcp-meta-prerelease-va1.zoom.us
 edge-zcp.corp.zoomdev.us
 edge-zpzcx-eu01-web-oh1-internal.zoom.us
 edge-zpzcx-eu01-zcxp-va1-internal.zoom.us
@@ -171523,6 +171537,7 @@ ewscripps.zoom.us
 ewsd.zoom.us
 ewu.zoom.us
 ex.wistia.com
+ex1mhcp01-zoxmp7kvbafscltt.anadolubank.zoomonprem.com
 ex2.wistia.com
 exabeam.zoom.us
 exabytes.zoom.us
@@ -171607,6 +171622,11 @@ exlbmdbdc1-ztd4xrzdxkourupd.sami-sa.zoomonprem.com
 exlbmdbdc1-zwgx6nw4ex274df3.sami.zoomonprem.com
 exlbmdbdc2-z6nckdx6ni3sd37j.sami.zoomonprem.com
 exmail.wistia.com
+exmhcp01-zlu3xmg7qytkcx63.anadolubank.zoomonprem.com
+exmhcp01-zsaazylugaaaedsg.anadolubank.zoomonprem.com
+exmhcp02-zcrf2ivna3b7srsw.anadolubank.zoomonprem.com
+exmhmr01-zds52a3nupprdc7s.anadolubank.zoomonprem.com
+exmhmr02-zhdgejintice65eb.anadolubank.zoomonprem.com
 exmmrank-zunftdirfanjif3q.emlakkatilim.zoomonprem.com
 exness.zoom.us
 exo.wistia.com
@@ -176125,6 +176145,7 @@ goociintegrationzva.zoom.us
 goocikmzva-va.zoom.us
 goocikmzva-va2.zoom.us
 goocikmzva.zoom.us
+goociknovvucci-va2.zoom.us
 goocilambdacci-va.zoom.us
 goocilambdacci-va2.zoom.us
 goocilambdacci.zoom.us
@@ -177738,6 +177759,7 @@ gozcpd-d-cloudfront-internal.zoom.us
 gozcpd-d-cloudfront.zoom.us
 gozcpd-d.zoom.us
 gozcpd-d.zoomgov.com
+gozcpvdicsjc2.sjc.zoom.us
 gozcpvdicsjc3.sjc.zoom.us
 gozctrlpbx-va.zoom.us
 gozctrlpbx-va2.zoom.us
@@ -184441,6 +184463,7 @@ int.wistia.com
 int.www.wistia.com
 int.zoom.com
 int.zoomdev.us
+int1mhcp01-zqq74l7hknbtsdve.anadolubank.zoomonprem.com
 inta-gob-ar.zoom.us
 intage.zoom.us
 intangent.zoom.us
@@ -184714,6 +184737,11 @@ intl.wistia.com
 intlfcstone.wistia.com
 intmesh.zoomdev.us
 intmetadata.zoomdev.us
+intmhcp01-z6mb3dfi34lys64j.anadolubank.zoomonprem.com
+intmhcp01-zkighqonx4yxrmut.anadolubank.zoomonprem.com
+intmhcp02-zgyos7tabrkd5mz3.anadolubank.zoomonprem.com
+intmhmr01-zemgu46jezmrkl3q.anadolubank.zoomonprem.com
+intmhmr02-zb6waq33adquhtbr.anadolubank.zoomonprem.com
 intmiracle.cloud.zoomdev.us
 intnws-billing-op.zoomdev.us
 intnwsnws-auth.zoomdev.us
@@ -185890,6 +185918,7 @@ jenkins.aws.zoomdev.us
 jenkins.backend.corp.zoom.us
 jenkins.client.corp.zoom.us
 jenkins.cloud.corp.zoom.com
+jenkins.cloud.zoomdev.us
 jenkins.deploy.corp.zoom.us
 jenkins.devnet.tools.zoom.us
 jenkins.ds.corp.zoom.us
@@ -193348,6 +193377,9 @@ minio.devcoloknovvucci-va.zoomdev.us
 minio.devcoloknovvucci-va2.zoomdev.us
 minio.devcoloknovvucci.zoomdev.us
 minio.dv.zoom.us
+minio.goociknovvucci-va.zoom.us
+minio.goociknovvucci-va2.zoom.us
+minio.goociknovvucci.zoom.us
 minio.iad.zoom.us
 minio.sc.zoom.us
 minio.sjc.zoom.us
@@ -204735,6 +204767,7 @@ private-z2rznxollalmtx2i.nordu-net.zoomonprem.com
 private-z2rzs7tsufeescu6.sfimk5hotmop.zoomonprem.com
 private-z2s2d24xvl2lj7nx.zoomineer-tli.zoomonprem.com
 private-z2s56uj63jsg4vnb.it-guys-org.zoomonprem.com
+private-z2sd5wdjaolisbtz.exxonmobil.zoomonprem.com
 private-z2skbwe47amwuegx.ahmedshabana-zoomineer.zoomonprem.com
 private-z2sleqdkcumraeiw.zoomineer-charlesluther.zoomonprem.com
 private-z2sntp6wfs22wqt6.free-zoomsandbox-us.zoomonprem.com
@@ -210507,11 +210540,13 @@ private-ziqqg4ymi242x7si.connect4video-test.zoomonprem.com
 private-ziqs5jp6aivkhpry.migrationsverket-tst.zoomonprem.com
 private-ziqsn4fyk4q23qom.devzoomta.onprem.zoomdev.us
 private-ziquudc6wdzeqqkv.4yq5po3dk3tf.zoomonprem.com
+private-ziqvuunf2kkacjhf.othmanlabs02.zoomonprem.com
 private-ziqykmeheeve2p4s.gozoom.zoomonprem.com
 private-zir2qepieoefq6ra.dallah-hospital.zoomonprem.com
 private-zir2u7qa4mraigea.o55gwqpclwgh.zoomonprem.com
 private-zir4bexq74zuvtuf.governo-it.zoomonprem.com
 private-zir73zumzundq4l7.nodeasrtest.onprem.zoomdev.us
+private-zir7wvk3mfwgk3n3.dummyvanity.zoomonprem.com
 private-ziraknbeezwkoofn.zoomsandbox-us.zoomonprem.com
 private-zirdnvalbkgsfgaz.ecstel-kr.zoomonprem.com
 private-zirgpizs323tblzi.exxonmobil.zoomonprem.com
@@ -214332,6 +214367,7 @@ private-zs36pi6lhncawwp2.dannode.zoomonprem.com
 private-zs3a46icf4c7dj3o.o55gwqpclwgh.zoomonprem.com
 private-zs3beu2r5jhonq2h.free-zoomsandbox-us.zoomonprem.com
 private-zs3dfwa7rz6kfu44.gardacp.zoomonprem.com
+private-zs3k3vzjnqxowlj5.othmanlabs02.zoomonprem.com
 private-zs3l622743m3zrfu.davbrindle.zoomonprem.com
 private-zs3lktvxtoqguni5.devzoomta.onprem.zoomdev.us
 private-zs3nlfm3i563cfb4.o55gwqpclwgh.zoomonprem.com
@@ -214480,6 +214516,7 @@ private-zsh3ugpgusd6mprk.nordu-net.zoomonprem.com
 private-zshbnesphgkan63y.devzoomta.onprem.zoomdev.us
 private-zshd5bd22gios5vs.jenzus.zoomonprem.com
 private-zshjcckm5v2mk3tm.z6kas6t3wb2t.zoomonprem.com
+private-zshovduznqzwr7qi.dummyvanity.zoomonprem.com
 private-zshp24xq2jatjkwr.nordu-net.zoomonprem.com
 private-zshq4ztz7wmdltae.zoomsandbox-us.zoomonprem.com
 private-zshr4et7g5bdkhf6.inpi-fr.zoomonprem.com
@@ -225678,6 +225715,7 @@ rag-permission-va1.zoomdev.us
 rag-permission.zoom.us
 rag-permission.zoomdev.us
 rag-serving.cloud.zoomdev.us
+rag-serving.zoom.us
 rag-serving.zoomdev.us
 rag.zoom.us
 rag.zoomdev.us
@@ -228039,6 +228077,7 @@ rsvd-z2xis37h3zgaufpl.o55gwqpclwgh.zoomonprem.com
 rsvd-z2xjzipc6e5b4d7l.flrf4wmyhk3o.zoomonprem.com
 rsvd-z2xlthw6kvy2kpfn.uofemjlc2gf6.zoomonprem.com
 rsvd-z2xmcqeaopj3qwp3.n7wpbjpdkblr.zoomonprem.com
+rsvd-z2xnovusdim3jyx5.gt6kfbz2oldq.zoomonprem.com
 rsvd-z2xs7wos6obioezk.ecbtv25nur57.zoomonprem.com
 rsvd-z2xt6rgrj6rlbk4s.zjzpmt4rlphs.zoomonprem.com
 rsvd-z2xxpnqzadhexc32.zjzpmt4rlphs.zoomonprem.com
@@ -228109,6 +228148,7 @@ rsvd-z34pwsj3x6whwlcm.ecbtv25nur57.zoomonprem.com
 rsvd-z34qlvt7mbkdtrh7.uofemjlc2gf6.zoomonprem.com
 rsvd-z34r4zlilbrp6pfa.6ccpcexo7ltn.onprem.zoomdev.us
 rsvd-z34sm4ednpf3caqz.zjzpmt4rlphs.zoomonprem.com
+rsvd-z34sz24cp7nu4cj6.kxhqnvpwtw3s.zoomonprem.com
 rsvd-z34tofqbekd4b7ww.opg3nv2mn6cq.zoomonprem.com
 rsvd-z34vijp42ao2qg4x.pcgafrzgrg7h.zoomonprem.com
 rsvd-z34zd72dydmy7vx7.zbrbsen53vsa.zoomonprem.com
@@ -228466,6 +228506,7 @@ rsvd-z3xzgzfdpqe3kvah.5fcced45573d.zoomonprem.com
 rsvd-z3y23sp333nitnsr.ecbtv25nur57.zoomonprem.com
 rsvd-z3y5and2o32kgyck.zjzpmt4rlphs.zoomonprem.com
 rsvd-z3yau52tepni5q5w.ma6777se2cw5.zoomonprem.com
+rsvd-z3yaxvvperlnl56v.kxhqnvpwtw3s.zoomonprem.com
 rsvd-z3yfdlksjhdf5mfd.uqiyo6uaf2ql.onprem.zoomdev.us
 rsvd-z3yfjqoniccbjboc.ecbtv25nur57.zoomonprem.com
 rsvd-z3ylxpacudyna6x5.ssgrtqr44ghd.zoomonprem.com
@@ -228776,6 +228817,7 @@ rsvd-z4oaige6l7fmnuei.flrf4wmyhk3o.zoomonprem.com
 rsvd-z4oc6uwqhwklnbq4.ecbtv25nur57.zoomonprem.com
 rsvd-z4ocq6reqdraqsuv.o55gwqpclwgh.zoomonprem.com
 rsvd-z4oho2rknvpfbzbn.ecbtv25nur57.zoomonprem.com
+rsvd-z4olwawzhhta25la.kxhqnvpwtw3s.zoomonprem.com
 rsvd-z4om2r37qv6vaooj.ibm2qacznu5h.zoomonprem.com
 rsvd-z4om3bbr6oorabym.zjzpmt4rlphs.zoomonprem.com
 rsvd-z4oqkjfwvucedpvs.qwos5thwbrzk.onprem.zoomdev.us
@@ -229642,6 +229684,7 @@ rsvd-z6t6jpecckualssz.2pz7zk7mzphm.onprem.zoomdev.us
 rsvd-z6teqjb2gzqgzedm.ssgrtqr44ghd.zoomonprem.com
 rsvd-z6thrxr243qnubfj.ecbtv25nur57.zoomonprem.com
 rsvd-z6tmyoxyehvm7yde.zjzpmt4rlphs.zoomonprem.com
+rsvd-z6tohquisvxfkj6l.kxhqnvpwtw3s.zoomonprem.com
 rsvd-z6tpnntoll2muipj.zjzpmt4rlphs.zoomonprem.com
 rsvd-z6tuezbletulr3pq.2pz7zk7mzphm.onprem.zoomdev.us
 rsvd-z6tv4dsje7adil3p.flrf4wmyhk3o.zoomonprem.com
@@ -230116,6 +230159,7 @@ rsvd-z7xj3uttuu62iiqt.76ayh7gifoy3.zoomonprem.com
 rsvd-z7xjrpeiyfmgxv66.s5krhjcr5vlj.zoomonprem.com
 rsvd-z7xjwor55gwid4sw.swccoxzvenqs.zoomonprem.com
 rsvd-z7xpxcobpdn5etu5.us2xponge36u.zoomonprem.com
+rsvd-z7xqfy5zbf6djzpi.kxhqnvpwtw3s.zoomonprem.com
 rsvd-z7xsev77bkhjlflt.xbwyogrpkiu7.zoomonprem.com
 rsvd-z7xsnhtwsyexgufv.ajbtvpfj2nak.zoomonprem.com
 rsvd-z7xszbo3h5msevbs.ozr5gmjhmths.zoomonprem.com
@@ -231693,6 +231737,7 @@ rsvd-zdrtt54uipmgejfp.lrzwkxf25kit.zoomonprem.com
 rsvd-zdrvu5azef5sfggc.7dlf4uxr236q.onprem.zoomdev.us
 rsvd-zdrxbq7umptiwwcs.zjzpmt4rlphs.zoomonprem.com
 rsvd-zds6n5t4zkuz2uge.dr6q7jawkd6w.zoomonprem.com
+rsvd-zdsb4haoqbrtzt3w.qwos5thwbrzk.zoomonprem.com
 rsvd-zdscppwuraswbwt5.ecbtv25nur57.zoomonprem.com
 rsvd-zdsezinoocg5rxfg.ecbtv25nur57.zoomonprem.com
 rsvd-zdsg3mu3t64avcff.zjzpmt4rlphs.zoomonprem.com
@@ -232130,6 +232175,7 @@ rsvd-zeszydph4i3rhgnk.dcwlyil5edvw.zoomonprem.com
 rsvd-zet2itpw3zfwvrb7.fk5eehobijhc.zoomonprem.com
 rsvd-zet6wldptz5wrinb.w2p3bwy3yatw.zoomonprem.com
 rsvd-zetdcalc5m3usdmc.pdipejbg22bv.zoomonprem.com
+rsvd-zeteiczed25w56yd.pj5mmmjyuwc6.zoomonprem.com
 rsvd-zetfck6524ff2sko.qnkiy6axj74x.zoomonprem.com
 rsvd-zethinrzbbv5teov.ecbtv25nur57.zoomonprem.com
 rsvd-zethl4qgi6hdp5h2.xbwyogrpkiu7.zoomonprem.com
@@ -232616,6 +232662,7 @@ rsvd-zfwf5md3oblqtrk6.o55gwqpclwgh.zoomonprem.com
 rsvd-zfwgnsu24sk2724q.o55gwqpclwgh.zoomonprem.com
 rsvd-zfwl7spfcrj6qi7d.ecbtv25nur57.zoomonprem.com
 rsvd-zfwp3yqxioragz6g.qwos5thwbrzk.zoomonprem.com
+rsvd-zfwpet4lcz5l7m7g.42gpllx4guky.zoomonprem.com
 rsvd-zfwsok4whrmyuflf.o55gwqpclwgh.zoomonprem.com
 rsvd-zfwxv6s6cx5kftwq.jpyy4r7hajah.zoomonprem.com
 rsvd-zfwz7i7cmk7t6d4t.o55gwqpclwgh.zoomonprem.com
@@ -237789,6 +237836,7 @@ rsvd-zsfss4g7zebb7slt.zjzpmt4rlphs.zoomonprem.com
 rsvd-zsfvwszql2t3doxo.4yjvhh4dokuv.zoomonprem.com
 rsvd-zsfxzhv2ztqtjwce.ecbtv25nur57.zoomonprem.com
 rsvd-zsg6qktytmu454ig.qwos5thwbrzk.zoomonprem.com
+rsvd-zsgaizab5aunp6kv.qwos5thwbrzk.zoomonprem.com
 rsvd-zsgfync6r23sjjrf.zfdfdluubdew.zoomonprem.com
 rsvd-zsgg5nyb6sr2rwa7.ecbtv25nur57.zoomonprem.com
 rsvd-zsgh4chvf7ins5n3.c7txt5eipfdj.zoomonprem.com
@@ -239027,6 +239075,7 @@ rsvd-zvjnkqqblylwtjjs.o55gwqpclwgh.zoomonprem.com
 rsvd-zvjnxwno6amxdouo.ecbtv25nur57.zoomonprem.com
 rsvd-zvjooazjnwpz5xxv.fa3abyotyhon.zoomonprem.com
 rsvd-zvjpqak7wwrerwwu.3vwhisllyg7x.zoomonprem.com
+rsvd-zvjqv2sxu6d644jq.kxhqnvpwtw3s.zoomonprem.com
 rsvd-zvjsni355esbjpai.ecbtv25nur57.zoomonprem.com
 rsvd-zvjufyau5uz7zvnb.he7pejjm6ia7.zoomonprem.com
 rsvd-zvjvbx6wmrun5ru4.flrf4wmyhk3o.zoomonprem.com
@@ -240460,6 +240509,7 @@ rsvd-zz4cjaydxmg4tolj.6ccpcexo7ltn.onprem.zoomdev.us
 rsvd-zz4ddth7nzk5f72l.zjzpmt4rlphs.zoomonprem.com
 rsvd-zz4eubmfqaixddni.gwmumucxoxvc.zoomonprem.com
 rsvd-zz4g35f6haciihly.zjzpmt4rlphs.zoomonprem.com
+rsvd-zz4ghn66r46q5xmi.pj5mmmjyuwc6.zoomonprem.com
 rsvd-zz4mpp6ln2fx5dau.hafolb7xkhfd.zoomonprem.com
 rsvd-zz4mwfyy3o2lvi3v.4ny465m3bzyx.zoomonprem.com
 rsvd-zz4nzdxz7j4tfifu.fk5eehobijhc.zoomonprem.com
@@ -252235,9 +252285,15 @@ tts-va2.zoomgov.com
 tts.devcoloknovvucci-va.zoomdev.us
 tts.devcoloknovvucci-va2.zoomdev.us
 tts.devcoloknovvucci.zoomdev.us
+tts.goociknovvucci-va.zoom.us
+tts.goociknovvucci-va2.zoom.us
+tts.goociknovvucci.zoom.us
 tts.management.devcoloknovvucci-va.zoomdev.us
 tts.management.devcoloknovvucci-va2.zoomdev.us
 tts.management.devcoloknovvucci.zoomdev.us
+tts.management.goociknovvucci-va.zoom.us
+tts.management.goociknovvucci-va2.zoom.us
+tts.management.goociknovvucci.zoom.us
 tts.wistia.com
 tts.zoomgov.com
 ttsrelief.zoom.us
@@ -273794,6 +273850,7 @@ zara.wistia.com
 zartico.wistia.com
 zary.wistia.com
 zarzadzanie.wistia.com
+zas-eval-loadtest-deva.zoomdev.us
 zasveceni.wistia.com
 zautopkitelemetryd.cold.keydev-01.keyserver.zoomdev.us
 zautopkitelemetryd.cold.keydev-02.keyserver.zoomdev.us
@@ -274096,6 +274153,7 @@ zcp-app-metadata.zoomdev.us
 zcp-blue.zoomdev.us
 zcp-cloudfront.zoomdev.us
 zcp-console-test.corp.zoomdev.us
+zcp-dbmanager-int.zoomdev.us
 zcp-dbmanager.zoom.us
 zcp-dbmanager.zoomdev.us
 zcp-dev-gitlab.corp.zoomdev.us
@@ -292694,6 +292752,7 @@ ztworker-dev-aws-us-east-1.ai.zoomdev.us
 ztworker-go-aws-us-east-1.ai.cloud.zoom.us
 ztworker-main-s3-express-sync.zoomdev.us
 ztworker-main-zt-en-cy-minihpa.zoomdev.us
+ztworker-main-zt-en-pt-ptpt-minihpa.zoomdev.us
 ztworker-main-zt-en-yue-aws.zoomdev.us
 ztworker-main-zt-high-usage-minihpa.zoomdev.us
 ztworker-main-zt-vllm-zlm-aws.zoomdev.us

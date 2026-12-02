@@ -17880,6 +17880,7 @@ d5iqhes3htkn1p.intsvc.cloud.earthdata.nasa.gov
 d6.cwildcard.jpl.nasa.gov
 d6746542-85d9-4d50-b57b-47c2db46b302.development.luna.nasa.gov
 d6fbe492-cd70-4bf7-84a7-f82af4f4a813.development.luna.nasa.gov
+d6v55lfufvsp9i.intsvc.cloud.earthdata.nasa.gov
 d77568c7-d8f7-4119-8499-cf356c0104c2.development.luna.nasa.gov
 d7cbl01v.edn.ecs.nasa.gov
 d7cbl02v.edn.ecs.nasa.gov
@@ -18251,6 +18252,7 @@ data.ops.internal.eurc.jpl.nasa.gov
 data.ornldaac.earthdata.nasa.gov
 data.ornldaac.sit.earthdatacloud.nasa.gov
 data.ornldaac.uat.earthdata.nasa.gov
+data.rip.earthdatacloud.nasa.gov
 data.rip.uat.earthdatacloud.nasa.gov
 data.sbeta.m20.jpl.nasa.gov
 data.sit.lpdaac.earthdatacloud.nasa.gov
@@ -18354,6 +18356,7 @@ datanew.globe.gov
 datapipeline-marsadmin.jpl.nasa.gov
 dataportal.nccs.nasa.gov
 datarchfs-28.ndc.nasa.gov
+dataripprod-3012290818.auto.earthdatacloud.nasa.gov
 datascience.jpl.nasa.gov
 datasearch.globe.gov
 datasearchdev.globe.gov
@@ -24987,6 +24990,7 @@ fdf.gsfc.nasa.gov
 fdf.ndc.nasa.gov
 fdfadmin.gsfc.nasa.gov
 fdfbb.gsfc.nasa.gov
+fdfglacier-vpn.spoc.nasa.gov
 fdfhome.gsfc.nasa.gov
 fdfportal.gsfc.nasa.gov
 fdm1.jsc.nasa.gov
@@ -41434,6 +41438,7 @@ ioi.jpl.nasa.gov
 iom.jpl.nasa.gov
 iomega-014853.gsfc.nasa.gov
 iomtest.jpl.nasa.gov
+ionav.jpl.nasa.gov
 ionet-crit-gw.fltops.jpl.nasa.gov
 ionet-eft-gw.fltops.jpl.nasa.gov
 ionet-ios1-gw.fltops.jpl.nasa.gov
@@ -56133,6 +56138,7 @@ maxhavoc.jsc.nasa.gov
 maxim.gsfc.nasa.gov
 maxima.ndc.nasa.gov
 maximegalon.jsc.nasa.gov
+maximo-dev.jpl.nasa.gov
 maximo.mdr.mdscc.nasa.gov
 maximo.mdscc.mdscc.nasa.gov
 maximo.mdscc.nasa.gov
@@ -79843,6 +79849,7 @@ rtaq-sdss-dfw.arc.nasa.gov
 rtc.ndc.nasa.gov
 rtd2.grc.nasa.gov
 rtdkvlj5jg3vor.intsvc.cloud.earthdata.nasa.gov
+rtest.rapid.roman.sciencecloud.nasa.gov
 rtf-larc.larc.nasa.gov
 rtf.nas.nasa.gov
 rtfd01.sci.gsfc.nasa.gov

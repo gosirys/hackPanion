@@ -81117,6 +81117,7 @@ egw.pull-formats.plet.yandex.com
 egw.pull-formats.plet.yandex.kz
 egw.pull-formats.plet.yandex.net
 egw.pull-formats.plet.yandex.ru
+egw.regret.plus.kinopoisk.ru
 egw.regret.plus.tst.yandex.net
 egw.regret.plus.yandex.by
 egw.regret.plus.yandex.com
@@ -112624,6 +112625,7 @@ integrateplitka.yandex.ru
 integration-direct-bs-bssoap-1.haze.yandex.net
 integration-direct-bs-bstat01x-1.haze.yandex.net
 integration-direct-bs-bstat02x-1.haze.yandex.net
+integration-fns.tst.vs.market.yandex.net
 integration.api.partner.market.yandex.ru
 integration.chat.yandex.ru
 integration.yandex.com
@@ -130270,6 +130272,7 @@ l7test.review.dataschool.yandex.ru
 l7test.shad.yandex.ru
 l7test.studentproject.yandex.ru
 l7test.ya.ru
+l7test.yace.yandex.ru
 l7test.yandex.by
 l7test.yandex.com
 l7test.yandex.com.tr
@@ -201267,8 +201270,10 @@ regress.education.yandex.kz
 regress.education.yandex.ru
 regress.lk.dataschool.yandex.com
 regress.lk.dataschool.yandex.ru
+regress.repetitor.yandex.ru
 regress.review.dataschool.yandex.ru
 regress.shad.yandex.ru
+regress.yace.yandex.ru
 regru-team.yandex.ru
 regss56.yandex.ru
 regsvnet.yandex.ru

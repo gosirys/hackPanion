@@ -1154,6 +1154,9 @@ cvt-ui-ews.bcdas.qa.finra.org
 da.metastor.dev.finra.org
 da.metastor.finra.org
 da.metastor.qa.finra.org
+dam.dev.finra.org
+dam.finra.org
+dam.qa.finra.org
 dapi.ct.finra.org
 dapi.dev.finra.org
 dapi.finra.org
@@ -4185,6 +4188,9 @@ rule605form.orion.finra.org
 rule605form.orion.qa.finra.org
 rulefilings.nga.finra.org
 rulefilings.nga.qa.finra.org
+runway.dev.finra.org
+runway.finra.org
+runway.qa.finra.org
 s3.finra.org
 s3c.finra.org
 s3d.finra.org

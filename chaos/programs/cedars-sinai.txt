@@ -205,6 +205,7 @@ api.apqhealth.csmc.edu
 api.apqhealthtest.csmc.edu
 api.ardia.csmc.edu
 api.cedars-sinai.org
+api.mastermind.csmc.edu
 apiconnect-test.csmc.edu
 apiconnect.csmc.edu
 apidev-plett.cshs.org
@@ -1033,6 +1034,7 @@ eisdba-dev.cshs.org
 eisdba.cshs.org
 eishq.cshs.org
 eissecure-dev.cshs.org
+eissecure.cshs.org
 eistechwiki-dev.cshs.org
 eistechwiki.cshs.org
 elements.csmc.edu

@@ -1821,6 +1821,7 @@ datahub-prod-mcp.dataplatform.prod.outfra.xyz
 datainfra-apac.skinfra.xyz
 dataplatform-airflow-infra-dev.dataplatform.dev.outfra.xyz
 dataplatform-airflow-user-dev.dataplatform.prod.outfra.xyz
+dataplatform-airflow-user-prod.dataplatform.prod.outfra.xyz
 dataplatform.dev.outfra.xyz
 dataplatform.prod.outfra.xyz
 dataservices-apac.dev.outfra.xyz

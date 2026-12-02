@@ -713,6 +713,7 @@ prod-cardpsp-azure.danskebank.dk
 prod-cb-orchestrator.danskebank.dk
 prod-cb-pcs.danskebank.dk
 prod-einvoice-attachments.danskebank.dk
+prod-ftn-broker-112026.danskebank.com
 prod-ftn-broker-2026.danskebank.com
 prod-ftn-idp-2026.danskebank.com
 prod-ftnbroker-entitystatement.danskebank.com
@@ -859,6 +860,7 @@ sb-onetrader.danskebank.dk
 sbc1.danskebank.com
 sbc1.syst.danskebank.com
 sbc2.danskebank.com
+sbox-ftn-broker-112026.danskebank.com
 sbox-ftn-broker-2024.danskebank.com
 sbox-ftn-broker-2026.danskebank.com
 sbox-ftn-idp-2026.danskebank.com

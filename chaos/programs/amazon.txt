@@ -35427,6 +35427,7 @@ atrops-web-cn-tcp-pek.pek.proxy.amazon.com
 atrops-web-cn.amazon.com
 atrops-web-eu-tcp-dub.dub.proxy.amazon.com
 atrops-web-eu-testing-dub.dub.proxy.amazon.com
+atrops-web-eu-zaz.corp.amazon.com
 atrops-web-eu.amazon.com
 atrops-web-fe-tcp-pdx.pdx.proxy.amazon.com
 atrops-web-fe.amazon.com
@@ -53970,6 +53971,8 @@ gamma-jp-fcpackuiservice.aka.corp.amazon.com
 gamma-jp.key.amazon.com
 gamma-kci.corp.amazon.com
 gamma-kisp-dub.integ.amazon.com
+gamma-kisp-fra.integ.amazon.com
+gamma-kisp-zaz.integ.amazon.com
 gamma-kisp.integ.amazon.com
 gamma-kuiper-next-shadow.integ.amazon.com
 gamma-linktree-jlb-l-iad.iad.proxy.amazon.com
@@ -54304,6 +54307,18 @@ gateway.zaz.dev.hermes.music.amazon.es
 gateway.zaz.dev.hermes.music.amazon.fr
 gateway.zaz.dev.hermes.music.amazon.in
 gateway.zaz.dev.hermes.music.amazon.it
+gateway.zaz.prod.hermes.music.amazon.ca
+gateway.zaz.prod.hermes.music.amazon.co.jp
+gateway.zaz.prod.hermes.music.amazon.co.uk
+gateway.zaz.prod.hermes.music.amazon.com
+gateway.zaz.prod.hermes.music.amazon.com.au
+gateway.zaz.prod.hermes.music.amazon.com.br
+gateway.zaz.prod.hermes.music.amazon.com.mx
+gateway.zaz.prod.hermes.music.amazon.de
+gateway.zaz.prod.hermes.music.amazon.es
+gateway.zaz.prod.hermes.music.amazon.fr
+gateway.zaz.prod.hermes.music.amazon.in
+gateway.zaz.prod.hermes.music.amazon.it
 gator.amazon.com
 gatorade-jlb-iad.0f5199dd6.jobs.amazon.in
 gatorade-jlb-iad.iad.proxy.amazon.com
@@ -56248,6 +56263,7 @@ hufholly-test-acm.amazon.com
 hufholly-test3.amazon.com
 hufhollytest.amazon.com
 hufhollytest4.amazon.com
+hugwebst-kab-leo.integ.amazon.com
 huk3-portal.amazon.com
 hula-st.amazon.com
 hula.amazon.com
@@ -60321,6 +60337,7 @@ journal-prod-common-0-prodfabric.journal.zrh.amazon.com
 journal-prod-common-1-prodfabric.journal.arn.amazon.com
 journal-prod-common-1-prodfabric.journal.bah.amazon.com
 journal-prod-common-1-prodfabric.journal.bkk.amazon.com
+journal-prod-common-1-prodfabric.journal.bom.amazon.com
 journal-prod-common-1-prodfabric.journal.cdg.amazon.com
 journal-prod-common-1-prodfabric.journal.cgk.amazon.com
 journal-prod-common-1-prodfabric.journal.cmh.amazon.com
@@ -60425,6 +60442,7 @@ journal-prod-common-3-prodfabric.journal.icn.amazon.com
 journal-prod-common-3-prodfabric.journal.kix.amazon.com
 journal-prod-common-3-prodfabric.journal.kul.amazon.com
 journal-prod-common-3-prodfabric.journal.lhr.amazon.com
+journal-prod-common-3-prodfabric.journal.mel.amazon.com
 journal-prod-common-3-prodfabric.journal.mxp.amazon.com
 journal-prod-common-3-prodfabric.journal.pdx.amazon.com
 journal-prod-common-3-prodfabric.journal.qro.amazon.com
@@ -61407,7 +61425,9 @@ kiosk-bootstrap-proxy-na.amazon.com
 kiosk-bootstrap-proxy-na.integ.amazon.com
 kiosk-static.dev-kiosk-livepeppk-bootstrap-proxy-na.amazon.com
 kisp-prod-dub.integ.amazon.com
+kisp-prod-fra.integ.amazon.com
 kisp-prod-iad.integ.amazon.com
+kisp-prod-zaz.integ.amazon.com
 kitchen.amazon.com
 kites-beta.corp.amazon.com
 kites-test.corp.amazon.com
@@ -64981,6 +65001,7 @@ maxis-service-prod-tcp.pdx.amazon.com
 maxis-service-real-integ-dub.dub.proxy.amazon.com
 maxis-service-real-integ-iad.iad.proxy.amazon.com
 maxis-service-real-integ-pdx.pdx.amazon.com
+maxis-service-real-integ.cmh.amazon.com
 maxis-service-real-prod-dub.dub.proxy.amazon.com
 maxis-service-real-prod-iad.iad.proxy.amazon.com
 maxis-service-real-prod-pdx.pdx.proxy.amazon.com
@@ -86360,6 +86381,7 @@ ugk41pygg400tyb5.06wj7g8241kid2d0.jobs.amazon.in
 ugv-beta.corp.amazon.com
 ugv-gamma.corp.amazon.com
 ugv.corp.amazon.com
+ui-insights.gamma.notification.carrierlogistics.amazon.com
 ui.macie-console-gamma.aws.amazon.com
 uic.amazon.com
 uitoolkit.amazon.com

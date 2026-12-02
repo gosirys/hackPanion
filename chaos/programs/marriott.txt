@@ -761,11 +761,17 @@ argentina-uruguay.destinations.starwoodhotels.com
 args.marriott.com
 aries-prodreplica.marriott.com
 arizona.destinations.starwoodhotels.com
+artifactory-dev-useast.cld.marriott.com
 artifactory-dev-useast.tools.marriott.com
+artifactory-dev-uswest.cld.marriott.com
 artifactory-dev-uswest.tools.marriott.com
+artifactory-dev.edge.cld.marriott.com
 artifactory-dev.tools.marriott.com
+artifactory-global.edge.cld.marriott.com
 artifactory-old.marriott.com
+artifactory-useast.cld.marriott.com
 artifactory-useast.marriott.com
+artifactory-uswest.cld.marriott.com
 artifactory-uswest.marriott.com
 artifactory.marriott.com
 artifactorysb.sdo.marriott.com
@@ -3298,6 +3304,7 @@ miram-uat01.marriott.co.uk
 miram-uat01.marriott.com
 mirhtudc01.mirhtu.marriott.com
 mirhturdg01.mirhtu.marriott.com
+misalesgoals.marriott.com
 missioncontrol.marriott.com
 mistmanage.marriott.com
 mistudio-uat.marriott.com
@@ -4431,6 +4438,7 @@ tokenexchange.api-prodr.marriott.com
 tokenexchange.eaa-prodr.marriott.com
 tomapp.marriott.com
 tomappprod.marriott.com
+topperformance.marriott.com
 towneplacesuites.marriott.com
 townplacesuites.marriott.com
 tpfres1.marriott.com

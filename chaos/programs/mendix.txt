@@ -1037,8 +1037,14 @@ wildcard.test.api.mendix.com
 wildcard.test2-fed.deploy.rnd.mendix.com
 wm.home.dev.mendix.com
 world.mendix.com
+ws-np5-private.eventbroker.mendix.com
+ws-np5-public.eventbroker.mendix.com
+ws-obs-a-f2b71e53.eventbroker.mendix.com
+ws-obs-b-f2b71e53.eventbroker.mendix.com
 ws-poc-private.eventbroker.mendix.com
 ws-poc-public.eventbroker.mendix.com
+ws-tier-a-c8b37208.eventbroker.mendix.com
+ws-tier-b-c8b37208.eventbroker.mendix.com
 ww2.mendix.com
 www.container-registry.mendix.com
 www.developers.mendix.com

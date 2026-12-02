@@ -19875,6 +19875,7 @@ msg-ms-template.cloudstation.us-west-2.qa.hydra.sophos.com
 msh1md05.cloudstation.eu-central-1.prod.hydra.sophos.com
 mshfh1wx.cloudstation.us-east-1.prod.hydra.sophos.com
 msk-ui-eaa-eu-west-1.dev.hydra.sophos.com
+msk-ui-eu-west-1.dev.hydra.sophos.com
 mslx1xpb.cloudstation.eu-west-1.dev.hydra.sophos.com
 msp1vf.ddns.cyberoam.com
 msprasad.cyberoam.com
@@ -27122,6 +27123,7 @@ sqs-consumer.stn100yul.ctr.sophos.com
 sqspolling.soa.sophos.com
 sqwytfyf.stn030gru.ctr.sophos.com
 sqylarrg.cloudstation.eu-west-1.dev.hydra.sophos.com
+sr-hub-eu-west-1.dev.hydra.sophos.com
 sr-hub-us-west-2.qa.hydra.sophos.com
 sr0fhmcb.stn030hnd.ctr.sophos.com
 sr4xbmjs.stn100syd.ctr.sophos.com

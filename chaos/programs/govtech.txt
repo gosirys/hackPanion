@@ -176,6 +176,7 @@ adfsdigisign.cpf.gov.sg
 adfsdigisign.silversupport.gov.sg
 adfsencryption.cpf.gov.sg
 adfsencryption.silversupport.gov.sg
+adlc.gto.tech.gov.sg
 adm.budget2003.gov.sg
 adm.enable.gov.sg
 adm.fmportal.defence.gov.sg
@@ -2175,6 +2176,8 @@ assets.techbiz.suite.gov.sg
 assets.uat.api.singpass.gov.sg
 assets.wogaa.gov.sg
 assistant-api-a.pair.gov.sg
+assistant-stg.homes.gov.sg
+assistant.homes.gov.sg
 assistants-api-a.pair.gov.sg
 assistants-api-b.pair.gov.sg
 assurance.ai.tech.gov.sg
@@ -6260,6 +6263,7 @@ eservice2.ura.gov.sg
 eservices-dev.cea.gov.sg
 eservices-dr.mlaw.gov.sg
 eservices-qa.ica.gov.sg
+eservices-shieldqa.pdpc.gov.sg
 eservices-sit.iac.gov.sg
 eservices-sit.ica.gov.sg
 eservices-sit.intranet.mom.gov.sg
@@ -6944,6 +6948,7 @@ gcc-chas-uat.moh.gov.sg
 gcc-chas.moh.gov.sg
 gcc-clm.ops.stack.gov.sg
 gcc-clm.stg.ops.stack.gov.sg
+gcc-connect.ngine.gov.sg
 gcc-dev.cdas.gov.sg
 gcc-dev.odp.gov.sg
 gcc-etms.sfa.gov.sg
@@ -7384,6 +7389,7 @@ gitlab-uat.ship.gov.sg
 gitlab.apps.ace.gov.sg
 gitlab.sao.gov.sg
 gitlab.ship.gov.sg
+gitops-hf.moh.gov.sg
 gitops-test-dev.raid.gov.sg
 glass-uat.gra.gov.sg
 glass.gra.gov.sg
@@ -10199,7 +10205,9 @@ melanite.mfa.gov.sg
 melanite.variscite.mfa.gov.sg
 melvin-test.hpb.gov.sg
 melvin-test2.hpb.gov.sg
+melvin-test200days.hpb.gov.sg
 melvin-testing.hpb.gov.sg
+melvintest200days.hpb.gov.sg
 memoriesoftwocities-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh.nlb.gov.sg
@@ -11365,6 +11373,8 @@ olive-dev.lta.gov.sg
 olive-moe-edu-sg.hostedon.isomer.gov.sg
 olive-uat.lta.gov.sg
 olive.lta.gov.sg
+olive.nebula-dev.lta.gov.sg
+olive.nebula-uat.lta.gov.sg
 ollama-ssh.dev.gto.tech.gov.sg
 ollama.app.stack.gov.sg
 ollama.dev.gto.tech.gov.sg
@@ -11749,6 +11759,7 @@ outsystemspoc.lifetime.sao.gov.sg
 outsystemspoc.prod.sao.gov.sg
 outsystemspoc.sao.gov.sg
 overseer.raid.gov.sg
+overwatch-pt-edge.giantrobots.tech.gov.sg
 overwatch-pt.giantrobots.tech.gov.sg
 owa.crisis.stb.gov.sg
 owa.docshare.demo.gov.sg
@@ -11810,6 +11821,7 @@ pa-gdt-playtime.prd.paas.sandbox.gov.sg
 pa-gdt-playtime.stg.paas.sandbox.gov.sg
 pa-gov-sg.hostedon.isomer.gov.sg
 pa-online.pa.gov.sg
+pa-others-eventbff.prd.paas.sandbox.gov.sg
 pa.gov.sg
 pa.intranet.gcc.pa.gov.sg
 pa.uat.intranet.gcc.pa.gov.sg
@@ -11870,6 +11882,8 @@ panorama.container.stack.gov.sg
 papaya.nebula-cc-dev.lta.gov.sg
 papaya.nebula-cc-uat.lta.gov.sg
 papaya.nebula-cc.lta.gov.sg
+papaya.nebula-dev.lta.gov.sg
+papaya.nebula-uat.lta.gov.sg
 parenthood.msf.gov.sg
 parentingforwellness.hpb.gov.sg
 parents-in-education.moe.gov.sg
@@ -12421,6 +12435,7 @@ prd-2.api.supportgowhere.life.gov.sg
 prd-2.supportgowhere.life.gov.sg
 prd-3.supportgowhere.life.gov.sg
 prd-api.enterprisesg.gov.sg
+prd-api.re.eld.gov.sg
 prd-app.eservice.eld.gov.sg
 prd-appintrasvc.eld.gov.sg
 prd-canary.sgculturepass.gov.sg
@@ -12436,6 +12451,7 @@ prd-icons.eld.gov.sg
 prd-msg.apps.cpfb.gov.sg
 prd-ntf-v2.singpass.gov.sg
 prd-palmpass.sandbox.gov.sg
+prd-re.eld.gov.sg
 prd-sign-1.apply.gov.sg
 prd-site-aut.apps.cpfb.gov.sg
 prd-tmp.api.gowhere.gov.sg
@@ -12991,6 +13007,8 @@ pstinetwork.gov.sg
 psu.isd.gov.sg
 psychpanel-gov-sg.hostedon.isomer.gov.sg
 psychpanel.gov.sg
+pt-authentication-admin.lab.security.internal-dev.ndi.gov.sg
+pt-authentication-vendor.lab.security.internal-dev.ndi.gov.sg
 ptc-gov-sg.hostedon.isomer.gov.sg
 ptc.gov.sg
 ptc.staging.optical.gov.sg
@@ -13795,6 +13813,7 @@ saa-lms-uat.caas.gov.sg
 saa-lms.caas.gov.sg
 saa-uat.caas.gov.sg
 saa.caas.gov.sg
+saas-marketplace.native.gov.sg
 sab-healthprofessionals-gov-sg.hostedon.isomer.gov.sg
 sab.healthprofessionals.gov.sg
 sab.moh.gov.sg
@@ -14180,6 +14199,7 @@ secdns.nexus.gov.sg
 secdns.psi.gov.sg
 secdns1.gdc.gov.sg
 secdns2.gdc.gov.sg
+secops-assistant.sandbox.gov.sg
 secret.wise.gov.sg
 secure-laptop.security.internal-dev.ndi.gov.sg
 secure.ccube.gov.sg
@@ -14937,6 +14957,7 @@ snb.gov.sg
 snb.nlb.gov.sg
 snetvpn.nhb.gov.sg
 sni.hpb.gov.sg
+snippets.gov.sg
 snowcloak.ai.tech.gov.sg
 sns-demo.cft.stack.gov.sg
 sns-staging-intranet.cft.stack.gov.sg
@@ -18155,6 +18176,7 @@ vc-api.paas.tech.gov.sg
 vc-issuer.acra.gov.sg
 vc-status.acra.gov.sg
 vc-status.imda.gov.sg
+vc-uat.skillsfuture.gov.sg
 vc.acra.gov.sg
 vc.nlb.gov.sg
 vcai.swda.gov.sg

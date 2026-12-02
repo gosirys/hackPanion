@@ -143,6 +143,7 @@ mes-rum.recbb.monespacesante.fr
 minio-api.factory-prod.cnam-mesdmp.monespacesante.fr
 minio-console.factory-prod.cnam-mesdmp.monespacesante.fr
 minio.factory-dev.cnam-mesdmp.monespacesante.fr
+mongoku.factory-dev.cnam-mesdmp.monespacesante.fr
 nexus-docker.factory-dev.cnam-mesdmp.monespacesante.fr
 nexus-iq.factory-dev.cnam-mesdmp.monespacesante.fr
 nexus.factory-dev.cnam-mesdmp.monespacesante.fr

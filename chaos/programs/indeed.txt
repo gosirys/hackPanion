@@ -5314,8 +5314,10 @@ indeedtest.chatbot.indeed.tech
 indexbuilder-web-spark--dev.awscmhinfra3.k8s.indeed.tech
 indexbuilder-web-spark--prod.awscmhinfra3.k8s.indeed.tech
 indexbuilder-web-spark--prod.awscmhinfra4.k8s.indeed.tech
+indexbuilder-web-spark--prod.awscmhinfra5.k8s.indeed.tech
 indexbuilder-web-spark--qa.awscmhinfra3.k8s.indeed.tech
 indexbuilder-web-spark--qa.awscmhinfra4.k8s.indeed.tech
+indexbuilder-web-spark--qa.awscmhinfra5.k8s.indeed.tech
 indexbuilder-web-spark--stage.awscmhinfra3.k8s.indeed.tech
 indexbuilder-web-spark--stage.awscmhinfra4.k8s.indeed.tech
 indexbuilder-web-stage.awscmhinfra3.k8s.indeed.tech

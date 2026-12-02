@@ -882,10 +882,16 @@ oauth-aws.paytm.in
 oauth-sandbox.paytm.in
 oauth.paytmbank.com
 oauthconsumer.paytm.com
+ocl-central-alertmanager-nonprod.mypaytm.com
+ocl-central-grafana-nonprod.mypaytm.com
+ocl-central-loki-api-nonprod.mypaytm.com
+ocl-central-loki-nonprod.mypaytm.com
+ocl-central-loki-queryfrontend-nonprod.mypaytm.com
 ocl-central-monitoring-prometheus-api-nonprod.mypaytm.com
 ocl-central-monitoring-prometheus-nonprod.mypaytm.com
 ocl-central-prometheus-api-nonprod.mypaytm.com
 ocl-central-prometheus-nonprod.mypaytm.com
+ocl-central-thanos-nonprod.mypaytm.com
 ocl.risk.pai.mypaytm.com
 ocr-stg.mypaytm.com
 ocr.mypaytm.com

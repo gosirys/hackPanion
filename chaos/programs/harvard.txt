@@ -20827,6 +20827,7 @@ dev-arfinventory.dfci.harvard.edu
 dev-argocd.itatti.harvard.edu
 dev-aware.gse.harvard.edu
 dev-aws-engage-001.dce.harvard.edu
+dev-backend-preview.aihub.dfci.harvard.edu
 dev-backned-preview.aihub.dfci.harvard.edu
 dev-batch6-head.hmdc.harvard.edu
 dev-bfrank-2.hmdc.harvard.edu
@@ -20909,6 +20910,7 @@ dev-fadc02.dce-mgt.harvard.edu
 dev-fasseood.rc.fas.harvard.edu
 dev-flash3.dce.harvard.edu
 dev-flash4.dce.harvard.edu
+dev-frontend-preview.aihub.dfci.harvard.edu
 dev-frontned-preview.aihub.dfci.harvard.edu
 dev-genetics-as1.dfci.harvard.edu
 dev-genetics-as2.dfci.harvard.edu
@@ -91289,6 +91291,7 @@ procure.ppm.dbmi.hms.harvard.edu
 procurement.harvard.edu
 procyon.cfa.harvard.edu
 prod-ansible-az1.dfci.harvard.edu
+prod-backend-preview.aihub.dfci.harvard.edu
 prod-backned-preview.aihub.dfci.harvard.edu
 prod-clinicaltextapi-az1.dfci.harvard.edu
 prod-cpdataimport-az1.dfci.harvard.edu
@@ -91408,6 +91411,7 @@ prod-fadc01.brattle.harvard.edu
 prod-fadc01.dce-mgt.harvard.edu
 prod-fadc02.brattle.harvard.edu
 prod-fadc02.dce-mgt.harvard.edu
+prod-frontend-preview.aihub.dfci.harvard.edu
 prod-frontned-preview.aihub.dfci.harvard.edu
 prod-fw.disted.harvard.edu
 prod-gpt4dfcibackend-az1.dfci.harvard.edu

@@ -24284,6 +24284,7 @@ e2e-walletservice-usw2.sbgsg-payment-ppd-k8s.a.intuit.com
 e2e-webhook.ceg-notification-service-dev.mint.com
 e2e-webhook.ceg-notification-service.mint.com
 e2e-webhook.mint.com
+e2e-webhooks.mailchimp.com
 e2e-webhooks.sbg-qbo-boleto-ppd.a.intuit.com
 e2e-wp-authoring.preprod-cms.a.intuit.com
 e2e-wp-gutenberg.preprod-authoring.a.intuit.com
@@ -59336,6 +59337,7 @@ pioneercuhb.flb.intuit.com
 pipeline-manager-servi-8398325.sbgqboprodusw2.iks2.a.intuit.com
 pipeline-metrics-servi-6634511.dataengprdusw2.iks2.a.intuit.com
 pipelinemetrics.a.intuit.com
+piper-ui.ibp3prdusw2.iks2.a.intuit.com
 piper.ibp3prdusw2.iks2.a.intuit.com
 pittsfordfcuonline.flb.intuit.com
 pizza.mailchimp.com
@@ -70311,6 +70313,7 @@ recoverquickbookspassword.intuit.com
 recoverquickbookspassword.ppd.a.intuit.com
 recoverquickbookspassword.ppd.intuit.com
 recovery-e2e.intuit.com
+recovery.intuit.com
 recp.accountantservices.intuit.com
 recp.enews.quickbooks.com
 recruiting-data-mngr-workforce.t4iprdusw2.iks2.a.intuit.com
@@ -100333,6 +100336,7 @@ workforce-wfmgmt-stg-worker-skillevent-consmr.t4iprdusw2.iks2.a.intuit.com
 workforce-wfmgmt-stg-workflow-event-consumer.t4iprdusw2.iks2.a.intuit.com
 workforce.intuit.com
 workforce.wes.a.intuit.com
+workforceauthzsvc-e2e.a.intuit.com
 workforceauthzsvc-e2e.beyondtrust.a.intuit.com
 workforceauthzsvc-qal.beyondtrust.a.intuit.com
 workforcedev.platform.intuit.com

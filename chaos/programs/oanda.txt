@@ -834,6 +834,7 @@ lrejman-traefik-internal-demo.k8s-nonprod-observability-cluster-1.i.gcp.oanda.co
 lrejman-traefik-internal-demo.k8s-stg-asne1.s.gcp.oanda.com
 lrejman-traefik-internal-demo.k8s-stg-euw3.s.gcp.oanda.com
 lrejman-traefik-internal-demo.k8s-stg-usc1.s.gcp.oanda.com
+lrejman-traefik-internal-demo.k8s-uat-asne1.u.gcp.oanda.com
 lrejman-traefik-internal-demo.k8s-uat-euw3.u.gcp.oanda.com
 lrejman-traefik-internal-demo.k8s-uat-usc1.u.gcp.oanda.com
 lrejman-traefik-internal-demo.oanda-nonprod-observability-cluster-1.i.gcp.oanda.com
@@ -1788,6 +1789,8 @@ tempo.k8s-infra-logs-nonprod.gcp.oanda.com
 tempo.k8s-infra-logs-nonprod.i.gcp.oanda.com
 tempo.k8s-infra-logs-prod.i.gcp.oanda.com
 tempo.oanda-nonprod-observability-cluster-1.gcp.oanda.com
+terraform.apps.i.gcp.oanda.com
+terraform.k8s-infra-usc1.i.gcp.oanda.com
 test-cdn.oanda.com
 test-funding-api.k8s-prod-use4.p.gcp.oanda.com
 test-funding-api.k8s-stg-usc1.s.gcp.oanda.com

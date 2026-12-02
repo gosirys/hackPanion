@@ -113,6 +113,7 @@ api.ocphub-dev.digital.mod.uk
 api.ocphub-sbox.azure.dso.digital.mod.uk
 api.ocphub-sbox.digital.mod.uk
 api.ocphub.digital.mod.uk
+api.platform.managed-services-pp.digital.mod.uk
 api.platform.ocp10.digital.mod.uk
 api.platform.ocp11.digital.mod.uk
 api.platform.ocp6.digital.mod.uk
@@ -1820,6 +1821,7 @@ piat.mcn.iace.mod.gov.uk
 pipex-gw.hwstc.raf.mod.uk
 pixel.royalnavy.mod.uk
 plan.starion.beroe.dev.iace.mod.gov.uk
+platform.managed-services-pp.digital.mod.uk
 platform.ocp10.digital.mod.uk
 platform.ocp11.digital.mod.uk
 platform.ocp7.digital.mod.uk

@@ -1167,6 +1167,8 @@ atlantis-consensys.shared.codefi.network
 atlantis-dev.dev.shared.codefi.network
 atlantis-infura.shared.codefi.network
 atlantis-metamask.shared.codefi.network
+atlantis-mgmt.shared.codefi.network
+atlantis-restricted.shared.codefi.network
 atlantis-smg.shared.codefi.network
 atlantis-va.shared.codefi.network
 atlantis.dev.shared.codefi.network

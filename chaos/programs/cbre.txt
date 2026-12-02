@@ -13,6 +13,7 @@ abstractor-training.cbre.com
 abstractor.cbre.com
 acc01.mydevices.cbre.com
 acc01.uatdevices.cbre.com
+access-control.amazonengineering.cbre.com
 accounthub.cbre.com
 accountsbusiness-dev.cbre.com
 accountsbusiness-uat.cbre.com
@@ -87,6 +88,7 @@ aim-tst.cbre.com
 aim.cbre.com
 air.cbre.com
 aireports.marketiq.cbre.com
+airtable-hub.amazonengineering.cbre.com
 akl-rotators.gcso.cbre.com
 akl-rotators.gcsonp.cbre.com
 aloha-api-docs-dev.cbre.com
@@ -99,6 +101,7 @@ aloha-api.qa.cbre.com
 aloha-assets.cbre.com
 aloha-assets.nonprod.cbre.com
 alphaiku.cbre.com
+amazon-ebms-portal.amazonengineering.cbre.com
 ambassador-dev.cbre.com
 ambassador-uat.cbre.com
 ambassador.cbre.com
@@ -393,6 +396,8 @@ ask-dev-vas-resi-api.cbre.com
 ask-dev-vas-resi.cbre.com
 ask-dev.cbre.com
 ask-uat-api.cbre.com
+ask-uat-vas-resi-api.cbre.com
+ask-uat-vas-resi.cbre.com
 ask-uat.cbre.com
 askawatch-test.cbre.com
 askcbre-acsummury-api-uat.cbre.com
@@ -465,6 +470,8 @@ askcbre-uat-negativenews.cbre.com
 askcbre-uat-ntlus-api.cbre.com
 askcbre-uat-optplan-api.cbre.com
 askcbre-uat-query-api.cbre.com
+askcbre-uat-quistivihub-api.cbre.com
+askcbre-uat-quistivihub.cbre.com
 askcbre-uat.cbre.com
 askcbre-uat3-api.cbre.com
 askcbre-uat3.cbre.com
@@ -555,6 +562,7 @@ axiscp-dev.cbre.com
 axiscp-test.cbre.com
 az.experience.cbre.com
 b2c.experience.cbre.com
+backlog.amazonengineering.cbre.com
 bahrain.preview.cbre.com
 bam.cbre.com
 bam2dev.cbre.com
@@ -1780,6 +1788,7 @@ emsoffice.cbre.com
 emsoffice.glb.cbre.com
 engaged.cbre.com
 engineer.experience.cbre.com
+engineering-hub.amazonengineering.cbre.com
 enterprise-gw.serviceinsight.cbre.com
 enterprise.serviceinsight.cbre.com
 enterpriseenrollment.cbre.com
@@ -2302,6 +2311,7 @@ hk-sbc2.cbre.com
 hk-uat.nonprod.cbre.com
 hk.avm.cbre.com
 hkhkxsbcp001.cbre.com
+home-page.amazonengineering.cbre.com
 hongkongcms.cbre.com
 honolulu.preview.cbre.com
 horizons.cbre.com
@@ -3027,6 +3037,7 @@ mriwebdr.cbre.com
 mriwebx.cbre.com
 mrscdc.cbre.com
 mrsrom.cbre.com
+msi-tracker.amazonengineering.cbre.com
 mta-sts.journal-cbre-com.mail.protection.outlook.com.journal.cbre.com
 mx-preprod.nonprod.cbre.com
 mx-qa.nonprod.cbre.com
@@ -3238,6 +3249,9 @@ newcert.twistlock.pnonprod.gcso.cbre.com
 nexpose.cbre.com
 nexus.cbre.com
 nginxctl-ingress.gcsonp.cbre.com
+niagara-module-licensing.amazonengineering.cbre.com
+niagara-modules.amazonengineering.cbre.com
+niagara-versions.amazonengineering.cbre.com
 nissanhelpdesk-crs.cbre.com
 nissanhelpdesk-vaws.cbre.com
 nl-104.nonprod.cbre.com
@@ -3311,6 +3325,7 @@ oman.cbre.com
 omega.cbre.com
 omegaiku.cbre.com
 omegaspark.cbre.com
+on-call.amazonengineering.cbre.com
 onboardclient.cbre.com
 onboardclientadmin.cbre.com
 ondemand-api-dev.cbre.com
@@ -3336,6 +3351,7 @@ orbis.ifmhub.cbre.com
 ore.cbre.com
 orelistings.cbre.com
 oreupload.cbre.com
+org-chart.amazonengineering.cbre.com
 orgchart-dev.cbre.com
 orgchart.cbre.com
 origin-apigtw.tops2-dev.cbre.com
@@ -3521,6 +3537,7 @@ poiapi-dev2.cbre.com
 poiapi-uat.cbre.com
 poiapi-uat2.cbre.com
 poiapi.cbre.com
+portal-guide.amazonengineering.cbre.com
 portal-gw-usce-blue.ifmhub.cbre.com
 portal-gw-usce-green.ifmhub.cbre.com
 portal-gw-use2-blue.ifmhub.cbre.com
@@ -3627,6 +3644,7 @@ prodauthoring.cbre.com
 prodgws-grn-middleware.cbre.com
 prodgws-sr-middleware.cbre.com
 productcatalog.cbre.com
+project-master.amazonengineering.cbre.com
 projectinsight.cbre.com
 prom.dallas.xc.cbre.com
 prometheus-mc-uat.cbre.com
@@ -4210,6 +4228,7 @@ siteiquat.cbre.com
 sitemapgenerator.cbre.com
 siteplan.cbre.com
 siteplan.glb.cbre.com
+sites-map.amazonengineering.cbre.com
 siteshowcase.cbre.com
 sitesupport.cbre.com
 sk-preprod.nonprod.cbre.com
@@ -4401,6 +4420,7 @@ stagingbuild3d.cbre.com
 stagingplans.cbre.com
 stagingsiteiq.cbre.com
 stagingspill.cbre.com
+standards.amazonengineering.cbre.com
 static-nonprod.marketcanvas.cbre.com
 static.marketcanvas-dev.cbre.com
 static.marketcanvas-dr.cbre.com
@@ -4627,6 +4647,7 @@ thbkksbcp010.cbre.com
 thelobby.cbre.com
 tickles.cbre.com
 tidewren.pilot.studio.cbre.com
+timesheets.amazonengineering.cbre.com
 tinderoak.pilot.studio.cbre.com
 tli-dev.cbre.com
 tli-qa.cbre.com
@@ -4673,6 +4694,7 @@ training-cmms-fd.serviceinsight.cbre.com
 training-cmms.serviceinsight.cbre.com
 training-core.cbre.com
 training-gateway.serviceinsight.cbre.com
+training-hub.amazonengineering.cbre.com
 training.api.miq.cbre.com
 training.locator.cbre.com
 training.miq.cbre.com
@@ -5217,6 +5239,7 @@ websvc.cbre.com
 welcome.cbre.com
 welcomegws.cbre.com
 whitebirch.pilot.studio.cbre.com
+wiki.amazonengineering.cbre.com
 wildcard.apac.artifactory.gcso.cbre.com
 wildcard.artifactory-new.gcso.cbre.com
 wildcard.artifactory-new.gcsonp.cbre.com

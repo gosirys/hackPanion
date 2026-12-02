@@ -1345,6 +1345,7 @@ accounts.bp-6aeb35183fea7d5ead5364d0.brand-portals.cmp.optimizely.com
 accounts.bp-6afc302cd9b60d206d61fb3b.brand-portals.cmp.optimizely.com
 accounts.bp-6aff38823a8b082943576aec.brand-portals.cmp.optimizely.com
 accounts.bp-6b081317a360782d76ecd915.brand-portals.cmp.optimizely.com
+accounts.bp-6b0ea3f0eed716016ecfbb25.brand-portals.cmp.optimizely.com
 accounts.bp-spikeggfgaa.brand-portals.cmp-dev.optimizely.com
 accounts.cmp-dev.optimizely.com
 accounts.cmp-prep.optimizely.com
@@ -2770,6 +2771,8 @@ clerk.bp-6aeb35183fea7d5ead5364d0.brand-portals.cmp.optimizely.com
 clerk.bp-6afc302cd9b60d206d61fb3b.brand-portals.cmp.optimizely.com
 clerk.bp-6aff38823a8b082943576aec.brand-portals.cmp.optimizely.com
 clerk.bp-6b081317a360782d76ecd915.brand-portals.cmp.optimizely.com
+clerk.bp-6b0ea3f0eed716016ecfbb25.brand-portals.cmp.optimizely.com
+clerk.bp-6b0ef282dde40e435fbfa0a5.brand-portals.cmp.optimizely.com
 clerk.bp-spikeggfgaa-custom.brand-portals.cmp-dev.optimizely.com
 clerk.bp-spikeggfgaa.brand-portals.cmp-dev.optimizely.com
 clhi02mstr8q33s.dxp.optimizely.com
@@ -10030,6 +10033,7 @@ inte.e3-api.optimizely.com
 inte.edp-infra-cust.optimizely.com
 inte.email-test-svc.optimizely.com
 inte.entrypoint.cmab.optimizely.com
+inte.eu.api.cmab.optimizely.com
 inte.eu.logx.optimizely.com
 inte.eu.prediction.cmab.optimizely.com
 inte.event-lake.optimizely.com
