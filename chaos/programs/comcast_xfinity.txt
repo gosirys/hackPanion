@@ -3140,6 +3140,7 @@ agile_nat.cable.comcast.com
 agsstd1-test-ccp-ch2-1p.slb.comcast.com
 agsstd2-test-ccp-ch2-1p.slb.comcast.com
 ai-a11y.comcast.com
+ai-highlights-dev.comcast.com
 ai-stage.titanxdr.comcast.com
 ai.cable.comcast.com
 ai.comcast.com
@@ -5496,11 +5497,15 @@ bdi-qa.comcast.com
 bdi.comcast.com
 bdios.comcast.com
 bdiosdev.comcast.com
+bdrckdb-as-p01a.cable.comcast.com
+bdrckdb-as-p01b.cable.comcast.com
 bdrckdb-as-p1v1.cable.comcast.com
 bdrckdb-ch2-s1a.cable.comcast.com
 bdrckdb-ch2-s1b.cable.comcast.com
 bdrckdb-ch2-s2a.cable.comcast.com
 bdrckdb-ch2-sv1.cable.comcast.com
+bdrckdb-ho-p01a.cable.comcast.com
+bdrckdb-ho-p01b.cable.comcast.com
 bdrckdb-ho-p1v1.cable.comcast.com
 bdrckdb-p1ag1.cable.comcast.com
 bdrckdb-s1ag1.cable.comcast.com
@@ -22928,6 +22933,7 @@ eslmapp-wc-a1p.slb.comcast.com
 eslmdt-as-ccp.cable.comcast.com
 eslmdt-ho-ccp.cable.comcast.com
 eslmgt-po-a1p.cable.comcast.com
+eslniq-ch-ccp.cable.comcast.com
 eslproxy.gslb2.comcast.com
 eslvm-po-1s.cable.comcast.com
 eslweb-as-1p.cable.comcast.com
@@ -60378,6 +60384,16 @@ script-agent-services-staging-eu-west2.comcast.com
 script-agent-services-staging-eu-west2.rdkops.comcast.com
 script-agent.r53.rdkops.comcast.com
 script-ch2-h.cdash.cable.comcast.com
+script-review-service-eu-stage.r53.rdkops.comcast.com
+script-review-service-eu.r53.rdkops.comcast.com
+script-review-service-na-stage.r53.rdkops.comcast.com
+script-review-service-prod-eu-central1.rdkops.comcast.com
+script-review-service-prod-eu-west1.rdkops.comcast.com
+script-review-service-prod-us-east1.rdkops.comcast.com
+script-review-service-prod-us-east2.rdkops.comcast.com
+script-review-service-qa-us-east1.rdkops.comcast.com
+script-review-service-stage-us-east1.rdkops.comcast.com
+script-review-service-stage-us-east2.rdkops.comcast.com
 script01.ssd.cdxoc.cable.comcast.com
 scs-po-p001.cable.comcast.com
 scs-po-r001.cable.comcast.com
@@ -65602,6 +65618,7 @@ telesales-registration-ui-dev.np.digital.business.comcast.com
 telesales-registration-ui-int.np.digital.business.comcast.com
 telesales-registration-ui-pqa.np.digital.business.comcast.com
 telesales-registration-ui-prod-va.digital.business.comcast.com
+telesales-registration-ui-prod.digital.business.comcast.com
 telesales-registration-ui-qa.np.digital.business.comcast.com
 telesales-registration-ui-stg-or.np.digital.business.comcast.com
 telesales-registration-ui-stg-va.np.digital.business.comcast.com
@@ -67009,6 +67026,7 @@ transcripts.chat.comcast.com
 transeng.comcast.com
 translation-service-rest.snp.comcast.com
 translation-service.snp.comcast.com
+transport.comcast.com
 trap-d.gslb4.comcast.com
 trap-poc.cable.comcast.com
 traps-1p.gslb4.comcast.com
@@ -68519,6 +68537,7 @@ user-api.salesx.comcast.com
 user-directory-dev.np.api-business.comcast.com
 user-directory-dev.np.digital.business.comcast.com
 user-directory-pqa.np.digital.business.comcast.com
+user-directory-prod.digital.business.comcast.com
 user-directory-stg.np.digital.business.comcast.com
 user-directory.dev.np.api-business.comcast.com
 user-directory.int.np.api-business.comcast.com
@@ -68531,6 +68550,7 @@ user-directory.stg-va.np.api-business.comcast.com
 user-g.salesx.comcast.com
 user-invitation-dev.np.digital.business.comcast.com
 user-invitation-pqa.np.digital.business.comcast.com
+user-invitation-prod.digital.business.comcast.com
 user-invitation-qa.np.digital.business.comcast.com
 user-invitation-stg.np.digital.business.comcast.com
 user-invite-service-dev.np.api-business.comcast.com
@@ -68581,6 +68601,7 @@ user-mgmnt-service.internal.stg-or.np.api-business.comcast.com
 user-mgmnt-service.internal.stg-va.np.api-business.comcast.com
 user-profile-dev.np.digital.business.comcast.com
 user-profile-pqa.np.digital.business.comcast.com
+user-profile-prod.digital.business.comcast.com
 user-profile-stg.np.digital.business.comcast.com
 user-profile.dev.np.api-business.comcast.com
 user-profile.int.np.api-business.comcast.com

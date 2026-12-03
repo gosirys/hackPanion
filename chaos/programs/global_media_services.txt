@@ -2,6 +2,7 @@
 203-96-140-189.dsl-dynamic.global.com
 210.251-ppp.3menatwork9.global.com
 30in30.heart.co.uk
+acceptance.audience-platform.global.com
 acceptance.miware.global.com
 account-service-mcp-server.dev.selfservice.global.com
 account-service-mcp-server.preprod.selfservice.global.com
@@ -819,6 +820,7 @@ external-api.dev.ctf.global.com
 external-api.preprod.ctf.global.com
 external-api.prod.ctf.global.com
 external-api.qa.ctf.global.com
+external-data.ui-dev.audio.dax.global.com
 external-graphql-api-gateway.external.ctf.global.com
 external-graphql-api-gateway.external.dev.ctf.global.com
 external-graphql-api-gateway.external.preprod.ctf.global.com
@@ -2421,6 +2423,7 @@ test-freq.global.com
 test.as-dev.audio.dax.global.com
 test.as-load-use2.audio.dax.global.com
 test.as-qa.audio.dax.global.com
+test.audience-platform.global.com
 test.capitaldance.com
 test.ctech.global.com
 test.dev.outdoor.dax.global.com

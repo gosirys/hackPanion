@@ -291,6 +291,7 @@ ffcng.sa-1.crowdstrike.com
 ffcng.us-1.crowdstrike.com
 ffcng.us-2.crowdstrike.com
 ffcng.us-3.crowdstrike.com
+ffcng.us-4.crowdstrike.com
 ffcng.us-gov-2.crowdstrike.com
 ffcps.us-1.crowdstrike.com
 ffcps.us-2.crowdstrike.com
@@ -521,6 +522,8 @@ ps.crowdstrike.com
 psi.crowdstrike.com
 pso-testing-do-not-renew.crowdstrike.com
 push-gateway.falcon-sandbox.com
+pylon-test.crowdstrike.com
+pylon.crowdstrike.com
 qa-blog.hybrid-analysis.com
 qa-marketplace.crowdstrike.com
 qa.crowdstrike.com
@@ -746,6 +749,7 @@ www.external-analytics.crowdstrike.com
 www.falcon-sandbox.com
 www.falcon.crowdstrike.com
 www.falcon.us-2.crowdstrike.com
+www.ffcng.us-4.crowdstrike.com
 www.ffcps.us-2.crowdstrike.com
 www.firehose.crowdstrike.com
 www.firehose.us-2.crowdstrike.com

@@ -584,6 +584,7 @@ arcieridragonero.dailymotion.com
 argo-rollout-prod-eks-eu-west-1.k8s.dm.gg
 argo-rollout-staging-eks-eu-west-1.k8s.dm.gg
 artifactory.adtech.ci.dailymotion.com
+askdata-mcp.data.dailymotion.com
 assets-service.dailymotion.com
 asw.dmcdn.net
 atlantis-dev.dmxleo.com
@@ -6088,6 +6089,7 @@ marocinmotion.dailymotion.com
 massremove-internaltools-staging.k8s.dm.gg
 massremove-internaltools.k8s.dm.gg
 mastra-staging.dmxleo.com
+mastra.dmxleo.com
 mc-01.dailymotion.com
 mc-02.dailymotion.com
 mc-03.dailymotion.com

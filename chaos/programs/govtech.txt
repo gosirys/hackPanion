@@ -489,6 +489,7 @@ alb-dips-sitizapp-01.gcc.sla.gov.sg
 alb-ecs.dev-internal.lta-eden.gov.sg
 alb-eks.internal.lta-eden.gov.sg
 alb-eks.stg-internal.lta-eden.gov.sg
+alb-inf-prdizapp-app.gcc.sla.gov.sg
 alb-inf-uatizapp-app.gcc.sla.gov.sg
 alb-internal.dss.stg.una.tech.gov.sg
 alb-internal.dss.una.tech.gov.sg
@@ -568,6 +569,7 @@ analytics.mof.gov.sg
 analytics.sport.gov.sg
 analytics.staging.startupsg.gov.sg
 analytics.startupsg.gov.sg
+anchor.gov.sg
 anh-test-stg.diygowhere.sandbox.gov.sg
 ankara-mfa-gov-sg.hostedon.isomer.gov.sg
 ankara.mfa.gov.sg
@@ -1054,6 +1056,7 @@ api.gccuat-icons.eld.gov.sg
 api.gccuat-re.eld.gov.sg
 api.gccuat-vs.eld.gov.sg
 api.gccue.lta.gov.sg
+api.gdc3-stg-infra.gvc3.stg.cloud.sandbox.gov.sg
 api.gdc3-stg-internet.gvc3.stg.cloud.sandbox.gov.sg
 api.gobusiness.gov.sg
 api.gov.sg
@@ -5511,6 +5514,7 @@ donotcall.gov.sg
 donotcallregistry.gov.sg
 dop.defence.gov.sg
 dorm-care.gov.sg
+dos-dice.stg.paas.sandbox.gov.sg
 dos.gov.sg
 dotc.gov.sg
 download-analytics.mof.gov.sg
@@ -8532,6 +8536,7 @@ image.mcuat.swda.gov.sg
 image.openinnovation.imda.gov.sg
 image.sfmc.imda.gov.sg
 image.smesgodigital.imda.gov.sg
+images-staging.distribute.gov.sg
 images.ask.gov.sg
 images.data.gov.sg
 images.form.gov.sg
@@ -8692,6 +8697,8 @@ int.stg.apex.gov.sg
 int.stg.ssg.apex.gov.sg
 int.stg.tracetogether.gov.sg
 int.tracetogether.gov.sg
+intapi.planet.lta.gov.sg
+intapi.uat-planet.lta.gov.sg
 intcurt2.staging.optical.gov.sg
 intcurtis.staging.optical.gov.sg
 integration-api.dev.demo-product.techbiz.suite.gov.sg
@@ -10096,6 +10103,7 @@ mcp.confetti-staging.gov.sg
 mcp.confetti.gov.sg
 mcp.dev.products.tech.gov.sg
 mcp.dleuat.csc.gov.sg
+mcp.editor.web.gov.sg
 mcp.for.open.gov.sg
 mcp.gobusiness.gov.sg
 mcp.gov.sg
@@ -10730,6 +10738,7 @@ mwaa-dev.stb.gov.sg
 mwaa-sit.stb.gov.sg
 mwfh.cpf.gov.sg
 mwp177.lta.gov.sg
+mx.cloud.sandbox.gov.sg
 mx.defence.gov.sg
 mx.dsta.gov.sg
 mx.mindef.gov.sg
@@ -11017,6 +11026,7 @@ nexus-prod2.ship.gov.sg
 nexus-repo-uat2.ship.gov.sg
 nexus.gov.sg
 nexus.ship.gov.sg
+nexus2.ship.gov.sg
 nfec-org-sg.hostedon.isomer.gov.sg
 nfec.gov.sg
 nfs.gov.sg
@@ -11396,6 +11406,7 @@ oms-nonprod-msf-gov-sg-53151f.origin.paas.tech.gov.sg
 oms-nonprod.msf.gov.sg
 oms-uat.msf.gov.sg
 oms.ci.autoworkflow.tech.gov.sg
+oms.ci.opus.gov.sg
 oms.ci.workflow.tech.gov.sg
 oms.msf.gov.sg
 oms.opus.gov.sg
@@ -16644,6 +16655,8 @@ test-app-stag.beta.gov.sg
 test-assets.mb-dev.singpass.gov.sg
 test-auth.customs.gov.sg
 test-aws.test-isomer.gov.sg
+test-caas-corp.isomer.gov.sg
+test-caas-emergency.isomer.gov.sg
 test-cea-corp-staging.isomer.gov.sg
 test-cert-smo.gpc.gov.sg
 test-cloudflare-for-saas.apps.gto.tech.gov.sg
@@ -18421,6 +18434,8 @@ watergowhere.gov.sg
 waterwise.pub.gov.sg
 wav3.bait.gasp.gov.sg
 waves.workspace.gov.sg
+wayfinder-psd-gov-sg-eaf94d.origin.paas.tech.gov.sg
+wayfinder.psd.gov.sg
 wayfinder.statecourts.gov.sg
 waymark.giantrobots.tech.gov.sg
 wcc.ilightsingapore.gov.sg
@@ -18556,6 +18571,7 @@ webhook.wise.gov.sg
 webhooks.paas.tech.gov.sg
 webhooks.prd.optical.gov.sg
 webhooktest.dev.cft.stack.gov.sg
+webmail.cloud.sandbox.gov.sg
 webmail.defence.gov.sg
 webmail.designingforlife.gov.sg
 webmail.edm.passioncard.gov.sg
@@ -19513,6 +19529,7 @@ www.dev.cft.stack.gov.sg
 www.dev.crowdtask.gov.sg
 www.dev.curator.gov.sg
 www.dev.dashboard.e01.app.gov.sg
+www.dev.datahive.gov.sg
 www.dev.file.gov.sg
 www.dev.gccr.crowdtask.gov.sg
 www.dev.intel.antiscam.tech.gov.sg

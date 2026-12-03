@@ -6753,6 +6753,7 @@ ctech.reflexion.net
 ctf03vje.cloudstation.eu-west-1.eu-west-1.dev.o365.sophos.com
 cthjv03c.stn010pdx.ctr.sophos.com
 ctjz15nk.cloudstation.us-west-2.prod.hydra.sophos.com
+ctmhowsc.stn030bom.ctr.sophos.com
 ctn0qck8.cloudstation.eu-west-1.inf.hydra.sophos.com
 ctpl1.ddns.cyberoam.com
 ctqu9pi4.cloudstation.eu-west-1.dev.hydra.sophos.com
@@ -9461,6 +9462,7 @@ e3kllzds.cloudstation.eu-west-1.inf.hydra.sophos.com
 e3nzkhta.cloudstation.eu-west-1.dev.hydra.sophos.com
 e3p3hzeu.cloudstation.us-west-2.qa.hydra.sophos.com
 e3q1xo54.stn100bom.ctr.sophos.com
+e3tkdead.cloudstation.us-west-2.qa.hydra.sophos.com
 e41uvn8c.cloudstation.eu-west-1.inf.hydra.sophos.com
 e4ctyujp.cloudstation.us-west-2.prod.hydra.sophos.com
 e4gyi82f.cloudstation.us-west-2.qa.hydra.sophos.com
@@ -9888,6 +9890,8 @@ email-spam-20220426.stn100syd.ctr.sophos.com
 email-spam-20220426.stn100yul.ctr.sophos.com
 email-spam-20240809-eu-west-1.dev.hydra.sophos.com
 email-spam-20260722-eu-west-1.dev.hydra.sophos.com
+email-spam-20260722-us-west-2.qa.hydra.sophos.com
+email-spam-20260722.stn030bom.ctr.sophos.com
 email-spam-v2-eu-central-1.prod.hydra.sophos.com
 email-spam-v2-eu-west-1.dev.hydra.sophos.com
 email-spam-v2-eu-west-1.prod.hydra.sophos.com
@@ -19874,8 +19878,10 @@ msg-ms-template.cloudstation.eu-west-1.qa.hydra.sophos.com
 msg-ms-template.cloudstation.us-west-2.qa.hydra.sophos.com
 msh1md05.cloudstation.eu-central-1.prod.hydra.sophos.com
 mshfh1wx.cloudstation.us-east-1.prod.hydra.sophos.com
+msk-ui-ap-south-1.stn030bom.ctr.sophos.com
 msk-ui-eaa-eu-west-1.dev.hydra.sophos.com
 msk-ui-eu-west-1.dev.hydra.sophos.com
+msk-ui-us-west-2.qa.hydra.sophos.com
 mslx1xpb.cloudstation.eu-west-1.dev.hydra.sophos.com
 msp1vf.ddns.cyberoam.com
 msprasad.cyberoam.com

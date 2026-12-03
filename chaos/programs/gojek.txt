@@ -352,6 +352,7 @@ communicate.findaya.co.id
 consumer-app-firehose-http-sink.gopayapi.com
 consumer-app.infra-and-safety.team.integration-gwk.gopayapi.com
 consumer-app.infra-and-safety.team.sandbox-gwk.gopayapi.com
+consumer-app.mobile-platform.team.soundbox-gfma-stg.gopayapi.com
 coughing-starbender.gopayapi.com
 covid19grant.gopayapi.com
 cpanel.mab.co.id
@@ -1628,6 +1629,7 @@ snap-merchants.staging.gopayapi.com
 snap-sandbox.gopayapi.com
 snap.gopayapi.com
 snapbots-miniapp.gopayapi.com
+soundbox-gfma-stg.gopayapi.com
 sso.gojek.co.id
 stag-rose-qa.findaya.co.id
 stage-eks-public-cluster.gopayapi.com

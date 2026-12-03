@@ -222,6 +222,7 @@ branch-name.k8s-uat-euw3.u.gcp.oanda.com
 bt-athena.k8s-uat-usc1.u.gcp.oanda.com
 bt-copilot.k8s-dev-usc1.d.gcp.oanda.com
 bt-copilot.k8s-uat-usc1.u.gcp.oanda.com
+btr-ares.k8s-uat-usc1.u.gcp.oanda.com
 btr-cx-dashboards.k8s-stg-usc1.s.gcp.oanda.com
 btr-cx-dashboards.k8s-uat-usc1.u.gcp.oanda.com
 btr-cx-orchestrator.k8s-stg-usc1.s.gcp.oanda.com

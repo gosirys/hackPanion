@@ -20912,6 +20912,7 @@ gsp-entp-preflight-ssl.ls.apple.com
 gsp-entp-ssl-use1e01-ash.ls.apple.com
 gsp-entp-ssl-usw2e01-ash.ls.apple.com
 gsp-entp-ssl-usw2e01.ls.apple.com
+gsp-entp-ssl.ls.apple.com
 gsp-ls-nk11-ssl.apple.com
 gsp-ls-nk11.apple.com
 gsp-mr37-ssl.ls.apple.com
@@ -31206,6 +31207,7 @@ news-nar-aud.apple.com
 news-notification-events.apple.com
 news-old.apple.com
 news-older.apple.com
+news-publisher-web-events.infoapps.apple.com
 news-sports-events.apple.com
 news-stocks.apple.com
 news-todayconfig-edge.apple.com
@@ -61202,6 +61204,8 @@ prod-weather-data-service-eks.aweun1.sbz.apple.com
 prod-weather-data-service-traffic-mirror-eks.awusw2.sbz.apple.com
 prod-weather-forecast-sftp.mdn.sbz.apple.com
 prod-weather-map-traffic-mirror-eks.awusw2.sbz.apple.com
+prod-web-analytics-event-gateway.awuse1.sbz.apple.com
+prod-web-analytics-event-gateway.awusw2.sbz.apple.com
 prod.isoproxy.apple.com
 prod.lists.apple.com
 prod.signet.smoot.apple.com
@@ -65707,6 +65711,7 @@ services-exchange-qa-impersonation.g.apple.com
 services-exchange-qa.g.apple.com
 services-exchange-uat.g.apple.com
 services-exchange.apple.com
+services.find.apple.com
 servicesandbox-st11-1.gc.apple.com
 servicest11-a.gc.apple.com
 servicest11-b.gc.apple.com
@@ -73267,6 +73272,7 @@ web-bzp-mmap-xe03.apple.com
 web-bzp-mmap-xe04.apple.com
 web-bzp-mmap-xe05.apple.com
 web-carry.push.apple.com
+web-events.infoapps.apple.com
 web-experience.itunes.apple.com
 web-ext-mmap-ce01-rno.apple.com
 web-ext-mmap-ce01.apple.com

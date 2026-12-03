@@ -4323,6 +4323,7 @@ in.peoplecentral.peoplecentral.epam.com
 in.stg-people.epm-dce.projects.epam.com
 in.stg-people.epm-pcp.projects.epam.com
 in.time.epam.com
+india-pilot.greenhouse.lab.epam.com
 indigo-eln-dev.test.lifescience.opensource.epam.com
 indigo-eln-sonar.test.lifescience.opensource.epam.com
 indigo-eln-test.test.lifescience.opensource.epam.com
@@ -5554,6 +5555,7 @@ opensearch-v6-499.aws.radar.stage.epam.com
 opensearch-v6-500.aws.radar.stage.epam.com
 opensearch-v6-501.aws.radar.stage.epam.com
 opensearch-v6-503.aws.radar.stage.epam.com
+opensearch-v6-504.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -7949,6 +7951,9 @@ watchtower-matrix.greenhouse.lab.epam.com
 watchtower-unified.greenhouse.lab.epam.com
 watchtower.epm-thm.projects.epam.com
 wave-eu.test.wm.lab.epam.com
+wca-feedback-prod.greenhouse.lab.epam.com
+wca-feedback-test.greenhouse.lab.epam.com
+wca-feedback-worker-test.greenhouse.lab.epam.com
 wca-feedback.greenhouse.lab.epam.com
 wca-to.greenhouse.lab.epam.com
 wcmsq.epam.com

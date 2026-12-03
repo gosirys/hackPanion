@@ -851,6 +851,7 @@ aiops-api-gateway-aue.az.iaas.checkpoint.com
 aiops-api-gateway-cac.az.iaas.checkpoint.com
 aiops-api-gateway-cei.az.iaas.checkpoint.com
 aiops-api-gateway-stg.az.iaas.checkpoint.com
+aiops-api-gateway-uae.az.iaas.checkpoint.com
 aiops-api-gateway-use2.az.iaas.checkpoint.com
 aiops-api-gateway-weu.az.iaas.checkpoint.com
 aiwaf-prod.i2.checkpoint.com
@@ -3654,6 +3655,7 @@ data-warehouse-api-aue-prod.az.iaas.checkpoint.com
 data-warehouse-api-cac-prod.az.iaas.checkpoint.com
 data-warehouse-api-cei-prod.az.iaas.checkpoint.com
 data-warehouse-api-stg.az.iaas.checkpoint.com
+data-warehouse-api-uae-prod.az.iaas.checkpoint.com
 data-warehouse-api-use2-prod.az.iaas.checkpoint.com
 data-warehouse-api-weu-prod.az.iaas.checkpoint.com
 data-warehouse-api-weu-stg.az.iaas.checkpoint.com
@@ -7742,6 +7744,7 @@ headcount.iaas.checkpoint.com
 health-monitor-aue-prod.az.iaas.checkpoint.com
 health-monitor-cac-prod.az.iaas.checkpoint.com
 health-monitor-cei-prod.az.iaas.checkpoint.com
+health-monitor-uae-prod.az.iaas.checkpoint.com
 health-monitor-use2-prod.az.iaas.checkpoint.com
 health-monitor-weu-prod.az.iaas.checkpoint.com
 health-monitor-weu-stg.az.iaas.checkpoint.com
@@ -7760,18 +7763,21 @@ horiz-ops-aiops-gateway-aue.az.iaas.checkpoint.com
 horiz-ops-aiops-gateway-cac.az.iaas.checkpoint.com
 horiz-ops-aiops-gateway-cei.az.iaas.checkpoint.com
 horiz-ops-aiops-gateway-stg.az.iaas.checkpoint.com
+horiz-ops-aiops-gateway-uae.az.iaas.checkpoint.com
 horiz-ops-aiops-gateway-use2.az.iaas.checkpoint.com
 horiz-ops-aiops-gateway-weu.az.iaas.checkpoint.com
 horiz-ops-dt-events-aue.az.iaas.checkpoint.com
 horiz-ops-dt-events-cac.az.iaas.checkpoint.com
 horiz-ops-dt-events-cei.az.iaas.checkpoint.com
 horiz-ops-dt-events-stg.az.iaas.checkpoint.com
+horiz-ops-dt-events-uae.az.iaas.checkpoint.com
 horiz-ops-dt-events-use2.az.iaas.checkpoint.com
 horiz-ops-dt-events-weu.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-aue.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-cac.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-cei.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-stg.az.iaas.checkpoint.com
+horiz-ops-dt-frontend-events-uae.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-use2.az.iaas.checkpoint.com
 horiz-ops-dt-frontend-events-weu.az.iaas.checkpoint.com
 hsts-api-dev.checkpoint.com
@@ -8437,6 +8443,7 @@ secureknowledge.checkpoint.com
 secureknowledge.us.checkpoint.com
 securetrak.checkpoint.com
 secureupdates.checkpoint.com
+security.ai.checkpoint.com
 sensu-cloudia.cloud.checkpoint.com
 sensu.cloud.checkpoint.com
 sensu.cloud.us.checkpoint.com
@@ -8691,6 +8698,7 @@ trustgate.checkpoint.com
 ts.checkpoint.com
 tsmail.us.checkpoint.com
 tthreatcloud-mta-dev-postfix-in.kube1.iaas.checkpoint.com
+uae-devops-mcp-k8s.az.iaas.checkpoint.com
 uc.checkpoint.com
 ucapps.checkpoint.com
 ucm-sandbox.checkpoint.com
@@ -8699,6 +8707,7 @@ ucm.checkpoint.com
 ucmsc.checkpoint.com
 ucmsc.us.checkpoint.com
 uk.portal.checkpoint.com
+ukw-devops-mcp-k8s.az.iaas.checkpoint.com
 ul-59cc1092-hap1.epmgmt.checkpoint.com
 unlimited.checkpoint.com
 upd.checkpoint.com
@@ -8779,6 +8788,7 @@ usability.checkpoint.com
 uscpm-ca.checkpoint.com
 uscpm.checkpoint.com
 uscpm.us.checkpoint.com
+use2-devops-mcp-k8s.az.iaas.checkpoint.com
 use2-devops-stg-kiali.az.kube1.iaas.checkpoint.com
 usea1fed.cgn.kube1.iaas.checkpoint.com
 usea1fed.cgn.portal.checkpoint.com

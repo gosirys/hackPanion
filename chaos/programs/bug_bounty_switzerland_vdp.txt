@@ -90,6 +90,12 @@ api-shields.staging.bugbounty.fail
 api-shields.test.bugbounty.fail
 api-test-orchestration-01.feature.bugbounty.fail
 api-test-orchestration-01.retool.bugbounty.fail
+api-test-orchestration.fe.bugbounty.fail
+api-test-orchestration.feature.bugbounty.fail
+api-test-orchestration.feature1.bugbounty.fail
+api-test-orchestration.retool.bugbounty.fail
+api-test-orchestration.staging.bugbounty.fail
+api-test-orchestration.test.bugbounty.fail
 api-workflows-01.bugbounty.ch
 api-workflows-01.feature.bugbounty.fail
 api-workflows-01.feature1.bugbounty.fail

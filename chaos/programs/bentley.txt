@@ -459,6 +459,7 @@ bowman-pw.bentley.com
 bp-apm.bentley.com
 bp-dev-eb.bentley.com
 bp-eb.bentley.com
+bp-ns-eb.bentley.com
 bp-qa-amt.bentley.com
 bp-qa-apm.bentley.com
 bp-qa-eb.bentley.com
@@ -4442,6 +4443,8 @@ langan-pw.bentley.com
 lb-pw-ws.bentley.com
 lb-pw.bentley.com
 lbupims.cm.bentley.com
+lckng-pw-ws.bentley.com
+lckng-pw.bentley.com
 ldg-pw-tmp.bentley.com
 ldg-pw-ws.bentley.com
 ldg-pw.bentley.com
@@ -5448,6 +5451,7 @@ pr-1013-dev-api-eus.bentley.com
 pr-1015-dev-api-eus.bentley.com
 pr-1018-dev-api-eus.bentley.com
 pr-1019-dev-api-eus.bentley.com
+pr-1021-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -7946,6 +7950,8 @@ simulationhub-developer-staging.bentley.com
 simulationhub-developer.bentley.com
 simulationhub-eus-staging.bentley.com
 simulationhub-eus.bentley.com
+sina-pw-ws.bentley.com
+sina-pw.bentley.com
 singh-pw-ws.bentley.com
 singh-pw.bentley.com
 sip.bentley.com
@@ -8098,6 +8104,7 @@ sycp-pw.bentley.com
 sydneyairport-pw-ws.bentley.com
 sydneyairport-pw.bentley.com
 sydt-cde-apm.bentley.com
+sydt-cde-ecm-dev2-aw.bentley.com
 sydt-cde-ecm-qa-aw.bentley.com
 sydt-cde-ecm-uat.bentley.com
 syensqo-eu-pw-ws.bentley.com

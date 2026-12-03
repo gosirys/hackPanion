@@ -3130,6 +3130,7 @@ cert.loadtest.venmo.com
 cert.paypal.com
 cert.venmo.com
 certaintyor-elb.internal.skybridge.paydiant.com
+certenrrolement123.paypal.com
 certic-ipnpb-1.loadtest.venmo.com
 certic-ipnpb-1.venmo.com
 certic-ipnpb-2.blog.venmo.com
@@ -3775,6 +3776,7 @@ cspreportnodeweb.qa.paypal.com
 csrc.msmaster.qa.paypal.com
 csrc.msrelease.qa.paypal.com
 csrc.msreleaseqa.paypal.com
+csrtest.paypal.com
 ct.ddc.paypal.com
 ct.ddc.venmo.com
 cuc501-im.corp.xoom.com
@@ -4501,6 +4503,7 @@ dns1.venmo.com
 dns2.ca1.paypal.com
 dns2.venmo.com
 dnsbulkimport1.paypal.com
+dnscertenrrolement123.paypal.com
 dnscompasstestev.paypal.com
 dnscredituat.paypal.com
 dnsdnscredituat.paypal.com

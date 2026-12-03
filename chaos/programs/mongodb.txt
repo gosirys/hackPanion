@@ -874,6 +874,7 @@ blogs.mongodb.com
 bloom-demo.skunkworks.staging.corp.mongodb.com
 bloom-vibe-app.skunkworks.staging.corp.mongodb.com
 bloom.skunkworks.staging.corp.mongodb.com
+bloomerang-crm-modernized.app-mod-rnd.staging.corp.mongodb.com
 boston-hack.sa-demo.staging.corp.mongodb.com
 boston-legacy-app.sa-demo.staging.corp.mongodb.com
 boston-mod-factory.sa-demo.staging.corp.mongodb.com
@@ -1911,6 +1912,7 @@ git.mongodb.com
 git.stitch-dev.mongodb.com
 git.stitch-qa.mongodb.com
 githook.mongodb.com
+github-app-governance.enterprise-security.prod.corp.mongodb.com
 github-app-governance.enterprise-security.staging.corp.mongodb.com
 github-copier.docs.prod.corp.mongodb.com
 github-copier.docs.staging.corp.mongodb.com
@@ -1971,6 +1973,7 @@ greeter-san.tls.test.corp.mongodb.com
 groot.enterprise-security.staging.corp.mongodb.com
 groot.prod.corp.mongodb.com
 groot.staging.corp.mongodb.com
+gross-usage-dashboard-restyle.analytics.staging.corp.mongodb.com
 gross-usage-dashboard.analytics.staging.corp.mongodb.com
 grove-oauth-proxy.devprod-axis.staging.corp.mongodb.com
 grove.aix.prod.corp.mongodb.com
@@ -2280,6 +2283,7 @@ jira-uat.corp.mongodb.com
 jira-upgrade.corp.mongodb.com
 jira.corp.mongodb.com
 jira.mongodb.com
+jolt.atlas-platform.prod.corp.mongodb.com
 jolt.atlas-platform.staging.corp.mongodb.com
 jonathan.backstage.staging.corp.mongodb.com
 jonrankin-kanopy-tutorial.sa.staging.corp.mongodb.com
@@ -2337,6 +2341,7 @@ keystone.corp.mongodb.com
 keystone.officeit.prod.corp.mongodb.com
 keystone.officeit.staging.corp.mongodb.com
 kiali.corp.mongodb.com
+kingconsole.cloud-security.staging.corp.mongodb.com
 kms.dplat-security.prod.corp.mongodb.com
 kms.dplat-security.staging.corp.mongodb.com
 kn-flask-app.dataplatform.staging.corp.mongodb.com
@@ -5046,6 +5051,8 @@ mars-e2e-25548.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25549.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25550.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25553.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25554.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-25556.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25557.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25558.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-25559.dataplatform-dev.staging.corp.mongodb.com
@@ -5811,6 +5818,7 @@ metering-usages.mongodb.com
 metrics-api.engineering-excellence.app-mod-rnd.staging.corp.mongodb.com
 metrics-dashboard-m4.devprod-axis.staging.corp.mongodb.com
 metrics-dashboard-pr254.devprod-axis.staging.corp.mongodb.com
+metrics-dashboard-sophia-staging.devprod-axis.staging.corp.mongodb.com
 metrics-dashboard-william.devprod-axis.staging.corp.mongodb.com
 metrics-dashboard.devprod-axis.prod.corp.mongodb.com
 metrics-dashboard.devprod-axis.staging.corp.mongodb.com
@@ -7005,6 +7013,8 @@ temporal-testing-noauth.cloud-ops.staging.corp.mongodb.com
 temporal-testing-pub.cloud-ops.staging.corp.mongodb.com
 temporal-uat.private-ai.staging.corp.mongodb.com
 temporal.cloud-ops.staging.corp.mongodb.com
+temporal.data-governance.prod.corp.mongodb.com
+temporal.data-governance.staging.corp.mongodb.com
 temporal.devprod-platform.staging.corp.mongodb.com
 temporal.private-ai.prod.corp.mongodb.com
 temporal.private-ai.staging.corp.mongodb.com

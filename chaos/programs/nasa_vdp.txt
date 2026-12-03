@@ -10275,6 +10275,7 @@ atraindepot.sci.gsfc.nasa.gov
 atran.arc.nasa.gov
 atran.jsc.nasa.gov
 atri.gsfc.nasa.gov
+atrium.sandbox.sciencecloud.nasa.gov
 atropos.jsc.nasa.gov
 atruong.jsc.nasa.gov
 atrv1_pc1.jsc.nasa.gov
@@ -17676,6 +17677,7 @@ cws-sliub.gd.m20.jpl.nasa.gov
 cws-sliuc.gd.m20.jpl.nasa.gov
 cws-sliud.gd.m20.jpl.nasa.gov
 cws-sliue.gd.m20.jpl.nasa.gov
+cws-sliug.gd.m20.jpl.nasa.gov
 cws-sltest.gd.m20.jpl.nasa.gov
 cws-zef-1.gd.m20.jpl.nasa.gov
 cws-zef-2.gd.m20.jpl.nasa.gov
@@ -38703,6 +38705,7 @@ hub-4-195.gsfc.nasa.gov
 hub-5-8c1.gsfc.nasa.gov
 hub-7-16.gsfc.nasa.gov
 hub-7-55.gsfc.nasa.gov
+hub.staging.nmc.nasa.gov
 hub1.jsc.nasa.gov
 hub2-11-c217.gsfc.nasa.gov
 hub2-7-150.gsfc.nasa.gov
@@ -41405,6 +41408,7 @@ invasivespecies.gsfc.nasa.gov
 invenio.gesdisc.eosdis.nasa.gov
 invenio.gsfc.nasa.gov
 invention-dev.ndc.nasa.gov
+invention-stg.ndc.nasa.gov
 invention.nasa.gov
 invention.ndc.nasa.gov
 inventory.gpc.gsfc.nasa.gov
@@ -83216,6 +83220,7 @@ softoftware.nsbf.nasa.gov
 software-dev.ndc.nasa.gov
 software-lib-lnx.jpl.nasa.gov
 software-lib.jpl.nasa.gov
+software-stg.ndc.nasa.gov
 software.grc.nasa.gov
 software.nasa.gov
 software.ndc.nasa.gov
@@ -83298,6 +83303,7 @@ solong.ndc.nasa.gov
 solora.nis.nasa.gov
 solr-dev.hqmce.nasa.gov
 solr-test.nas.nasa.gov
+solr.hqmce.nasa.gov
 solr.nas.nasa.gov
 solr1.nas.nasa.gov
 solr2.nas.nasa.gov
@@ -83709,6 +83715,7 @@ spindoctor.ndc.nasa.gov
 spinnaker.arc.nasa.gov
 spinner.arc.nasa.gov
 spinoff-dev.ndc.nasa.gov
+spinoff-stg.ndc.nasa.gov
 spinoff.nasa.gov
 spinoff.ndc.nasa.gov
 spintranet.arc.nasa.gov
@@ -85384,6 +85391,7 @@ staging-mars.nasa.gov
 staging-marscms.jpl.nasa.gov
 staging-marsmobile.jpl.nasa.gov
 staging-marsrails.jpl.nasa.gov
+staging-mih.clio.nmc.luna.nasa.gov
 staging-neluna.fast.luna.nasa.gov
 staging-phphtml.nasa.gov
 staging-rh7.nas.nasa.gov
@@ -87214,6 +87222,7 @@ technology-ksc.ndc.nasa.gov
 technology-larc.ndc.nasa.gov
 technology-msfc.ndc.nasa.gov
 technology-ssc.ndc.nasa.gov
+technology-stg.ndc.nasa.gov
 technology.arc.nasa.gov
 technology.grc.nasa.gov
 technology.gsfc.nasa.gov

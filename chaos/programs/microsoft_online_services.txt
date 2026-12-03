@@ -963,6 +963,7 @@
 001-uswe.noam.test.ivr.cos.mediapaas.infra.teams.microsoft.com
 001-uswe.test.cos.audience.teams.microsoft.com
 001-uswe.test.ivr.cos.mediapaas.infra.teams.microsoft.com
+001-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.noam.dog.api.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.noam.dog.ivr.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.noam.int.api.cos.mediapaas.infra.teams.microsoft.com
@@ -1069,6 +1070,7 @@
 002-uswe.noam.prd.ivr.cos.mediapaas.infra.teams.microsoft.com
 002-uswe.noam.prod.cos.audience.teams.microsoft.com
 002-uswe.noam.test.api.cos.mediapaas.infra.teams.microsoft.com
+002-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.noam.dog.api.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.noam.dog.ivr.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.noam.int.api.cos.mediapaas.infra.teams.microsoft.com
@@ -1147,6 +1149,7 @@
 003-uswe.noam.prd.ivr.cos.mediapaas.infra.teams.microsoft.com
 003-uswe.noam.prod.cos.audience.teams.microsoft.com
 003-uswe.noam.test.api.cos.mediapaas.infra.teams.microsoft.com
+003-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 0030-sn1ggwy02.003d.dedicated.lync.com
 0030-tk5ggwy01.003d.dedicated.lync.com
 003dtk5l40wn01.003d.dedicated.lync.com
@@ -22003,6 +22006,7 @@ aastrix.sharepoint.com
 aasuedukw-my.sharepoint.com
 aasuedukw.sharepoint.com
 aasveiligheidnl.sharepoint.com
+aat.microsoft.com
 aatest.azs.selfhost.corp.microsoft.com
 aatest1.azs.selfhost.corp.microsoft.com
 aatest2.azs.selfhost.corp.microsoft.com
@@ -33435,6 +33439,7 @@ alpezzi.sharepoint.com
 alpha.1espop.microsoft.com
 alpha.container-registry.mdaas.microsoft.com
 alpha.exchange.microsoft.com
+alpha.forecastews.microsoft.com
 alpha.gateway.messenger.live.com
 alpha.l2o.microsoft.com
 alpha.pie-edge.microsoft.com
@@ -113009,6 +113014,7 @@ autodiscover167836932.myworkspace.microsoft.com
 autodiscovermsupportlab.myworkspace.microsoft.com
 autoelectric.live.com
 autoenginepower.spaces.live.com
+autoflight-staging.microsoft.com
 autoflight.microsoft.com
 autogen.microsoft.com
 autogeneralsg.sharepoint.com
@@ -137783,6 +137789,7 @@ cekad.sharepoint.com
 cekapcomm2h.live.com
 cela-comparisontool-dev.microsoft.com
 cela.ai.dev.microsoft.com
+cela.ai.microsoft.com
 cela.ai.ppe.microsoft.com
 celacampaigncentral.microsoft.com
 celadkmphilanthropy.microsoft.com
@@ -138694,6 +138701,7 @@ ceruleanarts.sharepoint.com
 cerveceriajack.sharepoint.com
 cervellagini.spaces.live.com
 ces.corp.microsoft.com
+ces.msbench.microsoft.com
 ces.sharepoint.com
 ces150-public.sharepoint.com
 ces150.sharepoint.com
@@ -186420,6 +186428,7 @@ config.sharepoint.com
 config.skype.com
 config.teams.microsoft.com
 config.test.o365adtsvc.microsoft.com
+config.visualstudio.microsoft.com
 configapi-dev.corp.microsoft.com
 configapi-dev.redmond.corp.microsoft.com
 configapi-uat.corp.microsoft.com
@@ -192508,6 +192517,8 @@ cuschy644cn902.network.microsoft.com
 cuschy644f5b1a.network.microsoft.com
 cuschy644f5b1b.network.microsoft.com
 cuschy644f5b1c.network.microsoft.com
+cuschy644f5b1d.network.microsoft.com
+cuschy644f5b1e.network.microsoft.com
 cuschy644f5b2c.network.microsoft.com
 cuschy644f5b2d.network.microsoft.com
 cuschy644f5b32.network.microsoft.com
@@ -192518,6 +192529,14 @@ cuschy644f5ba2.network.microsoft.com
 cuschy644lhp02.corp.microsoft.com
 cuschy644m1001.network.microsoft.com
 cuschy644m1091.network.microsoft.com
+cuschy644p5201.network.microsoft.com
+cuschy644p5202.network.microsoft.com
+cuschy644p5203.network.microsoft.com
+cuschy644p5204.network.microsoft.com
+cuschy644p5207.network.microsoft.com
+cuschy644p5208.network.microsoft.com
+cuschy644p520a.network.microsoft.com
+cuschy644p520b.network.microsoft.com
 cuschy644p523a.network.microsoft.com
 cuschy644p523b.network.microsoft.com
 cuschy644p52a1.network.microsoft.com
@@ -193180,6 +193199,8 @@ cusqui001cias9.network.microsoft.com
 cusqui001cimn1.corp.microsoft.com
 cusqui001cips1.corp.microsoft.com
 cusqui001cips2.corp.microsoft.com
+cusqui001f5b01.network.microsoft.com
+cusqui001f5b02.network.microsoft.com
 cusqui001f5b1a.network.microsoft.com
 cusqui001f5b1b.network.microsoft.com
 cusqui001f5b1c.network.microsoft.com
@@ -193195,6 +193216,8 @@ cusqui001f5ba4.network.microsoft.com
 cusqui001f5bt1.network.microsoft.com
 cusqui001f5bt2.network.microsoft.com
 cusqui001lhp02.corp.microsoft.com
+cusqui001p5201.network.microsoft.com
+cusqui001p5202.network.microsoft.com
 cusqui001p523a.network.microsoft.com
 cusqui001p523b.network.microsoft.com
 cusqui001p52a1.network.microsoft.com
@@ -193205,6 +193228,8 @@ cusqui001p52t1.network.microsoft.com
 cusqui001p52t2.network.microsoft.com
 cusqui001p54a1.network.microsoft.com
 cusqui001p54a2.network.microsoft.com
+cusqui001p7001.network.microsoft.com
+cusqui001p7002.network.microsoft.com
 cusqui001ppv01.network.microsoft.com
 cusqui001ppv0a.network.microsoft.com
 cusqui001ppva1.network.microsoft.com
@@ -195960,6 +195985,7 @@ dartmouth-my.sharepoint.com
 dartmouth.sharepoint.com
 dartorg-my.sharepoint.com
 dartorg.sharepoint.com
+dartoutbriefautomation.microsoft.com
 dartoutbriefautomationdev.microsoft.com
 darttechnologyllcfz-my.sharepoint.com
 darttwood.spaces.live.com
@@ -196317,6 +196343,8 @@ datainsightsde-my.sharepoint.com
 datainsightssummitregistration.microsoft.com
 dataintel-int.live.com
 dataintel.live.com
+dataiq-ppe.microsoft.com
+dataiq.microsoft.com
 datakltd.live.com
 dataknowhowdk-my.sharepoint.com
 dataknowhowdk.sharepoint.com
@@ -210153,6 +210181,7 @@ ed68c0d5-4b78-4338-955a-60b874390f1f.esrp.microsoft.com
 ed7z.sharepoint.com
 ed945015e6407e0c0106e4b04c24b481.fp.measure.office.com
 eda.sharepoint.com
+edad-dfm-case.microsoft.com
 edadfs.partners.extranet.glbdns2.microsoft.com
 edadfs.partners.extranet.microsoft.com
 edaegypt-my.sharepoint.com
@@ -229746,6 +229775,7 @@ gcc.allfiles.outlook.office.com
 gcc.analysis.insights.viva.office.com
 gcc.caseservice.ediscovery.office365.com
 gcc.cdpingestion.manage.office.com
+gcc.cea.microsoft.com
 gcc.cheshire.outlook.office.com
 gcc.clientauth.tasks.office.com
 gcc.complianceworkbench-nonautorenew.outlook.office.com
@@ -234822,6 +234852,7 @@ grbcnog.spaces.live.com
 grc-business.spaces.live.com
 grccdatavm001.redmond.corp.microsoft.com
 grcdev.redmond.corp.microsoft.com
+grcdevt.redmond.corp.microsoft.com
 grcgroup-my.sharepoint.com
 grcgroup.sharepoint.com
 grchurch-my.sharepoint.com
@@ -246497,6 +246528,7 @@ ideas-rapidiq.ppe.microsoft.com
 ideas.api.microsoft.com
 ideas.fabric.microsoft.com
 ideas.flow.microsoft.com
+ideas.iccs.iris.api.microsoft.com
 ideas.ids.api.iris.microsoft.com
 ideas.iriscampaignmetadatahistact.dataes.microsoft.com
 ideas.live.com
@@ -276217,6 +276249,9 @@ lusred037anr23.network.microsoft.com
 lusred037anr24.network.microsoft.com
 lusred037f5b01.network.microsoft.com
 lusred037f5b02.network.microsoft.com
+lusred037p52e1.network.microsoft.com
+lusred037p52e2.network.microsoft.com
+lusred037p52e3.network.microsoft.com
 lusred041an5l1.network.microsoft.com
 lusred041an5l2.network.microsoft.com
 lusred041an5l3.network.microsoft.com
@@ -276882,6 +276917,9 @@ lusred116f5b01.network.microsoft.com
 lusred116f5b02.network.microsoft.com
 lusred116m0801.network.microsoft.com
 lusred116m1001.network.microsoft.com
+lusred116p52e1.network.microsoft.com
+lusred116p52e2.network.microsoft.com
+lusred116p52e3.network.microsoft.com
 lusred117an101.network.microsoft.com
 lusred118an10a.network.microsoft.com
 lusred118an10b.network.microsoft.com
@@ -278122,6 +278160,10 @@ lusredrr1anrl1.network.microsoft.com
 lusredrr1anrl2.network.microsoft.com
 lusredrr1f5b01.network.microsoft.com
 lusredrr1f5b02.network.microsoft.com
+lusredrr1p52e1.network.microsoft.com
+lusredrr1p52e2.network.microsoft.com
+lusredrr1p70e1.network.microsoft.com
+lusredrr1p70e2.network.microsoft.com
 lusredrwaan101.network.microsoft.com
 lusredrwaan5l1.network.microsoft.com
 lusredrwcan101.network.microsoft.com
@@ -288732,6 +288774,7 @@ mcp.shopperservice-canary.microsoft.com
 mcp.shopperservice.microsoft.com
 mcp.sit.mscert.microsoft.com
 mcp.support.microsoft.com
+mcp.test.guardianai.microsoft.com
 mcp.test.trim.microsoft.com
 mcp.testing-bingfeedback.microsoft.com
 mcp.trust.microsoft.com
@@ -294729,6 +294772,7 @@ mllabs.sharepoint.com
 mlm-secrets.spaces.live.com
 mlm.sharepoint.com
 mlmconsultant.spaces.live.com
+mlms-ppe.alchemy.microsoft.com
 mlms.alchemy.microsoft.com
 mlock4.sharepoint.com
 mlodzilekarzerodzinni-my.sharepoint.com
@@ -299033,6 +299077,7 @@ mstane.dev.sonar.microsoft.com
 mstarvideo.sharepoint.com
 mstate-my.sharepoint.com
 mstate.sharepoint.com
+mstauthsvc.teams-npe.microsoft.com
 mstbmy-my.sharepoint.com
 mstbmy.sharepoint.com
 mstcoresvcssigningcertkey.office.com
@@ -326790,6 +326835,7 @@ plbelge.spaces.live.com
 plbernues.spaces.live.com
 plbrandgroup.sharepoint.com
 plc-www.sway.com
+plc.dk8s-ingress.scanner-stg.microsoft.com
 plc.followerkustoapi.pipe.prod.microsoft.com
 plc.internalkustoapi.pipe.prod.microsoft.com
 plc365-public.sharepoint.com
@@ -355811,6 +355857,7 @@ sebyaugustine.spaces.live.com
 sebyx9o.spaces.live.com
 sec-excel.officeapps.live.com
 sec-word-view.officeapps.live.com
+sec.dk8s-ingress.scanner-stg.microsoft.com
 sec.followerkustoapi.pipe.prod.microsoft.com
 sec.internalkustoapi.pipe.prod.microsoft.com
 sec.sa.live.com
@@ -357456,6 +357503,7 @@ servicentreguitartsl.sharepoint.com
 serviceops.blackwidow.mediacreation.microsoft.com
 serviceops.hulk.mediacreation.microsoft.com
 serviceops.stable.mediacreation.microsoft.com
+serviceops.thor.mediacreation.microsoft.com
 serviceparity-ppe.commerce.microsoft.com
 serviceplangroup-my.sharepoint.com
 serviceplangroup.sharepoint.com
@@ -375491,6 +375539,7 @@ surveyplatformdev.microsoft.com
 surveyprod.partners.extranet.microsoft.com
 surveys.microsoft.com
 surveys.research.microsoft.com
+surveys.riskmanagement-ppe.microsoft.com
 surveys.riskmanagement-test.microsoft.com
 surveys.sharepoint.com
 surveysandanalysisinc.sharepoint.com
@@ -376828,6 +376877,7 @@ system.mtp.microsoft.com
 system.wus2.ww.cluster.whiteboard.microsoft.com
 systema81.spaces.live.com
 systemaccountrequestportal-dev.redmond.corp.microsoft.com
+systemaccountrequestportal-ppe.redmond.corp.microsoft.com
 systemair-my.sharepoint.com
 systemarray.live.com
 systemaxglobalsolutions.sharepoint.com
@@ -379684,11 +379734,17 @@ tdeat.sharepoint.com
 tdedge.sharepoint.com
 tdennisgeorge.sharepoint.com
 tdesep.microsoft.com
+tdf-alt.aadpoliciesapi.directory.teams.microsoft.com
+tdf-alt.eventsync.directory.teams.microsoft.com
+tdf-alt.partnerapi.directory.teams.microsoft.com
 tdf-alt.permission.teams.microsoft.com
 tdf.aad.dlmservices.office.com
+tdf.aadpoliciesapi.directory.teams.microsoft.com
 tdf.dev.api.interfaces.records.teams.microsoft.com
+tdf.eventsync.directory.teams.microsoft.com
 tdf.issuer.skypetoken.skype.com
 tdf.os.yggdrasil.outlook.office.com
+tdf.partnerapi.directory.teams.microsoft.com
 tdf.permission.teams.microsoft.com
 tdf.privacy.outlook.office.com
 tdf.prod.templates.taco.teams.internal.office.com
@@ -381841,6 +381897,7 @@ test.polymereba-dlisnoncompliant1.microsoft.com
 test.powerpages.microsoft.com
 test.powerplatform.microsoft.com
 test.powerva.microsoft.com
+test.ppe.bankstatements.microsoft.com
 test.prmapi.microsoft.com
 test.profileapi.services.microsoft.com
 test.prompts.microsoft.com
@@ -395402,6 +395459,7 @@ urk.sharepoint.com
 urklandcolonylegation.spaces.live.com
 urklandhighcommission.spaces.live.com
 url.sharepoint.com
+url9121.benefits.microsoft.com
 urlappmapping.sfp.microsoft.com
 urlaubsguru-my.sharepoint.com
 urlaubsguru.sharepoint.com
@@ -396534,6 +396592,7 @@ uswe2-int.nonprod.templates.tac.teams.microsoft.com
 uswe2-load.nonprod.templates.tac.teams.microsoft.com
 uswe2.int.pls.teams.internal.office.com
 uswe2.noam.dog.ivr.appgw.mediapaas.infra.teams.microsoft.com
+uswe2.noam.flex.ivr.appgw.mediapaas.infra.teams.microsoft.com
 uswe2.permission.teams.microsoft.com
 uswe2.sbcmainipp.sdg.teams.microsoft.com
 uswe2.sbcmainmgmt.sdg.teams.microsoft.com
@@ -404058,6 +404117,7 @@ wcus.account.live.com
 wcus.config.office.com
 wcus.consent.config.office.com
 wcus.dedup.microsoft.com
+wcus.dk8s-ingress.scanner-stg.microsoft.com
 wcus.msftguest.microsoft.com
 wcus.msftguestuat.microsoft.com
 wcus.promopolicy.mp.microsoft.com
@@ -411468,6 +411528,7 @@ wus2.dev.insights.microsoft.com
 wus2.dev2.insights.microsoft.com
 wus2.directorycacheservice.office365.com
 wus2.displaycatalog-int.mp.microsoft.com
+wus2.dk8s-ingress.scanner-stg.microsoft.com
 wus2.elasticsearch.dev.ediscovery.office365.com
 wus2.elasticsearch.ediscovery.office365.com
 wus2.federation.entitlements-int.commerce.microsoft.com
@@ -411585,6 +411646,8 @@ wus3-006-ip.prod.insights.microsoft.com
 wus3-006.prod.insights.microsoft.com
 wus3-007-ip.prod.insights.microsoft.com
 wus3-007.prod.insights.microsoft.com
+wus3-008-ip.prod.insights.microsoft.com
+wus3-008.prod.insights.microsoft.com
 wus3-009-ip.prod.insights.microsoft.com
 wus3-009.prod.insights.microsoft.com
 wus3-1n.dev.insights.microsoft.com

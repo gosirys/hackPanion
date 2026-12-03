@@ -77,7 +77,9 @@ api-gw.sa-in.apso1.aws.indriverapp.com
 api-gw.sa.apse1.aws.indriverapp.com
 api-gw.sa.apso1.aws.indriverapp.com
 api-gw.sea.apse3.aws.indriverapp.com
+api.dynamiq.indriver.io
 api.platform.jlml.indrive.com
+app.dynamiq.indriver.io
 app.indriverjob.com
 apple.indriver.com
 argocd.ask.indriver.io
@@ -407,6 +409,7 @@ co.sa.apso1.aws.indriverapp.com
 co.sea.apse3.aws.indriverapp.com
 co.sea.apse3.indriverapp.com
 coaching.supernovas.indrive.com
+collector.dynamiq.indriver.io
 company.indrive.com
 compliance.indrive.com
 confluence.indriver.com
@@ -1073,11 +1076,13 @@ interview2.indriverapp.com
 investors.indrive.com
 is-cf.fr1.baremetal.indriverapp.com
 is.euce1.indriverapp.com
+isa-cf.cis.euce1.aws.indriverapp.com
 isa-cf.euce1.indriverapp.com
 isa-cf.latam-pe.saea1.aws.indriverapp.com
 isa-gw.cis.euce1.aws.indriverapp.com
 isa-gw.euce1.indriverapp.com
 isa-gw.latam-pe.saea1.aws.indriverapp.com
+isa.cis.euce1.aws.indriverapp.com
 isa.euce1.indriverapp.com
 isa.latam-pe.saea1.aws.indriverapp.com
 iw3.euce1.indriverapp.com
@@ -1626,6 +1631,7 @@ rest-push-sender.eu-east-1.indriverapp.com
 results.2024.indrive.com
 review-api.fr1.baremetal.indriverapp.com
 rideshare.indrive.com
+router.dynamiq.indriver.io
 router.euce1.indriverapp.com
 router.fr1.baremetal.indriverapp.com
 rp-cf.africa.afso1.aws.indriverapp.com

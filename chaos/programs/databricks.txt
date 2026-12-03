@@ -630,6 +630,7 @@ kafka-producer-proxy-ext.az-westus.shards.managed.dev.ns.databricks.com
 kafka-producer-proxy-ext.az-westus.shards.managed.prod.ns.databricks.com
 kafka-producer-proxy-ext.az-westus.shards.managed.staging.ns.databricks.com
 kafka-producer-proxy-ext.az-westus3.shards.managed.prod.ns.databricks.com
+karma-shield-ext-hte.nse.dapuwe2gc01.internal.dev.databricks.com
 kb.databricks.com
 kb.gcp.databricks.com
 kube-frankfurt-dev.dev.databricks.com

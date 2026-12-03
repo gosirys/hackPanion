@@ -557,6 +557,10 @@ aggui.cmhprod1.k8s.indeed.tech
 aggui.cmhqa1.k8s.indeed.tech
 agnes-loom-agnes-load-test.locust.awscmh2.k8s.indeed.tech
 agnes-test-multiple-workers.agnes-amds-serving.science.jobseeker.awscmhqa5.k8s.indeed.tech
+ai-core-studio.qa.awscmhqa4.k8s.indeed.tech
+ai-core-studio.qa.awscmhqa5.k8s.indeed.tech
+ai-core-studio.qa.indeed.tech
+ai-core-studio.qa.us-east-2.indeed.tech
 ai-core.indeed.com
 ai-interview-nl.indeed.com
 ai-interview.indeed.com
@@ -2728,6 +2732,7 @@ d9bc261f6055edc99bd179e25f5960e5.loom-inference.awspdx2.k8s.indeed.tech
 d9bc261f6055edc99bd179e25f5960e5.loom-inference.awssyd2.k8s.indeed.tech
 da29fd00111.indeed.com
 da988db6768897cddf161610c759b78d.loom-inference.awscmhqa4.k8s.indeed.tech
+dac.indeed.tech
 dagster-oss.qa.indeed.tech
 dagster-qa.awscmhinfra2.k8s.indeed.tech
 dagster.awscmhinfra2.k8s.indeed.tech
@@ -6553,6 +6558,7 @@ kibana-indeed-status-pipeline-cluster.prod.indeed.tech
 kibana-indeed-status-pipeline-cluster.qa.indeed.tech
 kibana-invoiceitemization.prod.indeed.tech
 kibana-invoiceitemization.qa.indeed.tech
+kibana-irt-search-pilot-nrt.prod.indeed.tech
 kibana-irt-search-pilot.qa.indeed.tech
 kibana-itsys.prod.indeed.tech
 kibana-itsys.qa.indeed.tech
@@ -10538,7 +10544,14 @@ resumejp.indeed.com
 resumes.indeed.com
 resumestats.indeed.com
 retailjobs.indeed.com
+retool.indeed.tech
 retool.qa.indeed.tech
+retro-board.data.awscmh5.k8s.indeed.tech
+retro-board.data.indeed.tech
+retro-board.data.qa.awscmhqa4.k8s.indeed.tech
+retro-board.data.qa.indeed.tech
+retro-board.data.qa.us-east-2.indeed.tech
+retro-board.data.us-east-2.indeed.tech
 revan.indeed.com
 revan2-stage.indeed.com
 revan2.indeed.com

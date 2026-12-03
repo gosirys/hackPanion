@@ -1458,6 +1458,11 @@ gamma.naou.promo.coca-cola.com
 gamma.ngps.coca-cola.com
 gamma.preview.us.coca-cola.com
 gamma.promo.coca-cola.com
+gamma.sec.apac.promo.coca-cola.com
+gamma.sec.emea.promo.coca-cola.com
+gamma.sec.latam.promo.coca-cola.com
+gamma.sec.naou.promo.coca-cola.com
+gamma.sec.promo.coca-cola.com
 gamma.sprite.com
 gamma.topochico.com
 gamma.us.coca-cola.com
@@ -2209,6 +2214,8 @@ nagstage-aem6-1.coca-cola.com
 nagstage-aem6-4.coca-cola.com
 naguest.naas.ko.com
 naou-design-preview.coca-cola.com
+naou-ux-design-qa.coca-cola.com
+naou-ux-design-test.coca-cola.com
 naou.prod.crm.coca-cola.com
 naouverse-dev.coca-cola.com
 naouverse-test.coca-cola.com
@@ -3277,6 +3284,8 @@ smartworkdemo.ko.com
 smetrics.coca-cola.com
 smetrics.coca-colaentuhogar.com
 smldap.testko.com
+smp-test.coca-cola.com
+smp.coca-cola.com
 sms.apac.coca-cola.com
 smtp-edge.na.ko.com
 smtp.coca-cola.com

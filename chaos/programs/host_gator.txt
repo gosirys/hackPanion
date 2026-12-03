@@ -11260,6 +11260,8 @@ hermesagent.sre.hostgator.io
 hg-sales.fsoto.staff.hostgator.com
 hgapps-argocd-preprod.hostgator.io
 hgapps-argocd-sandbox.hostgator.io
+hgapps-customers-argocd-preprod.hostgator.io
+hgapps-customers-grafana-preprod.hostgator.io
 hgapps-grafana-preprod.hostgator.io
 hgapps-guia.hostgator.io
 hgbk-smtp.hostgator.com
@@ -20948,7 +20950,9 @@ test-cbpanel.hostgator.io
 test-gatorllm-admin.hostgator.io
 test-gatorlog.hostgator.io
 test-graph-mind.hostgator.io
+test-hgapps-admin.hostgator.io
 test-hgapps-registry.hostgator.io
+test-k8s-example-app.hostgator.io
 test-marketing-tools.hostgator.io
 test-mtls-gatorpay.hostgator.io
 test-nf-afiliados.hostgator.io

@@ -543,6 +543,7 @@ so.hotfix-prod.txa.abraxas-apis.ch
 so.pre.txa.abraxas-apis.ch
 so.pre3.txa.abraxas-apis.ch
 so.pre4.txa.abraxas-apis.ch
+so.prv.txa.abraxas-apis.ch
 so.rc-bugfix-pre.txa.abraxas-apis.ch
 so.rc-hotfix-prod.txa.abraxas-apis.ch
 so.rc.txa.abraxas-apis.ch
@@ -687,9 +688,11 @@ test.themis.abraxas.ch
 testing.sta.sn.abraxas-apis.ch
 testjira.eia.abraxas.ch
 tg.dev.txa.abraxas-apis.ch
+tg.edu.txa.abraxas-apis.ch
 tg.egv.abraxas-apis.ch
 tg.pre.egv.abraxas-apis.ch
 tg.pre.txa.abraxas-apis.ch
+tg.prv.txa.abraxas-apis.ch
 tg.rc-bugfix-pre.txa.abraxas-apis.ch
 tg.rc-hotfix-prod.txa.abraxas-apis.ch
 tg.rc.txa.abraxas-apis.ch

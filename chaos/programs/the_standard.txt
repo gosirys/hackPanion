@@ -513,6 +513,8 @@ ites-apis.standard.com
 kubernetes.default.svc.izgke.standard.com
 l-1d25an.corp.standard.com
 lab.standard.com
+lab1.nsot.standard.com
+lab2.nsot.standard.com
 labauth.lab.standard.com
 landing.standard.com
 legacy.standard.com
@@ -625,6 +627,7 @@ n2fb534417f21.nsot.standard.com
 n366fba454424.nsot.standard.com
 n45eb81cca36d.nsot.standard.com
 n4922e10f8c5c.nsot.standard.com
+n4a941478a4f9.nsot.standard.com
 n4bf3ed6dbd9c.nsot.standard.com
 n4ca8d8b78354.nsot.standard.com
 n4cc7139d549c.nsot.standard.com
@@ -654,6 +657,7 @@ nexus3.standard.com
 nexusc.standard.com
 nexusd.standard.com
 nexuss.standard.com
+nf2cfc5993e40.nsot.standard.com
 nonprod-aca.itcat.standard.com
 nonprod-api.ai.standard.com
 nonprod-api.dcx.standard.com
@@ -830,8 +834,11 @@ spgw.cyrus-test.nsot.standard.com
 spgw.demo.nsot.standard.com
 spgw.dev-clone.nsot.standard.com
 spgw.dev.nsot.standard.com
+spgw.lab1.nsot.standard.com
+spgw.lab2.nsot.standard.com
 spgw.n2fb534417f21.nsot.standard.com
 spgw.n4922e10f8c5c.nsot.standard.com
+spgw.n4a941478a4f9.nsot.standard.com
 spgw.n4ca8d8b78354.nsot.standard.com
 spgw.n4cc7139d549c.nsot.standard.com
 spgw.n58435c666e3f.nsot.standard.com
@@ -844,6 +851,7 @@ spgw.nc49906264380.nsot.standard.com
 spgw.nd194197d04ca.nsot.standard.com
 spgw.nd26a348b015d.nsot.standard.com
 spgw.nd91af2b2f373.nsot.standard.com
+spgw.nf2cfc5993e40.nsot.standard.com
 spgw.ntc-e2e-gh44569901253-1.nsot.standard.com
 spgw.prod-clone.nsot.standard.com
 spgw.prod.nsot.standard.com

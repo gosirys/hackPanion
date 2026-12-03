@@ -408,6 +408,7 @@ builderai-ui.st3.rbx.com
 builderai.rbx.com
 builderai.st1.rbx.com
 builderai.st3.rbx.com
+builderci-api-stage.rbx.com
 builderci-api.rbx.com
 builderci-ui.st3.rbx.com
 builderci.rbx.com
@@ -637,6 +638,7 @@ dart-nest.st3.rbx.com
 dashboard.default-tenant.app.iguazio.ml.rbx.com
 dashboard.prod-druid.rocube.rbx.com
 dashboard.sitetest-druid.rocube.rbx.com
+data-infra-health.rbx.com
 data-infra-health.st1.rbx.com
 data-infra-health.st3.rbx.com
 data-ops-ui.st1.rbx.com
@@ -1726,6 +1728,7 @@ service-desk-admin-portal.st1.rbx.com
 service-desk-admin-portal.st3.rbx.com
 services.gametest.roblox.com
 services.roblox.com
+serving-optimizer.prod.ml.rbx.com
 serving.arrikto-private.prod.ml.rbx.com
 setup-ak.roblox.com
 setup-cf.roblox.com

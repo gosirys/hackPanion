@@ -10531,6 +10531,7 @@ esp-jira-01.esp.int.nokia.com
 esp-mail-01.esp.int.nokia.com
 esp-nessus-02.esp.int.nokia.com
 esp-nwinfra-01.nw.int.nokia.com
+esp-splunk-01.esp.int.nokia.com
 esp-webmail-01.esp.int.nokia.com
 esp.cnv.nokia.com
 esp.homecare.saas.nokia.com
@@ -18350,6 +18351,8 @@ prod1-ssl-a.ext.nokia.com
 prod1-ssl-b.ext.nokia.com
 prodb-dac.nokia.com
 prodb-on-about.nokia.com
+product.catalogdev.aut.saas.nokia.com
+product.catalogpreprod.aut.saas.nokia.com
 producthelp.nokia.com
 productsecurity-mcp-dev.int.net.nokia.com
 productsecurity-mcp.int.net.nokia.com
@@ -22926,6 +22929,7 @@ spearheadfeedback.nokia.com
 specs.ext.nokia.com
 spectra.int.net.nokia.com
 spectrum.zina.net.nokia.com
+splunk.int.nokia.com
 spms.ext.net.nokia.com
 spnols.ext.nokia.com
 spo-mcp.nokia.com

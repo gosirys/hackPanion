@@ -9,6 +9,7 @@
 2020adbucky.incident.pages.traderepublic.com
 a2020ad-addons.incident.pages.traderepublic.com
 a2020adbroadcast.incident.pages.traderepublic.com
+abc.test.pages.traderepublic.com
 access-admin.internal.production.traderepublic.com
 access-management-service.data-dev.traderepublic.com
 access-manager.data-dev.traderepublic.com
@@ -158,6 +159,7 @@ grafana.corp.traderepublic.com
 grafana.internal.production.traderepublic.com
 grafana.production.traderepublic.com
 growthbook-proxy.production.traderepublic.com
+hede.hede.pages.traderepublic.com
 hermes.pages.traderepublic.com
 hermesaddon-2020.incident.pages.traderepublic.com
 hubble-eks.internal.corp.traderepublic.com
@@ -351,6 +353,7 @@ tiberius-navigator-dh.internal.production.traderepublic.com
 tiberius-navigator.internal.production.traderepublic.com
 timeline-helper.internal.production.traderepublic.com
 tr-ai-kit.pages.traderepublic.com
+tr-sts.internal.corp.traderepublic.com
 tracecat.security-playground.traderepublic.com
 tracking.traderepublic.com
 trading-infrastructure-metabase.internal.corp.traderepublic.com
