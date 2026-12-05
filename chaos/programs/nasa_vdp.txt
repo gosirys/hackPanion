@@ -14764,6 +14764,7 @@ cddis-gritss-upload.cddis.eosdis.nasa.gov
 cddis-power1.gsfc.nasa.gov
 cddis-power2.gsfc.nasa.gov
 cddis-pub.gsfc.nasa.gov
+cddis-upload.cddis.eosdis.nasa.gov
 cddis.eosdis.nasa.gov
 cddis.gsfc.nasa.gov
 cddis.nasa.gov
@@ -19163,8 +19164,10 @@ devdbs01-tf.ifmp.nasa.gov
 devdell.arc.nasa.gov
 develop.devmaster.nsc.mcp.nasa.gov
 develop.larc.nasa.gov
+develop.mystep.nsc.mcp.nasa.gov
 develop.oset.nsc.mcp.nasa.gov
 develop.star.nsc.mcp.nasa.gov
+developer-dev.ndc.nasa.gov
 developer-uat.ngap.ecs.earthdata.nasa.gov
 developer.earthdata.nasa.gov
 developer.larc.nasa.gov
@@ -58794,6 +58797,7 @@ monitoring.dev-default.clps.nmc.luna.nasa.gov
 monitoring.dev-default.fast.luna.nasa.gov
 monitoring.dev-default.luna.nmc.luna.nasa.gov
 monitoring.dev-default.meraida.nmc.luna.nasa.gov
+monitoring.dev-default.ronson.nmc.az.luna.nasa.gov
 monitoring.dev-default.sparc.appdat.jsc.nasa.gov
 monitoring.dev-default.t2s.nmc.luna.nasa.gov
 monitoring.dev-global.ehp.luna.nasa.gov
@@ -72004,6 +72008,7 @@ ocr14.msfc.nasa.gov
 ocs-es-etrapp.gd.m20.jpl.nasa.gov
 ocs-es-ryan.sops.m20.jpl.nasa.gov
 ocs-es.ccgds.eurc.jpl.nasa.gov
+ocs-es.demo.roc.jpl.nasa.gov
 ocs-es.ectb.awsgw1.jpl.nasa.gov
 ocs-es.eurc-dev.jpl.nasa.gov
 ocs-es.gd.m20.jpl.nasa.gov
@@ -75487,6 +75492,8 @@ pds-esx5.jpl.nasa.gov
 pds-esx6.jpl.nasa.gov
 pds-gamma-engineering.jpl.nasa.gov
 pds-gamma.jpl.nasa.gov
+pds-imaging-dev.jpl.nasa.gov
+pds-imaging-staging.jpl.nasa.gov
 pds-imaging.jpl.nasa.gov
 pds-imaging1.jpl.nasa.gov
 pds-imaging1x.jpl.nasa.gov
@@ -76860,6 +76867,7 @@ ppz-laptop.mdscc.nasa.gov
 ppz-pc.mdscc.nasa.gov
 pqtsvk5ptp16eq.intsvc.cloud.earthdata.nasa.gov
 pr.ccgds.eurc.jpl.nasa.gov
+pr.demo.roc.jpl.nasa.gov
 pr.ectb.awsgw1.jpl.nasa.gov
 pr.ecvnv.awsgw1.jpl.nasa.gov
 pr.eurc-dev.jpl.nasa.gov

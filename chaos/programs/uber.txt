@@ -5838,6 +5838,7 @@ live.central.uber.com
 live.cn-phx2.uber.com
 live.helix-go-webview.uber.com
 live.uber.com
+livekit.development-2-streaming.streaming-network-staging.cloud-native.uber.com
 livekit.europe-west3-staging-rtsp.cloud-native.uber.com
 livekit.oci-dubai.uber.com
 livekit.production-us-west2-streaming.streaming-network.cloud-native.uber.com
@@ -9260,7 +9261,9 @@ south.uber.com
 southsea.mx.dev.uber.com
 soyuz.dev.uber.com
 speedify-directory.development-1-streaming.streaming-network-staging.cloud-native.uber.com
+speedify-directory.development-2-streaming.streaming-network-staging.cloud-native.uber.com
 speedify-ssm.development-1-streaming.streaming-network-staging.cloud-native.uber.com
+speedify-ssm.development-2-streaming.streaming-network-staging.cloud-native.uber.com
 spencerf.dev.uber.com
 spencerf0.dev.uber.com
 spencerf2.dev.uber.com

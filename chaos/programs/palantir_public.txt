@@ -466,6 +466,7 @@ api-troweprice-stage.palantirfoundry.com
 api-troweprice.palantirfoundry.com
 api.brg.sec.palantir.tech
 api.sandbox.training.palantir.com
+apiaryapp.beehive.palantirgov.com
 apld.palantirfoundry.com
 aplomado.palantirgov.com
 aplos-bootcamp.palantirfoundry.com.au
@@ -602,6 +603,7 @@ apse2.staging.teleport.palantir.tech
 apse2.teleport.palantir.tech
 apt-proxy.splunk.staging.palantir.tech
 aptia.palantirfoundry.com
+aptiv.palantirfoundry.com
 apw-11.palantirfoundry.com
 apw-12.palantirfoundry.com
 apw-13.palantirfoundry.com
@@ -788,6 +790,7 @@ at-f.palantirfoundry.com
 at-l.palantirfoundry.com
 at-s.palantirfoundry.com
 at.palantirfoundry.com
+atan-test-mojito.palantirfoundry.com
 atc.palantirfoundry.com
 atd.palantirfoundry.com
 ate.palantirfoundry.com
@@ -1610,6 +1613,7 @@ catania-mgmt.washington.palantircloud.com
 catania-staging.washington.palantircloud.com
 catania.washington.palantircloud.com
 catapult-usgc-2.palantirgov.com
+catcat.palantirfoundry.com
 catena-x.palantirfoundry.com
 catlabs.palantirfoundry.com
 cavalcade-us-1.palantirfoundry.com
@@ -1640,6 +1644,7 @@ ccl.palantirfoundry.co.uk
 ccmc.palantirfoundry.com
 ccnd-care-authorization.ospilot.palantirgov.com
 ccnd-med-docs.ospilot.palantirgov.com
+cco-care-operations.ospilot.palantirgov.com
 ccomtl.palantirfoundry.com
 cdao-mss-open-dagir-usgc-2.palantirgov.com
 cdata.palantirfoundry.com
@@ -1849,6 +1854,7 @@ civetta.palantirfoundry.com
 civicacgc-sandbox.palantirfoundry.com
 civiltechnology.palantirfoundry.com
 ck.palantirfoundry.com
+cla-production.palantirfoundry.com
 cla.palantir.com
 cla.palantirfoundry.com
 cla.staging.palantir.build
@@ -1866,6 +1872,7 @@ clavicle.palantircloud.com
 clayco.palantirfoundry.com
 cleanova.palantirfoundry.com
 clear.palantirfoundry.com
+clearchanneloutdoor.palantirfoundry.com
 clearskyconnect.palantirfoundry.com
 cleohpatra-sandbox.palantirfoundry.com
 clevelandcliffs.palantirfoundry.com
@@ -2169,6 +2176,7 @@ containers-vargueno-acr.palantircloud.com
 containers-vargueno.palantircloud.com
 containers-velarium.palantirfoundry.com
 containers-vltava-olearia.palantircloud.com
+containers-waddle.palantirfoundry.com
 containers-wisp.palantirfoundry.com
 containers-woodruff.palantirgov.com
 containers.trivial.corp.palantir.tech
@@ -2237,6 +2245,7 @@ covea.palantirfoundry.fr
 coventry.palantirfoundry.co.uk
 coviasolutions.palantirfoundry.com
 covid19.palantirfoundry.com
+covoltpower.palantirfoundry.com
 cowboy-engagement-reports.alpha.palantirgov.com
 cp-hub-us-dev-1.palantircloud.com
 cp-lowside.palantirfoundry.co.uk
@@ -2404,6 +2413,7 @@ danube-fbum-dev-staging.palantircloud.com
 danube-mgmt-staging.palantircloud.com
 danube-mgmt.palantircloud.com
 danube-ouroboros.palantircloud.com
+danube-palsec-lora-test.palantircloud.com
 danube-peering-mgmt-staging.palantircloud.com
 danube-peering-staging.palantircloud.com
 danube-prod2.palantircloud.com
@@ -4250,6 +4260,7 @@ itar.docker.us-west-1.external.palantir.build
 itar.docker.us-west-1.external.staging.palantir.build
 itctest.palantirgov.com
 ivadolabs.palantirfoundry.com
+ivc.palantirfoundry.com
 iwcreadiness.greendot.palantirgov.com
 j4cap.palantirfoundry.com
 jaapi-compute.palantirgov.com
@@ -4986,6 +4997,7 @@ lyondellbasell.palantirfoundry.com
 macademia.palantirfoundry.com
 machindustries.palantirgov.com
 machitis.palantirfoundry.com
+maco-fdmo.palantirfoundry.com
 maestro-argonot.staging.palantir.tech
 maestro.staging.palantir.tech
 magellan.palantir.tech
@@ -6499,6 +6511,7 @@ pozzolana.palantirgov.com
 ppds.palantirfoundry.co.uk
 ppg.palantirfoundry.com
 pplcorp.palantirfoundry.com
+pq.palantir.com
 pra.palantirfoundry.com
 prattindustries.palantirfoundry.com
 prattwhitney.palantirfoundry.com
@@ -6773,6 +6786,7 @@ raw.github.palantir.build
 raytheon.palantirgov.com
 rayus.palantirfoundry.com
 rayus2.palantirfoundry.com
+rba-dev.trout.palantirfoundry.com
 rbc-nba.palantirfoundry.com
 rbc-support.palantirfoundry.com
 rbc.palantirfoundry.com
@@ -6881,6 +6895,7 @@ reporter.palantir.tech
 repro-agate.palantirfoundry.com
 repro-ametrine.palantirfoundry.com
 repro-brick.palantirfoundry.com
+repro-chalet.palantirfoundry.com
 repro-cork.palantirfoundry.com
 repro-dalgona.palantirfoundry.com
 repro-dolm.palantirfoundry.com
@@ -6893,6 +6908,7 @@ repro-peacock.palantirfoundry.com
 repro-perlite.palantirfoundry.com
 repro-petunia.palantirfoundry.com
 repro-pool.palantirfoundry.com
+repro-skyblue-production.palantirfoundry.com
 repro-spoonbill.palantirfoundry.com
 repro-tektite.palantirfoundry.com
 repro-uk.palantirfoundry.com
@@ -7369,6 +7385,7 @@ sandboxes-valbona.palantirfoundry.com
 sandboxes-vargueno.palantircloud.com
 sandboxes-velarium.palantirfoundry.com
 sandboxes-velvet.palantirfoundry.com
+sandboxes-waddle.palantirfoundry.com
 sandboxes-whirl.washington.palantircloud.com
 sandboxes-wisp.palantirfoundry.com
 sandboxes-woodruff.palantirgov.com
@@ -8456,6 +8473,7 @@ twist.palantirfoundry.com
 twocircles.palantirfoundry.com
 txtav.palantirfoundry.com
 txtest01.palantirfoundry.com
+tycho.palantirfoundry.com
 tyrian-compute.palantircloud.com
 tyrian-container-registry-staging.palantircloud.com
 tyrian-container-registry.palantircloud.com
@@ -8928,6 +8946,10 @@ vueling.palantirfoundry.com
 wabi.palantirfoundry.com
 wac.palantir.tech
 wac.staging.palantir.tech
+waddle-compute.palantirfoundry.com
+waddle-container-registry.palantirfoundry.com
+waddle-containers.palantirfoundry.com
+waddle.palantirfoundry.com
 wafer.palantirfoundry.com
 waiker.palantirfoundry.com
 wakefern.palantirfoundry.com

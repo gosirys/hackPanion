@@ -3693,6 +3693,7 @@ endorse.indeed.com
 engage.indeed.com
 engineering-portal.mcp.access.indeed.com
 engineering-qa.indeed.com
+engineering-ro-portal.mcp.access.indeed.com
 engineering.indeed.com
 enterprise-eda-agnes-amd.awscmh2.k8s.indeed.tech
 enterprise-eda-agnes-amd.awscmhqa2.k8s.indeed.tech
@@ -8730,6 +8731,7 @@ no.canary.indeed.com
 no.conv.indeed.com
 no.indeed.com
 no.smartapply.indeed.com
+noa-rs-unsubscribe.indeed.com
 noa.indeed.com
 nodebird.awscmhqa2.k8s.indeed.tech
 nodebird.awscmhqa3.k8s.indeed.tech
@@ -9412,6 +9414,7 @@ prizmdoc-service.awscmh5.k8s.indeed.tech
 prizmdoc-service.awscmh6.k8s.indeed.tech
 prizmdoc-service.awscmhqa4.k8s.indeed.tech
 prizmdoc-service.awscmhqa5.k8s.indeed.tech
+prizmdoc-service.awsdca3.k8s.indeed.tech
 prizmdoc-service.awsdub2.k8s.indeed.tech
 prizmdoc-service.awsnrt3.k8s.indeed.tech
 prizmdoc-service.awspdx2.k8s.indeed.tech

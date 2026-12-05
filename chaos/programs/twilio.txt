@@ -3926,6 +3926,8 @@ webhooks.ashburn.stage-ie1.twilio.com
 webhooks.ashburn.stage-us1.twilio.com
 webhooks.ashburn.us1.twilio.com
 webhooks.au1.twilio.com
+webhooks.br1.twilio.com
+webhooks.de1.twilio.com
 webhooks.dev-us1.twilio.com
 webhooks.dev-us2.twilio.com
 webhooks.dev.twilio.com
@@ -3935,16 +3937,20 @@ webhooks.dublin.stage-au1.twilio.com
 webhooks.dublin.stage-ie1.twilio.com
 webhooks.dublin.stage-us1.twilio.com
 webhooks.dublin.us1.twilio.com
+webhooks.eu1.twilio.com
 webhooks.frankfurt.au1.twilio.com
 webhooks.frankfurt.ie1.twilio.com
 webhooks.frankfurt.us1.twilio.com
 webhooks.ie1.twilio.com
+webhooks.jp1.twilio.com
+webhooks.jp2.twilio.com
 webhooks.osaka.au1.twilio.com
 webhooks.osaka.ie1.twilio.com
 webhooks.osaka.us1.twilio.com
 webhooks.sao-paulo.au1.twilio.com
 webhooks.sao-paulo.ie1.twilio.com
 webhooks.sao-paulo.us1.twilio.com
+webhooks.sg1.twilio.com
 webhooks.singapore.au1.twilio.com
 webhooks.singapore.ie1.twilio.com
 webhooks.singapore.us1.twilio.com
@@ -3969,6 +3975,7 @@ webhooks.umatilla.dev-us2.twilio.com
 webhooks.umatilla.ie1.twilio.com
 webhooks.umatilla.us1.twilio.com
 webhooks.us1.twilio.com
+webhooks.us2.twilio.com
 webinars.twilio.com
 webmail.twilio.com
 website.twilio.com

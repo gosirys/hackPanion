@@ -11523,6 +11523,7 @@ colbert.physics.harvard.edu
 coldfront-dev.rc.fas.harvard.edu
 coldfront-qa.rc.fas.harvard.edu
 coldfront-v2.rc.fas.harvard.edu
+coldfront.dev.rc.fas.harvard.edu
 coldfront.rc.fas.harvard.edu
 cole.hul.harvard.edu
 colecrawford.share.library.harvard.edu
@@ -20720,6 +20721,7 @@ departments.fas.harvard.edu
 dependant.huhs.harvard.edu
 dependant.uhs.harvard.edu
 dependent.huhs.harvard.edu
+depfix.sparkster2.hks.harvard.edu
 depinho--m417.dfci.harvard.edu
 deployment-qa.hz.lib.harvard.edu
 deployment.dev.lib.harvard.edu
@@ -70141,6 +70143,7 @@ itportal.hrca.harvard.edu
 itportal.hsl.harvard.edu
 itportal2.hsl.harvard.edu
 itqstormdcp01.med.harvard.edu
+itqstormdcp03.med.harvard.edu
 itransport.tch.harvard.edu
 itransportprod.tch.harvard.edu
 itrdkx2p01.kvm.med.harvard.edu
@@ -70223,6 +70226,9 @@ itt-lammus-rws.hcl.harvard.edu
 itt-liontest.hcl.harvard.edu
 itt-loanad-mlp.hcl.harvard.edu
 itt-testimac.hcl.harvard.edu
+ittaplibmdcp01.med.harvard.edu
+ittaplibmdcp02.med.harvard.edu
+ittaplibp01.med.harvard.edu
 ittrmt01.med.harvard.edu
 itunes.dce.harvard.edu
 itunes.extension.harvard.edu
@@ -79133,6 +79139,7 @@ mcps3s1pd1.mgh.harvard.edu
 mcr-unsecure-v3151.tch.harvard.edu
 mcr-unsecure-v3152.tch.harvard.edu
 mcra03fwpxy1-ext.tch.harvard.edu
+mcra03voiprt2.tch.harvard.edu
 mcra04chokert1-et25.tch.harvard.edu
 mcra04chokert1-et26.tch.harvard.edu
 mcra04chokert1-et49-1.tch.harvard.edu
@@ -92074,6 +92081,7 @@ pwdhook2.stage.iam.harvard.edu
 pweb.cfa.harvard.edu
 pweb.gws.cfa.harvard.edu
 pweb8.cfa.harvard.edu
+pweb8.gws.cfa.harvard.edu
 pwned.harvard.edu
 pwreset.law.harvard.edu
 pwrmgmtsys3.mgh.harvard.edu
@@ -92392,6 +92400,7 @@ quagaar.cfa.harvard.edu
 quagaartoo.cfa.harvard.edu
 quagga.bwh.harvard.edu
 quake.fas.harvard.edu
+quakeview4d.fas.harvard.edu
 quality.bwh.harvard.edu
 qualtrics.harvard.edu
 quango.cfa.harvard.edu
@@ -93289,6 +93298,7 @@ rc-fs-mgmt-8.tch.harvard.edu
 rc-fs-mgmt-9.tch.harvard.edu
 rc-fs-mgmt.tch.harvard.edu
 rc-fs-nfs.tch.harvard.edu
+rc-fs-nist.tch.harvard.edu
 rc-fs-s3.tch.harvard.edu
 rc-fs-smbenc.tch.harvard.edu
 rc-fs.tch.harvard.edu
@@ -109383,6 +109393,8 @@ uvwagner.med.harvard.edu
 uwanda.mgh.harvard.edu
 uwibami.eecs.harvard.edu
 uwpress.org.ezp-prod1.hul.harvard.edu
+uwvm-api.dev.aws.itsec.harvard.edu
+uwvm.dev.aws.itsec.harvard.edu
 uxanddiscovery.library.harvard.edu
 uxdiscovery.library.harvard.edu
 uzumaki.mgh.harvard.edu
@@ -141802,6 +141814,7 @@ www.mbhpcn23-idrac.mgh.harvard.edu
 www.mbhpcn24-idrac.mgh.harvard.edu
 www.mbintranet.mgh.harvard.edu
 www.mblocal.mgh.harvard.edu
+www.mbpd.mgh.harvard.edu
 www.mbqr.mgh.harvard.edu
 www.mbsr2-dev.mgh.harvard.edu
 www.mbsr2-sandbox.mgh.harvard.edu

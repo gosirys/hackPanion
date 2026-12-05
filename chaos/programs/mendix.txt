@@ -377,6 +377,8 @@ e5a5600cb20c4852b222bc732290656f-kb-euc.bdt.rnd.mendix.com
 ead685392abb4115bc3945629279a0b6-kb-euc.bdt.rnd.mendix.com
 eaf59c8611eb4071b63e076f3c710a6b-kb-euc.bdt.rnd.mendix.com
 eastus-container-registry-data.mendix.com
+ebbo-e2e-5f89c50798-destination.eventbroker.mendix.com
+ebbo-e2e-5f89c50798-source.eventbroker.mendix.com
 ecosystem.home.mendix.com
 ecr-login.gp-admin.deploy.rnd.mendix.com
 elite.mendix.com
@@ -1039,6 +1041,8 @@ wildcard.test.api.mendix.com
 wildcard.test2-fed.deploy.rnd.mendix.com
 wm.home.dev.mendix.com
 world.mendix.com
+ws-cap-np4-db7fc922.eventbroker.mendix.com
+ws-cap-np5-db7fc922.eventbroker.mendix.com
 ws-iso-np4-single-3f807f19.eventbroker.mendix.com
 ws-iso-np4-striped-3f807f19.eventbroker.mendix.com
 ws-iso-np5-single-3f807f19.eventbroker.mendix.com

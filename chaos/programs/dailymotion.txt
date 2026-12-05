@@ -1036,6 +1036,7 @@ bff-api-427.ci.dailymotion.com
 bff-api-428.ci.dailymotion.com
 bff-api-429.ci.dailymotion.com
 bff-api-430.ci.dailymotion.com
+bff-api-431.ci.dailymotion.com
 bff-api-432.ci.dailymotion.com
 bff-api-433.ci.dailymotion.com
 bff-api-434.ci.dailymotion.com
@@ -4260,10 +4261,12 @@ inrs2018.dailymotion.com
 inside.dailymotion.com
 inside.dev.dailymotion.com
 inspector-storage-europewest1.dmxleo.com
+inspector-storage-gcp-europe-west4.stg.data.dailymotion.com
 inspector-storage-prod-aws-ap-south-1.dmxleo.com
 inspector-storage-prod-aws-eu-west-1.dmxleo.com
 inspector-storage-prod-aws-us-east-2.dmxleo.com
 inspector-storage-prod-aws-us-west-2.dmxleo.com
+inspector-storage-prod-gcp-europe-west4.data.dailymotion.com
 inspector-storage-prod-onprem-dc3.dmxleo.com
 inspector-storage-prod-onprem-ix7.dmxleo.com
 inspector-storage-prod-onprem-nyc.dmxleo.com
@@ -5726,6 +5729,7 @@ leo-data-api-prod.gcp.dailymotion.com
 leo-data-api-stg.gcp.dailymotion.com
 leo-data-api.data.dailymotion.com
 leo-data-api.stg.data.dailymotion.com
+leo-delivery-diagnostic.data.dailymotion.com
 leo-dsp-cookie-matching-245.adtech.ci.dailymotion.com
 leo-dsp-cookie-matching-291.adtech.ci.dailymotion.com
 leo-dsp-cookie-matching-292.adtech.ci.dailymotion.com
@@ -8865,6 +8869,8 @@ style.stage-69.dailymotion.com
 style.stage-70.dailymotion.com
 suggestivity-compare.data.dailymotion.com
 suggestivity-score-viewer.data.dailymotion.com
+supply-allocation-api-adtech-eu-west1.k8s.dm.gg
+supply-allocation-api-staging-adtech-eu-west1.k8s.dm.gg
 sv4.dailymotion.com
 sv6.dailymotion.com
 sv6.vpn.dailymotion.com
@@ -8972,6 +8978,7 @@ ty4.dailymotion.com
 ty4.vpn.dailymotion.com
 u.update.dailymotion.com
 u003espeedtest.geo.dmcdn.net
+udc-social-europe-west4.data.dailymotion.com
 udc-social-europe-west4.stg.data.dailymotion.com
 uf-batch-ew1-staging.gcp.dailymotion.com
 uf-batch-ew1.gcp.dailymotion.com

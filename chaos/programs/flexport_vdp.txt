@@ -28,6 +28,7 @@ apibeta.flexport.com
 apidocs.flexport.com
 apidocsold.flexport.com
 app-beta.flexport.com
+app-onebox.flexport.com
 app.dev.rossum.flexport.com
 app.flexport.com
 app.prod2.rossum.flexport.com
@@ -41,6 +42,7 @@ assets.atlas.flexport.com
 assets.core.flexport.com
 assets.flexport.com
 assets.stagingcore.flexport.com
+assets.trade.flexport.com
 astro-sandbox.data-eng.flexport.com
 astro.data-eng.flexport.com
 atlas.flexport.com
@@ -90,6 +92,7 @@ core.proserve-sandbox.infra-prod.eng.flexport.com
 core.proserve-sandbox.infra-prod.eng.transmissionapp.com
 core.shared-dev-1.infra-dev.eng.transmissionapp.com
 corp.flexport.com
+crossdock-portal-beta.flexport.com
 crossdock-portal.flexport.com
 crossdockportal.flexport.com
 custom-hostnames-fallback-origin.identity-dev.flexport.com
@@ -412,6 +415,7 @@ static.flexport.com
 static.freight-explorer.flexport.com
 static.iam.flexport.com
 static.staging.flexport.com
+static.trade.flexport.com
 static.wms.flexport.com
 status.flexport.com
 status.fulfillment.flexport.com
@@ -435,6 +439,7 @@ test-cn.flexport.com
 test-de.flexport.com
 test-portal.flexport.com
 test-www.flexport.com
+test.cloudflare-lab.flexport.com
 testimonials.flexport.com
 th.flexport.com
 theseus.flexport.com

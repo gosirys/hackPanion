@@ -661,6 +661,7 @@ ca2-prd-encryption-brinks-coins.services.rabobank.nl
 ca2-prd-encryption-brinks-dgv.services.rabobank.nl
 ca2-prd-encryption-evry-notes.services.rabobank.nl
 ca2-prd-encryption-sbp-balancesheetreport.rabobank.nl
+ca2-prd-encryption-sbp-balancesheetreport.service.rabobank.nl
 ca2-prd-encryption-sbp-fnrs.services.rabobank.nl
 ca2-prd-sign-api.services.rabobank.nl
 ca2-prd-sign-ftm.services.rabobank.nl
@@ -2991,6 +2992,7 @@ tenant1.calls.rabobank.nl
 tenant1.developer.rabobank.nl
 test-nl-api-src.rabobank.com
 test-nl-api.rabobank.com
+test-otel.rabobank.com
 test.acorn.rabobank.com
 test.content.intern.rabobank.nl
 test.rabobank.com
@@ -3084,6 +3086,7 @@ trx-assets-verification.rabobank.nl
 trx-assets.rabobank.nl
 tst-forwarder.rabobank.nl
 tst.acorn.rabobank.com
+tst.bankers-assist.rabobank.com
 tst.solace-aggregator.rabobank.com
 twp.rabobank.nl
 uaa.sys.cfd05.rabobank.nl
@@ -3530,6 +3533,7 @@ www.time2grow.rabobank.nl
 www.trace.rabobank.com
 www.trackingapi-client.cloudbrsit.rabobank.com
 www.transmit-idb-prod.rabobank.nl
+www.tst.bankers-assist.rabobank.com
 www.tst.solace-aggregator.rabobank.com
 www.uam-enrollment-service.prod.rabobank.nl
 www.uat.bankers-assist.rabobank.com

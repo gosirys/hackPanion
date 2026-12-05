@@ -12410,6 +12410,7 @@ cloud-ops-prd-rogue-one.cgrtbprduse2.iks2.a.intuit.com
 cloud-ops-prd-rogue-one.cgrtbprdusw2.iks2.a.intuit.com
 cloud-ops-prd-sm-iks2-overcapacity.cgmoneyprduse2.iks2.a.intuit.com
 cloud-ops-prd-sm-iks2-overcapacity.cgmoneyprdusw2.iks2.a.intuit.com
+cloud-ops-prd-test-noorie15jul.ipdevintppdusw2.iks2-dev.a.intuit.com
 cloud-ops-prd-test-sre-c3po-service.cgtaxproduse2.iks2.a.intuit.com
 cloud-ops-prd-test-sre-c3po-service.cgtaxprodusw2.iks2.a.intuit.com
 cloud-ops-prd-test-ssl-asterias.techpippdusw2.iks2.a.intuit.com
@@ -12456,6 +12457,7 @@ cloud-ops-stg-rogue-one.cgrtbprduse2.iks2.a.intuit.com
 cloud-ops-stg-rogue-one.cgrtbprdusw2.iks2.a.intuit.com
 cloud-ops-stg-sm-iks2-overcapacity.cgmoneyprduse2.iks2.a.intuit.com
 cloud-ops-stg-sm-iks2-overcapacity.cgmoneyprdusw2.iks2.a.intuit.com
+cloud-ops-stg-test-noorie15jul.ipdevintppdusw2.iks2-dev.a.intuit.com
 cloud-ops-stg-test-ssl-asterias.techpippdusw2.iks2.a.intuit.com
 cloud-ops-stg-vep-overcapacity.vepprduse2.iks2.a.intuit.com
 cloud-ops-stg-vep-overcapacity.vepprdusw2.iks2.a.intuit.com
@@ -13083,6 +13085,7 @@ cluster-243f9573-a922-4.idps.intuit.com
 cluster-244459c9-fb94-4.idps.intuit.com
 cluster-245ab50c-d372-4.idps.intuit.com
 cluster-24bb8fac-a78d-4.idps.intuit.com
+cluster-24c1114d-cfbc-4.idps.intuit.com
 cluster-24d2acae-e5be-4.idps.intuit.com
 cluster-24d8a9cb-28f0-4.idps.intuit.com
 cluster-24d8aad9-01b0-4.idps.intuit.com
@@ -14327,6 +14330,7 @@ cluster-8355b6e0-6846-4.idps.intuit.com
 cluster-8377e32d-6970-4.idps.intuit.com
 cluster-837f6513-b4b1-4.idps.intuit.com
 cluster-8396713a-f229-4.idps.intuit.com
+cluster-83a91874-01bc-4.idps.intuit.com
 cluster-83aa2964-37d4-4.idps.intuit.com
 cluster-83b4c591-298b-4.idps.intuit.com
 cluster-83ce4a74-42e4-4.idps.intuit.com
@@ -48129,6 +48133,7 @@ legacyevsha1test.intuit.com
 legacytexasbankonline.flb.intuit.com
 legal.artifactory-us-west.a.intuit.com
 legal.artifactory.a.intuit.com
+legobff-east.intuit.com
 lemoney-dashboard.f1ilb.payments.intuit.com
 lemoney.intuit.com
 lemoney.payments.a.intuit.com
@@ -51073,6 +51078,7 @@ money-e2e-paaf.paymentppdusw2.iks2.a.intuit.com
 money-e2e-payments-csr.paymentppduse2.iks2.a.intuit.com
 money-e2e-payments-csr.paymentppdusw2.iks2.a.intuit.com
 money-finrisk-prd-fintech-hub-backend.paymentprdpciusw2.iks2.a.intuit.com
+money-finrisk-prd-unified-risk-data-svc.paymentprduse2.iks2.a.intuit.com
 money-finrisk-prd-unified-risk-data-svc.paymentprdusw2.iks2.a.intuit.com
 money-finrisk-stg-unified-risk-data-svc.paymentprduse2.iks2.a.intuit.com
 money-finrisk-stg-unified-risk-data-svc.paymentprdusw2.iks2.a.intuit.com
@@ -84709,6 +84715,7 @@ test-noor23jan.a.intuit.com
 test-noor7jun.intuit.com
 test-noorie-6oct--0313708.ipdevintppdusw2.iks2-dev.a.intuit.com
 test-noorie.a.intuit.com
+test-noorie15jul--0823848.ipdevintppdusw2.iks2-dev.a.intuit.com
 test-noorsan1.intuit.com
 test-oil-e2e-update.iksm-test-lili2.iks.a.intuit.com
 test-oil-prd-update.iksm-test-lili2.iks.a.intuit.com

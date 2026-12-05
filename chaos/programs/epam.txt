@@ -3153,6 +3153,8 @@ energy-explorer-demo.gcp.gnrg-osdu.projects.epam.com
 energy.lab.epam.com
 engxhi-form-prod.greenhouse.lab.epam.com
 engxhi-form.greenhouse.lab.epam.com
+engxhi-linkbuilder.greenhouse.lab.epam.com
+engxhi-links.greenhouse.lab.epam.com
 engxhi-panel.greenhouse.lab.epam.com
 engxhi-probe.greenhouse.lab.epam.com
 entportalmsq.epam.com
@@ -3299,6 +3301,7 @@ epm-snps.projects.epam.com
 epm-sso.projects.epam.com
 epm-ssys.projects.epam.com
 epm-staf.projects.epam.com
+epm-trad-ant-stg.eu.azure.epm-iass.projects.epam.com
 epm-wpm.projects.epam.com
 epm0.epm-osdu.projects.epam.com
 epmctc-public.minsk.epam.com
@@ -5556,6 +5559,7 @@ opensearch-v6-500.aws.radar.stage.epam.com
 opensearch-v6-501.aws.radar.stage.epam.com
 opensearch-v6-503.aws.radar.stage.epam.com
 opensearch-v6-504.aws.radar.stage.epam.com
+opensearch-v6-505.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -6509,6 +6513,14 @@ qa-bt-2105-b2b-spa.aws-test-env.pypl-hbfc.projects.epam.com
 qa-bt-2105-b2c-spa.aws-test-env.pypl-hbfc.projects.epam.com
 qa-bt-2105-b2c.aws-test-env.pypl-hbfc.projects.epam.com
 qa-bt-2205-b2c.aws-test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2b-oms.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2b-spa-oms.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2b-spa.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2c-oms.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2c-spa-oms.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2c-spa.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2c.test-env.pypl-hbfc.projects.epam.com
+qa-bt-demo.test-env.pypl-hbfc.projects.epam.com
 qa-cd.hca.azure.epmc-stc.projects.epam.com
 qa-cm.hca.azure.epmc-stc.projects.epam.com
 qa-competency.epm-tmc.projects.epam.com
@@ -6536,6 +6548,14 @@ qa-prism.delivery.epam.com
 qa-rest-2105-b2b-spa.aws-test-env.pypl-hbfc.projects.epam.com
 qa-rest-2205-b2b-spa.aws-test-env.pypl-hbfc.projects.epam.com
 qa-rest-2205-b2c-spa.aws-test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2b-oms.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2b-spa-oms.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2b-spa.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2b.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2c-oms.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2c-spa.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2c.test-env.pypl-hbfc.projects.epam.com
+qa-rest-demo.test-env.pypl-hbfc.projects.epam.com
 qa-rules-self-service.epm-isdp.projects.epam.com
 qa-scheduler.pipeline.epm-for.projects.epam.com
 qa-seq.payments.lab.epam.com
@@ -6930,6 +6950,7 @@ self-service-app.epm-isdp.projects.epam.com
 self-service.app.epam.com
 semantic-search.aida-demo.lab.epam.com
 semanticbridge-dev.epm-know.projects.epam.com
+semanticbridge-old.epm-know.projects.epam.com
 semanticbridge-stage.epm-know.projects.epam.com
 semanticbridge.epm-know.projects.epam.com
 semanticbridge.lab.epam.com
@@ -6957,6 +6978,7 @@ shipment-dev.lab.epam.com
 shipment.lab.epam.com
 showcase.epam.com
 si-demo.poc.hca.azure.epmc-stc.projects.epam.com
+sidebar-sa-dev.hca.azure.epmc-stc.projects.epam.com
 sidekiq.epam.staging-smartlocker.lab.epam.com
 siem.epam.com
 sign.epam.com
@@ -7951,9 +7973,11 @@ watchtower-matrix.greenhouse.lab.epam.com
 watchtower-unified.greenhouse.lab.epam.com
 watchtower.epm-thm.projects.epam.com
 wave-eu.test.wm.lab.epam.com
+wca-feedback-check.greenhouse.lab.epam.com
 wca-feedback-prod.greenhouse.lab.epam.com
 wca-feedback-test.greenhouse.lab.epam.com
 wca-feedback-worker-test.greenhouse.lab.epam.com
+wca-feedback-worker.greenhouse.lab.epam.com
 wca-feedback.greenhouse.lab.epam.com
 wca-to.greenhouse.lab.epam.com
 wcmsq.epam.com

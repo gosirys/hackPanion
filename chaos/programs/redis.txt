@@ -1131,6 +1131,7 @@ cluster.anujak.demo.redislabs.com
 cluster.yacine-default.demo.redislabs.com
 cluster1.openshift.qa.redislabs.com
 cm-ops-hub-internal.cloud-ops-engineering.sm-qa.qa.redislabs.com
+cm-reviewer-internal.cm-reviewer.sm-qa.qa.redislabs.com
 concourse-stage.edu.redislabs.com
 concourse.edu.redislabs.com
 connect.redislabs.com
@@ -2177,6 +2178,7 @@ oss-cluster-dvora.cto.redislabs.com
 oss-search-dvora.cto.redislabs.com
 oss.redis.com
 oss.redislabs.com
+otel.cto.redislabs.com
 otlp.security.redislabs.com
 pages.brewdis.demo.redislabs.com
 pages.demo.redislabs.com

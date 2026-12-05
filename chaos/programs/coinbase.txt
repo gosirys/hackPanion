@@ -466,11 +466,15 @@ feed.exchange.coinbase.com
 filetransfer.coinbase.com
 fix-direct.prime.coinbase.com
 fix-md.prime.coinbase.com
+fix-ord-dr.exchange.coinbase.com
 fix-ord-dr.sandbox.exchange.coinbase.com
+fix-ord.exchange.coinbase.com
 fix-ord.sandbox.exchange.coinbase.com
 fix-public.sandbox.prime.coinbase.com
 fix-public.sandbox.pro.coinbase.com
+fix-us-dr.dma.prime.coinbase.com
 fix-us-dr.dma.sandbox.prime.coinbase.com
+fix-us.dma.prime.coinbase.com
 fix-us.dma.sandbox.prime.coinbase.com
 fix.exchange.coinbase.com
 fix.international.coinbase.com
@@ -1015,6 +1019,7 @@ worldchain-testnet-k8s-dev.cbhq.net
 worldchain-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 worldpay-authed.coinbase.com
 worldpay-callback.coinbase.com
+ws-api.coinbase.com
 ws-direct.exchange.coinbase.com
 ws-feed-public.sandbox.exchange.coinbase.com
 ws-feed-public.sandbox.prime.coinbase.com

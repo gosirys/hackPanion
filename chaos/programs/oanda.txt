@@ -822,6 +822,7 @@ lrejman-nginx-internal.k8s-nonprod-observability-cluster-1.i.gcp.oanda.com
 lrejman-nginx-internal.k8s-stg-asne1.s.gcp.oanda.com
 lrejman-nginx-internal.k8s-stg-euw3.s.gcp.oanda.com
 lrejman-nginx-internal.k8s-stg-usc1.s.gcp.oanda.com
+lrejman-nginx-internal.k8s-uat-asne1.u.gcp.oanda.com
 lrejman-nginx-internal.k8s-uat-euw3.u.gcp.oanda.com
 lrejman-nginx-internal.k8s-uat-usc1.u.gcp.oanda.com
 lrejman-nginx-internal.oanda-nonprod-observability-cluster-1.i.gcp.oanda.com
@@ -852,6 +853,7 @@ lrejman-traefik-internal.k8s-prod-use4.p.gcp.oanda.com
 lrejman-traefik-internal.k8s-stg-asne1.s.gcp.oanda.com
 lrejman-traefik-internal.k8s-stg-euw3.s.gcp.oanda.com
 lrejman-traefik-internal.k8s-stg-usc1.s.gcp.oanda.com
+lrejman-traefik-internal.k8s-uat-asne1.u.gcp.oanda.com
 lrejman-traefik-internal.k8s-uat-euw3.u.gcp.oanda.com
 lrejman-traefik-internal.k8s-uat-usc1.u.gcp.oanda.com
 lrejman-traefik-internal.oanda-nonprod-observability-cluster-1.i.gcp.oanda.com
@@ -875,6 +877,7 @@ lrejman-traefik-nginx-internal.k8s-nonprod-observability-cluster-1.i.gcp.oanda.c
 lrejman-traefik-nginx-internal.k8s-stg-asne1.s.gcp.oanda.com
 lrejman-traefik-nginx-internal.k8s-stg-euw3.s.gcp.oanda.com
 lrejman-traefik-nginx-internal.k8s-stg-usc1.s.gcp.oanda.com
+lrejman-traefik-nginx-internal.k8s-uat-asne1.u.gcp.oanda.com
 lrejman-traefik-nginx-internal.k8s-uat-euw3.u.gcp.oanda.com
 lrejman-traefik-nginx-internal.k8s-uat-usc1.u.gcp.oanda.com
 lrejman-traefik-nginx-internal.oanda-nonprod-observability-cluster-1.i.gcp.oanda.com
@@ -888,6 +891,7 @@ mail.oanda.com
 mail.tms.pl
 mailauth.tms.pl
 mailer.tms.pl
+mailhog.k8s-stg-euw3.s.gcp.oanda.com
 mailhog.k8s-uat-euw3.u.gcp.oanda.com
 maintenance.oanda.jp
 marketplace.oanda.com
@@ -1086,7 +1090,9 @@ oj-quotes.k8s-stg-asne1.s.gcp.oanda.com
 oj-st-ojw.k8s-prod-asne1.p.gcp.oanda.com
 oj-st-ojw.k8s-stg-asne1.s.gcp.oanda.com
 oj.oanda.com
+onboarding-oanda.k8s-stg-euw3.s.gcp.oanda.com
 onboarding-oanda.k8s-uat-euw3.u.gcp.oanda.com
+onboarding-tms.k8s-stg-euw3.s.gcp.oanda.com
 onboarding-tms.k8s-uat-euw3.u.gcp.oanda.com
 onboarding.oanda.com
 one.auth.oanda.com
@@ -1315,6 +1321,7 @@ promo.ftmo.oanda.com
 proptrader-dashboard.oanda.com
 proptrader-help.oanda.com
 proptrader.oanda.com
+proxy.k8s-stg-euw3.s.gcp.oanda.com
 proxy.k8s-uat-euw3.u.gcp.oanda.com
 proxy.tms.pl
 push-honor.k8s-dev-asne1.d.gcp.oanda.com
@@ -1809,6 +1816,7 @@ test.vault-cluster-4-prod.i.gcp.oanda.com
 testapp.k8s-dev-euw3.d.gcp.oanda.com
 testapp.k8s-dev-usc1.d.gcp.oanda.com
 testapp.k8s-uat-usc1.u.gcp.oanda.com
+testklientdoswiadczony.k8s-stg-euw3.s.gcp.oanda.com
 testklientdoswiadczony.k8s-uat-euw3.u.gcp.oanda.com
 testklientdoswiadczony.tms.pl
 tick-blender-service-fxds.k8s-prod-use4.p.gcp.oanda.com
@@ -1873,7 +1881,9 @@ tms-savequotes-live.k8s-uat-euw3.u.gcp.oanda.com
 tms-savequotes.oanda-live-fx-dmz-cluster-2.gcp.oanda.com
 tms-savequotes.oanda-stglive-fx-dmz-cluster-1.gcp.oanda.com
 tms-savequotes.oanda-uat-fx-dmz-cluster-2.gcp.oanda.com
+tms-web-lpeu.k8s-stg-euw3.s.gcp.oanda.com
 tms-web-lpeu.k8s-uat-euw3.u.gcp.oanda.com
+tmsbrokers.k8s-stg-euw3.s.gcp.oanda.com
 tmsbrokers.k8s-uat-euw3.u.gcp.oanda.com
 tmsengage.oanda.com
 tomcat-omd-uat.apps.p.gcp.oanda.com
@@ -2354,6 +2364,8 @@ vault-nonprod-active.apps.i.gcp.oanda.com
 vault-nonprod-standby.apps.i.gcp.oanda.com
 vault-prod-active.apps.i.gcp.oanda.com
 vault-prod-standby.apps.i.gcp.oanda.com
+vault-test.vaultc-dev-cluster.d.gcp.oanda.com
+vault-test.vaultc-dev-dr-cluster.d.gcp.oanda.com
 vault-test.vaultc-nonprod-cluster.i.gcp.oanda.com
 vault-ui.vault-cluster-1-nonprod.i.gcp.oanda.com
 vault-ui.vault-cluster-1-prod.i.gcp.oanda.com

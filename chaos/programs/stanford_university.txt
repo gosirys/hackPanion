@@ -6286,6 +6286,7 @@ aiapi-prod.stanford.edu
 aiapi-sandbox.stanford.edu
 aiapigateway-usage-dev.stanford.edu
 aiapigateway-usage.stanford.edu
+aibenefits.stanford.edu
 aibio.stanford.edu
 aic.stanford.edu
 aicare-ipmi.stanford.edu
@@ -21665,6 +21666,7 @@ beijing-dellxps.stanford.edu
 beijing.stanford.edu
 beijingwu.stanford.edu
 beirut.stanford.edu
+beiwe-nonprod.stanford.edu
 bej-archive-ipmi.stanford.edu
 bej-archive.stanford.edu
 bej.stanford.edu
@@ -30559,6 +30561,7 @@ cardano.stanford.edu
 cardcoursegrant.stanford.edu
 carddev.stanford.edu
 carddmi.stanford.edu
+cardea.stanford.edu
 cardenal-a.stanford.edu
 cardenal-ap-101.stanford.edu
 cardenal-ap-102.stanford.edu
@@ -34139,6 +34142,8 @@ cgi-request-dev.iam.stanford.edu
 cgi-request-dev.stanford.edu
 cgi-request-prod.iam.stanford.edu
 cgi-request-prod.stanford.edu
+cgi-request-uat.iam.stanford.edu
+cgi-request-uat.stanford.edu
 cgi-server-prod.authnz-prod.stanford.edu
 cgi-server-prod.iam.stanford.edu
 cgi-server-stage.authnz-np.stanford.edu
@@ -39280,6 +39285,7 @@ cns.stanford.edu
 cnscad-dev.stanford.edu
 cnscad.stanford.edu
 cnslab-certbot.stanford.edu
+cnslab-docker-repo.stanford.edu
 cnslab-graylog.stanford.edu
 cnslab.stanford.edu
 cnsvp.stanford.edu
@@ -45602,6 +45608,7 @@ ctprdweb-1.stanford.edu
 ctprdweb-2.stanford.edu
 ctprdweb-3.stanford.edu
 ctprdweb-4.stanford.edu
+ctprdweb-legacy.stanford.edu
 ctprdweb-legacy3.stanford.edu
 ctprdweb-legacy4.stanford.edu
 ctprdweb.stanford.edu
@@ -51515,8 +51522,10 @@ dev-ulo.ohs.stanford.edu
 dev-ulo.stanford.edu
 dev-weka.slac.stanford.edu
 dev-win01.slac.stanford.edu
+dev-win01.win.slac.stanford.edu
 dev-win02.slac.stanford.edu
 dev-win03.slac.stanford.edu
+dev-www-bis2.slac.stanford.edu
 dev-zfish.stanford.edu
 dev.acomp.stanford.edu
 dev.almond.stanford.edu
@@ -93605,6 +93614,8 @@ dosa-frontdesk-2.stanford.edu
 dosimetry.stanford.edu
 dosimetryrequest-uat.stanford.edu
 dosimetryrequest.stanford.edu
+dosiserv-dev.slac.stanford.edu
+dosiserv.slac.stanford.edu
 dosisrv01.slac.stanford.edu
 dosti.stanford.edu
 dostiwiki.stanford.edu
@@ -96408,6 +96419,7 @@ edethics-stage.stanford.edu
 edethics.stanford.edu
 edethicscases-dev.stanford.edu
 edethicscases.stanford.edu
+edevents.stanford.edu
 edexec-uat.stanford.edu
 edexec.stanford.edu
 edf.stanford.edu
@@ -98753,6 +98765,7 @@ endypit7.stanford.edu
 energy-sdss-dev.stanford.edu
 energy-sdss-temp.stanford.edu
 energy-transition-analysis-sdss-temp.stanford.edu
+energy-transition-analysis.stanford.edu
 energy.stanford.edu
 energy211.stanford.edu
 energy281.stanford.edu
@@ -118158,6 +118171,7 @@ gsb-andrewb3-philipshue.stanford.edu
 gsb-andrewb3-windowsx1pc.stanford.edu
 gsb-anshen-msilaptop.stanford.edu
 gsb-aol3qis.stanford.edu
+gsb-api-mazevo-nonprod.stanford.edu
 gsb-apple-tb-etcb1d.stanford.edu
 gsb-arbuckle-time-clock.stanford.edu
 gsb-archive-lif3.stanford.edu
@@ -120811,6 +120825,7 @@ gsb-iaruizgo-dell34.stanford.edu
 gsb-ibootg2-1.stanford.edu
 gsb-ibootg2-2.stanford.edu
 gsb-ibootg2-3.stanford.edu
+gsb-idcs-uat.stanford.edu
 gsb-idesk-26tckb2.stanford.edu
 gsb-ikari-pre.stanford.edu
 gsb-inti-0.stanford.edu
@@ -120959,6 +120974,7 @@ gsb-k201xpua.stanford.edu
 gsb-k209a-xa2a.stanford.edu
 gsb-k216a-xpua.stanford.edu
 gsb-k217-a.stanford.edu
+gsb-k8s-files-nonprod.stanford.edu
 gsb-k957qnvg4w.stanford.edu
 gsb-kaba.stanford.edu
 gsb-kaili8-imac.stanford.edu
@@ -121800,6 +121816,7 @@ gsb-touchdownspace-z305.stanford.edu
 gsb-tp-lt1.stanford.edu
 gsb-tp-lt2.stanford.edu
 gsb-tr21c2ax0203.stanford.edu
+gsb-transcript-iq-nonprod.stanford.edu
 gsb-troitino-ps4.stanford.edu
 gsb-trosenkr-lenovothinkpadx1.stanford.edu
 gsb-tugrik-deleteme.stanford.edu
@@ -138402,6 +138419,7 @@ iso-c07yd1afjyw0.stanford.edu
 iso-c07yd1pgjyw0.stanford.edu
 iso-c07yd1pmjyw0.stanford.edu
 iso-cb.stanford.edu
+iso-cribl-mcp.stanford.edu
 iso-ctf-old.stanford.edu
 iso-ctf.stanford.edu
 iso-dashboard.stanford.edu
@@ -162504,6 +162522,7 @@ mediaagent.stanford.edu
 mediacore.stanford.edu
 mediadropbox-dev.med.stanford.edu
 mediadropbox-uat.med.stanford.edu
+mediaflow-api-dev.med.stanford.edu
 mediaflow-dev.med.stanford.edu
 mediaflow-prod.med.stanford.edu
 mediaflow-stage.med.stanford.edu
@@ -173884,6 +173903,7 @@ nzb01.stanford.edu
 nzb03.stanford.edu
 nzb04.stanford.edu
 nzea-sdss-temp.stanford.edu
+nzea.stanford.edu
 nzube-rmbp.stanford.edu
 o-abbreviation.stanford.edu
 o-cedars.stanford.edu
@@ -197914,6 +197934,7 @@ q70b240r115-rwcech-ups-b.stanford.edu
 q70b240r116-rwcech-upsa-batstr.stanford.edu
 q70b240r116-rwcech-upsb-batstr.stanford.edu
 qa-author.medweb.stanford.edu
+qa-phonebook.slac.stanford.edu
 qa-web03.slac.stanford.edu
 qa-www-bis1.slac.stanford.edu
 qa-www-bis2.slac.stanford.edu
@@ -258385,6 +258406,7 @@ securities-exports.stanford.edu
 securities-old.stanford.edu
 securities-sandbox.law.stanford.edu
 securities-test.stanford.edu
+securities.law.stanford.edu
 securities.stanford.edu
 securities2.stanford.edu
 securities3.stanford.edu
@@ -258877,6 +258899,7 @@ sequoia-login-dev.iam.stanford.edu
 sequoia-login-prod.iam.stanford.edu
 sequoia.purpleair.stanford.edu
 sequoia.stanford.edu
+sequoiaapps-dev.cl.stanford.edu
 sequoiaint-dev.cl.stanford.edu
 sequoiaint-sit.cl.stanford.edu
 sequoiaint-uat.cl.stanford.edu
@@ -268127,6 +268150,8 @@ smtp-test-old.stanford.edu
 smtp-test.stanford.edu
 smtp-test1.stanford.edu
 smtp-test2.stanford.edu
+smtp-test3.stanford.edu
+smtp-test4.stanford.edu
 smtp-unencrypted-liv1.stanford.edu
 smtp-unencrypted.stanford.edu
 smtp-unencrypted1.stanford.edu
@@ -292331,6 +292356,7 @@ stanzatest.stanford.edu
 stap-dev.cl.stanford.edu
 stap-uat.cl.stanford.edu
 stap.stanford.edu
+stapfunds-uat.cl.stanford.edu
 stapfunds.cl.stanford.edu
 star-laptop1.stanford.edu
 star-lord.stanford.edu
@@ -318204,6 +318230,7 @@ wifi-grafana.stanford.edu
 wifi-pc94347.slac.stanford.edu
 wifi-pc94529.slac.stanford.edu
 wifi-pc94668.slac.stanford.edu
+wifi.gse.stanford.edu
 wifi.stanford.edu
 wifirouter.stanford.edu
 wig-1850-01.slac.stanford.edu

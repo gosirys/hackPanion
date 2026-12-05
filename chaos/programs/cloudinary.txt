@@ -1510,6 +1510,7 @@ gw.cloudinary.com
 gw.com.multicdn.cloudinary.com
 gw.com.san.cloudinary.com
 gw.console-eod4cldbamba.cloudinary.com
+gw.console-eod4cldghoul.cloudinary.com
 gw.console-staging.cloudinary.com
 gw.console.cloudinary.com
 gw.res.cloudinary.com
@@ -3300,6 +3301,7 @@ staging-hydra-public-v2.cloudinary.com
 staging-hydra-public.cloudinary.com
 staging-konga-com-res.cloudinary.com
 staging-media-generation-bff.cloudinary.com
+staging-media-generation-bff.console-staging.cloudinary.com
 staging-media-management-bff-us-east-1.cloudinary.com
 staging-media-management-bff-us.cloudinary.com
 staging-media-management-bff.cloudinary.com

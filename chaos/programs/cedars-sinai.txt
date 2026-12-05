@@ -206,6 +206,7 @@ api.apqhealthtest.csmc.edu
 api.ardia.csmc.edu
 api.cedars-sinai.org
 api.mastermind.csmc.edu
+api.staging.mastermind.csmc.edu
 apiconnect-test.csmc.edu
 apiconnect.csmc.edu
 apidev-plett.cshs.org
@@ -2064,6 +2065,7 @@ m.csconnect.cedars-sinai.org
 mail.marinahospital.com
 masmptout.marinahospital.com
 masmtpout.marinahospital.com
+mastermind-ai.csmc.edu
 mastermind.csmc.edu
 mdbill.csmc.edu
 mdfind.csmc.edu
@@ -2461,6 +2463,7 @@ sslvpn.marinahospital.com
 stage-find-a-doctor.cedars-sinai.edu
 stage.cedars-sinai.edu
 stage.cedars-sinai.org
+staging.mastermind.csmc.edu
 starfish.csmc.edu
 statit.csmc.edu
 storagecatalog-dev.cshs.org

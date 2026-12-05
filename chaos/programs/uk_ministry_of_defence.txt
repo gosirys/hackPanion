@@ -1256,6 +1256,10 @@ dle-stg.ice.mod.gov.uk
 dle-testa.ice.mod.gov.uk
 dle.ice.mod.gov.uk
 dle.mod.uk
+dlis-dev.ice.mod.gov.uk
+dlis-dso.ice.mod.gov.uk
+dlis-shs.ice.mod.gov.uk
+dlis-spt.ice.mod.gov.uk
 dlmc-dsa.ice.mod.gov.uk
 dlmc.dle-preprod.ice.mod.gov.uk
 dlmc.dle-stg.ice.mod.gov.uk
@@ -1643,6 +1647,9 @@ mgmt.netbird.dev.iace.mod.gov.uk
 milaip.aidu.ice.mod.gov.uk
 milflip.aidu.ice.mod.gov.uk
 minervahub-att.ice.mod.gov.uk
+minervahub-preprod.ice.mod.gov.uk
+minervahub-training.ice.mod.gov.uk
+minervahub.ice.mod.gov.uk
 mm-dsa.spectrum.ice.mod.gov.uk
 mm-test.spectrum.ice.mod.gov.uk
 mm.spectrum.ice.mod.gov.uk
@@ -1843,6 +1850,7 @@ pp-scio.defencegateway.mod.uk
 pp.raf.ice.mod.gov.uk
 pre-afpp.dbs.mod.gov.uk
 pre-prod.spocdev.mod.gov.uk
+preprod-hip.iace.mod.gov.uk
 preprod.armedforcesjobs.mod.uk
 preprod.bader.mod.uk
 preprod.leidos-core.mcn.ice.mod.gov.uk
@@ -2682,6 +2690,7 @@ www.idp.modnetpp.mod.uk
 www.idp.modsitnet.mod.uk
 www.idtraf.mod.uk
 www.imagery.royalnavy.mod.uk
+www.indirect.gcbps.mod.uk
 www.intassess.recruitment.mod.uk
 www.interactiveopmodel.mod.uk
 www.intpg1.recruitment.mod.uk

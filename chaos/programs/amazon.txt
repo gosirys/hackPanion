@@ -33506,6 +33506,7 @@ api.frizzle.v2.learn-beta.amazon.com
 api.frizzle.v2.learn.amazon.com
 api.gamma-na-rescue-exception.corp.amazon.com
 api.gamma.bpp.compass.amazon.com
+api.gamma.buywithamazon.amazon.in
 api.gamma.consensus.amazon.com
 api.gamma.eu-west-1.panel.amazon.com
 api.gamma.reports.email-aps.amazon.com
@@ -65316,6 +65317,7 @@ memory-db.mx-central-1.amazon.com
 menagerie.aws.amazon.com
 mencon.000web.jobs.amazon.in
 mengyu-domain-without-consent-1103.amazon.com
+mengyu-entity.amazon.com
 mengyu-launch-ready.amazon.com
 mengyu-launch-withnoconsent.amazon.com
 mengyu-privates3withconsent.amazon.com
@@ -67563,6 +67565,7 @@ na-ptvisualizer-gamma.aka.amazon.com
 na-ptvisualizer-prod.aka.amazon.com
 na-ptvisualizer.integ.amazon.com
 na-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com
+na-scc.amazon.com
 na-scheduled-delivery-tcp.integ.amazon.com
 na-scheduled-delivery.integ.amazon.com
 na-sd-config-diagnostics-tcp-iad.iad.proxy.amazon.com
@@ -69983,6 +69986,7 @@ origin-music.amazon.es
 origin-music.amazon.fr
 origin-music.amazon.in
 origin-music.amazon.it
+origin-na-scc.amazon.com
 origin-na-transparency.amazon.com
 origin-na.account.amazon.com
 origin-nikeruntimeservice-integ.amazon.com
@@ -70007,6 +70011,7 @@ origin-p13n-abebooks-na-v3.amazon.com
 origin-p13n-abebooks-na.amazon.com
 origin-partner-api-fe-gamma.amazon.com
 origin-partner-api-fe.amazon.com
+origin-partnerpulse.amazon.com
 origin-pay.amazon.co.jp
 origin-pay.amazon.com
 origin-pbcentral-us.amazon.com
@@ -71348,6 +71353,7 @@ partnernet.amazon.de
 partnernet.amazon.nl
 partnerodiscover.0.jobs.amazon.in
 partnerprogramm-blog.amazon.de
+partnerpulse.amazon.com
 partners-alpha.buywithprime.amazon.com
 partners-beta.0f5199dd6.jobs.amazon.in
 partners-beta.buywithprime.amazon.com
@@ -76275,6 +76281,7 @@ route53-information-search-pdt.aka.amazon.com
 route53-information-search-zhy.aka.amazon.com
 route53-information-search.aka.pdt.amazon.com
 route53-information-search.amazon.com
+route53-rpd-information-search-beta.corp.amazon.com
 route53resolver.aws.amazon.com
 routediver-apac-beta-jlb.corp.amazon.com
 routediver-dub.dub.proxy.amazon.com
@@ -82418,6 +82425,8 @@ ssh.prod-sin.amazon.com
 ssh.prod-syd.amazon.com
 ssh.prod-testarn.amazon.com
 ssh.prod-yul.amazon.com
+sshaps-alpha-internal.pdx.amazon.com
+sshaps-alpha.pdx.amazon.com
 sshaps-gamma-internal-pdx.pdx.proxy.amazon.com
 sshaps-gamma-internal.pdx.amazon.com
 sshaps-gamma.pdx.amazon.com

@@ -139,6 +139,7 @@ apac-prod.crm.coca-cola.com
 apac.ko.com
 apac.ngps.coca-cola.com
 apac.prod.crm.coca-cola.com
+apac.promo.coca-cola.com
 api-dev-brandpartner.coca-cola.com
 api-formeblc.coca-cola.com
 api-image-dev.coca-cola.com
@@ -177,6 +178,7 @@ api.freestyle.coca-cola.com
 api.fresca.com
 api.fuzebev.com
 api.gamma.activations.latam.coca-cola.com
+api.gamma.cds-xp.latam.coca-cola.com
 api.gamma.cdsx.latam.coca-cola.com
 api.gamma.freestyle.coca-cola.com
 api.gamma.latam.coca-cola.com
@@ -556,6 +558,7 @@ cbs-as2-qa.na.ko.com
 cbs-cona-qa.na.ko.com
 cbs-otm-prod.na.ko.com
 cbs-otm-qa.na.ko.com
+cca-selfservice-poc.coca-cola.com
 ccaixp00.na.ko.com
 ccams.coca-cola.com
 ccamsmail.coca-cola.com
@@ -1265,6 +1268,7 @@ embajadorslbu.coca-cola.com
 emea.ko.com
 emea.ngps.coca-cola.com
 emea.prod.crm.coca-cola.com
+emea.promo.coca-cola.com
 emeabot-dev.coca-cola.com
 emeabot-qa.coca-cola.com
 emeabot-shoppingcart-dev.coca-cola.com
@@ -1431,6 +1435,7 @@ fsdcompensation.coca-cola.com
 fsdcompensation.na.ko.com
 fsopiq.na.ko.com
 fsvpn-dev.coca-cola.com
+fuelight-agent-modeling.dev.fuelight.coca-cola.com
 fuelight.coca-cola.com
 fuzefridays.fuzebev.com
 fuzetea-tripadvisor.coca-cola-france.fr
@@ -1928,6 +1933,7 @@ labguest.na.ko.com
 labguest.naas.ko.com
 latam.coca-cola.com
 latam.prod.crm.coca-cola.com
+latam.promo.coca-cola.com
 latamcdsextendedapi-dev.coca-cola.com
 latamcdsextendedapi-qa.coca-cola.com
 latamcdsextendedapi.coca-cola.com
@@ -2217,6 +2223,7 @@ naou-design-preview.coca-cola.com
 naou-ux-design-qa.coca-cola.com
 naou-ux-design-test.coca-cola.com
 naou.prod.crm.coca-cola.com
+naou.promo.coca-cola.com
 naouverse-dev.coca-cola.com
 naouverse-test.coca-cola.com
 naouverse.coca-cola.com
@@ -3160,6 +3167,11 @@ search.coca-cola.com
 search.creditunion.coca-cola.com
 search.ko.com
 sec-asac.vpn.ko.com
+sec.apac.promo.coca-cola.com
+sec.emea.promo.coca-cola.com
+sec.latam.promo.coca-cola.com
+sec.naou.promo.coca-cola.com
+sec.promo.coca-cola.com
 secure.anthemfutbol.coca-cola.com
 secure.api.ko.com
 secure.api.testko.com

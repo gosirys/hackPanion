@@ -101,6 +101,9 @@ comply.internal.corp.traderepublic.com
 comply.pages.traderepublic.com
 control-tower.internal.production.traderepublic.com
 corp.traderepublic.com
+cube.data-dev.traderepublic.com
+cube.data-stage.traderepublic.com
+cube.data.traderepublic.com
 cvpn-endpoint-bpo-ap-south-1.production.traderepublic.com
 cvpn-endpoint-corporate-vpc.corp.traderepublic.com
 cvpn-endpoint-production-vpc-bpo.production.traderepublic.com
@@ -347,6 +350,7 @@ teleport.internal.security-playground.traderepublic.com
 teleport.internal.security.traderepublic.com
 teleport.internal.voip.production.traderepublic.com
 tempo.internal.corp.traderepublic.com
+terraform-registry.internal.corp.traderepublic.com
 tiberius-charts.internal.production.traderepublic.com
 tiberius-navigator-dh-ha.internal.production.traderepublic.com
 tiberius-navigator-dh.internal.production.traderepublic.com

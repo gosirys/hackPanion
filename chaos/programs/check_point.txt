@@ -957,6 +957,8 @@ au.sbm.portal.checkpoint.com
 au.zta-sase.checkpoint.com
 aue-devops-mcp-k8s.az.iaas.checkpoint.com
 aue-devops-stg-kiali.az.kube1.iaas.checkpoint.com
+aue-dt-mcp-k8s.az.iaas.checkpoint.com
+aue-ef-mcp-k8s.az.iaas.checkpoint.com
 aue-efapi-prod.datatube.checkpoint.com
 auth-dev.connect.checkpoint.com
 auth-prod-eu.connect.checkpoint.com
@@ -1013,6 +1015,8 @@ ca.zta-sase.checkpoint.com
 ca1.cgn.portal.checkpoint.com
 ca5jg1-ertwc37bdf-fhsqkry1cib.sslvpn.checkpoint.com
 cac-devops-mcp-k8s.az.iaas.checkpoint.com
+cac-dt-mcp-k8s.az.iaas.checkpoint.com
+cac-ef-mcp-k8s.az.iaas.checkpoint.com
 cace1.cgn.portal.checkpoint.com
 cale-as.checkpoint.com
 cale.checkpoint.com
@@ -1031,6 +1035,8 @@ cast.ad.checkpoint.com
 catalog.checkpoint.com
 caverionsecurity.eu.sase.checkpoint.com
 cei-devops-mcp-k8s.az.iaas.checkpoint.com
+cei-dt-mcp-k8s.az.iaas.checkpoint.com
+cei-ef-mcp-k8s.az.iaas.checkpoint.com
 cerberdecryptor.checkpoint.com
 cfautomation-eks-staging.checkpoint.com
 cfautomation-eks.checkpoint.com
@@ -7923,6 +7929,7 @@ jin.qa.checkpoint.com
 joan.checkpoint.com
 johndeere.us.checkpoint.com
 jp.portal.checkpoint.com
+jpe-dt-mcp-k8s.az.iaas.checkpoint.com
 juice-shop-2.dev.i2.checkpoint.com
 juice-shop.dev.i2.checkpoint.com
 juiceshop.dev.i2.checkpoint.com
@@ -8429,6 +8436,7 @@ sdpv2-gw-ws.in.sase.checkpoint.com
 sdpv2-gw-ws.splinter.saseqa.checkpoint.com
 se-lordi-gw.checkpoint.com
 sea-devops-mcp-k8s.az.iaas.checkpoint.com
+sea-dt-mcp-k8s.az.iaas.checkpoint.com
 search.checkpoint.com
 search.us.checkpoint.com
 search.zonealarm.com.g01.checkpoint.com
@@ -8699,6 +8707,7 @@ ts.checkpoint.com
 tsmail.us.checkpoint.com
 tthreatcloud-mta-dev-postfix-in.kube1.iaas.checkpoint.com
 uae-devops-mcp-k8s.az.iaas.checkpoint.com
+uae-dt-mcp-k8s.az.iaas.checkpoint.com
 uc.checkpoint.com
 ucapps.checkpoint.com
 ucm-sandbox.checkpoint.com
@@ -8708,6 +8717,7 @@ ucmsc.checkpoint.com
 ucmsc.us.checkpoint.com
 uk.portal.checkpoint.com
 ukw-devops-mcp-k8s.az.iaas.checkpoint.com
+ukw-dt-mcp-k8s.az.iaas.checkpoint.com
 ul-59cc1092-hap1.epmgmt.checkpoint.com
 unlimited.checkpoint.com
 upd.checkpoint.com
@@ -8790,6 +8800,8 @@ uscpm.checkpoint.com
 uscpm.us.checkpoint.com
 use2-devops-mcp-k8s.az.iaas.checkpoint.com
 use2-devops-stg-kiali.az.kube1.iaas.checkpoint.com
+use2-dt-mcp-k8s.az.iaas.checkpoint.com
+use2-ef-mcp-k8s.az.iaas.checkpoint.com
 usea1fed.cgn.kube1.iaas.checkpoint.com
 usea1fed.cgn.portal.checkpoint.com
 usercenter-dev.checkpoint.com
@@ -8863,7 +8875,10 @@ webui1.mss.checkpoint.com
 welcome-stg.checkpoint.com
 welcome.checkpoint.com
 weu-devops-kiali.az.iaas.checkpoint.com
+weu-devops-mcp-k8s.az.iaas.checkpoint.com
 weu-devops-stg-kiali.az.kube1.iaas.checkpoint.com
+weu-dt-mcp-k8s.az.iaas.checkpoint.com
+weu-ef-mcp-k8s.az.iaas.checkpoint.com
 wildcard.ae.portal.checkpoint.com
 wildcard.ap.portal.checkpoint.com
 wildcard.ca.ndr.checkpoint.com

@@ -88,8 +88,13 @@ api-shields.feature1.bugbounty.fail
 api-shields.retool.bugbounty.fail
 api-shields.staging.bugbounty.fail
 api-shields.test.bugbounty.fail
+api-test-orchestration-01.bugbounty.ch
 api-test-orchestration-01.feature.bugbounty.fail
 api-test-orchestration-01.retool.bugbounty.fail
+api-test-orchestration-01.staging.bugbounty.fail
+api-test-orchestration-01.test.bugbounty.fail
+api-test-orchestration-02.bugbounty.ch
+api-test-orchestration.bugbounty.ch
 api-test-orchestration.fe.bugbounty.fail
 api-test-orchestration.feature.bugbounty.fail
 api-test-orchestration.feature1.bugbounty.fail

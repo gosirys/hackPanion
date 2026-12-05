@@ -102,6 +102,8 @@ advertise.roblox.com
 aegis.st1.rbx.com
 aegis.st3.rbx.com
 affiliates.roblox.com
+agc.rbx.com
+agents.rbx.com
 ai-inference-aws-use1-prod-1.prod.ml.rbx.com
 ai-inference-aws-usw1-test.prod.ml.rbx.com
 ai-inference-dev-2-use2.prod.ml.rbx.com
@@ -610,6 +612,8 @@ creator-business-test-tools.st3.rbx.com
 creator-compute-admin.st1.rbx.com
 creator-compute-admin.st3.rbx.com
 creator-docs-staging-cdn.roblox.com
+creator-hub-dev-insights.st1.rbx.com
+creator-hub-dev-insights.st3.rbx.com
 creator-store-admin.rbx.com
 creator-store-admin.st1.rbx.com
 creator-store-admin.st3.rbx.com
@@ -694,6 +698,7 @@ dev-kubeflow-dc-1.di.rbx.com
 dev-stage.rbx.com
 dev-test.rbx.com
 dev-trinodb-dc-1.di.rbx.com
+dev.agents.rbx.com
 dev.critr.rbx.com
 dev.ee-temporal.rbx.com
 dev.follower.rbx.com
@@ -711,6 +716,8 @@ developers.roblox.com
 devforum-access.st1.rbx.com
 devforum-access.st3.rbx.com
 devforum.roblox.com
+devrel-dashboard.st1.rbx.com
+devrel-dashboard.st3.rbx.com
 devrel-events-framework.st1.rbx.com
 devrel-events-framework.st3.rbx.com
 devrel.roblox.com
@@ -718,6 +725,7 @@ devspaces-egress-dpi-stage.rbx.com
 devspaces-egress-dpi.rbx.com
 devspaces-egress-stage.rbx.com
 devspaces-egress.rbx.com
+devspaces-entitlement-stage.rbx.com
 devspaces-stage.rbx.com
 devspaces.rbx.com
 devspaces2-stage.rbx.com
@@ -961,6 +969,7 @@ github-stage.rbx.com
 github-stage1.rbx.com
 github-test.rbx.com
 github.rbx.com
+gms.lens-dev.rbx.com
 gms.lens-dev2.rbx.com
 gms.lens-prod.rbx.com
 gms.lens.rbx.com
@@ -1184,6 +1193,7 @@ litellm-stage.rbx.com
 llm-finetune.prod.ml.rbx.com
 llm-serving-dev.prod.ml.rbx.com
 llm-serving.prod.ml.rbx.com
+llm-use2-dev-1.prod.ml.rbx.com
 llm-use2-prod-1.prod.ml.rbx.com
 llm-usw2-prod-2.prod.ml.rbx.com
 lms-aws-af-south-1.roblox.com
@@ -1478,6 +1488,7 @@ platform-pulse.st3.rbx.com
 platinum.roblox.com
 play.roblox.com
 playtime.roblox.com
+pm-hub.rbx.com
 pm-hub.st1.rbx.com
 pm-hub.st3.rbx.com
 pms.rbx.com
@@ -1830,6 +1841,7 @@ spark.dev-growth.dic.rbx.com
 spark.dev-schaffer.dic.rbx.com
 spark.prod-core.dic.rbx.com
 spark.prod-growth.dic.rbx.com
+stage.agents.rbx.com
 stage.codecov.rbx.com
 stage.critr.rbx.com
 stage.ee-temporal.rbx.com

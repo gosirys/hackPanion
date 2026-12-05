@@ -103,6 +103,7 @@ aloha-assets.nonprod.cbre.com
 alphaiku.cbre.com
 amazon-ebms-portal.amazonengineering.cbre.com
 ambassador-dev.cbre.com
+ambassador-test.cbre.com
 ambassador-uat.cbre.com
 ambassador.cbre.com
 amberfield.pilot.studio.cbre.com
@@ -670,6 +671,8 @@ brokerhub-dev.cbre.com
 brokerhub-qa.cbre.com
 brokerhub-uat.cbre.com
 brokerhub.cbre.com
+bsolutions-dev.cbre.com
+bsolutions-test.cbre.com
 bt.locator.cbre.com
 btuat.locator.cbre.com
 build-internal.cbre.com
@@ -1022,6 +1025,9 @@ costargw.cbre.com
 costlab.cbre.com
 costlibrary.cbre.com
 cpanel.itjobs.cbre.com
+cproai-dev.cbre.com
+cproai-qa.cbre.com
+cproai-uat.cbre.com
 crimsonfinch.pilot.studio.cbre.com
 crm-int-dr.cbre.com
 crm-int.cbre.com
@@ -1971,6 +1977,7 @@ ga.twistlock.gcso.cbre.com
 gateway-dev.studio.cbre.com
 gateway.cbre.com
 gateway.dealiq.cbre.com
+gateway.internal.devx.cbre.com
 gateway.studio.cbre.com
 gateway.trammellcrow.com
 gatewaywallboard.cbre.com

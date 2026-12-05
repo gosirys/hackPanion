@@ -144,6 +144,7 @@ api.sps.cusa.canon.com
 api.spsdevint.cusa.canon.com
 api.spsqa.cusa.canon.com
 api.spsstg.cusa.canon.com
+api.stg.aiscan.dis.cusa.canon.com
 api.stg.usa.canon.com
 api.tst.cusa.canon.com
 api.tst.usa.canon.com
@@ -1527,6 +1528,7 @@ lagqa.cusa.canon.com
 lagstg.cusa.canon.com
 langfuse.dev.aiscan.dis.cusa.canon.com
 langfuse.qa.aiscan.dis.cusa.canon.com
+langfuse.stg.aiscan.dis.cusa.canon.com
 latam.cusa.canon.com
 latamcpdealer.cusa.canon.com
 latamdev.cusa.canon.com
@@ -2647,6 +2649,7 @@ servicerequestqa.cusa.canon.com
 servicetrainingresources.cusa.canon.com
 servicetrainingsolutions.cusa.canon.com
 sftp.cbps.canon.com
+shift-nonprod.cusa.canon.com
 shop-auth.cusa.canon.com
 shop-stg.ciis.canon.com
 shop.ciis.canon.com
@@ -2761,6 +2764,7 @@ stg-subscription.mycanon.cusa.canon.com
 stg-subscription.myprofile.americas.canon.com
 stg-subscriptions.myprofile.americas.canon.com
 stg-warranty.mycanon.cusa.canon.com
+stg.aiscan.dis.cusa.canon.com
 stg.cdf-admin.cam.canon.com
 stg.cdf-admin.cusa.canon.com
 stg.cdf.americas.canon.com

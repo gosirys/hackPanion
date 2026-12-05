@@ -404,7 +404,9 @@ developer.resmed.com
 developer2.devx.resmed.com
 devx-11799-test.devx.resmed.com
 devx-docs-suite.devx.resmed.com
+devx-support-dev.resmed.com
 devx-support-devapi.resmed.com
+devx-support-portal-dev.resmed.com
 devx-supportpod-dev.resmed.com
 devx-us-www.resmed.com
 devx-yunbo-test.resmed.com
@@ -1051,6 +1053,7 @@ smtp-inbound.resmed.com.au
 smtp.resmed.com
 smtptls.resmed.com
 socketlabs.usleep.resmed.com
+sop.resmed.com
 southtees.uk.airconnect.resmed.com
 sparc-uat.resmed.com
 sparc.resmed.com

@@ -876,6 +876,7 @@ aspen.ns.cloudflare.com
 aspshop.cloudflareaccess.com
 assetadvantage.cloudflareaccess.com
 assets-staging.radar.cloudflare.com
+assets-staging.tlog-mirror.cloudflare.com
 assets.autorag.ai.cloudflare.com
 assets.blog.cloudflare.com
 assets.cloudflareaccess.com
@@ -1548,6 +1549,7 @@ cert.cloudflareaccess.com
 certificate.cloudflareaccess.com
 certifications.cloudflare.com
 certinia.cloudflareaccess.com
+certs.devices.cloudflare.com
 certvalidate-staging.cloudflare.com
 certvalidate.cloudflare.com
 ces.dlp.teams.cloudflare.com
@@ -10112,6 +10114,7 @@ dogjaunt.cloudflareaccess.com
 dolly.ns.cloudflare.com
 dom.ns.cloudflare.com
 domain.cloudflareaccess.com
+domainconnect-worker-api.dns.cloudflare.com
 domaincontact-staging.registrar.cloudflare.com
 domaincontact.registrar.cloudflare.com
 domains.cloudflare.com
@@ -13027,6 +13030,7 @@ nena.ns.cloudflare.com
 neo.cloudflare.com
 neoautus.cloudflareaccess.com
 neodon.cloudflareaccess.com
+neokungcf.cloudflareaccess.com
 nepgroup.cloudflareaccess.com
 nerdwallet.cloudflareaccess.com
 nerdykrishna.cloudflareaccess.com
@@ -22904,6 +22908,7 @@ staging.ssf.risk-score.teams.cloudflare.com
 staging.ssf.risk-score.teams.fed.cloudflare.com
 staging.support.cloudflare.com
 staging.time.cloudflare.com
+staging.tlog-mirror.cloudflare.com
 staging.validation-worker.dlp.teams.cloudflare.com
 staging.witness.cloudflare.com
 stagingapi.teams.cloudflare.com

@@ -19316,6 +19316,8 @@ positivessl.internal.hostgator.com
 postfix.hostgator.com
 postitnotenikki.sgladney.staff.hostgator.com
 ppelanne.staff.hostgator.com
+pranati-suporte.hostgator.io
+preprod-rancher.hostgator.io
 presencadigital.hostgator.com.br
 preview-builder.hostgator.io
 preview-editor.builder-svcs.hostgator.com
@@ -20951,6 +20953,7 @@ test-gatorllm-admin.hostgator.io
 test-gatorlog.hostgator.io
 test-graph-mind.hostgator.io
 test-hgapps-admin.hostgator.io
+test-hgapps-api.hostgator.io
 test-hgapps-registry.hostgator.io
 test-k8s-example-app.hostgator.io
 test-marketing-tools.hostgator.io

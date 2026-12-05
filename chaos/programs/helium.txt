@@ -44,10 +44,12 @@ auth.helium.com
 auto-repair.helium.com
 autodiscover.helium.com
 babies.helium.com
+bait.passpoint.helium.com
 beacons.helium.com
 birds.helium.com
 blog.helium.com
 brisanet.helium.com
+brisanet.passpoint.helium.com
 burrow.helium.systems
 business.helium.com
 candc.helium.com
@@ -164,6 +166,7 @@ merch.helium.com
 metaplex.helium.com
 modular-governance.helium.com
 movies.helium.com
+movistar.passpoint.helium.com
 music.helium.com
 mvne.helium.com
 mxa.helium.com
@@ -244,6 +247,7 @@ summary.helium.com
 sxsw.helium.com
 tabs.helium.com
 television.helium.com
+test.passpoint.helium.com
 testnet-explorer.helium.com
 the-world-wars.helium.com
 tileserver-b.helium.com
@@ -265,6 +269,7 @@ vegetables-herbs.helium.com
 vets-pet-health.helium.com
 video-games.helium.com
 video.helium.com
+vivo.passpoint.helium.com
 wallet-api-v2.helium.com
 wallet-api.helium.com
 wallet.api.helium.systems

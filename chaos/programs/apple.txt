@@ -14145,6 +14145,7 @@ bramley.apple.com
 brazil.cambridge.apple.com
 brentbuckley.comitunes.apple.com
 bric-a-brac.apple.com
+bridge-ai-im.rno.sbz.apple.com
 broadcaster.apple.com
 broadway-proxy.awuse1.spbz.apple.com
 broadway-proxy.awusw2.spbz.apple.com
@@ -21454,6 +21455,7 @@ gsp19-ms12-ssl.ls.apple.com
 gsp19-ms12.ls.apple.com
 gsp19-pv41-ssl-e1121.ls.apple.com
 gsp19-rh-use1e01.ls.apple.com
+gsp19-rh-usw2e01.ls.apple.com
 gsp19-sl61-dlb.ls.apple.com
 gsp19-sl61-mks.ls.apple.com
 gsp19-sl61.ls.apple.com
@@ -27995,6 +27997,7 @@ mail.icloud.com
 mail.itune.apple.com
 mail.opensource.apple.com
 mail3.asia.apple.com
+mailbox-ingress-prod.wpc.apple.com
 mailbox-ingress-sbox.wpc.apple.com
 mailbox-svc-cert1.apple.com
 maildomainws.icloud.com
@@ -60291,6 +60294,7 @@ peerpayment-pci-lt.ext.lt.nc.aodc.apay.apple.com
 peerpayment-pci-lt.ext.lt.pr.aodc.apay.apple.com
 peerpayment-pci-lt.ext.lt.pv.aodc.apay.apple.com
 peerpayment-pci-lt.ext.lt.st.aodc.apay.apple.com
+pegasus-edge-stg-53580-stage.awusw2.sbz.apple.com
 pegasus-quic-test.smoot.apple.com
 pegasus.corp.apple.com
 peggypod.apple.com
@@ -63269,6 +63273,7 @@ resources-radar.apple.com
 resourcesradar-ext-nwk.apple.com
 response.apple.com
 resr-shadow.apple.com
+rest-dr.dev.catalog.lakehouse.ist.apple.com
 rest.dev.catalog.lakehouse.ist.apple.com
 rest.sb-dev.catalog.lakehouse.ist.apple.com
 retail-e-b.apple.com
@@ -70016,6 +70021,7 @@ uat-platform-dmchat-retail.apple.com
 uat-superscalar.amp.apple.com
 uat.cp.sap.apple.com
 uat.ts.apple.com
+uat.workspace.apple.com
 ubiquity-china-ic1.icloud.com
 ubiquity-china-ic2.icloud.com
 ubiquity-china-ic3.icloud.com
@@ -70372,6 +70378,7 @@ uq7n0f698c0e6tmp-supportprofile.apple.com
 us-boulderboardroom-groupseries.apple.com
 us-boulderboardroom.apple.com
 us-central-1-northamerica-1.object-storage.apple.com
+us-central-2-northamerica-1.object-storage.apple.com
 us-dalevilleboardroom.apple.com
 us-east-1-northamerica-1.object-storage.apple.com
 us-east-1-test.blobstore.apple.com
@@ -70389,6 +70396,7 @@ us-smp-mattool.apple.com
 us-smp-pshsm.apple.com
 us-west-1-northamerica-1.object-storage.apple.com
 us-west-1.blobstore.apple.com
+us-west-2-northamerica-1.object-storage.apple.com
 us-west-3-northamerica-1.object-storage.apple.com
 us-west1-physique.apple.com
 us.ts.apple.com
@@ -73503,6 +73511,7 @@ workshops-admin-it.corp.apple.com
 workshops-admin-uat.corp.apple.com
 workshops-uat.apple.com
 workshops.apple.com
+workspace.apple.com
 workspace.corp.apple.com
 workspace.customer.apple.com
 workspace.uat.customer.apple.com
