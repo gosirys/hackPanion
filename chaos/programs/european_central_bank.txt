@@ -1153,6 +1153,7 @@ api.lt-11230004.mds.tech.ec.europa.eu
 api.lt-11270600.mds.tech.ec.europa.eu
 api.lt-12020004.mds.tech.ec.europa.eu
 api.lt-12030005.mds.tech.ec.europa.eu
+api.lt-12050004.mds.tech.ec.europa.eu
 api.mediaingest.europarl.europa.eu
 api.mediaingestpp.europarl.europa.eu
 api.mr-101.dev.product-passport.ec.europa.eu
@@ -4408,11 +4409,14 @@ dgdigitmds-integratio-ew1-63a4f0.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-6adb26.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-6f4c7f.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-73a38e.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-760175.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-77789f.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-778a60.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-7aac4c.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-7c65d8.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-7d7589.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-876fe7.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-8e581b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-925a87.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-93dd67.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-97540c.mds.tech.ec.europa.eu
@@ -4424,6 +4428,7 @@ dgdigitmds-integratio-ew1-ca4490.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-ce5f97.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-cea0d2.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-cef930.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-d49ca4.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-dab7d4.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-de67b3.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-e76e25.mds.tech.ec.europa.eu
@@ -8428,6 +8433,7 @@ iga.ecdc.europa.eu
 igam-login.ecb.europa.eu
 igam-services.ecb.europa.eu
 igam.ecb.europa.eu
+igloo.sam.broker.iaas-paas.ec.europa.eu
 igr1.frontex.europa.eu
 igr2.frontex.europa.eu
 igs-certmgmt.ecb.europa.eu
@@ -9399,6 +9405,8 @@ lt-12020004-qa.mds.tech.ec.europa.eu
 lt-12020004.mds.tech.ec.europa.eu
 lt-12030005-qa.mds.tech.ec.europa.eu
 lt-12030005.mds.tech.ec.europa.eu
+lt-12050004-qa.mds.tech.ec.europa.eu
+lt-12050004.mds.tech.ec.europa.eu
 lt.audio.europarl.europa.eu
 lt.eige.europa.eu
 lt.preprod.cra-srp-pp.enisa.europa.eu
@@ -9423,6 +9431,8 @@ ltn-12020005-qa.mds.tech.ec.europa.eu
 ltn-12020005.mds.tech.ec.europa.eu
 ltn-12030004-qa.mds.tech.ec.europa.eu
 ltn-12030004.mds.tech.ec.europa.eu
+ltn-12050005-qa.mds.tech.ec.europa.eu
+ltn-12050005.mds.tech.ec.europa.eu
 lu-fiu-demo.europol.europa.eu
 lu.fiu-demo.europol.europa.eu
 lu.preprod.cra-srp-pp.enisa.europa.eu

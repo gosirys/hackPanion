@@ -136,6 +136,7 @@ appsupport.datastax.com
 argocd.amc.astra-dev.datastax.com
 argocd.dev.cloud-tools.datastax.com
 argocd.prod.cloud-tools.datastax.com
+argocd.test.cloud-tools.datastax.com
 artifactory.datastax.com
 artifacts.datastax.com
 assethub.datastax.com

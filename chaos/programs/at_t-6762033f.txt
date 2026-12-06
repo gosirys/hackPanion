@@ -32090,6 +32090,7 @@ cart-diagnosepp.dev.att.com
 cart-diagnosepp.test.att.com
 cart-diagnosev.dev.att.com
 cart-diagnosev.test.att.com
+cart-eastus2-app-pls-01.azprv.3pc.att.com
 cart-eastus2-dev-app-vm-01.az.3pc.att.com
 cart-eastus2-prod-app-vm-01.az.3pc.att.com
 cart-eastus2-prod-app-vm-02.az.3pc.att.com
@@ -34613,6 +34614,7 @@ central2208.pfd.trst.prod.tnet.att.com
 central2208.qos.trst.prod.tnet.att.com
 centralus-api.att.com
 centralus-auth-api.att.com
+centralus1-api.aign.att.com
 centrewareweb.print.att.com
 cep.web.att.com
 ceportal.dev.att.com
@@ -55528,6 +55530,7 @@ east2208.qos.trst.prod.tnet.att.com
 eastdlcatservices.it.att.com
 eastus-api.att.com
 eastus-auth-api.att.com
+eastus1-api.aign.att.com
 eastus2-18833-prod-jump-vm-01.vci.att.com
 eastus2-18833-prod-sftp-vm-01.vci.att.com
 eastus2-18833-prod-web-vm-01.vci.att.com
@@ -171148,6 +171151,7 @@ lgw-prod-control-plane.tnet.att.com
 lgw-prod-data-plane.tnet.att.com
 lgw-prod-ecomp-service.it.att.com
 lgw-prod-ext-data-plane.tnet.att.com
+lgw-prod-int-global.gw.att.com
 lgw-prod-int-us-central-1a-shr-01.gpn-lgw.ecp.att.com
 lgw-prod-int-us-central-2a-shr-01.gpn-lgw.ecp.att.com
 lgw-prod-int-us-east-1a-shr-01.gpn-lgw.ecp.att.com
@@ -175726,6 +175730,7 @@ mdt25vllcma03.mdt25a.cci.att.com
 mdt25vlngos01.mdt25a.cci.att.com
 mdt25vlngos02.mdt25a.cci.att.com
 mdt25vlopsc01.mdt25a.cci.att.com
+mdtn-api.aign.att.com
 mdtnj-redhead.teval.att.com
 mdtnj01ks.mt.att.com
 mdtnj02vmh01els.mt.att.com
@@ -237945,6 +237950,7 @@ triage.az.3pc.att.com
 triage.it.att.com
 triagedev.vci.att.com
 triageweb.vci.att.com
+trial-api.aign.att.com
 trial-portal.aign.att.com
 trial.uc.att.com
 trialapi.uc.att.com
@@ -290328,11 +290334,13 @@ westus-olpv0528.bodc.att.com
 westus-ulpv0367.madc.att.com
 westus-ulpv0368.madc.att.com
 westus.olpv0528.bodc.att.com
+westus1-api.aign.att.com
 westus2-18833-dr-jump-vm-01.vci.att.com
 westus2-18833-dr-sftp-vm-01.vci.att.com
 westus2-18833-dr-web-vm-01.vci.att.com
 westus2-18833-dr-web-vm-02.vci.att.com
 westus2-add.cso.att.com
+westus2-api.aign.att.com
 westus2-api.att.com
 westus2-attspiiq.az.3pc.att.com
 westus2-attspiiq.cso.att.com

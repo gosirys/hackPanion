@@ -10519,6 +10519,7 @@ lstest.dec08.entrust.bat.td.com
 lstest.dec14.entrust.td.com
 lstest.dec15.v1.td.com
 lstest.digi.nov06.current.td.com
+lstest.digicert.dec04.td.com
 lstest.digicert.nov06.v1.historical.td.com
 lstest.digicerttestg5.td.com
 lstest.domainvalidation.td.com
@@ -10606,6 +10607,9 @@ lstest.postcsr2.sec.td.com
 lstest.postcsr3.sec.td.com
 lstest.postcsr6.sec.td.com
 lstest.postcsrtest1.td.com
+lstest.sectigo.dec04.td.com
+lstest.sectigoprod.dec04.td.com
+lstest.sectigov1.dec04.prod.td.com
 lstest.sept12.td.com
 lstest1.nov202026.02.s1.td.com
 lstest1.nov202026.02.s2.td.com
@@ -16749,6 +16753,8 @@ srtest.03may.ent.td.com
 srtest.03may23.azure.ent.td.com
 srtest.03may23.dig.td.com
 srtest.03may23.ent.td.com
+srtest.04dec2026.digi.td.com
+srtest.04dec2026.prd2.td.com
 srtest.04nov2025.td.com
 srtest.08apr2026.digi.td.com
 srtest.08apr2026.td.com
