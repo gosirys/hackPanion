@@ -385,6 +385,7 @@ amp.cloud.mongodb.com
 ampcontrol.mf-assistant-kb.staging.corp.mongodb.com
 amphora.corp.mongodb.com
 amundsen-acme.devops.test.corp.mongodb.com
+analytics-airflow3.analytics.staging.corp.mongodb.com
 analytics-deet3190.deet.staging.corp.mongodb.com
 analytics.deet.prod.corp.mongodb.com
 analytics.deet.staging.corp.mongodb.com
@@ -1577,6 +1578,7 @@ dw-sensitive.staging.corp.mongodb.com
 dw-transformer.skunkworks.staging.corp.mongodb.com
 dyn.mongodb.com
 ea-it-saas-catalog.aix.staging.corp.mongodb.com
+ea.enterprise-arch.staging.corp.mongodb.com
 eagent-preprod.dataplatform.prod.corp.mongodb.com
 eagent.dataplatform.prod.corp.mongodb.com
 eagent.dataplatform.staging.corp.mongodb.com
@@ -2550,6 +2552,7 @@ mars-dev-feature-10182-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-10255-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-10388-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-10424-dev.dataplatform-dev.staging.corp.mongodb.com
+mars-dev-feature-10607-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-5916-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-6784-dev.dataplatform-dev.staging.corp.mongodb.com
 mars-dev-feature-6828-ai-dev.dataplatform-dev.staging.corp.mongodb.com
@@ -5769,6 +5772,13 @@ mars-e2e-26733.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26736.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26739.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26741.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26743.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26745.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26747.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26748.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26749.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26751.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26753.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -6593,6 +6603,7 @@ sa-dojo.sa.staging.corp.mongodb.com
 sa-east-1.lb-a.r53.aws.cloud.mongodb.com
 sa-east-1.lb-b.r53.aws.cloud.mongodb.com
 sa-east-1.lb-i.r53.aws.cloud.mongodb.com
+sa-mcp-gateway.sa-demo.staging.corp.mongodb.com
 sa-sage-clone.salesops.staging.corp.mongodb.com
 sa-sizing-v0.salesops.staging.corp.mongodb.com
 sa-sizing-wizard.sa-demo.staging.corp.mongodb.com

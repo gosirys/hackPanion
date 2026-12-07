@@ -66,6 +66,7 @@ azeu-prd-monitoring.varonis.io
 azeu-prd-vm.varonis.io
 azeu2-fdr01-apps-aks01.varonis.io
 azeu2-fdr01-monitoring.varonis.io
+azeu2-fdr01-vm.varonis.io
 azeu2-mng-devops-aks01.varonis.io
 azeu2-mng-fdr-monitoring.varonis.io
 azeu2-mng-monitoring.varonis.io
@@ -98,6 +99,7 @@ azinc-prd01-monitoring.varonis.io
 azinc-prd01-vm.varonis.io
 azitn-prdgpu-aks01.varonis.io
 azitn-prdgpu-monitoring.varonis.io
+azitn-prdgpu-vm.varonis.io
 azneuiddev01.varonis.com
 azsea-mng-devops-aks01.varonis.io
 azsea-mng-monitoring.varonis.io
@@ -126,6 +128,7 @@ azweu-prd-monitoring.varonis.io
 azweu-prd-vm.varonis.io
 azwu-prdgpu-aks01.varonis.io
 azwu-prdgpu-monitoring.varonis.io
+azwu-prdgpu-vm.varonis.io
 azwu3-amz01-apps-aks01.varonis.io
 azwu3-amz01-monitoring.varonis.io
 azwu3-amz01-vm.varonis.io
@@ -139,6 +142,7 @@ azwu3-prd05-monitoring.varonis.io
 azwu3-prd05-vm.varonis.io
 azwu3-prdgpu-aks01.varonis.io
 azwu3-prdgpu-monitoring.varonis.io
+azwu3-prdgpu-vm.varonis.io
 bcg29o.142972m.varonis.com
 blobs.app.varonis.io
 blobs.aps1.app.varonis.io
@@ -192,6 +196,8 @@ demolabs-rdp-eastus.varonis.com
 demolabs-rdp-westeurope.varonis.com
 deployment.api.varonis.io
 deployment.varonis.io
+dev-central.varonis.com
+dev-help.varonis.com
 dev.varonis.com
 dlp-extensions.varonis.io
 dn-cslab.varonis.com
@@ -269,6 +275,7 @@ itia-stg.varonis.com
 itia.varonis.com
 jp.varonis.com
 learn.varonis.com
+licensemgmt-salesforce.varonis.com
 licensemgmt-sf.varonis.com
 licensemgmt-stg-rd-salesforce.varonis.com
 licensemgmt-stg-rd.varonis.com
@@ -354,6 +361,7 @@ sf.liveupdate.varonis.io
 sfclusterprd.varonis.io
 sfclusterprdwbs.varonis.io
 sfcommunity.varonis.com
+share.varonis.com
 singapore-dc01.deployment.api.varonis.io
 singapore-dc01.messaging.api.varonis.io
 sip-external-de.varonis.com
@@ -454,6 +462,7 @@ webflow-www.varonis.com
 weu.deployment.api.varonis.io
 weuprd.messaging.api.varonis.io
 www-staging.varonis.com
+www-static.varonis.com
 www.ai.varonis.com
 www.aichat.varonis.com
 www.almadenitstore.varonis.com

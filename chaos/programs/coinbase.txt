@@ -490,8 +490,11 @@ flare-testnet-k8s-dev.cbhq.net
 flare-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 flashblocks-demo.base.org
 flashblocks.base.org
+flow-access-mainnet-k8s.cbhq.net
 flow-canary.rosetta-api-v2.us-east-1.development.cbhq.net
 flow-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+flow-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
+flow-rosetta-mainnet-k8s.cbhq.net
 flow-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 fort-api-keyautomation-development-ec2.aws-dev.cbhq.net
 fort-api-keyautomation-production-ec2.aws.cbhq.net
@@ -831,6 +834,9 @@ sei-mainnet-k8s-dev.cbhq.net
 sei-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sei-testnet-k8s-dev.cbhq.net
 sei-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
+seievm-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+seievm-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
+seievm-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sepolia-archive-snapshots-dev.base.org
 sepolia-archive-snapshots.base.org
 sepolia-bridge.base.org

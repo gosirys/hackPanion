@@ -1631,6 +1631,7 @@ ci-1154-preview.dev.cxp.surf.nl
 ci-1155-bundle.dev.cxp.surf.nl
 ci-1155-moris.dev.sdp.surf.nl
 ci-1155-preview.dev.cxp.surf.nl
+ci-1156-bundle.dev.cxp.surf.nl
 ci-1156-moris.dev.sdp.surf.nl
 ci-1157-moris.dev.sdp.surf.nl
 ci-1158-moris.dev.sdp.surf.nl
@@ -1972,7 +1973,9 @@ ci-1256-moris.dev.sdp.surf.nl
 ci-1256-search.dev.cxp.surf.nl
 ci-1257-moris.dev.sdp.surf.nl
 ci-1257-search.dev.cxp.surf.nl
+ci-1258-moris.dev.sdp.surf.nl
 ci-1258-search.dev.cxp.surf.nl
+ci-1259-moris.dev.sdp.surf.nl
 ci-1259-search.dev.cxp.surf.nl
 ci-126-anatomytool.dev.sdp.surf.nl
 ci-126-broccoli-orchestration.dev.sdp.surf.nl
@@ -2179,6 +2182,7 @@ ci-132-prompt-library.dev.sdp.surf.nl
 ci-132-retrieve.dev.cxp.surf.nl
 ci-132-svaii-authenticatie.dev-int.sdp.surf.nl
 ci-132-svaii-configuratie.dev-int.sdp.surf.nl
+ci-132-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-132-svaii-verblijfsvergunning.dev-int.sdp.surf.nl
 ci-132-use-edusources.dev.cxp.surf.nl
 ci-1320-record-harvester.dev.sdp.surf.nl
@@ -5186,6 +5190,7 @@ ci-43-copyrightcheck-backend.dev-int.sdp.surf.nl
 ci-43-edurep-mcp.dev.cxp.surf.nl
 ci-43-edusources.dev.cxp.surf.nl
 ci-43-explorer.dev.cxp.surf.nl
+ci-43-import-service.dev.cxp.surf.nl
 ci-43-ori-dashboards.dev.sdp.surf.nl
 ci-43-svaii-profiel.dev-int.sdp.surf.nl
 ci-430-avans.dev.sdp.surf.nl
@@ -6432,6 +6437,7 @@ ci-644-edugenai-user-manual.dev.sdp.surf.nl
 ci-644-prompt-library.dev.sdp.surf.nl
 ci-644-vocabulary.dev.cxp.surf.nl
 ci-645-backstage.dev.sdp.surf.nl
+ci-645-context.dev.cxp.surf.nl
 ci-645-edugenai-api.dev.sdp.surf.nl
 ci-645-edugenai-chat.dev.sdp.surf.nl
 ci-645-edugenai-user-manual.dev.sdp.surf.nl

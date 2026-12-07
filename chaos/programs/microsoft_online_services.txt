@@ -189669,6 +189669,7 @@ cplsekwarcn902.network.microsoft.com
 cplsekwarcn910.network.microsoft.com
 cplsempoweredu-public.sharepoint.com
 cplsempoweredu.sharepoint.com
+cplumdevwus2001.sgw.dev.copilotlumina.microsoft.com
 cplwarsawcn901.network.microsoft.com
 cplwarsawcn902.network.microsoft.com
 cplwarw22cn901.network.microsoft.com
@@ -404687,6 +404688,7 @@ wcus.account.live.com
 wcus.config.office.com
 wcus.consent.config.office.com
 wcus.dedup.microsoft.com
+wcus.dk8s-ingress.scanner-can.microsoft.com
 wcus.dk8s-ingress.scanner-stg.microsoft.com
 wcus.msftguest.microsoft.com
 wcus.msftguestuat.microsoft.com
@@ -412099,6 +412101,7 @@ wus2.dev.insights.microsoft.com
 wus2.dev2.insights.microsoft.com
 wus2.directorycacheservice.office365.com
 wus2.displaycatalog-int.mp.microsoft.com
+wus2.dk8s-ingress.scanner-can.microsoft.com
 wus2.dk8s-ingress.scanner-stg.microsoft.com
 wus2.elasticsearch.dev.ediscovery.office365.com
 wus2.elasticsearch.ediscovery.office365.com

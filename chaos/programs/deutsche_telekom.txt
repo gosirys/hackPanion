@@ -5053,6 +5053,7 @@ caas-deployment-example.tandi-dev.telekom.de
 caas-grafana.caas-s13.telekom.de
 caas-grafana.caas-s14.telekom.de
 caas-grafana.caas-s41.telekom.de
+caas-java-demo-sit.caas-t313.telekom.de
 caas-namespace-config-sdsb-cit2.caas-t41.telekom.de
 caas-namespace-config-sdsb-playground.caas-t41.telekom.de
 caas-namespace-config-sdsb-preprod.caas-t41.telekom.de
@@ -8869,6 +8870,7 @@ csipg-backend-csipg-dev.caas-t41.telekom.de
 csipg-backend-csipg-prod.caas-p41.telekom.de
 csipg-backend-mr-62-csipg-dev.caas-t41.telekom.de
 csipg-backend-mr-63-csipg-dev.caas-t41.telekom.de
+csipg-backend-mr-64-csipg-dev.caas-t41.telekom.de
 csipg-backend-rel-csipg-test.caas-t41.telekom.de
 csipg-cit2-csipg-test.caas-t41.telekom.de
 csipg-dev.caas-t41.telekom.de
