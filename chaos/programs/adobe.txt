@@ -1975,6 +1975,7 @@ advil-com-v2.preprod-cf65.ch.adobecqms.net
 advisorsexcel.my.workfront.com
 advisorsexcel.proofhq.com
 advisory-dev.corp.adobe.com
+advisory-lp.adobe.com
 advisory-stg.corp.adobe.com
 advisory.corp.adobe.com
 advisory.sc.omtrdc.net
@@ -12003,6 +12004,7 @@ commercedeveloper-sandbox-static.adobe.com
 commercedeveloper-sandbox.adobe.com
 commercedeveloper-static.adobe.com
 commercedeveloper.adobe.com
+commercefactory.adobe.io
 commerceforward.sc.omtrdc.net
 commerceforward.tt.omtrdc.net
 commercemarketplace-stg2.adobe.com
@@ -12762,6 +12764,7 @@ coordinatedcarehealth.com.ssl.sc.omtrdc.net
 cop-dev.corp.adobe.com
 cop.adobe.com
 cop.corp.adobe.com
+cop.stage.adobe.com
 copart.com.d1.sc.omtrdc.net
 copart.com.ssl.d1.sc.omtrdc.net
 copilot-onboarding-dev.corp.adobe.com
@@ -22699,6 +22702,7 @@ ggp.adobecqms.net
 ggplimitedpartnership.d3.sc.omtrdc.net
 gh.ssl.sc.omtrdc.net
 gha.com.ssl.d1.sc.omtrdc.net
+ghec-migration-mcp-stage.corp.adobe.com
 ghx.adobeconnect.com
 giantbomb.com.ssl.sc.omtrdc.net
 giarts.adobeconnect.com
@@ -28075,6 +28079,7 @@ kshc.adobeconnect.com
 ksl.com.ssl.d1.sc.omtrdc.net
 ksu.na3.acrobat.com
 ksu.na5.acrobat.com
+kt-playground.dr.cm-verify.adobe.com
 ktakkim.corp.adobe.com
 ktn.adobeconnect.com
 ktolleh.sc.omtrdc.net
@@ -34971,6 +34976,7 @@ mti-consultancy.adobeconnect.com
 mtlabs.jp.ssl.d1.sc.omtrdc.net
 mtls-check.aep-mtls.adobe.com
 mtls-servce-stage.aep-mtls.adobe.com
+mtls-service-customer-mirror.aep-mtls.adobe.com
 mtls-service-stage.aep-mtls.adobe.com
 mtls-service-test-stage-1.aep-mtls.adobe.com
 mtls-service-test-stage-3.aep-mtls.adobe.com
@@ -44922,6 +44928,7 @@ platform-va6.adobe.io
 platform-va7.adobe.io
 platform.adobe.com
 platform.adobe.io
+platform.cell.cf-poc.aepwaf.adobe.io
 platformdl-stg.corp.adobe.com
 platformdl-stg.wgqa.corp.adobe.com
 platformdl-stg.wgstg.corp.adobe.com
@@ -65279,6 +65286,7 @@ storybook.cba-digital.adobecqms.net
 storybook.com.au.sc.omtrdc.net
 storybook.com.d1.sc.omtrdc.net
 storybook.com.sc.omtrdc.net
+storybook.corp.adobe.com
 storybook.d1.sc.omtrdc.net
 storybook.d2.sc.omtrdc.net
 storybook.documents.adobe.com

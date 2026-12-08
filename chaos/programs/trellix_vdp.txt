@@ -280,6 +280,7 @@ auth.ui.trellix.com
 authcode.auth.trellix.com
 authcode.preprod.auth.trellix.com
 authz.aura.dev.trellix.com
+authz.staging.auth.trellix.com
 autodiscover.fireeye.com
 automation.ingest.apps.fireeye.com
 av.fireeye.com
@@ -299,6 +300,7 @@ ax02.p.lab.training.trellix.com
 ax02.p.sjc.training.fireeye.com
 ax03.p.lab.training.trellix.com
 ax03.p.sjc.training.fireeye.com
+az.staging.auth.trellix.com
 b2b-download.trellix.com
 b2bintegration.qa.trellix.com
 b2bintegration.trellix.com
@@ -2386,6 +2388,7 @@ iad-gtm-01.cso.fireeye.com
 iad-vpn.fireeye.com
 iad1-csco01-stage.fireeye.com
 iad1-csco01.fireeye.com
+iam-edrf-05.aura.dev.trellix.com
 iam-qiblade.ayldp.skyhighsecurity.com
 iam-rs.cloud.trellix.com
 iam-rs.devint.preprod.cloud.trellix.com

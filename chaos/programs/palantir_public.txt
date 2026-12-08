@@ -756,6 +756,7 @@ artifactory.us-west-1.external.palantir.build
 artifactory.us-west-1.external.staging.palantir.build
 artisanpartners.palantirfoundry.com
 arup.palantirfoundry.com
+arv.palantirfoundry.com
 arvon.palantirgov.com
 ascend.palantirfoundry.com
 ascendsc.palantirfoundry.com
@@ -1288,6 +1289,7 @@ bootcamp664.palantirfoundry.com
 bootcamp669.palantirfoundry.com
 bootcamp708.palantirfoundry.com
 bootcamp7128.palantirfoundry.com
+bootcamp725.palantirfoundry.com
 bootcamp777.palantirfoundry.com
 bootcamp82.palantirfoundry.com
 bootcamp83.palantirfoundry.com
@@ -1916,6 +1918,7 @@ codestrap.palantirfoundry.com
 cognitiodigital-sandbox.palantirfoundry.com
 cognizant-trizetto.palantirfoundry.com
 cognizant.palantirfoundry.com
+cohortbuilder.bolm.palantirfoundry.com
 cohortpilot.bolm.palantirfoundry.com
 coil-admin.palantirgov.com
 coil.palantirfoundry.com
@@ -2796,6 +2799,7 @@ dx.dmz.palantir.tech
 dx.dmz.staging.palantir.tech
 dx.euw1-dmz.staging.palantir.tech
 dx.euw1.dmz.staging.palantir.tech
+dxc.palantirfoundry.com
 dxctech-sandbox.palantirfoundry.com
 dxctechnology-sandbox.palantirfoundry.com
 dynagrid.palantirfoundry.com
@@ -3181,6 +3185,7 @@ fettuccine.palantirfoundry.com
 ff37.palantirfoundry.com
 ffb.palantirfoundry.com
 fg-qa.landmark-dev.palantirgov.com
+fg-qa.landmark-test.palantirgov.com
 fh.palantirgov.com
 fianulabs.palantirfoundry.com
 fibula-compute.washington.palantircloud.com
@@ -4259,6 +4264,7 @@ itar.docker.us-gov-west-1.external.staging.palantir.build
 itar.docker.us-west-1.external.palantir.build
 itar.docker.us-west-1.external.staging.palantir.build
 itctest.palantirgov.com
+itpaero.palantirfoundry.com
 ivadolabs.palantirfoundry.com
 ivc.palantirfoundry.com
 iwcreadiness.greendot.palantirgov.com
@@ -5481,6 +5487,7 @@ mojito.palantirfoundry.com
 mojito1.palantirfoundry.com
 mojitotesting.palantirfoundry.com
 molex.palantirfoundry.com
+molterra.palantirfoundry.com
 momart.palantirfoundry.com
 moneta.palantirfoundry.com
 monitor.palantirfoundry.com
@@ -6234,6 +6241,7 @@ pcona.palantirfoundry.com
 pct.va.palantirgov.com
 pdfviewer.ttmtech.palantirgov.com
 pdh40907-testing.palantirfoundry.com
+pds-scheduler.trout.palantirfoundry.com
 peaceful-haven.palantirfoundry.com
 peach-portal.palantircloud.com
 peach.palantircloud.com
@@ -7075,6 +7083,7 @@ ruler.palantircloud.com
 ruminate.palantir.com
 rumpus.palantirfoundry.com
 rune-gws.palantirgov.com
+rune.palantir.build
 rune.palantirfoundry.com
 rune.palantirgov.com
 rune.staging.palantir.build
@@ -7483,6 +7492,7 @@ securainsurance.palantirfoundry.com
 securemail.palantir.com
 securestore-dev.crueton.palantirgov.com
 securestore-staging.crueton.palantirgov.com
+security-forge.bolt.palantirfoundry.com
 security-forge.eaton.palantirfoundry.com
 security-linter.bolm.palantirfoundry.com
 security.trout.palantirfoundry.com
@@ -7632,6 +7642,7 @@ skyboxdatacenters.palantirfoundry.com
 skydio.palantirfoundry.com
 skydweller.palantirfoundry.com
 skyway.crueton.palantirgov.com
+skyweaver-staging.palantircloud.com
 skywise.palantircloud.com
 skyworks.palantirfoundry.com
 slackbots.palantir.tech

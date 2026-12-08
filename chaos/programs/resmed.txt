@@ -103,6 +103,7 @@ api.dev.sleep-assessment.resmed.com
 api.dev.trust.resmed.com
 api.directexport.dev.ops.resmed.com
 api.euprod.multiviewfacerecon.resmed.com
+api.hatch-pilot.resmed.com
 api.launchpad.resmed.com
 api.mylife.ing.resmed.com
 api.mylife.resmed.com
@@ -262,6 +263,7 @@ cmsint-dev-amr.resmed.com
 cmsint-uat-ala.resmed.com
 cmsint-uat-amr.resmed.com
 cognos.resmed.com
+cognos12.resmed.com
 cognosanalytics.resmed.com
 cognosdev.resmed.com
 cognosuat.resmed.com
@@ -547,6 +549,7 @@ gw.resmed.com
 gw.resmed.com.au
 gw.resmed.de
 hackathon.resmed.com
+hatch-pilot.resmed.com
 hatch.ing.resmed.com
 help.resmed.com
 hubspot-api.resmed.com
@@ -1242,6 +1245,7 @@ vat-relief.shop.resmed.co.uk
 velocity.resmed.com
 ventilation.resmed.com
 venturethon.resmed.com
+versorgungsabfrage.resmed.de
 victoria-dev.resmed.com
 video.resmed.com
 view.care.resmed.com

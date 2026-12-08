@@ -193877,6 +193877,7 @@ cusred043rcp02.corp.microsoft.com
 cusred043rpad01.redmond.corp.microsoft.com
 cusred116a5401.network.microsoft.com
 cusred116a7520.network.microsoft.com
+cusred116a7820.network.microsoft.com
 cusred116an1aa.network.microsoft.com
 cusred116an1m1.network.microsoft.com
 cusred116an1m2.network.microsoft.com
@@ -198908,6 +198909,7 @@ dcwa.cosmos.lync.com
 dcwagenevamonitoring.prod.lync.com
 dcwater.sharepoint.com
 dcwatest.lync.com
+dcworkbench.microsoft.com
 dcxf.sharepoint.com
 dd-service-dev.microsoft.com
 dd-service.microsoft.com
@@ -228576,6 +228578,8 @@ func-benefitsfsa-integrator-health-prod.bcp.microsoft.com
 func-benefitsfsa-integrator-savings-prod.bcp.microsoft.com
 func-benefitsfsa-integrator-timeaway-prod.bcp.microsoft.com
 func-benefitsfsa-integrator-worklife-prod.bcp.microsoft.com
+func-dex-imagemanagement-ppe.microsoft.com
+func-dex-imagemanagement-prod.microsoft.com
 func-health-service-wus2-prod.bcp.microsoft.com
 func-savings-service-wus2-prod.bcp.microsoft.com
 func-timeaway-service-wus2-prod.bcp.microsoft.com
@@ -249393,6 +249397,7 @@ inc.pods.officeapps.live.com
 inc.pptservicescast.officeapps.live.com
 inc.sharepoint.com
 inc0a-1.x.cp.wd.microsoft.com
+inc0a.dk8s-ingress.scanner.microsoft.com
 inc0a.partnerapis.fp.wd.microsoft.com
 inc0a.re-ext-prd.microsoft.com
 inca.sharepoint.com
@@ -251640,6 +251645,7 @@ ins.followerkustoapi.pipe.prod.microsoft.com
 ins.internalkustoapi.pipe.prod.microsoft.com
 ins.sharepoint.com
 ins0a-1.x.cp.wd.microsoft.com
+ins0a.dk8s-ingress.scanner.microsoft.com
 ins0a.re-ext-prd.microsoft.com
 insaciablesdenuevo.spaces.live.com
 insadminservices-my.sharepoint.com
@@ -280753,6 +280759,14 @@ m154.microsoftstore.microsoft.com
 m154.notice.microsoft.com
 m155.microsoftstore.microsoft.com
 m155.notice.microsoft.com
+m157.microsoftstore.microsoft.com
+m157.notice.microsoft.com
+m158.microsoftstore.microsoft.com
+m158.notice.microsoft.com
+m159.microsoftstore.microsoft.com
+m159.notice.microsoft.com
+m160.microsoftstore.microsoft.com
+m160.notice.microsoft.com
 m1717.spaces.live.com
 m18.sharepoint.com
 m1corpsfencrypt.esrp.microsoft.com
@@ -289289,6 +289303,7 @@ mcp-security-ai.microsoft.com
 mcp-test.meridian.microsoft.com
 mcp.bingfeedback.microsoft.com
 mcp.cirrus.microsoft.com
+mcp.cisograph.microsoft.com
 mcp.commerce.microsoft.com
 mcp.crest.microsoft.com
 mcp.cybertrack.microsoft.com
@@ -289325,6 +289340,7 @@ mcp.support.microsoft.com
 mcp.test.guardianai.microsoft.com
 mcp.test.trim.microsoft.com
 mcp.testing-bingfeedback.microsoft.com
+mcp.testtse.mos.microsoft.com
 mcp.trust.microsoft.com
 mcp2.parttest.extranettest.microsoft.com
 mcpbeta.microsoft.com
@@ -297260,6 +297276,7 @@ motecbvba-my.sharepoint.com
 motecbvba.sharepoint.com
 motedu.sharepoint.com
 motekas.sharepoint.com
+motes.microsoft.com
 motessori.sharepoint.com
 motherdfv.sharepoint.com
 motherlabs-my.sharepoint.com
@@ -301730,6 +301747,8 @@ musred088anrc1.network.microsoft.com
 musred088anrc2.network.microsoft.com
 musred088anrx1.network.microsoft.com
 musred088anrx2.network.microsoft.com
+musred088anrx3.network.microsoft.com
+musred088anrx4.network.microsoft.com
 musred088ca901.network.microsoft.com
 musred088ca902.network.microsoft.com
 musred088cn901.network.microsoft.com
@@ -317536,6 +317555,7 @@ oneclicktech.sharepoint.com
 onecliffs-my.sharepoint.com
 onecliffs.sharepoint.com
 onecom6790424-my.sharepoint.com
+onecommerce.microsoft.com
 onecompliance.microsoft.com
 onecompliancedev.microsoft.com
 onecompliancehub.microsoft.com
@@ -321462,6 +321482,7 @@ pages.email.office.com
 pages.email.skype.com
 pages.email2.office.com
 pages.mail.onedrive.com
+pages.motes.microsoft.com
 pages.store.office.com
 pagesapapa.spaces.live.com
 pagestudios.sharepoint.com
@@ -330362,6 +330383,7 @@ ppe-enforcement.xboxsafety.microsoft.com
 ppe-er-proxy.lrp.corp.microsoft.com
 ppe-er-val.corp.microsoft.com
 ppe-er-val.lrp.corp.microsoft.com
+ppe-esrp-external-portal.microsoft.com
 ppe-eu.support.sxg.microsoft.com
 ppe-euno-ag-pme.microsoft.com
 ppe-euno-service-ag.cps.microsoft.com
@@ -344516,6 +344538,16 @@ res154.microsoftstore.microsoft.com
 res154.notice.microsoft.com
 res155.microsoftstore.microsoft.com
 res155.notice.microsoft.com
+res156.microsoftstore.microsoft.com
+res156.notice.microsoft.com
+res157.microsoftstore.microsoft.com
+res157.notice.microsoft.com
+res158.microsoftstore.microsoft.com
+res158.notice.microsoft.com
+res159.microsoftstore.microsoft.com
+res159.notice.microsoft.com
+res160.microsoftstore.microsoft.com
+res160.notice.microsoft.com
 res2.engage.microsoft.com
 res2.engagemail.microsoft.com
 res2.explore.live.com
@@ -353761,8 +353793,10 @@ scansource1.sharepoint.com
 scansvc.x.atp.wd.microsoft.com
 scanx-ppe-global-poc.microsoft.com
 scanx-ppe-global-poc2.microsoft.com
+scanx-prod-esrp-externalportal.microsoft.com
 scanx.esrp.microsoft.com
 scanxaks.esrp.microsoft.com
+scanxmanagementserverprod.microsoft.com
 scaphil.sharepoint.com
 scapuland.spaces.live.com
 scaquarium.sharepoint.com
@@ -376853,6 +376887,7 @@ swmhvernetzt-my.sharepoint.com
 swmitech-my.sharepoint.com
 swmitech.sharepoint.com
 swmwdc.sharepoint.com
+swn0a.dk8s-ingress.scanner.microsoft.com
 swn0a.re-ext-prd.microsoft.com
 swoneti.sharepoint.com
 swoods30.live.com
@@ -376906,6 +376941,7 @@ swuoffice365-my.sharepoint.com
 swuoffice365.sharepoint.com
 swvdrechtsteden.sharepoint.com
 swvvo3006.sharepoint.com
+sww0a.dk8s-ingress.scanner.microsoft.com
 sww0a.re-ext-prd.microsoft.com
 swwkq.spaces.live.com
 swx.cdn.skype.com
@@ -377805,8 +377841,18 @@ t154.microsoftstore.microsoft.com
 t154.notice.microsoft.com
 t155.microsoftstore.microsoft.com
 t155.notice.microsoft.com
+t156.microsoftstore.microsoft.com
+t156.notice.microsoft.com
+t157.microsoftstore.microsoft.com
+t157.notice.microsoft.com
+t158.microsoftstore.microsoft.com
+t158.notice.microsoft.com
+t159.microsoftstore.microsoft.com
+t159.notice.microsoft.com
 t15sslclientabapsdkprimary.redmond.corp.microsoft.com
 t15sslclientabapsdksecondary.redmond.corp.microsoft.com
+t160.microsoftstore.microsoft.com
+t160.notice.microsoft.com
 t16300sso.redmond.corp.microsoft.com
 t16sslclientstandard.redmond.corp.microsoft.com
 t17lm-my.sharepoint.com
@@ -393818,6 +393864,7 @@ uks-azsc-config.officeapps.live.com
 uks-odc.officeapps.live.com
 uks.assist.microsoft.com
 uks.dedup.microsoft.com
+uks.dk8s-ingress.scanner.microsoft.com
 uks.followerkustoapi.pipe.prod.microsoft.com
 uks.internalkustoapi.pipe.prod.microsoft.com
 uks.partnerapis.fp.wd.microsoft.com

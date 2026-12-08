@@ -5645,6 +5645,7 @@ fea-privacycenter-p15-evetest.wellsfargo.com
 fea-sdk-p15-evetest.wellsfargo.com
 fea-static-p15-evetest.wellsfargo.com
 fea-trust-p15-evetest.wellsfargo.com
+fea-web-secure-p15-evetest.wellsfargo.com
 fea-www-p15-evetest.wellsfargo.com
 fea-xapi-secure-p15-evetest.wellsfargo.com
 fea01-apply.evetest.wellsfargo.com
@@ -6606,7 +6607,9 @@ helix-spa.wellsfargo.com
 helix.wellsfargo.com
 heq-videochat.wellsfargo.com
 hfx-apply-p15-evetest.wellsfargo.com
+hfx-appointments-p15-evetest.wellsfargo.com
 hfx-billpay-p15-evetest.wellsfargo.com
+hfx-c1-p15-evetest.wellsfargo.com
 hfx-c2-p15-evetest.wellsfargo.com
 hfx-connect-secure-p15-evetest.wellsfargo.com
 hfx-dealers-p15-evetest-sec.wellsfargo.com

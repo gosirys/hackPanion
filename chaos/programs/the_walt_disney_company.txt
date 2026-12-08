@@ -80847,6 +80847,8 @@ dxcp-istio-vanity-demo.wdprapps.disney.com
 dxcp-knative-dev.myapp.wdprapps.disney.com
 dxcp-nginx-vanity-demo.aws.sandbox.wdprapps.disney.com
 dxcp-nginx-vanity-demo.wdprapps.disney.com
+dxcp-onboarding-app.aws.latest.wdprapps.disney.com
+dxcp-onboarding-app.latest.wdprapps.disney.com
 dxcp-raa17957.aws.sandbox.wdprapps.disney.com
 dxcp-raa17957.internal.aws.sandbox.wdprapps.disney.com
 dxcp-raa17957.sandbox.aws.wdprapps.disney.com
@@ -87501,6 +87503,10 @@ hiro.studio.disney.com
 hive.disneyanimation.com
 hive.fas.fa.disney.com
 hive.fas.fa.disneyanimation.com
+hivemind-webapi.aws.latest.wdprapps.disney.com
+hivemind-webapi.latest.wdprapps.disney.com
+hivemind.aws.latest.wdprapps.disney.com
+hivemind.latest.wdprapps.disney.com
 hivestage.disneyanimation.com
 hivestage.fas.fa.disney.com
 hk-at-inet-1.disney.com
@@ -88466,6 +88472,7 @@ hvac-nat.pixar.com
 hvu.toolbox.disney.com
 hvw.toolbox.disney.com
 hwadevbd5.swna.wdpr.disney.com
+hwaprdbpr.swna.wdpr.disney.com
 hwaqabq5.swna.wdpr.disney.com
 hydra-pipeline.wdprapps.disney.com
 hydra.studio.disney.com
@@ -89290,6 +89297,8 @@ ioet-11826.wdprapps.disney.com
 ioet-12966.gcp.sandbox.wdprapps.disney.com
 ioet-12966.sandbox.wdprapps.disney.com
 ioet-14764.sandbox.wdprapps.disney.com
+ioet-15170-collision.aws.latest.wdprapps.disney.com
+ioet-15170-collision.latest.wdprapps.disney.com
 ioet-15170.aws.latest.wdprapps.disney.com
 ioet-15170.latest.wdprapps.disney.com
 ioet-15203-smoke-20261202.aws.tt.wdprapps.disney.com
@@ -91492,6 +91501,7 @@ latest.awsbatch-api-usw2.wdprapps.disney.com
 latest.awsbatch-api.wdprapps.disney.com
 latest.awx-dse.wdprapps.disney.com
 latest.awx.dcl.wdpr.disney.com
+latest.awx.dcl.wdprapps.disney.com
 latest.b0252230.wdprapps.disney.com
 latest.bab-ui.wdprapps.disney.com
 latest.backgroundia.wdprapps.disney.com
@@ -96944,6 +96954,7 @@ latest.toghk002c-use1.wdprapps.disney.com
 latest.token-mgmt.wdprapps.disney.com
 latest.token-translator.wdprapps.disney.com
 latest.tokenmgmt.wdprapps.disney.com
+latest.tomcat-slave.wdprapps.disney.com
 latest.tops-uc4.wdprapps.disney.com
 latest.tops360-svc.wdprapps.disney.com
 latest.tops360.wdprapps.disney.com
@@ -99401,6 +99412,7 @@ load.dpe-impact-analysis-wdw.wdprapps.disney.com
 load.dpe-price-factor-change-broker-dlp.wdprapps.disney.com
 load.dpe-price-factor-change-broker-dlr.wdprapps.disney.com
 load.dpe-price-factor-change-broker-wdw.wdprapps.disney.com
+load.dpe-taskengine-dlp.wdprapps.disney.com
 load.dpe-taskengine-dlr.wdprapps.disney.com
 load.dpeimpals-api.wdprapps.disney.com
 load.dpep-commstool.wdprapps.disney.com
@@ -107121,6 +107133,8 @@ origin.permission-spa-ha-use1.gam-prod.wdprapps.disney.com
 origin.permission-spa-ha-usw2.gam-prod.wdprapps.disney.com
 origin.permission-ui-ha.gam-prod.wdprapps.disney.com
 origin.permission-ui-ha.wdprapps.disney.com
+origin.photopass-ecpwebui-dlr.aws.latest.wdprapps.disney.com
+origin.photopass-ecpwebui-wdw.aws.latest.wdprapps.disney.com
 origin.photopass-web.dlr.us-west-2.wdpro.disney.com
 origin.pl-mobile.d4.volkswagen-nut.aws.lodging-commerce.sh1.wdpro.disney.com
 origin.poscastapi.temp.wdprapps.disney.com
@@ -107819,6 +107833,7 @@ origin.stage.permission-ui-ha.wdprapps.disney.com
 origin.stage.photopass-api.dlr.us-west-2.wdpro.disney.com
 origin.stage.photopass-web.dlr.us-west-2.wdpro.disney.com
 origin.stage.photopass.wdprapps.disney.com
+origin.stage.play.wdprapps.disney.com
 origin.stage.preference-svc.wdprapps.disney.com
 origin.stage.preview-dse-aem.wdprapps.disney.com
 origin.stage.product.service.wdprapps.disney.com
@@ -108918,6 +108933,8 @@ phoromatic.fas.fa.disney.com
 photogrammetry.disney.com
 photon.marvel.com
 photopass-ecp.wdprapps.disney.com
+photopass-ecpwebui-dlr.latest.wdprapps.disney.com
+photopass-ecpwebui-wdw.latest.wdprapps.disney.com
 photopass.wdprapps.disney.com
 photos.marvel.com
 photosearch.wdprapps.disney.com
@@ -112719,6 +112736,7 @@ sapdev5.disney.com
 sapdls-cprs1-as.net.disney.com
 sapdls-cprs2-as.net.disney.com
 sapdls-cprs3-as.net.disney.com
+sapdls-cprs4-as.net.disney.com
 sapdr.disney.com
 sapilm.disney.com
 sapportal-interm.disney.com
@@ -130381,6 +130399,7 @@ www.sapcharmdev.disney.com
 www.sapdls-cprs1-as.net.disney.com
 www.sapdls-cprs2-as.net.disney.com
 www.sapdls-cprs3-as.net.disney.com
+www.sapdls-cprs4-as.net.disney.com
 www.sapportaldr.sena.wdpr.disney.com
 www.sarg-admin.wdw.disney.com
 www.satellite-qa.studio.disney.com

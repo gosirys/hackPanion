@@ -109,6 +109,8 @@ cvpn-endpoint-corporate-vpc.corp.traderepublic.com
 cvpn-endpoint-production-vpc-bpo.production.traderepublic.com
 cvpn-endpoint-production-vpc.production.traderepublic.com
 cvpn-endpoint-transit-vpc.production.traderepublic.com
+data-catalog.data-dev.traderepublic.com
+data-catalog.data-stage.traderepublic.com
 datahub.data-dev.traderepublic.com
 datahub.data-stage.traderepublic.com
 datahub.data.traderepublic.com
@@ -291,6 +293,7 @@ ranger-server.data-dev.traderepublic.com
 ranger-server.data-stage.traderepublic.com
 ranger-server.data.traderepublic.com
 rca.pages.traderepublic.com
+registry.internal.corp.traderepublic.com
 resolve.internal.production.traderepublic.com
 resolve.internal.traderepublic.com
 review-personal-details.traderepublic.com

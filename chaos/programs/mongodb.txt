@@ -387,6 +387,7 @@ amphora.corp.mongodb.com
 amundsen-acme.devops.test.corp.mongodb.com
 analytics-airflow3.analytics.staging.corp.mongodb.com
 analytics-deet3190.deet.staging.corp.mongodb.com
+analytics-lab.agentic-platform.staging.corp.mongodb.com
 analytics.deet.prod.corp.mongodb.com
 analytics.deet.staging.corp.mongodb.com
 analytics.prod.corp.mongodb.com
@@ -792,6 +793,7 @@ backstage-cody.backstage.staging.corp.mongodb.com
 backstage-dependabot.backstage.staging.corp.mongodb.com
 backstage-dependencytrack.backstage.staging.corp.mongodb.com
 backstage-dev.corp.mongodb.com
+backstage-devprod-48611.backstage.staging.corp.mongodb.com
 backstage-dtrack-demo.backstage.staging.corp.mongodb.com
 backstage-github-ownership-poc.backstage.staging.corp.mongodb.com
 backstage-homepage.backstage.staging.corp.mongodb.com
@@ -1017,6 +1019,7 @@ claim-check.sa.staging.corp.mongodb.com
 clickhouse-intel-metrics-poc.corp.mongodb.com
 cloud-atlas-search.prod.corp.mongodb.com
 cloud-atlas-search.staging.corp.mongodb.com
+cloud-bot.cloud-build.staging.corp.mongodb.com
 cloud-bot.corp.mongodb.com
 cloud-build.prod.corp.mongodb.com
 cloud-build.staging.corp.mongodb.com
@@ -2508,6 +2511,8 @@ maap.prod.corp.mongodb.com
 maap.staging.corp.mongodb.com
 macos-notary.devprod-infra.prod.corp.mongodb.com
 macos-notary.devprod-infra.staging.corp.mongodb.com
+macos-notary.prod.corp.mongodb.com
+macos-notary.staging.corp.mongodb.com
 magenta-app.aix.staging.corp.mongodb.com
 magenta-demo-ts-apac.ts-apac.staging.corp.mongodb.com
 magenta-fleet-incident-advisor.industrysolutions.prod.corp.mongodb.com
@@ -6015,6 +6020,7 @@ mx.mongodb.com
 mx01.mongodb.com
 mx1.mongodb.com
 mx2.mongodb.com
+my-action-items.pt-platform.staging.corp.mongodb.com
 my-app-agc.ts-amer.staging.corp.mongodb.com
 my-app-danivilanova.corps.staging.corp.mongodb.com
 my-app-jordi.infosec.staging.corp.mongodb.com
@@ -6136,6 +6142,7 @@ okr.mongodb.com
 okta-admin-ui.enterprise-security.prod.corp.mongodb.com
 okta-exposedpw-tool.corp.mongodb.com
 okta-noc.enterprise-security.staging.corp.mongodb.com
+okta-webhook-receiver.prod.corp.mongodb.com
 old.mongodb.com
 ollama-api.corps.staging.corp.mongodb.com
 ollama.corps.staging.corp.mongodb.com
@@ -6670,6 +6677,7 @@ scim-qa.mongodb.com
 scim-staging.mongodb.com
 scim.mongodb.com
 scion.agentic-platform.staging.corp.mongodb.com
+scoop.wt-automation.prod.corp.mongodb.com
 scoprire.mongodb.com
 scorecard.devops.prod.corp.mongodb.com
 scorecard.devops.test.corp.mongodb.com

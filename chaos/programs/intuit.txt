@@ -2798,6 +2798,7 @@ airewokmigration-service.techpiprduse2.iks2.a.intuit.com
 airewokmigration-service.techpiprdusw2.iks2.a.intuit.com
 airis.intuit.com
 airloop-control-plane--0272324.ippaasprodusw2.iks2.a.intuit.com
+airloop1-qal-test-custom-ingress.ippaasppdusw2.iks2.a.intuit.com
 airmig-delme09-svcplatdev.ipmsaasprodusw2.iks2.a.intuit.com
 airmig-delme11-svcplatdev.devpmsaasprdusw2.iks2.a.intuit.com
 airmigrationsampleas-7615233.devpmsaasprdusw2.iks2.a.intuit.com
@@ -5783,6 +5784,7 @@ au.edge.experimentation.intuit.com
 au.experimentation-preprod.a.intuit.com
 au.experimentation.a.intuit.com
 au.localhost.intuit.com
+au.qb-selfemployed.app.intuit.com
 au.selfemployed-canary.intuit.com
 au.selfemployed-dev.intuit.com
 au.selfemployed-perf.intuit.com
@@ -10750,6 +10752,7 @@ ca.localhost.intuit.com
 ca.perf.qbo.intuit.com
 ca.prodsupportsite.a.intuit.com
 ca.qa.qbo.intuit.com
+ca.qb-selfemployed.app.intuit.com
 ca.qbo.intuit.com
 ca.selfemployed-canary.intuit.com
 ca.selfemployed-dev.intuit.com
@@ -12891,6 +12894,7 @@ cluster-139c9294-489a-4.idps.intuit.com
 cluster-13b2919f-b4f5-4.idps.intuit.com
 cluster-13e9a24e-06fa-4.idps.intuit.com
 cluster-13f6e945-f520-4.idps.intuit.com
+cluster-13f9171c-1862-4.idps.intuit.com
 cluster-140f706c-f212-4.idps.intuit.com
 cluster-144514fb-ca3c-4.idps.intuit.com
 cluster-145ec8d3-c06e-4.idps.intuit.com
@@ -13097,6 +13101,7 @@ cluster-2523b9f8-de6b-4.idps.intuit.com
 cluster-25249b7d-69ee-4.idps.intuit.com
 cluster-2524d5db-8d01-4.idps.intuit.com
 cluster-252c5352-e30f-4.idps.intuit.com
+cluster-2547dd0a-deb3-4.idps.intuit.com
 cluster-2554d406-bb73-4.idps.intuit.com
 cluster-256a8521-5723-4.idps.intuit.com
 cluster-259ee33c-27b6-4.idps.intuit.com
@@ -40500,6 +40505,7 @@ ibp-pre-production-rv6ql2.pd.idps.a.intuit.com
 ibp-test-compare-servi-5470806.ippaasprodusw2.iks2.a.intuit.com
 ibp.intuit.com
 ibp100.a.intuit.com
+ibp2-artifacts.ibp100.a.intuit.com
 ibp3-event-relay.ibp3prdusw2.iks2.a.intuit.com
 ibp3-prd-gha-exporter.ibp3prdusw2.iks2.a.intuit.com
 ibpabanker.flb.intuit.com
@@ -95290,6 +95296,7 @@ uk.perf.qbo.intuit.com
 uk.ptc.qbo.intuit.com
 uk.qa-cloud.qbo.intuit.com
 uk.qa.qbo.intuit.com
+uk.qb-selfemployed.app.intuit.com
 uk.qbo.intuit.com
 uk.selfemployed-canary.intuit.com
 uk.selfemployed-dev.intuit.com

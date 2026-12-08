@@ -2155,8 +2155,11 @@ activation1.comcast.com
 activation2.comcast.com
 activation3.comcast.com
 activation4.comcast.com
+activecore-dev.np.digital.business.comcast.com
 activecore-gateway.api-business.comcast.com
 activecore-gateway.np.api-business.comcast.com
+activecore-pqa.np.digital.business.comcast.com
+activecore-qa.np.digital.business.comcast.com
 activecore-ui-assets-dev.np.digital.business.comcast.com
 activecore-ui-assets-pqa.np.digital.business.comcast.com
 activecore-ui-assets-prod-va.digital.business.comcast.com
@@ -3541,6 +3544,7 @@ api-contingent.comcast.com
 api-contingent.g.comcast.com
 api-dev.achievementunlocked.comcast.com
 api-dev.as.xcloud-dev.comcast.com
+api-dev.ccmwebportal.comcast.com
 api-dev.ccp-dev.comcast.com
 api-dev.ch.ccp-dev.comcast.com
 api-dev.ch.xcloud-dev.comcast.com
@@ -8615,6 +8619,7 @@ campaignmanager-p.gslb4.comcast.com
 campaignmanager.cable.comcast.com
 campaignmanager.comcast.com
 campaignmanager.g.comcast.com
+campaigns.vega.comcast.com
 campcms-1d.gslb4.comcast.com
 campcms-1p.gslb4.comcast.com
 campcms-1q.gslb4.comcast.com
@@ -18651,6 +18656,8 @@ ddcesbtest.cable.comcast.com
 ddcqiptemp.cable.comcast.com
 ddmet-cmc-1p.cable.comcast.com
 ddos-arbor-as-1p.slb.comcast.com
+ddos-dev.np.digital.business.comcast.com
+ddos-pqa.np.digital.business.comcast.com
 ddpjms-po-vip.cable.comcast.com
 ddpjms-wc-vip.cable.comcast.com
 ddpx.cable.comcast.com
@@ -21914,6 +21921,7 @@ efp-staging-reporting.cable.comcast.com
 efp-staging.cable.comcast.com
 efp-tempo.cable.comcast.com
 efp-uptime.cable.comcast.com
+efp-vendor.cable.comcast.com
 efp.cable.comcast.com
 efrmapp-wc-1s.cable.comcast.com
 efrmapp-wc-2d.cable.comcast.com
@@ -57259,6 +57267,7 @@ qa.bestie.comcast.com
 qa.bff-primary-reg.np.api-business.comcast.com
 qa.bff-quick-pay.np.api-business.comcast.com
 qa.bsddigital.comcast.com
+qa.campaigns.vega.comcast.com
 qa.cart.ecom.np.digital.business.comcast.com
 qa.cbm.np.api-business.comcast.com
 qa.cfig.compass.comcast.com
@@ -58097,6 +58106,8 @@ rdkdatascience-eu.rdkops.comcast.com
 rdkdatascience-qa.rdkops.comcast.com
 rdkdatascience-stage-eu.rdkops.comcast.com
 rdkdatascience-stage.rdkops.comcast.com
+rdkdatascience-us-east1.rdkops.comcast.com
+rdkdatascience-us-east2.rdkops.comcast.com
 rdkdatascience.r53.rdkops.comcast.com
 rdkdatascience.rdkops.comcast.com
 rdkdeviceagent-api-dev.rdkops.comcast.com
@@ -63510,6 +63521,7 @@ staging.b2b.comcast.com
 staging.beta.xfinity.com
 staging.bpssp.comcast.com
 staging.cable.comcast.com
+staging.campaigns.vega.comcast.com
 staging.ccpap.comcast.com
 staging.cl-hso-eu.comcast.com
 staging.cl-hso.comcast.com
@@ -68079,6 +68091,7 @@ ucmsub-po-1p.vtc.comcast.com
 ucmsub-po-2p.vtc.comcast.com
 ucmtftp-as-1p.vtc.comcast.com
 ucmtftp-po-1p.vtc.comcast.com
+ucntxportal.cbg.comcast.com
 ucportal.business.comcast.com
 ucportaldev-sso.comcast.com
 ucportaleu-lb.comcast.com

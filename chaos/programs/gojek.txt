@@ -354,6 +354,7 @@ consumer-app.infra-and-safety.team.integration-gwk.gopayapi.com
 consumer-app.infra-and-safety.team.sandbox-gwk.gopayapi.com
 consumer-app.mobile-platform.team.aura-games-stg.gopayapi.com
 consumer-app.mobile-platform.team.soundbox-gfma-stg.gopayapi.com
+consumer-app.mobile-platform.team.soundbox-stg.gopayapi.com
 coughing-starbender.gopayapi.com
 covid19grant.gopayapi.com
 cpanel.mab.co.id
@@ -446,6 +447,7 @@ emoney-test.gopayapi.com
 engagement-service-internal.gopayapi.com
 engagement-service-internal.staging.gopayapi.com
 engagement-service.gopayapi.com
+engagement-service.ods.gopayapi.com
 engagement-service.ods.staging.gopayapi.com
 engagement-service.stg.gopayapi.com
 exchange-gsh-staging.gopayapi.com
@@ -1631,6 +1633,7 @@ snap-sandbox.gopayapi.com
 snap.gopayapi.com
 snapbots-miniapp.gopayapi.com
 soundbox-gfma-stg.gopayapi.com
+soundbox-stg.gopayapi.com
 sso.gojek.co.id
 stag-rose-qa.findaya.co.id
 stage-eks-public-cluster.gopayapi.com

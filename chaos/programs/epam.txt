@@ -4326,6 +4326,7 @@ in.peoplecentral.peoplecentral.epam.com
 in.stg-people.epm-dce.projects.epam.com
 in.stg-people.epm-pcp.projects.epam.com
 in.time.epam.com
+india-pilot-v2.greenhouse.lab.epam.com
 india-pilot.greenhouse.lab.epam.com
 indigo-eln-dev.test.lifescience.opensource.epam.com
 indigo-eln-sonar.test.lifescience.opensource.epam.com
@@ -5090,6 +5091,7 @@ mcp.lab.epam.com
 mcp.onecrm.epam.com
 mcp.pipeline.epam.com
 mcp.qa.pipeline.epam.com
+mcp.stage.onecrm.epam.com
 mcp.stage.pipeline.epam.com
 mcp.stg-epam.epm-dce.projects.epam.com
 mcp.time.epam.com
@@ -5626,6 +5628,7 @@ opensearch-v6-626.aws.radar.epam.com
 opensearch-v6-627.aws.radar.epam.com
 opensearch-v6-628.aws.radar.epam.com
 opensearch-v6-629.aws.radar.epam.com
+opensearch-v6-630.aws.radar.epam.com
 opensearch-vtest.aws.radar.stage.epam.com
 opensearch.dev.epm-scld.projects.epam.com
 opensearch.etl-latest-test.aws.radar.stage.epam.com
@@ -7876,6 +7879,7 @@ vacancies.aws.epm-plx.projects.epam.com
 vacancies.careers.epam.com
 vacation.epam.com
 van-adm.projects.epam.com
+van-gene.projects.epam.com
 varanovich.epm-ddl.projects.epam.com
 vault-ca.amdd-azd.projects.epam.com
 vault-ca.internal.amdd-azd.projects.epam.com

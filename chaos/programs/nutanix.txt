@@ -524,6 +524,7 @@ create.fw.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 create.gh.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 create.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 cribl-outpost.prodsec.nutanix.com
+cribl-ui.lab.prodsec.nutanix.com
 cribl-worker.prodsec.nutanix.com
 crm-service.nutanix.com
 crm.iot.nutanix.com
@@ -860,6 +861,7 @@ devs.dep.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 devs.int.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 devs.sync.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
 devs.user-authn-testingbranch7-2.dev.dev-iam.xi.nutanix.com
+dex.eng.nutanix.com
 diamond-ssp.corp.nutanix.com
 diamond.corp.nutanix.com
 digitalbriefcase.nutanix.com

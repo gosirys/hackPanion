@@ -789,6 +789,8 @@ authn-test.capitalone.com
 authn-w.cloud.capitalone.com
 authn-w.clouddqt.capitalone.com
 authn.capitalone.com
+authn.cloud.capitalone.com
+authn.clouddqt.capitalone.com
 authnext-qa.capitalone.com
 authnext.capitalone.com
 authnmtls-qa.capitalone.com
@@ -4752,6 +4754,8 @@ perfmain-cdn.capitalone.com
 perfmain-cdn.cloud.capitalone.com
 persian.capitalone.com
 personal-loans-apis.clouddqtext.capitalone.com
+pf-admin-service-qa.clouddqt.capitalone.com
+pf-engine-service-qa.clouddqt.capitalone.com
 phoenix-qa.capitalone.com
 phoenix.capitalone.com
 phone-verification-mfe-qa.capitalone.com
@@ -5734,6 +5738,8 @@ srm-dr.kdc.capitalone.com
 srm-perf.dqa.capitalone.com
 srm.kdc.capitalone.com
 ssl.wikibuy.com
+ssoadmin.cloud.capitalone.com
+ssoadmin.clouddqt.capitalone.com
 ssoam-prdsndbx.kdc.capitalone.com
 ssocdj-prdsndbx.kdc.capitalone.com
 ssoudj-prdsndbx.kdc.capitalone.com

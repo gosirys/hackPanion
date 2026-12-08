@@ -1620,6 +1620,7 @@ gateway.dev.foq.aws.ual.com
 gateway.dev.ucd.aws.ual.com
 gateway.prd.eyh.aws.ual.com
 gateway.prd.fbj.aws.ual.com
+gateway.prd.ffv.aws.ual.com
 gateway.prd.fgl.aws.ual.com
 gateway.prd.hsec.eyo.agd.ual.com
 gateway.qa.devqa.eyo.ndc.agd-devqa.ual.com
@@ -4053,6 +4054,7 @@ us-east-1.gateway.dev.fka.aws.ual.com
 us-east-1.gateway.dev.foq.aws.ual.com
 us-east-1.gateway.dev.ucd.aws.ual.com
 us-east-1.gateway.prd.eyh.aws.ual.com
+us-east-1.gateway.prd.ffv.aws.ual.com
 us-east-1.gateway.prd.fgl.aws.ual.com
 us-east-1.gateway.qa.ffv.aws.ual.com
 us-east-1.gateway.qa.fgl.aws.ual.com
@@ -4080,6 +4082,7 @@ us-east-2.gateway.dev.fka.aws.ual.com
 us-east-2.gateway.dev.foq.aws.ual.com
 us-east-2.gateway.dev.ucd.aws.ual.com
 us-east-2.gateway.prd.eyh.aws.ual.com
+us-east-2.gateway.prd.ffv.aws.ual.com
 us-east-2.gateway.prd.fgl.aws.ual.com
 us-east-2.gateway.qa.ffv.aws.ual.com
 us-east-2.gateway.qa.fgl.aws.ual.com
@@ -4436,6 +4439,7 @@ wip-ndc.ual.com
 wip-sam.ual.com
 wiseleap-oqa.ual.com
 wlsf5ndc.ual.com
+workday.ual.com
 workflows.united.com
 workforcemgmt.ual.com
 workspace.ual.com

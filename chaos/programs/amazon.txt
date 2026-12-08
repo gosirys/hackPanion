@@ -32287,6 +32287,8 @@ ame-mdh-alpha.corp.amazon.com
 ame-mrlats-gamma-us-west-2.amazon.com
 ame-portal-alpha.corp.amazon.com
 ame.corp.amazon.com
+amegs-eu.amazon.com
+amegs-fe.amazon.com
 amegs-na.amazon.com
 ameo.corp.amazon.com
 amer-guest-wifi.network.office.amazon.com
@@ -33652,6 +33654,7 @@ apms-2eo-na-pdx-d.integ.amazon.com
 apn-partner-goals-prod.amazon.com
 apn.amazon.com
 apollo-air-gap-pdx-beta.corp.amazon.com
+apollo-alpha-cmh.integ.amazon.com
 apollo-alpha.integ.amazon.com
 apollo-api-aaa-iad12-tcp-iad.iad.proxy.amazon.com
 apollo-api-aaa-iad12-tcp.iad.amazon.com
@@ -61089,6 +61092,9 @@ kennen-iad.corp.amazon.com
 kennen-test.aka.corp.amazon.com
 kennen.aka.corp.amazon.com
 kennen.corp.amazon.com
+kennyyao.beta.apps.mcp.music.amazon.com
+kennyyao.beta.mcp.music.amazon.com
+kennyyao.beta.portkey.mcp.music.amazon.com
 kep-eu.amazon.ca
 kep-eu.amazon.cn
 kep-eu.amazon.co.jp
@@ -68763,6 +68769,7 @@ nsm-pdx.amazon.com
 nsm-qro.aka.corp.amazon.com
 nsm-ruh.aka.corp.amazon.com
 nsm-scl.aka.corp.amazon.com
+nsm-service-abx-external.mel.amazon.com
 nsm-service-ale-external.iad.amazon.com
 nsm-service-apa-external.cmh.amazon.com
 nsm-service-external-osu.us-gov-west-1.amazon.com
@@ -69500,6 +69507,8 @@ opf-kuru-testing011.amazon.ca
 opf-kuru-testing98.amazon.ca
 opf-latency-test.amazon.com
 opf-masterconfig-testing.amazon.com
+opf-mdns-validation01.amazon.in
+opf-mdns-validation02.amazon.in
 opf-music.amazon.com
 opf-na.amazon.com
 opf-offboarding-testing0.amazon.com
@@ -69765,6 +69774,8 @@ origin-alexa.amazon.co.jp
 origin-alexaanswers.04f01a85e.jobs.amazon.in
 origin-amazonpay-insurance.0c04a0fe5.jobs.amazon.in
 origin-amazonpay.amazon.in
+origin-amegs-eu.amazon.com
+origin-amegs-fe.amazon.com
 origin-amegs-na.amazon.com
 origin-amztrack.amazon.co.jp
 origin-antaresmapper.amazon.com
@@ -69821,6 +69832,7 @@ origin-carrierlogistics.amazon.com
 origin-cats-eu-preprod.amazon.com
 origin-chat.amazon.co.jp
 origin-chat.amazon.com
+origin-clinic.amazon.com
 origin-compass.amazon.com
 origin-completion.04f01a85e.jobs.amazon.in
 origin-completion.amazon.co.jp
@@ -70002,6 +70014,8 @@ origin-odcs-jp-master-extern-opf.amazon.com
 origin-odcs-na-extern-opf.amazon.com
 origin-odcs-na-master-extern-opf.amazon.com
 origin-one.amazon.com
+origin-opf-mdns-validation01.amazon.in
+origin-opf-mdns-validation02.amazon.in
 origin-opf-onboardingz-test-v3.amazon.com
 origin-opf-onboardingz-test-v6.amazon.com
 origin-opf-skpars-sanity-validation.amazon.com
@@ -70053,6 +70067,7 @@ origin-rtr-lp.amazon.co.uk
 origin-rtr-lp.amazon.com
 origin-sandbox-mercury.amazon.com
 origin-sandbox-shopping-mcp.amazon.com
+origin-scc.amazon.com
 origin-sellercentral-europe.amazon.com
 origin-sellercentral-japan.amazon.com
 origin-sellercentral-mena.amazon.com
@@ -70149,6 +70164,7 @@ origin-us-workstore.amazon.com
 origin-vendorcentral.amazon.co.jp
 origin-vendorcentral.amazon.co.uk
 origin-vendorcentral.amazon.com
+origin-virtualcare.amazon.com
 origin-watch.amazon.co.jp
 origin-watch.amazon.co.uk
 origin-watch.amazon.com
@@ -77808,6 +77824,7 @@ scc-web-iad.iad.proxy.amazon.com
 scc-web-jlb-dub.dub.proxy.amazon.com
 scc-web-jlb-iad.iad.proxy.amazon.com
 scc-web-na-gamma-jlb-iad.iad.proxy.amazon.com
+scc.amazon.com
 sccs-v3h-pdx-d.integ.amazon.com
 sccs-v3h-prod-eu-p-dub.dub.proxy.amazon.com
 scdbe.corp.amazon.com

@@ -2425,6 +2425,7 @@ azure-dev-api.hss.tech.gov.sg
 azure-ipam.dev.gcc.hive.gov.sg
 azure-ipam.gcc.hive.gov.sg
 azure-ipam2.dev.gcc.hive.gov.sg
+azure-test.mcp.ai.tech.gov.sg
 azure.cribl.dev.gcc.hive.gov.sg
 azure.cribl.gcc.gov.sg
 b.dev.crowdtask.gov.sg
@@ -2739,6 +2740,7 @@ booking.pacommunityportal.gov.sg
 bookmuseums.gov.sg
 bookmuseums.internet.nhb.gov.sg
 bookmuseums.nhb.gov.sg
+booth-countdown.hack2027.gov.sg
 bot.uat.merge-guardian.paas.mddi.gov.sg
 bounce.e.cpf.gov.sg
 box-uat.stb.gov.sg
@@ -3557,6 +3559,7 @@ cms.caastxo.staging.optical.gov.sg
 cms.calvin.staging.optical.gov.sg
 cms.calvin2.staging.optical.gov.sg
 cms.calvin3.staging.optical.gov.sg
+cms.cam.staging.optical.gov.sg
 cms.camplaybook.staging.optical.gov.sg
 cms.carecorner.staging.optical.gov.sg
 cms.ccccc.staging.optical.gov.sg
@@ -4926,6 +4929,7 @@ demo1-agentic-eval-toyapp-metis-aip-gov-sg-980af4.origin.paas.tech.gov.sg
 demo1-agentic-eval-toyapp.metis.aip.gov.sg
 demo1-web-metis-aip-gov-sg-3d1be6.origin.paas.tech.gov.sg
 demo1-web.metis.aip.gov.sg
+demoday-tally.hack2027.gov.sg
 dengue.gov.sg
 denodo-vdp-prd.jtc.gov.sg
 dependencytrack.security.internal-dev.ndi.gov.sg
@@ -6409,6 +6413,7 @@ esol-app.mom.gov.sg
 esol-stg-web.mom.gov.sg
 esol-stg.mom.gov.sg
 esoms-pega25.caas.gov.sg
+esoms-uat-pega25.caas.gov.sg
 esoms-uat.caas.gov.sg
 esoms.caas.gov.sg
 esomsuat.caas.gov.sg
@@ -6451,6 +6456,7 @@ etmsweb-stg.wda.gov.sg
 etools.mom.gov.sg
 etrs.iras.gov.sg
 eve.nparks.gov.sg
+event-bff-pa-gov-sg-ab3c1e.origin.paas.tech.gov.sg
 event.edb.gov.sg
 event.wise.gov.sg
 events-engine.dev.ccube.gov.sg
@@ -7688,6 +7694,7 @@ guesthub.dev.palmpass.sandbox.gov.sg
 guesthub.stg.palmpass.sandbox.gov.sg
 guide-cms.isomer.gov.sg
 guide-react.form.gov.sg
+guide-space.open.gov.sg
 guide-v2.postman.gov.sg
 guide.activesg-staging.gov.sg
 guide.activesg-uat.gov.sg
@@ -8616,6 +8623,7 @@ incentives-stg.enterprisesg.gov.sg
 incentives-stgpry.enterprisesg.gov.sg
 incentives.enterprisesg.gov.sg
 incentives.iesingapore.gov.sg
+incident-detect.dev.techpass.suite.gov.sg
 inclusivejobsportal.booking.gov.sg
 inclusivejobsportal.ccube.gov.sg
 inclusivejobsportal.dev.booking.gov.sg
@@ -9297,6 +9305,7 @@ jtc-esign-dss.jtcqas.gov.sg
 jtc-esign-itext.jtcqas.gov.sg
 jtc-esign-verify.jtcqas.gov.sg
 jtc-esign.jtcqas.gov.sg
+jtc-internal.stg.paas.sandbox.gov.sg
 jtc-nec-itsm.jurongisland.gov.sg
 jtc-nec-monitoring.jurongisland.gov.sg
 jtc-nec-portal.jurongisland.gov.sg
@@ -9537,6 +9546,8 @@ leap-uat.api.bca.gov.sg
 leap.api.bca.gov.sg
 leap.pa.gov.sg
 leap.uat.pa.gov.sg
+leap3-auth.dev.agc.gov.sg
+leap3-editor.dev.agc.gov.sg
 leaptr-uat.intranet.mom.gov.sg
 leapws-uat.intranet.mom.gov.sg
 leapws.intranet.mom.gov.sg
@@ -10030,6 +10041,7 @@ marsiling-pa-gov-sg.hostedon.isomer.gov.sg
 marsiling.pa.gov.sg
 marvel.gccaws.hdb.gov.sg
 mas-dkp.stg.paas.sandbox.gov.sg
+mas-econtech.prd.paas.sandbox.gov.sg
 mas-econtech.stg.paas.sandbox.gov.sg
 mas.form.gov.sg
 mas.gov.sg
@@ -10117,6 +10129,7 @@ mcp-portal.cfstg.seed.gov.sg
 mcp-staging.ask.gov.sg
 mcp-staging.cal.gov.sg
 mcp-staging.confetti.gov.sg
+mcp-stg-alt3.form.gov.sg
 mcp.ai.tech.gov.sg
 mcp.cal.gov.sg
 mcp.ci.autoworkflow.tech.gov.sg
@@ -10445,6 +10458,7 @@ mock.sfec.tpgateway.gov.sg
 mock.sfecuat.tpgateway.gov.sg
 mock.tenant.console.dev.developer.tech.gov.sg
 mock.tenant.developer.gov.sg
+mock.tpgateway.sfecsit.swda.gov.sg
 mockpass.ci.esp.dev.myskillsfuture.gov.sg
 mockpass.cloud.myinfo.gov.sg
 mockpass.fcms.judiciary.gov.sg
@@ -16086,6 +16100,7 @@ stg.langfuse.maia.tech.gov.sg
 stg.library.gov.sg
 stg.life.gov.sg
 stg.llm-stack-app.stg.ai.gov.sg
+stg.location.sgculturepass.gov.sg
 stg.locus.gov.sg
 stg.locus.tech.gov.sg
 stg.logmon.gcsoc.tech.gov.sg
@@ -16171,6 +16186,7 @@ stg.ssa.tech.gov.sg
 stg.ssg.apex.gov.sg
 stg.statecourts.gov.sg
 stg.storybook.design.singpass.gov.sg
+stg.storybook.wise.gov.sg
 stg.storybook.wise.gowhere.gov.sg
 stg.supermarkettrial.gowhere.gov.sg
 stg.supply.gov.sg
@@ -18285,6 +18301,7 @@ vhz.hpb.gov.sg
 vhzc-uat.hpb.gov.sg
 vhzc.hpb.gov.sg
 vibe-poc.mddi.gov.sg
+vibego-nonprod.psd.gov.sg
 vibego.psd.gov.sg
 vica.gov.sg
 video.defence.gov.sg

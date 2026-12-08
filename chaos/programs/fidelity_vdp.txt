@@ -1161,6 +1161,8 @@ ap172035-e1.prod.aw006.c.fidelity.com
 ap172035-e2.prod.aw006.c.fidelity.com
 ap172035-w2.prod.aw006.c.fidelity.com
 ap172035.prod.aw006.c.fidelity.com
+ap191325-custom-sma-goam-webserver-prod-us-east-1-e1.pr175698-prod.aw160.c.fidelity.com
+ap191325-custom-sma-goam-webserver-prod-us-east-2-e2.pr175698-prod.aw160.c.fidelity.com
 ap191325-custom-sma-goam-webserver-qa-us-east-1-e1.pr175698-qa.aw159.c.fidelity.com
 ap191325-custom-sma-goam-webserver-qa-us-east-2-e2.pr175698-qa.aw159.c.fidelity.com
 apache-dmz-preprod-useast1-cloudfront.aw139.c.fidelity.com
@@ -4750,6 +4752,7 @@ esfs-1982.foundations.aw185.c.fidelity.com
 esfs-1983.foundations.aw185.c.fidelity.com
 esfs-1984.foundations.aw185.c.fidelity.com
 esfs-1985.foundations.aw185.c.fidelity.com
+esfs-1986.foundations.aw185.c.fidelity.com
 esfs-2000.foundations.aw185.c.fidelity.com
 esfs-2003.foundations.aw185.c.fidelity.com
 esfs-2004.foundations.aw185.c.fidelity.com
@@ -4868,13 +4871,17 @@ esfs-3120.foundations.aw185.c.fidelity.com
 esfs-3125.foundations.aw185.c.fidelity.com
 esfs-3127.foundations.aw185.c.fidelity.com
 esfs-3148.foundations.aw185.c.fidelity.com
+esfs-3157.foundations.aw185.c.fidelity.com
 esfs-3177.foundations.aw185.c.fidelity.com
 esfs-3260.foundations.aw185.c.fidelity.com
 esfs-3266.foundations.aw185.c.fidelity.com
+esfs-3268.foundations.aw185.c.fidelity.com
 esfs-3273.foundations.aw185.c.fidelity.com
 esfs-3287.foundations.aw185.c.fidelity.com
 esfs-3303.foundations.aw185.c.fidelity.com
 esfs-3307.foundations.aw185.c.fidelity.com
+esfs-3313.foundations.aw185.c.fidelity.com
+esfs-3327.foundations.aw185.c.fidelity.com
 esfs-348.foundations.aw185.c.fidelity.com
 esfs-3557.foundations.aw185.c.fidelity.com
 esfs-521.foundations.aw185.c.fidelity.com
@@ -5474,10 +5481,13 @@ fastquote-east.aw018.c.fidelity.com
 fastquote-east.aw184.c.fidelity.com
 fastquote-east1.aw017.c.fidelity.com
 fastquote-east1.aw018.c.fidelity.com
+fastquote-east1.aw184.c.fidelity.com
 fastquote-east1a.aw017.c.fidelity.com
 fastquote-east1a.aw018.c.fidelity.com
+fastquote-east1a.aw184.c.fidelity.com
 fastquote-east1c.aw017.c.fidelity.com
 fastquote-east1c.aw018.c.fidelity.com
+fastquote-east1c.aw184.c.fidelity.com
 fastquote-east2.aw017.c.fidelity.com
 fastquote-east2.aw018.c.fidelity.com
 fastquote-east2.aw184.c.fidelity.com
@@ -5524,10 +5534,12 @@ fastquote.eimd.aws.fidelity.com
 fastquote.fidelity.com
 fastquote.retail.fidelity.com
 fastquote.us-east-1.aw173.c.fidelity.com
+fastquote.us-east-1.aw184.c.fidelity.com
 fastquote.us-east-1.eimd-uat.fidelity.com
 fastquote.us-east-1.eimd.fidelity.com
 fastquote.us-east-1.fidelity.com
 fastquote.us-east-1a.aw173.c.fidelity.com
+fastquote.us-east-1a.aw184.c.fidelity.com
 fastquote.us-east-1c.aw173.c.fidelity.com
 fastquote.us-east-1c.aw184.c.fidelity.com
 fastquote.us-east-2.aw173.c.fidelity.com
@@ -11194,6 +11206,9 @@ pr-470.foundations.aw185.c.fidelity.com
 pr-502.foundations.aw185.c.fidelity.com
 pr-557.foundations.aw185.c.fidelity.com
 pr-576.foundations.aw185.c.fidelity.com
+pr-604.foundations.aw185.c.fidelity.com
+pr-614.foundations.aw185.c.fidelity.com
+pr-615.foundations.aw185.c.fidelity.com
 pr1-leadgenbot.aw143.c.fidelity.com
 pr1.api.referrals.aw143.c.fidelity.com
 pr10.api.integrations-service.aw143.c.fidelity.com
@@ -12005,6 +12020,7 @@ pr27.api.referrals.aw143.c.fidelity.com
 pr27.ingestion.dev.aw177.c.fidelity.com
 pr27.internal.api.marketplace.aw143.c.fidelity.com
 pr27.internal.api.referrals.aw143.c.fidelity.com
+pr27.internal.identity.aw143.c.fidelity.com
 pr270-partner.aw143.c.fidelity.com
 pr270.api.marketplace.aw143.c.fidelity.com
 pr270.internal.api.marketplace.aw143.c.fidelity.com
@@ -12214,6 +12230,7 @@ pr31.api.referrals.aw143.c.fidelity.com
 pr31.internal.api.referrals.aw143.c.fidelity.com
 pr31.partner.aw143.c.fidelity.com
 pr32.api.marketplace.aw143.c.fidelity.com
+pr33.alb.market-data.dev.aw177.c.fidelity.com
 pr33.partner.aw143.c.fidelity.com
 pr34-partner.aw143.c.fidelity.com
 pr35-partner.aw143.c.fidelity.com
@@ -12228,6 +12245,7 @@ pr4-filter.aw143.c.fidelity.com
 pr4.identity.aw143.c.fidelity.com
 pr4.ingestion.dev.aw177.c.fidelity.com
 pr4.internal.identity.aw143.c.fidelity.com
+pr40.alb.pricing-api.dev.aw177.c.fidelity.com
 pr40.ingestion.dev.aw177.c.fidelity.com
 pr40.investors.aw143.c.fidelity.com
 pr41.api.integrations-service.aw143.c.fidelity.com

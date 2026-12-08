@@ -573,6 +573,7 @@ api.stage-69.dailymotion.com
 api.stage-70.dailymotion.com
 api.stage.dailymotion.com
 apipi-stage.dmcdn.net
+app-metrics-monitor.data.dailymotion.com
 appgw-01.dailymotion.com
 appgw-02.dailymotion.com
 appletv.dailymotion.com
@@ -8396,6 +8397,8 @@ schedule.dailymotion.com
 sdvod.cf.dmcdn.net
 search-api-origin.dailymotion.com
 search-api-stage-origin.dailymotion.com
+search-api.data.dailymotion.com
+search-api.stg.data.dailymotion.com
 search-datadome.dailymotion.com
 search-ew1.gcp.dailymotion.com
 search-graphql-origin.dailymotion.com

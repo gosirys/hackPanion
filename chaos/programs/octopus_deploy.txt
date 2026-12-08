@@ -39,6 +39,9 @@ auth.e2etsta.dev.octopus.com
 auth.e2etstb.dev.octopus.com
 auth.localcarey.dev.octopus.com
 auth.localcb.dev.octopus.com
+auth.localcdb.dev.octopus.com
+auth.localcp.dev.octopus.com
+auth.localcvd.dev.octopus.com
 auth.localeng.dev.octopus.com
 auth.locallm.dev.octopus.com
 auth.localnw.dev.octopus.com

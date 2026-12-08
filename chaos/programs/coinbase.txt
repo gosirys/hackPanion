@@ -916,6 +916,9 @@ sui-mainnet-rosetta-k8s-prod.cbhq.net
 sui-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sui-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 sui-testnet-k8s-dev.cbhq.net
+sui-testnet-quantum-k8s.aws-dev.cbhq.net
+sui-testnet-quantum-rosetta-k8s-dev.cbhq.net
+sui-testnet-quantum.rosetta-api-v2.us-east-1.development.cbhq.net
 sui-testnet-rosetta-k8s-dev.cbhq.net
 sui-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 support-dev.coinbase.com
