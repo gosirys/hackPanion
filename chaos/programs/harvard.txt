@@ -3751,6 +3751,7 @@ artifactory.huit.harvard.edu
 artifactory.lts.harvard.edu
 artifactory.pidashboard.harvard.edu
 artifactory.tch.harvard.edu
+artificialcertainty.cyber.harvard.edu
 artlab.harvard.edu
 artmuseums.harvard.edu
 artoo.nmr.mgh.harvard.edu
@@ -21623,6 +21624,7 @@ dfcisec5.dfci.harvard.edu
 dfcisec7.dfci.harvard.edu
 dfcisec8.dfci.harvard.edu
 dfcisec9.dfci.harvard.edu
+dfcisec9000.dfci.harvard.edu
 dfciseca.dfci.harvard.edu
 dfcisecb.dfci.harvard.edu
 dfcisecurity3.dfci.harvard.edu
@@ -60450,6 +60452,11 @@ emscampus.hms.harvard.edu
 emsdb.ad.gse.harvard.edu
 emsdb.gse.harvard.edu
 emsdbdev.design.harvard.edu
+emsdvcs-01.med.harvard.edu
+emsdvcs-02.med.harvard.edu
+emsdvcs-03.med.harvard.edu
+emsdvcs-04.med.harvard.edu
+emsdvcs-05.med.harvard.edu
 emsfirelifestudy.mgh.harvard.edu
 emsold.sph.harvard.edu
 emswebdev.design.harvard.edu
@@ -64102,6 +64109,7 @@ gowlab.mgh.harvard.edu
 gowlabserver.mgh.harvard.edu
 goya.nmr.mgh.harvard.edu
 gp-authovrd.masco.harvard.edu
+gp-authovrd1.masco.harvard.edu
 gp-azure.hmc.harvard.edu
 gp-boston.hmc.harvard.edu
 gp-portal.hmc.harvard.edu
@@ -86940,12 +86948,16 @@ ohrwwebs1164000.university.harvard.edu
 ohs.harvard.edu
 oi-1280-ma---230.harvard.edu
 oi.mgh.harvard.edu
+oid-prod-app01.atsshared.cloud.huit.harvard.edu
+oid-prod-app02.atsshared.cloud.huit.harvard.edu
 oid-prod-pub.gslb.harvard.edu
+oid-prod.atsshared.cloud.huit.harvard.edu
 oid-test-app01.test.atsshared.cloud.huit.harvard.edu
 oid-test-app02.test.atsshared.cloud.huit.harvard.edu
 oid-test-db01.test.atsshared.cloud.huit.harvard.edu
 oid-test-db02.test.atsshared.cloud.huit.harvard.edu
 oid-test.test.atsshared.cloud.huit.harvard.edu
+oid.huit.harvard.edu
 oid12-lb-app-public-prod.cloudservices.huit.harvard.edu
 oid12-prod-pub.gslb.harvard.edu
 oid12names.cadm.harvard.edu
@@ -141964,6 +141976,7 @@ www.nocera.harvard.edu
 www.noramokhtar.share.library.harvard.edu
 www.notebook.alvarezlab.wjh.harvard.edu
 www.notebook.apophenia.wjh.harvard.edu
+www.novo.mgh.harvard.edu
 www.nparikh.share.library.harvard.edu
 www.nrims.harvard.edu
 www.nrims.hms.harvard.edu

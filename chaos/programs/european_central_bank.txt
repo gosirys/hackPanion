@@ -371,9 +371,13 @@ a-euroterm.ecb.europa.eu
 a-feedback-collector.ecb.europa.eu
 a-fs.ecb.europa.eu
 a-hcf-mgmt.ecb.europa.eu
+a-hcf-mgmt.sti.ecb.europa.eu
 a-hcf-preview.bankingsupervision.europa.eu
 a-hcf-preview.ecb.europa.eu
 a-hcf-preview.esrb.europa.eu
+a-hcf-preview.sti.bankingsupervision.europa.eu
+a-hcf-preview.sti.ecb.europa.eu
+a-hcf-preview.sti.esrb.europa.eu
 a-iac.ecb.europa.eu
 a-iam-idm.ecb.europa.eu
 a-iam-oim.ecb.europa.eu
@@ -470,6 +474,7 @@ acc-efgs-ws.tech.ec.europa.eu
 acc-ip.alumni.europa.eu
 acc.api.developers.staging.publications.europa.eu
 acc.bdti.dataplatform.tech.ec.europa.eu
+acc.cpms2.service.ec.europa.eu
 acc.data-access.dsa.ec.europa.eu
 acc.dataplatform.tech.ec.europa.eu
 acc.developers.staging.publications.europa.eu
@@ -615,6 +620,7 @@ acer.europa.eu
 acernet.acer.europa.eu
 acm.eionet.europa.eu
 acme-eku.ss.np.srb.europa.eu
+acme-f5v21.curia.europa.eu
 acme.acceptance.ec.europa.eu
 acme.cedefop.europa.eu
 acpobservatory.jrc.ec.europa.eu
@@ -1205,6 +1211,7 @@ api.mr-314.dev.product-passport.ec.europa.eu
 api.mr-340.dev.product-passport.ec.europa.eu
 api.mr-342.dev.product-passport.ec.europa.eu
 api.mr-344.dev.product-passport.ec.europa.eu
+api.mr-346.lab.product-passport.ec.europa.eu
 api.mr-355.dev.product-passport.ec.europa.eu
 api.mr-369.dev.product-passport.ec.europa.eu
 api.mr-44.dev.product-passport.ec.europa.eu
@@ -1334,6 +1341,7 @@ app.2019-2024.europarl.europa.eu
 app.azap.cert.europa.eu
 app.european-quarter-explorer.europarl.europa.eu
 app.matrix.tech.ec.europa.eu
+app.mr-346.lab.product-passport.ec.europa.eu
 app.onboarding.cert.europa.eu
 app.recreational-fishing.ec.europa.eu
 app.stashcat.europol.europa.eu
@@ -1674,6 +1682,7 @@ auth.mr-314.dev.product-passport.ec.europa.eu
 auth.mr-340.dev.product-passport.ec.europa.eu
 auth.mr-342.dev.product-passport.ec.europa.eu
 auth.mr-344.dev.product-passport.ec.europa.eu
+auth.mr-346.lab.product-passport.ec.europa.eu
 auth.mr-355.dev.product-passport.ec.europa.eu
 auth.mr-369.dev.product-passport.ec.europa.eu
 auth.mr-44.dev.product-passport.ec.europa.eu
@@ -1900,6 +1909,7 @@ awx.nms.caas-tool.webcloud.ec.europa.eu
 awx.nms.dke.tech.ec.europa.eu
 awx.nms.sdlc.webcloud.ec.europa.eu
 axs2epww.europarl.europa.eu
+azapx.cert.europa.eu
 azure.a-api.ecb.europa.eu
 azure.api.ecb.europa.eu
 azurekvnms.ema.europa.eu
@@ -7091,6 +7101,7 @@ experts-acc.ema.europa.eu
 experts-dev.ema.europa.eu
 experts-lab.ema.europa.eu
 experts-ra-test.ema.europa.eu
+experts-ra.ema.europa.eu
 experts-test.ema.europa.eu
 experts.echa.europa.eu
 experts.eige.europa.eu
@@ -7151,6 +7162,7 @@ ext2.f4e.europa.eu
 extauth-dev.frontex.europa.eu
 extauth.frontex.europa.eu
 extdms.ecdc.europa.eu
+external-endpoint-monitoring.new-eodc.emsa.europa.eu
 external.ecdc.europa.eu
 external20.euipo.europa.eu
 externalexperts.f4e.europa.eu
@@ -10177,7 +10189,9 @@ monitor.sdlcacc.aws.cloud.tech.ec.europa.eu
 monitor.ted.europa.eu
 monitor1.cra-srp.enisa.europa.eu
 monitor2.cra-srp.enisa.europa.eu
+monitoring-01.matrix-acc.tech.ec.europa.eu
 monitoring-01.matrix.tech.ec.europa.eu
+monitoring-02.matrix-acc.tech.ec.europa.eu
 monitoring-02.matrix.tech.ec.europa.eu
 monitoring-3tier-dev.mds.tech.ec.europa.eu
 monitoring-external.euipo.europa.eu
@@ -12181,6 +12195,7 @@ reg.mr-314.dev.product-passport.ec.europa.eu
 reg.mr-340.dev.product-passport.ec.europa.eu
 reg.mr-342.dev.product-passport.ec.europa.eu
 reg.mr-344.dev.product-passport.ec.europa.eu
+reg.mr-346.lab.product-passport.ec.europa.eu
 reg.mr-355.dev.product-passport.ec.europa.eu
 reg.mr-369.dev.product-passport.ec.europa.eu
 reg.mr-466.lab.product-passport.ec.europa.eu
@@ -14907,6 +14922,7 @@ traefik-test.devel4cph.eea.europa.eu
 traefik.devel4cph.eea.europa.eu
 tragopan.eea.europa.eu
 train-efgs-ws.tech.ec.europa.eu
+train.cpms2.service.ec.europa.eu
 train.een.ec.europa.eu
 trainee.consilium.europa.eu
 trainee.cor.europa.eu

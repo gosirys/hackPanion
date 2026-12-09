@@ -557,6 +557,12 @@ aggui.cmhprod1.k8s.indeed.tech
 aggui.cmhqa1.k8s.indeed.tech
 agnes-loom-agnes-load-test.locust.awscmh2.k8s.indeed.tech
 agnes-test-multiple-workers.agnes-amds-serving.science.jobseeker.awscmhqa5.k8s.indeed.tech
+ai-core-debug.awscmh5.k8s.indeed.tech
+ai-core-debug.indeed.tech
+ai-core-debug.qa.awscmhqa4.k8s.indeed.tech
+ai-core-debug.qa.indeed.tech
+ai-core-debug.qa.us-east-2.indeed.tech
+ai-core-debug.us-east-2.indeed.tech
 ai-core-studio.qa.awscmhqa4.k8s.indeed.tech
 ai-core-studio.qa.awscmhqa5.k8s.indeed.tech
 ai-core-studio.qa.indeed.tech
@@ -2487,6 +2493,7 @@ coronacapital.portal.ext.indeed.com
 coronadelmar.logmetrics.ext.indeed.com
 coronado-ranch.aggtest.indeed.com
 coronasantorosario.portal2.ext.indeed.com
+corp-dev-portal.ztna.indeed.tech
 corp.indeed.com
 corpvpn.indeed.com
 cors-test.rtp-poc.indeed.com
@@ -5559,6 +5566,7 @@ iql.indeed.tech
 iql.qa.awscmhqa3.k8s.indeed.tech
 iql.qa.awscmhqa4.k8s.indeed.tech
 iql.qa.indeed.tech
+iql.rust-qa.awscmhqa4.k8s.indeed.tech
 iql.rust-sandbox.awscmhqa4.k8s.indeed.tech
 iql.sandbox.awscmhqa3.k8s.indeed.tech
 iql.sandbox.awscmhqa4.k8s.indeed.tech
@@ -6560,6 +6568,7 @@ kibana-indeed-status-pipeline-cluster.prod.indeed.tech
 kibana-indeed-status-pipeline-cluster.qa.indeed.tech
 kibana-invoiceitemization.prod.indeed.tech
 kibana-invoiceitemization.qa.indeed.tech
+kibana-irt-search-loadtest-nrt.prod.indeed.tech
 kibana-irt-search-pilot-nrt.prod.indeed.tech
 kibana-irt-search-pilot.qa.indeed.tech
 kibana-itsys.prod.indeed.tech
@@ -12790,6 +12799,7 @@ us.yulprod1.indeed.com
 us1.dns.indeed.com
 us2.dns.indeed.com
 usajobs.indeed.com
+use2-webcheck-test1.access.indeed.com
 use2-webcheck1.access.indeed.com
 user-info-service-canary.aus.k8s.indeed.tech
 user-info-service-canary.cmh.k8s.indeed.tech
@@ -13838,6 +13848,7 @@ xml-testing-tool.indeed.com
 xmon.indeed.com
 xwangworker.dev-null.indeed.com
 xyz.loom-amds-serving.awscmhqa5.k8s.indeed.tech
+xzone-snippet-test.gw-public-testing.indeed.tech
 yahoonewbiduploaderdaemon.cmhprod3.k8s.indeed.tech
 yahoonewbiduploaderdaemon.cmhqa1.k8s.indeed.tech
 yahoonewbiduploaderdaemon.cmhqa2.k8s.indeed.tech

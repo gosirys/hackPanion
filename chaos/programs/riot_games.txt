@@ -1470,6 +1470,7 @@ prod-apne1.login-history.int.accounts.riotgames.com
 prod-apne1.pas.admin.accounts.riotgames.com
 prod-apne1.pas.ext.accounts.riotgames.com
 prod-apne1.permissions.int.accounts.riotgames.com
+prod-apne1.provider.int.accounts.riotgames.com
 prod-apne1.router.ext.accounts.riotgames.com
 prod-apne1.router.int.accounts.riotgames.com
 prod-apne1.signup.ext.accounts.riotgames.com
@@ -1485,6 +1486,7 @@ prod-apse1.login-history.int.accounts.riotgames.com
 prod-apse1.pas.admin.accounts.riotgames.com
 prod-apse1.pas.ext.accounts.riotgames.com
 prod-apse1.permissions.int.accounts.riotgames.com
+prod-apse1.provider.int.accounts.riotgames.com
 prod-apse1.router.ext.accounts.riotgames.com
 prod-apse1.router.int.accounts.riotgames.com
 prod-apse1.signup.ext.accounts.riotgames.com
@@ -1508,6 +1510,7 @@ prod-euc1.login-history.int.accounts.riotgames.com
 prod-euc1.pas.admin.accounts.riotgames.com
 prod-euc1.pas.ext.accounts.riotgames.com
 prod-euc1.permissions.int.accounts.riotgames.com
+prod-euc1.provider.int.accounts.riotgames.com
 prod-euc1.router.ext.accounts.riotgames.com
 prod-euc1.router.int.accounts.riotgames.com
 prod-euc1.signup.ext.accounts.riotgames.com
@@ -1534,6 +1537,7 @@ prod-usw2.login.ext.accounts.riotgames.com
 prod-usw2.pas.admin.accounts.riotgames.com
 prod-usw2.pas.ext.accounts.riotgames.com
 prod-usw2.permissions.int.accounts.riotgames.com
+prod-usw2.provider.int.accounts.riotgames.com
 prod-usw2.router.ext.accounts.riotgames.com
 prod-usw2.router.int.accounts.riotgames.com
 prod-usw2.signup.ext.accounts.riotgames.com
@@ -2152,6 +2156,7 @@ spectator.ru.lol.riotgames.com
 spectator.tr.lol.riotgames.com
 spell.riotgames.com
 spikenations.riotgames.com
+ssf.security.riotgames.com
 sso-dev.riotgames.com
 sso.riotgames.com
 sspd.playersupport.riotgames.com

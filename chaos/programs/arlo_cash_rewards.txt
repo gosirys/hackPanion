@@ -1076,6 +1076,7 @@ confluence.arlo.com
 content.arlo.com
 coverity.arlo.com
 ctxsf.arlo.com
+custodian.partnercat.arlo.com
 dash.arlo.com
 demoapi.arlo.com
 deploy.arlo.com
@@ -1171,6 +1172,7 @@ ebstst.oci.arlo.com
 ebsuat.arlo.com
 ebsuat.oci.arlo.com
 ecms.arlo.com
+egress-streaming-z2-goldenqa.arlo.com
 egress-streaming-z2.goldendev.arlo.com
 eks-ocapi-dev.arlo.com
 eks-qa3-ire.arlo.com

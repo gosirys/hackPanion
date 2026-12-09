@@ -2501,6 +2501,8 @@ headless.expediagroup.com
 heighliner-dev.test.runtime.expedia.com
 heighliner-dev.us-east-1.test.runtime.expedia.com
 heighliner-dev.us-west-2.test.runtime.expedia.com
+heighliner-int.us-east-1.test.runtime.expedia.com
+heighliner-int.us-west-2.test.runtime.expedia.com
 heighliner-perf.us-west-2.test.runtime.expedia.com
 heighliner.eu-west-1.prodp.runtimecde.expedia.com
 heighliner.prod.runtime.expedia.com

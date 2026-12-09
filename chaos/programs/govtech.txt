@@ -637,6 +637,7 @@ api-dev.bizfile.gov.sg
 api-dev.centralsim.gov.sg
 api-dev.ces.gov.sg
 api-dev.cloak.gov.sg
+api-dev.datahive.gov.sg
 api-dev.external.datahive.gov.sg
 api-dev.external.tcs.gov.sg
 api-dev.govlens.sandbox.gov.sg
@@ -773,6 +774,7 @@ api-stg.bookmuseums.internet.nhb.gov.sg
 api-stg.bookmuseums.nhb.gov.sg
 api-stg.centralsim.gov.sg
 api-stg.cloak.gov.sg
+api-stg.datahive.gov.sg
 api-stg.encrypt.gov.sg
 api-stg.external.datahive.gov.sg
 api-stg.external.tcs.gov.sg
@@ -1375,6 +1377,7 @@ api.uat-enterq.eld.gov.sg
 api.uat-esen3.eld.gov.sg
 api.uat-icons.eld.gov.sg
 api.uat-nemo.htx.gov.sg
+api.uat-pbao.prism.psd.gov.sg
 api.uat-planet.lta.gov.sg
 api.uat-re.eld.gov.sg
 api.uat-rmgr.idsem.seab.gov.sg
@@ -4687,6 +4690,7 @@ cwgh.pmo.gov.sg
 cwm.gcsoc.tech.gov.sg
 cwp-stg.gov.sg
 cwp.gov.sg
+cx-ifcsg-sandbox-bca-gov-sg-fbebea.origin.paas.tech.gov.sg
 cx-ifcsg-sandbox-gov-sg-ff9462.origin.paas.tech.gov.sg
 cx-s3-stg.corenet.gov.sg
 cx-s3-uat.corenet.gov.sg
@@ -5466,7 +5470,9 @@ doc.enable.gov.sg
 doc.msf.gov.sg
 doccentral.e01.app.gov.sg
 doccomposer.stg.e01.app.gov.sg
+docs-dev.datahive.gov.sg
 docs-dev.external.datahive.gov.sg
+docs-stg.datahive.gov.sg
 docs-stg.external.datahive.gov.sg
 docs.axon.genexis.gov.sg
 docs.biometrics-stg.singpass.gov.sg
@@ -8147,6 +8153,7 @@ hostname96-181.gov.sg
 hostname96-182.gov.sg
 hostname96-65.gov.sg
 hostname96-a8a.gov.sg
+hotdesk.apps.ace.gov.sg
 hoteltechdirectory.stb.gov.sg
 hoteltechdirectorycrowd.stb.gov.sg
 hoteltechdirectoryguide.stb.gov.sg
@@ -9015,6 +9022,7 @@ intranet.ops.gebiz.gov.sg
 intranet.parenthood.msf.gov.sg
 intranet.pt.sit.gebiz.gov.sg
 intranet.qa.gebiz.gov.sg
+intranet.safer.msf.gov.sg
 intranet.satisplus-dev.gasp.gov.sg
 intranet.satisplus-stg.gasp.gov.sg
 intranet.satisplus.gasp.gov.sg
@@ -9126,6 +9134,7 @@ iqmsadminuat.cpf.gov.sg
 iqmsuat.cpf.gov.sg
 iquitgdc.hpb.gov.sg
 iquitsmoking.gov.sg
+iquittest.hpb.gov.sg
 iquitweb-uat.hpb.gov.sg
 iquitweb.hpb.gov.sg
 iras-sp.vica.gov.sg
@@ -10241,6 +10250,7 @@ medipay-stg.beta.gov.sg
 medishieldlife-uat.moh.gov.sg
 medishieldlife.moh.gov.sg
 medusa.internet.gov.sg
+meet.apps.ace.gov.sg
 meet.careershorizon.mycareersfuture.gov.sg
 meet.nsc.gov.sg
 meetwhen.hack2026.gov.sg
@@ -10250,7 +10260,10 @@ melvin-test.hpb.gov.sg
 melvin-test2.hpb.gov.sg
 melvin-test200days.hpb.gov.sg
 melvin-testing.hpb.gov.sg
+melvinov.hpb.gov.sg
 melvintest200days.hpb.gov.sg
+melvintestest.hpb.gov.sg
+melvintestforfun.hpb.gov.sg
 memoriesoftwocities-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh-nlb-gov-sg.hostedon.isomer.gov.sg
 memoriesoftwocities-zh.nlb.gov.sg
@@ -11399,6 +11412,7 @@ ogre.gov.sg
 ohm.onemap.gov.sg
 ohno-isomer-gov-sg.hostedon.isomer.gov.sg
 ohno.isomer.gov.sg
+oidc-discovery.apps.app.aws.sbx.infra.singpass.tech.gov.sg
 oidc-enc.icms.judiciary.gov.sg
 oidc-mock.eld.gov.sg
 oidc-sign.icms.judiciary.gov.sg
@@ -14844,6 +14858,7 @@ sliftapi.eld.gov.sg
 slipspace-stg.beta.gov.sg
 slp-uat.hdb.gov.sg
 slp.hdb.gov.sg
+sls-preprod-nf-estl-sg-1a77a6.origin.paas.tech.gov.sg
 sls.dsta.gov.sg
 sm-qa.gcc.gov.sg
 sm-stg.beta.gov.sg
@@ -15410,6 +15425,7 @@ st-custom-5-uat.diygowhere.sandbox.gov.sg
 st-custom-6-uat.diygowhere.sandbox.gov.sg
 st-custom-7-uat.diygowhere.sandbox.gov.sg
 st-custom-8-uat.diygowhere.sandbox.gov.sg
+st-custom-8dec.diygowhere.sandbox.gov.sg
 st-custom-9-uat.diygowhere.sandbox.gov.sg
 st-custom-ds-stg.diygowhere.sandbox.gov.sg
 st-custom-jul-stg.diygowhere.sandbox.gov.sg
@@ -16031,6 +16047,7 @@ stg.custom.web.gov.sg
 stg.cvx.vas.gov.sg
 stg.cwm.gcsoc.tech.gov.sg
 stg.datacraft.gov.sg
+stg.datahive.gov.sg
 stg.depot.ai.tech.gov.sg
 stg.developer.singpass.gov.sg
 stg.dia.gcsoc.tech.gov.sg
@@ -16429,6 +16446,7 @@ susyapi-uat.moh.gov.sg
 susyapi.moh.gov.sg
 svc.gov.sg
 svcl.tc.stb.gov.sg
+svp.apps.ace.gov.sg
 svp.dwp.gov.sg
 swab-sit.hpb.gov.sg
 swab-sit.moh.gov.sg
@@ -16937,12 +16955,16 @@ testepd2.judiciary.gov.sg
 tester.sit.aiguardian.gov.sg
 testing-digicert.hpb.gov.sg
 testing.bright.gov.sg
+testing.hpb.gov.sg
 testing.isomer.gov.sg
 testing.netlify.isomer.gov.sg
 testing.staging.optical.gov.sg
 testing02.cfdev.seed.gov.sg
+testing1.hpb.gov.sg
 testing123.isomer.gov.sg
 testing1234.isomer.gov.sg
+testing2.hpb.gov.sg
+testing3.hpb.gov.sg
 testingthisistobedeleted.activesg-staging.gov.sg
 testinterweb01.erp2.lta.gov.sg
 testintraweb01.erp2.lta.gov.sg
@@ -16988,6 +17010,7 @@ testws-uat-20261006.diygowhere.sandbox.gov.sg
 testws-uat-20261020.diygowhere.sandbox.gov.sg
 testws-uat-20261125.diygowhere.sandbox.gov.sg
 testws-uat-20261204.diygowhere.sandbox.gov.sg
+testws-uat-20261208.diygowhere.sandbox.gov.sg
 testws-uat-22060825.diygowhere.sandbox.gov.sg
 testws-uat.diygowhere.sandbox.gov.sg
 testws.uat.diygowhere.sandbox.gov.sg
@@ -18572,6 +18595,8 @@ web.galaxytest.edb.gov.sg
 web.gov.sg
 web.internet.gov.sg
 web.mci.gov.sg
+web.parking-operations-dev.nicehomes.gov.sg
+web.parking-operations-sit.nicehomes.gov.sg
 web.pub.gov.sg
 web.reach.gov.sg
 web.sgdi.gov.sg
@@ -21275,6 +21300,7 @@ www.sni.hpb.gov.sg
 www.sntctrust.gov.sg
 www.socialmedia.gov.sg
 www.socialtransfers.gov.sg
+www.sonar.hats.stack.gov.sg
 www.sp-encsgn.homes.gov.sg
 www.sp-service2-uat.mom.gov.sg
 www.sp-service2.mom.gov.sg
@@ -21450,6 +21476,7 @@ www.stg.client.ocbc.payflow.gov.sg
 www.stg.cpfiqmslite.gov.sg
 www.stg.crowdtask.gov.sg
 www.stg.csit.gov.sg
+www.stg.datahive.gov.sg
 www.stg.digitalaccess.imda.gov.sg
 www.stg.digitalforlife.gov.sg
 www.stg.dsta.gov.sg

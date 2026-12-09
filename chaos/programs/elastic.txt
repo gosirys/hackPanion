@@ -1138,6 +1138,7 @@ ara.app.elstc.co
 arcsight.prod-emea.eden.elstc.co
 argo-api.inf.elasticnet.co
 argo-api.spencer-argo-test.dev.inf.elasticnet.co
+argo-wf-frm-awsuge1-cp-global.gov.elastic-cloud.com
 argo-wf-frm-awsuge1-hosted-1.gov.elastic-cloud.com
 argo-wf-frm-awsuge1-shared-services.gov.elastic-cloud.com
 argo-wf-gcp-qa-us-central1-app-1-gke.qa.cld.elstc.co
@@ -20002,6 +20003,18 @@ www-elastic-co-pr-4175-ci.app.elstc.co
 www-elastic-co-pr-4175.app.elstc.co
 www-elastic-co-pr-4176-ci.app.elstc.co
 www-elastic-co-pr-4176.app.elstc.co
+www-elastic-co-pr-4179-ci.app.elstc.co
+www-elastic-co-pr-4179.app.elstc.co
+www-elastic-co-pr-4181-ci.app.elstc.co
+www-elastic-co-pr-4181.app.elstc.co
+www-elastic-co-pr-4182-ci.app.elstc.co
+www-elastic-co-pr-4182.app.elstc.co
+www-elastic-co-pr-4184-ci.app.elstc.co
+www-elastic-co-pr-4184.app.elstc.co
+www-elastic-co-pr-4189-ci.app.elstc.co
+www-elastic-co-pr-4189.app.elstc.co
+www-elastic-co-pr-4192-ci.app.elstc.co
+www-elastic-co-pr-4192.app.elstc.co
 www-gcp.elastic.co
 www.api.swiftype.com
 www.apm-ci.elastic.co

@@ -1257,6 +1257,8 @@ families.hilton.com
 fastpay.hilton.com
 fd.hilton.com
 fddev.hilton.com
+fdstg-aws.hhc.hilton.com
+fdstg-aws.hilton.com
 fdstg.hilton.com
 feedback.hilton.com
 feport01.h2.hilton.com
@@ -1344,6 +1346,7 @@ giardininaxos.hilton.com
 giftstatus.hilton.com
 gis.hilton.com
 gisqa.hilton.com
+gitlab-cursor.hilton.com
 gitlab.hilton.com
 gitlab.svc-m.hhc.hilton.com
 gla-resorts.hiltonbusinessonline.com
@@ -1452,6 +1455,8 @@ hfldsunxprvs003.hilton.com
 hfldsunxprvs004.hilton.com
 hfldsunxstvs001.hilton.com
 hfldsunxstvs002.hilton.com
+hflfdidmstvs001.hilton.com
+hflfdidmstvs002.hilton.com
 hflidpanprps001.hq.ad.hilton.com
 hflidpanprps002.hq.ad.hilton.com
 hflidprxdvvs001.hilton.com
@@ -2570,6 +2575,9 @@ pingdirxl04uemg.hhc.hilton.com
 pingdirxl04ueua.hhc.hilton.com
 pingdirxl05uemg.hhc.hilton.com
 pingdirxl06uemg.hhc.hilton.com
+pingfedxl01ueua.hhc.hilton.com
+pingfedxl02ueua.hhc.hilton.com
+pingfedxl03ueua.hhc.hilton.com
 pingpxyxl01uemg.hhc.hilton.com
 pingpxyxl01ueua.hhc.hilton.com
 pingpxyxl02uemg.hhc.hilton.com

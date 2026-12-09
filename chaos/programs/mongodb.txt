@@ -144,9 +144,12 @@ ainavigator.enablement.staging.corp.mongodb.com
 airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
+airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-subhro-airflow3.analytics.staging.corp.mongodb.com
+airflow3.datawarehouse.staging.corp.mongodb.com
+airflow3.dw-sensitive.staging.corp.mongodb.com
 aisec-jet.enterprise-security.prod.corp.mongodb.com
 aisup-agent.aix.staging.corp.mongodb.com
 aix.prod.corp.mongodb.com
@@ -191,6 +194,7 @@ alignmentapp.sa.staging.corp.mongodb.com
 allhands.corp.mongodb.com
 allhands.officeit.prod.corp.mongodb.com
 allhands.officeit.staging.corp.mongodb.com
+ambient.dataplatform.staging.corp.mongodb.com
 amer-tap-backend.ts-amer.staging.corp.mongodb.com
 amer-tap-frontend.ts-amer.staging.corp.mongodb.com
 amer-tap.ts-amer.prod.corp.mongodb.com
@@ -385,6 +389,7 @@ amp.cloud.mongodb.com
 ampcontrol.mf-assistant-kb.staging.corp.mongodb.com
 amphora.corp.mongodb.com
 amundsen-acme.devops.test.corp.mongodb.com
+analytics-airflow3.analytics.prod.corp.mongodb.com
 analytics-airflow3.analytics.staging.corp.mongodb.com
 analytics-deet3190.deet.staging.corp.mongodb.com
 analytics-lab.agentic-platform.staging.corp.mongodb.com
@@ -1433,6 +1438,7 @@ distributed-systems.product.prod.corp.mongodb.com
 distributed-systems.product.staging.corp.mongodb.com
 distribution-registry-internal.devprod-infra.staging.corp.mongodb.com
 dl.mongodb.com
+dlagent-latency.dataplatform.staging.corp.mongodb.com
 dlagent-preprod.dataplatform.prod.corp.mongodb.com
 dlagent.dataplatform.prod.corp.mongodb.com
 dlagent.dataplatform.staging.corp.mongodb.com
@@ -1868,6 +1874,7 @@ flink.corp.mongodb.com
 foliage-web-services.cloud-build.prod.corp.mongodb.com
 foliage-web-services.cloud-build.staging.corp.mongodb.com
 folio.dataplatform.staging.corp.mongodb.com
+fonoa-relay.bizsys.staging.corp.mongodb.com
 foo.devprod.mongodb.com
 foo.test.corp.mongodb.com
 fortune-swipe.skunkworks.staging.corp.mongodb.com
@@ -2435,6 +2442,7 @@ leafy-hospital-rag-service.industrysolutions.staging.corp.mongodb.com
 leafy-hospital.industrysolutions.staging.corp.mongodb.com
 leafy-media.industrysolutions.prod.corp.mongodb.com
 leafy-media.industrysolutions.staging.corp.mongodb.com
+leafy-sku-ontology.sa.staging.corp.mongodb.com
 leafy-smart-meters.industrysolutions.prod.corp.mongodb.com
 leafy-smart-meters.industrysolutions.staging.corp.mongodb.com
 leafy-trail.skunkworks.staging.corp.mongodb.com
@@ -5784,6 +5792,7 @@ mars-e2e-26748.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26749.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26751.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26753.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26756.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -5866,6 +5875,7 @@ migration-scoping-auth-check.mf-assistant-kb.staging.corp.mongodb.com
 migration-scoping-records-check.mf-assistant-kb.staging.corp.mongodb.com
 migration-scoping.mf-assistant-kb.staging.corp.mongodb.com
 migration.test.corp.mongodb.com
+migrationinsights.ts-mf.prod.corp.mongodb.com
 migrationinsights.ts-mf.staging.corp.mongodb.com
 migrator-dev.mongodb.com
 migrator-qa.mongodb.com
@@ -6133,6 +6143,7 @@ observability-agents.mongodb.com
 octo-sts-dev.mongodb.com
 octo-sts.mongodb.com
 odm-stats.ts-apac.staging.corp.mongodb.com
+oem-reporting.maap.staging.corp.mongodb.com
 office.mongodb.com
 officeips.corp.mongodb.com
 officeit.prod.corp.mongodb.com
@@ -6195,6 +6206,7 @@ outreach.mongodb.com
 owa.mongodb.com
 pac.pna.prod.corp.mongodb.com
 pac.pna.staging.corp.mongodb.com
+pacman.pna.prod.corp.mongodb.com
 pages.monglify.aix.prod.corp.mongodb.com
 pages.monglify.aix.staging.corp.mongodb.com
 pages.mongodb.com

@@ -980,6 +980,7 @@ channels.chat.sip.frontline.stage.twilio.com
 channels.dev.twilio.com
 channels.stage.twilio.com
 channels.twilio.com
+chat-domain-api.internal-pages.twilio.com
 chat-test.ai-services.dev.twilio.com
 chat.ai-services.corp.twilio.com
 chat.ai-services.dev.twilio.com

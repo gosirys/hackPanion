@@ -272,6 +272,7 @@ api.rfponline.cbre.com
 api.select.cbre.com
 api.siteanalytics.cbre.com
 api.smartfm.cbre.com
+api.spaces.cbre.com
 api.staging-performanceiq.cbre.com
 api.staging.apacfinishline.cbre.com
 api.staging.dealiq.cbre.com
@@ -429,6 +430,8 @@ askcbre-dev-optplan-api.cbre.com
 askcbre-dev-query-api.cbre.com
 askcbre-dev-quistivihub-api.cbre.com
 askcbre-dev-quistivihub.cbre.com
+askcbre-dev-tool-wom-api.cbre.com
+askcbre-dev-tool-wom.cbre.com
 askcbre-dev.cbre.com
 askcbre-dev1.cbre.com
 askcbre-dev2-api.cbre.com
@@ -444,6 +447,8 @@ askcbre-ecmp.cbre.com
 askcbre-inspection-api.cbre.com
 askcbre-leaseiq-api.cbre.com
 askcbre-negativenews.cbre.com
+askcbre-next.api.cbre.com
+askcbre-next.cbre.com
 askcbre-ntlus-api.cbre.com
 askcbre-optplan-api-uat.cbre.com
 askcbre-optplan-api.cbre.com
@@ -1364,6 +1369,7 @@ dev.services.devops.cbre.com
 dev.services1.devops.cbre.com
 dev.services2.devops.cbre.com
 dev.smartfm.cbre.com
+dev.spaces.cbre.com
 dev.storybook.emerald.cbre.com
 dev.surveycreator.brokerhub.cbre.com
 dev.surveycreator.miq.cbre.com
@@ -2565,6 +2571,7 @@ intrepidspuat.cbre.com
 intrepiduat.cbre.com
 intrepiduat.glb.cbre.com
 investment-properties-dev.cbre.com
+investment-properties-qa.cbre.com
 investmentiq-dev.cbre.com
 investmentiq-ppd.cbre.com
 investmentiq-qa.cbre.com
@@ -2718,8 +2725,12 @@ lightbox.cbre.com
 listings.cbre.com
 lmapi.cbre.com
 loananalyticsportal-api-dev.cbre.com
+loananalyticsportal-api-qa.cbre.com
+loananalyticsportal-api-uat.cbre.com
 loananalyticsportal-api.cbre.com
 loananalyticsportal-dev.cbre.com
+loananalyticsportal-qa.cbre.com
+loananalyticsportal-uat.cbre.com
 loananalyticsportal.cbre.com
 loanorigination-uat.cbre.com
 loanorigination.cbre.com
@@ -3445,6 +3456,7 @@ perf-ccc.serviceinsight.cbre.com
 perf-cmms-auth.serviceinsight.cbre.com
 perf-cmms.serviceinsight.cbre.com
 perf-gateway-si.cbre.com
+perf-gateway-use2.serviceinsight.cbre.com
 perf-gateway.serviceinsight.cbre.com
 perf-k8s-dashboard.ifmhub.cbre.com
 perf-portal.ifmhub.cbre.com
@@ -3910,6 +3922,7 @@ qa.researchda.cbre.com
 qa.scm.ifmhub.cbre.com
 qa.search.miq.cbre.com
 qa.smartfm.cbre.com
+qa.spaces.cbre.com
 qa.surveycreator.brokerhub.cbre.com
 qa.surveycreator.miq.cbre.com
 qa.syncfusion.miq.cbre.com
@@ -4201,6 +4214,11 @@ signalapi-dev.cbre.com
 signalapi-uat.cbre.com
 signalapi.cbre.com
 signon.cbre.com
+siif-config-devemea.devemea.svc.cbre.com
+siif-console-devemea.devemea.svc.cbre.com
+siif-dbconnector-devemea.devemea.svc.cbre.com
+siif-engine-devemea.devemea.svc.cbre.com
+siif-webconnector-devemea.devemea.svc.cbre.com
 simms.cbre.com
 sip.cbre.com
 sipda2.cbre.com
@@ -4278,6 +4296,7 @@ solace-agent-mesh.internal.devx.cbre.com
 solr.cbre.com
 sonar.cbre.com
 spaceleveldisplay.cbre.com
+spaces.cbre.com
 spacespot.twistlock.gcso.cbre.com
 spamreporter-preprod.cbre.com
 spamreporter.cbre.com
@@ -4409,6 +4428,7 @@ staging.reportmedia.miq.cbre.com
 staging.reports.marketiq.cbre.com
 staging.researchda.cbre.com
 staging.search.miq.cbre.com
+staging.spaces.cbre.com
 staging.surveycreator.miq.cbre.com
 staging.templatehub.cbre.com
 staging.tether.cbre.com
@@ -4578,6 +4598,7 @@ test.pm.builder.cbre.com
 test.pm.forecaster.cbre.com
 test.pm.locator.cbre.com
 test.report.capitalflows.cbre.com
+test.spaces.cbre.com
 test.storybook.emerald.cbre.com
 test.tecma.cbre.com
 test.tether.cbre.com
@@ -4911,6 +4932,7 @@ uat.researchda.cbre.com
 uat.scm.ifmhub.cbre.com
 uat.search.miq.cbre.com
 uat.smartfm.cbre.com
+uat.spaces.cbre.com
 uat.surveycreator.brokerhub.cbre.com
 uat.surveycreator.miq.cbre.com
 uat.templatehub.cbre.com
@@ -5021,6 +5043,7 @@ ultimusuat.cbre.com
 ultimusupgrade.cbre.com
 unitedarabemirates.preview.cbre.com
 uniti.cbre.com
+unity.bluesky.cbre.com
 uptime.dallas.xc.cbre.com
 uptime.pdev.gcso.cbre.com
 us-ai-api.quantum.cbre.com
@@ -5218,6 +5241,7 @@ visionhub-dev.cbre.com
 visionhub-test.cbre.com
 visionhub.cbre.com
 vmanagessosigning.cbre.com
+vmap-dev.cbre.com
 vmapapi-dev.cbre.com
 vmapapi-test.cbre.com
 vmapapi.cbre.com

@@ -10643,6 +10643,7 @@ acm-nonregulated.awuse1.spbz.apple.com
 acm-nonregulated.awusw2.spbz.apple.com
 acm-nonregulated.g.apple.com
 acm-nwk.corp.apple.com
+acm.apple.com
 acm.corp.apple.com
 acm.igb.apple.com
 acmad-cdn.apple.com
@@ -13021,6 +13022,7 @@ asrtols-st1.apple.com
 assemble-dev.marcom.apple.com
 assemble-sandbox.marcom.apple.com
 assemble-test.marcom.apple.com
+assemble-ultra-sandbox.marcom.apple.com
 assemble.marcom.apple.com
 assessorportal-suppliercheck.apple.com
 assessorportalservices-suppliercheck.apple.com
@@ -28206,6 +28208,9 @@ maps-auth.ls.apple.com
 maps-china-gitlab-eu95.ls.apple.com
 maps-china-gitlab-na63.ls.apple.com
 maps-china-gitlab.ls.apple.com
+maps-china-registry-eu95.ls.apple.com
+maps-china-registry-na63.ls.apple.com
+maps-china-registry.ls.apple.com
 maps-maintenance-gateway.ls.apple.com
 maps-obfuscator-ext-nonprod.geo.apple.com
 maps-obfuscator-nonprod-stage.awusw2.spbz.apple.com
@@ -68808,6 +68813,9 @@ store7.apple.com
 store8.apple.com
 storebuilder.apple.com
 storechat.apple.com
+storecontacts-svc.awuse1.spbz.apple.com
+storecontacts-svc.awusw2.spbz.apple.com
+storecontacts-svc.corp.apple.com
 storedev-gidget.apple.com
 storedev1.corp.apple.com
 storefront-api-stg.apple.com
@@ -69919,6 +69927,8 @@ tvplus-airtablehub-dev-stage.gpusw1.sbz.apple.com
 tvplus-airtablehub-uat-stage.gpusw1.sbz.apple.com
 tvplus-airtablehub.gpusw1.sbz.apple.com
 tvplus-cds.apple.com
+tvplus-cds.gpuse1.sbz.apple.com
+tvplus-cds.sbz.apple.com
 tw.apple.com
 twinpeaks.apple.com
 twistlight-staging.sp.aiml.apple.com
@@ -70978,6 +70988,7 @@ use1-amppayments-irecon-pbz.awuse1.spbz.apple.com
 use1-applepay-irecon-pbz-prod.awuse1.spbz.apple.com
 use1-apply-api.apple.com
 use1-apply.apple.com
+use1-apps-ui-pbz-prod.spbz.apple.com
 use1-aws-dedicated-daily-deploy-stage.apple.com
 use1-blueprint-pbz-isc.apple.com
 use1-blueprint-pbz-isc.spbz.apple.com
@@ -71115,6 +71126,7 @@ use1-weather-prod.apple.com
 use1-webav-aws-pbz-prod.apple.com
 use1-webav-aws-pbz-prod.spbz.apple.com
 use1-websitereview-prod.apple.com
+use1-workspace-pbz-prod.apple.com
 use1-wpc-content.apple.com
 use1-wps-prod.apple.com
 use1-wps-prod.sbz.apple.com
@@ -72324,6 +72336,7 @@ usw2-amppayments-irecon-pbz.awusw2.spbz.apple.com
 usw2-applepay-irecon-pbz-prod.awusw2.spbz.apple.com
 usw2-apply-api.apple.com
 usw2-apply.apple.com
+usw2-apps-ui-pbz-prod.spbz.apple.com
 usw2-arkenstone-api-prod.apple.com
 usw2-arkenstone-prod.apple.com
 usw2-atlas-api-prod.apple.com
@@ -72582,6 +72595,7 @@ usw2-webav-aws-pbz-prod.apple.com
 usw2-webav-aws-pbz-prod.spbz.apple.com
 usw2-websitereview-prod.apple.com
 usw2-witness.apple.com
+usw2-workspace-pbz-prod.apple.com
 usw2-wpc-content.apple.com
 usw2-wps-prod.apple.com
 usw2-wps-prod.sbz.apple.com

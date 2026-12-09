@@ -413,6 +413,7 @@ bimns-pw-ws.bentley.com
 bimns-pw.bentley.com
 bimreviewshare-staging.bentley.com
 bimreviewshare.bentley.com
+bird-agent.mcp.corp.bentley.com
 bird-agent.mcp.sbx.corp.bentley.com
 bitp-staging.bentley.com
 bitp.bentley.com
@@ -2691,6 +2692,7 @@ dev-imval-schemaextractlisten.bentley.com
 dev-infrastructurecloud-eus-staging.bentley.com
 dev-infrastructurecloud-eus.bentley.com
 dev-infrastructurecloud.bentley.com
+dev-insights-service-staging.bentley.com
 dev-insightsdataingestion-staging.bentley.com
 dev-insightsdataingestion.bentley.com
 dev-insightsservice-staging.bentley.com
@@ -5478,6 +5480,10 @@ pr-1032-dev-api-eus.bentley.com
 pr-1034-dev-api-eus.bentley.com
 pr-1036-dev-api-eus.bentley.com
 pr-1038-dev-api-eus.bentley.com
+pr-1039-dev-api-eus.bentley.com
+pr-1042-dev-api-eus.bentley.com
+pr-1043-dev-api-eus.bentley.com
+pr-1044-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -6938,6 +6944,7 @@ qa-frontend-telemetry.bentley.com
 qa-fulfillment.bentley.com
 qa-gemini.bentley.com
 qa-geospatialdomains-eus.bentley.com
+qa-geospatialdomains-uks.bentley.com
 qa-geospatialdomains.bentley.com
 qa-gltf-export-staging.bentley.com
 qa-gltf-export.bentley.com
@@ -6962,6 +6969,7 @@ qa-imodelacquisitionservice.bentley.com
 qa-imodelbridgeservice-staging.bentley.com
 qa-imodelbridgeservice-staging01.bentley.com
 qa-imodelbridgeservice.bentley.com
+qa-imodelbridgeservicelinux.bentley.com
 qa-imodelconflictdetection-eus.bentley.com
 qa-imodelconflictdetection-uks.bentley.com
 qa-imodelconflictdetection.bentley.com
@@ -7619,6 +7627,7 @@ qa-usermanagement-sea.bentley.com
 qa-usermanagement-staging.bentley.com
 qa-usermanagement.bentley.com
 qa-usermanagementfn.bentley.com
+qa-userpresence-eus.bentley.com
 qa-userprovisioning.bentley.com
 qa-usersearchservice-staging.bentley.com
 qa-usersearchservice.bentley.com
@@ -8080,6 +8089,8 @@ stantec-in-pw-ws.bentley.com
 stantec-in-pw.bentley.com
 stantec-la-pw-tmp-ws.bentley.com
 stantec-la-pw-tmp.bentley.com
+stantec-la-pw-ws.bentley.com
+stantec-la-pw.bentley.com
 starenergy-amt.bentley.com
 static.bentley.com
 static1.bentley.com

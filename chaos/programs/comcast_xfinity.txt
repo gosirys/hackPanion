@@ -3137,6 +3137,7 @@ agent.grapple.comcast.com
 agent360-dev-snapshot.cable.comcast.com
 agent360-dev.cable.comcast.com
 agentcoach.xfinity.com
+agentic-chat-sandbox.comcast.com
 agentprofile-admin-np.aws-origin.xfinity.com
 agentprofile.cws.xfinity.com
 agi.ec2.cable.comcast.com
@@ -8188,6 +8189,7 @@ caftcdb-wc-1q.cable.comcast.com
 cag-snip-co.cable.comcast.com
 cai-admc-am1.cable.comcast.com
 cai-admc-sd.cable.comcast.com
+cai-hr-stage.comcast.com
 cai-la-am.cable.comcast.com
 cake-po-qa02.cable.comcast.com
 cake-po-qa03.cable.comcast.com
@@ -46792,6 +46794,8 @@ orchestration.kaleidoscopetest.comcast.com
 orchwebcon.cable.comcast.com
 orchwebsvc.cable.comcast.com
 ordbi-as-1p.cable.comcast.com
+order-acceptance-ui-dev.np.digital.business.comcast.com
+order-acceptance-ui-pqa.np.digital.business.comcast.com
 order-details-content-dev.np.digital.business.comcast.com
 order-details-content-int.np.digital.business.comcast.com
 order-details-content-pqa.np.digital.business.comcast.com
@@ -68017,6 +68021,7 @@ uat-recommendations.ebi.comcast.com
 uat-sender.xaide-soc2.comcast.com
 uat-smarttargets-api.cable.comcast.com
 uat-smarttargets.cable.comcast.com
+uat-xaact.comcast.com
 uat-xcomm.cable.comcast.com
 uat.autobahn.comcast.com
 uat.aws.consul.multipass.comcast.com
@@ -71695,6 +71700,10 @@ vrliho10001.ho.xcloud.comcast.com
 vrliho20001.ho.xcloud.comcast.com
 vrnias1n001.as.xcloud-dev.comcast.com
 vrnias1n002.as.xcloud-dev.comcast.com
+vroas90001.as.xcloud-dev.comcast.com
+vroas90002.as.xcloud-dev.comcast.com
+vroas90003.as.xcloud-dev.comcast.com
+vroas90004.as.xcloud-dev.comcast.com
 vrops-vip.cable.comcast.com
 vrops2dc-wc-1p.cable.comcast.com
 vrops2dc-wc-2p.cable.comcast.com

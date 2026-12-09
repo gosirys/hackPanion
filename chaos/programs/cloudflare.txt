@@ -455,6 +455,7 @@ admin.cloudflareaccess.com
 admin.dex.cloudflare.com
 admin.discord.cloudflare.com
 admin.notifications.cloudflare.com
+admin.partners.cloudflare.com
 admin.pipelines-staging.cloudflare.com
 admin.registrar.cloudflare.com
 admin.sqlite.cloudflare.com
@@ -1047,6 +1048,8 @@ bart.ns.cloudflare.com
 baselime.apply.cloudflareworkers.com
 basic-nodejs-dev.cloudflareaccess.com
 basic.cloudflareaccess.com
+bastion.h1.speed.cloudflare.com
+bastion.h2.speed.cloudflare.com
 bastion.h3.speed.cloudflare.com
 batdongsan.cloudflareaccess.com
 battlebroker.cloudflareaccess.com
@@ -13070,6 +13073,7 @@ neutronnode.cloudflareaccess.com
 neutronsec.cloudflareaccess.com
 neversettle.cloudflareaccess.com
 neversettle360.cloudflareaccess.com
+new-portal.partners.cloudflare.com
 new.blog.cloudflare.com
 new.cloudflareaccess.com
 newca.cloudflareaccess.com
@@ -22853,8 +22857,10 @@ staffservices.cloudflareaccess.com
 stage.cloudflareaccess.com
 stagedoor.cloudflareaccess.com
 stagehardware.cloudflareaccess.com
+staging-admin.partners.cloudflare.com
 staging-api.privacy-auditability.cloudflare.com
 staging-dash.key-transparency.cloudflare.com
+staging-new-portal.partners.cloudflare.com
 staging.abuse.cloudflare.com
 staging.admin.certifications.cloudflare.com
 staging.ai-worker.dlp.teams.cloudflare.com

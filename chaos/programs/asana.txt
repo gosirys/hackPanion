@@ -352,6 +352,9 @@ beta-us1-asana-cell01-e5a1a4eb.cell.asana.biz
 beta-us1-asana-cell01-e93482b9.app.asana.com
 beta-us1-asana-cell01-e93482b9.asana.argocd.app.asana.com
 beta-us1-asana-cell01-e93482b9.cell.asana.biz
+beta-us1-asana-cell01-ea01596b.app.asana.com
+beta-us1-asana-cell01-ea01596b.asana.argocd.app.asana.com
+beta-us1-asana-cell01-ea01596b.cell.asana.biz
 beta-us1-asana-cell01-eb9be5b4.asana.argocd.app.asana.com
 beta-us1-asana-cell01-eb9be5b4.cell.asana.biz
 beta-us1-asana-cell01-ecd723a3.app.asana.com
@@ -1081,6 +1084,7 @@ cell-router.beta-us1-asana-cell01-d1bf37eb.cell.asana.biz
 cell-router.beta-us1-asana-cell01-d58806e0.cell.asana.biz
 cell-router.beta-us1-asana-cell01-de4595f8.cell.asana.biz
 cell-router.beta-us1-asana-cell01-e5a1a4eb.cell.asana.biz
+cell-router.beta-us1-asana-cell01-ea01596b.cell.asana.biz
 cell-router.beta-us1-asana-cell01-f0c99b07.cell.asana.biz
 cell-router.beta-us1-asana-cell01.cell.asana.biz
 cell-router.beta-us1-asana-exp-cell114-f9a63676.cell.asana.biz
@@ -1229,6 +1233,7 @@ cell-router.prod-us1-asana-cell09-cd47b701.cell.asana.biz
 cell-router.prod-us1-asana-cell09-e3fb4ff9.cell.asana.biz
 cell-router.prod-us1-asana-cell09-e72e2f3f.cell.asana.biz
 cell-router.prod-us1-asana-cell09.cell.asana.biz
+cell-router.prod-us1-asana-cell10-026219c0.cell.asana.biz
 cell-router.prod-us1-asana-cell10-02f3cc3e.cell.asana.biz
 cell-router.prod-us1-asana-cell10-1cc4f716.cell.asana.biz
 cell-router.prod-us1-asana-cell10-33e6cbdb.cell.asana.biz
@@ -1254,9 +1259,11 @@ cell-router.prod-us1-asana-cell11-b9c46104.cell.asana.biz
 cell-router.prod-us1-asana-cell11-d56b8076.cell.asana.biz
 cell-router.prod-us1-asana-cell11-f9825b97.cell.asana.biz
 cell-router.prod-us1-asana-cell11.cell.asana.biz
+cell-router.prod-us1-asana-cell12-163a4019.cell.asana.biz
 cell-router.prod-us1-asana-cell12-21ca966b.cell.asana.biz
 cell-router.prod-us1-asana-cell12-23330892.cell.asana.biz
 cell-router.prod-us1-asana-cell12-239b35cb.cell.asana.biz
+cell-router.prod-us1-asana-cell12-3ecd08a2.cell.asana.biz
 cell-router.prod-us1-asana-cell12-4643b926.cell.asana.biz
 cell-router.prod-us1-asana-cell12-b0d4b7cb.cell.asana.biz
 cell-router.prod-us1-asana-cell12-b54a9b99.cell.asana.biz
@@ -1334,6 +1341,7 @@ cell-router.prod-us1-asana-cell17-981d5d26.cell.asana.biz
 cell-router.prod-us1-asana-cell17-bcaa9302.cell.asana.biz
 cell-router.prod-us1-asana-cell17-cbbe6707.cell.asana.biz
 cell-router.prod-us1-asana-cell17-f4a707d1.cell.asana.biz
+cell-router.prod-us1-asana-cell17-febce146.cell.asana.biz
 cell-router.prod-us1-asana-cell17.cell.asana.biz
 cell-router.prod-us1-asana-cell18-1440345b.cell.asana.biz
 cell-router.prod-us1-asana-cell18-15e6f2ff.cell.asana.biz
@@ -2270,6 +2278,9 @@ prod-us1-asana-cell09-f29a6fc1.cell.asana.biz
 prod-us1-asana-cell09-rollout.app.asana.com
 prod-us1-asana-cell09.app.asana.com
 prod-us1-asana-cell09.cell.asana.biz
+prod-us1-asana-cell10-026219c0.app.asana.com
+prod-us1-asana-cell10-026219c0.asana.argocd.app.asana.com
+prod-us1-asana-cell10-026219c0.cell.asana.biz
 prod-us1-asana-cell10-02f3cc3e.app.asana.com
 prod-us1-asana-cell10-02f3cc3e.asana.argocd.app.asana.com
 prod-us1-asana-cell10-02f3cc3e.cell.asana.biz
@@ -2436,6 +2447,9 @@ prod-us1-asana-cell12-0de2ae54.cell.asana.biz
 prod-us1-asana-cell12-16305830.app.asana.com
 prod-us1-asana-cell12-16305830.asana.argocd.app.asana.com
 prod-us1-asana-cell12-16305830.cell.asana.biz
+prod-us1-asana-cell12-163a4019.app.asana.com
+prod-us1-asana-cell12-163a4019.asana.argocd.app.asana.com
+prod-us1-asana-cell12-163a4019.cell.asana.biz
 prod-us1-asana-cell12-21ca966b.app.asana.com
 prod-us1-asana-cell12-21ca966b.asana.argocd.app.asana.com
 prod-us1-asana-cell12-21ca966b.cell.asana.biz
@@ -2447,6 +2461,9 @@ prod-us1-asana-cell12-239b35cb.asana.argocd.app.asana.com
 prod-us1-asana-cell12-239b35cb.cell.asana.biz
 prod-us1-asana-cell12-26241a25.app.asana.com
 prod-us1-asana-cell12-26241a25.asana.argocd.app.asana.com
+prod-us1-asana-cell12-3ecd08a2.app.asana.com
+prod-us1-asana-cell12-3ecd08a2.asana.argocd.app.asana.com
+prod-us1-asana-cell12-3ecd08a2.cell.asana.biz
 prod-us1-asana-cell12-4643b926.app.asana.com
 prod-us1-asana-cell12-4643b926.asana.argocd.app.asana.com
 prod-us1-asana-cell12-4643b926.cell.asana.biz
@@ -2581,6 +2598,8 @@ prod-us1-asana-cell13-d4d055ca.cell.asana.biz
 prod-us1-asana-cell13-dca66256.app.asana.com
 prod-us1-asana-cell13-dca66256.asana.argocd.app.asana.com
 prod-us1-asana-cell13-dca66256.cell.asana.biz
+prod-us1-asana-cell13-efa7ce4b.app.asana.com
+prod-us1-asana-cell13-efa7ce4b.asana.argocd.app.asana.com
 prod-us1-asana-cell13-efa7ce4b.cell.asana.biz
 prod-us1-asana-cell13-rollout.app.asana.com
 prod-us1-asana-cell13.app.asana.com
@@ -2825,6 +2844,9 @@ prod-us1-asana-cell17-cbbe6707.cell.asana.biz
 prod-us1-asana-cell17-f4a707d1.app.asana.com
 prod-us1-asana-cell17-f4a707d1.asana.argocd.app.asana.com
 prod-us1-asana-cell17-f4a707d1.cell.asana.biz
+prod-us1-asana-cell17-febce146.app.asana.com
+prod-us1-asana-cell17-febce146.asana.argocd.app.asana.com
+prod-us1-asana-cell17-febce146.cell.asana.biz
 prod-us1-asana-cell17-rollout.app.asana.com
 prod-us1-asana-cell17.app.asana.com
 prod-us1-asana-cell17.cell.asana.biz
@@ -2955,6 +2977,9 @@ prod-us1-internal-cell04-d7bf2d28.internal.argocd.app.asana.com
 prod-us1-internal-cell04-db88ecb7.app.asana.com
 prod-us1-internal-cell04-db88ecb7.cell.asana.biz
 prod-us1-internal-cell04-db88ecb7.internal.argocd.app.asana.com
+prod-us1-internal-cell04-e45d5b55.app.asana.com
+prod-us1-internal-cell04-e45d5b55.cell.asana.biz
+prod-us1-internal-cell04-e45d5b55.internal.argocd.app.asana.com
 prod-us1-internal-cell04-ea013d37.app.asana.com
 prod-us1-internal-cell04-ea013d37.cell.asana.biz
 prod-us1-internal-cell04-ea013d37.internal.argocd.app.asana.com

@@ -13503,7 +13503,9 @@ admin-api-qa.nike.net
 admin-api.tv.nike.com
 admin-dr.nike.net
 admin-internal.dev.publish.nike.com
+admin-internal.dev2.publish.nike.com
 admin-internal.pr-559.preview.publish.nike.com
+admin-internal.pr-599.preview.publish.nike.com
 admin-internal.staging.publish.nike.com
 admin-portal-customer-soap-services.nike.net
 admin-portal-datastore-pumper.nike.net
@@ -13742,6 +13744,7 @@ aff41557-59b2-4be0-ad3a-b9db53b7007e.nike.com
 aff9f6af-ba8f-4f22-8f7c-10893e7c81f1.nike.com
 afinternal.nike.com
 afterdarktour.nike.com
+agent-api.content-studio-staging.nike.com
 agent-api.content-studio-test.nike.com
 agile-metrics-np.nike.com
 agile-metrics.nike.com
@@ -14576,6 +14579,7 @@ api.pr-509.preview.publish.nike.com
 api.pr-516.preview.publish.nike.com
 api.pr-559.preview.publish.nike.com
 api.pr-562.preview.publish.nike.com
+api.pr-599.preview.publish.nike.com
 api.preprod.bre.nike.com
 api.preprod.dam.nike.com
 api.preprod.map.nike.com
@@ -48877,7 +48881,9 @@ dev2-sszydo-a6287d14.sszydo.w2.nmk-test.platforms.nike.com
 dev2-sszydo-aab3b52e.sszydo.w2.nmk-test.platforms.nike.com
 dev2-sszydo-d2455e48.sszydo.w2.nmk-test.platforms.nike.com
 dev2-sszydo-d77e798f.sszydo.w2.nmk-test.platforms.nike.com
+dev2.new.about.nike.com
 dev2.new.media-assets.nike.com
+dev2.platform.media-assets.nike.com
 dev2.publish.nike.com
 devc-parc-cbd-ui.pes-preprod.nike.com
 devc-parc-material-lab-form-ui.pes-preprod.nike.com
@@ -61711,12 +61717,16 @@ g01.sbx2.cognos.nike.com
 g02.sbx2.cognos.nike.com
 g11n.pr-386.preview.new.about.nike.com
 g11n.pr-507.preview.new.about.nike.com
+g11n.pr-530.preview.new.about.nike.com
 g11n.pr-553.preview.new.about.nike.com
 g11n.pr-554.preview.new.about.nike.com
 g11n.pr-559.preview.new.about.nike.com
 g11n.pr-562.preview.new.about.nike.com
 g11n.pr-567.preview.new.about.nike.com
 g11n.pr-581.preview.new.about.nike.com
+g11n.pr-599.preview.new.about.nike.com
+g11n.pr-605.preview.new.about.nike.com
+g11n.staging.new.about.nike.com
 gameday-api-dev.nike.net
 gameday-api-preprod.nike.net
 gameday-api-qa.nike.net
@@ -65278,6 +65288,7 @@ mlflow.qa.hyperflow.nike.com
 mmdatemanagement-stg-int.nike.net
 mmdatemanagement-stg.nike.net
 mmdatemanagement.nike.net
+mmlab.nike.com
 mmontm-api.dev.npe.nike.com
 mmontm-api.eu-central-1.dev.npe.nike.com
 mmontm-api.us-west-2.dev.npe.nike.com
@@ -67967,6 +67978,7 @@ pr-516.preview.new.about.nike.com
 pr-516.preview.publish.nike.com
 pr-525.preview.new.about.nike.com
 pr-527.preview.new.about.nike.com
+pr-530.preview.new.about.nike.com
 pr-553.preview.new.about.nike.com
 pr-554.preview.new.about.nike.com
 pr-559-archives.preview.media-assets.nike.com
@@ -67980,6 +67992,9 @@ pr-562.preview.new.about.nike.com
 pr-562.preview.publish.nike.com
 pr-567.preview.new.about.nike.com
 pr-581.preview.new.about.nike.com
+pr-599.preview.new.about.nike.com
+pr-599.preview.publish.nike.com
+pr-605.preview.new.about.nike.com
 pr-pr18.nonprod.mdcat.nike.com
 prabatch.nike.com
 practices.nike.com
@@ -85838,6 +85853,7 @@ staging.maxims.nike.com
 staging.media-assets.nike.com
 staging.media-library.nike.com
 staging.ncc.nike.com
+staging.new.about.nike.com
 staging.new.media-assets.nike.com
 staging.nifi.nike.com
 staging.nw1.cn.nmk-test.platforms.nike.com

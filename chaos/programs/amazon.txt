@@ -32301,6 +32301,9 @@ amex-points-partner-direct-uat.amazon.com
 amex-points-payment-execution-uat.amazon.com
 amex-points-secure-zone-prod-na.amazon.com
 amex-points-secure-zone-uat-na.amazon.com
+amexg-eu.amazon.com
+amexg-fe.amazon.com
+amexg-na.amazon.com
 amexpoints.test.amazon.com
 amextokennotifications-harbor.amazon.com
 amg-charlie.corp.amazon.com
@@ -35429,6 +35432,7 @@ atrackodiscover.0.jobs.amazon.in
 atrops-metrics-portal.corp.amazon.com
 atrops-web-cn-tcp-pek.pek.proxy.amazon.com
 atrops-web-cn.amazon.com
+atrops-web-eu-gamma.zaz.corp.amazon.com
 atrops-web-eu-tcp-dub.dub.proxy.amazon.com
 atrops-web-eu-testing-dub.dub.proxy.amazon.com
 atrops-web-eu-zaz.corp.amazon.com
@@ -43228,6 +43232,7 @@ como-operations-dashboard-external.dub.amazon.com
 como-operations-dashboard-external.iad.amazon.com
 como-operations-dashboard-external.pdx.amazon.com
 como-operations-dashboard-fe.amazon.com
+como-operations-dashboard-scc-beta.pdx.amazon.com
 como-operations-dashboard.amazon.com
 comp-eu-gamma.amazon.com
 comp-exec-portal-dev.corp.amazon.com
@@ -44553,6 +44558,22 @@ ct23tngd0g6nmg5k6p4g.03dcnondotsvr.jobs.amazon.in
 ct23tngd0g6nmg5k6pag._tcp.047xsjvzswddf4ld.jobs.amazon.in
 ct23tngd0g6nmg5k6plg.09zi8i7t5oyekjbz.jobs.amazon.in
 ct23tngd0g6nmg5k6q0g.024ca0.jobs.amazon.in
+ct757089-1.nitchow-test.amazon.com
+ct757090-2.nitchow-test.amazon.com
+ct757091-3.nitchow-test.amazon.com
+ct757439-1.nitchow-test.amazon.com
+ct757440-2.nitchow-test.amazon.com
+ct757440-3.nitchow-test.amazon.com
+ct757659-1.nitchow-test.amazon.com
+ct757660-2.nitchow-test.amazon.com
+ct757660-3.nitchow-test.amazon.com
+ct757661-4.nitchow-test.amazon.com
+ct757662-5.nitchow-test.amazon.com
+ct757662-6.nitchow-test.amazon.com
+ct757663-7.nitchow-test.amazon.com
+ct757664-8.nitchow-test.amazon.com
+ct757664-9.nitchow-test.amazon.com
+ct757665-10.nitchow-test.amazon.com
 ctep.amazon.com
 ctf.amazon.com
 ctf.corp.amazon.com
@@ -53976,6 +53997,7 @@ gamma-jp.key.amazon.com
 gamma-kci.corp.amazon.com
 gamma-kisp-dub.integ.amazon.com
 gamma-kisp-fra.integ.amazon.com
+gamma-kisp-pdx.integ.amazon.com
 gamma-kisp-zaz.integ.amazon.com
 gamma-kisp.integ.amazon.com
 gamma-kuiper-next-shadow.integ.amazon.com
@@ -56201,6 +56223,7 @@ https-sedi-cn.amazon.com
 https-sedi-cn.pek.amazon.com
 https-sedi-devo.amazon.com
 https-sedi-eu-pw.amazon.com
+https-sedi-eu-zaz.amazon.com
 https-sedi-eu.amazon.com
 https-sedi-in.amazon.com
 https-sedi-jp-pw.amazon.com
@@ -61447,6 +61470,7 @@ kiosk-static.dev-kiosk-livepeppk-bootstrap-proxy-na.amazon.com
 kisp-prod-dub.integ.amazon.com
 kisp-prod-fra.integ.amazon.com
 kisp-prod-iad.integ.amazon.com
+kisp-prod-pdx.integ.amazon.com
 kisp-prod-zaz.integ.amazon.com
 kitchen.amazon.com
 kites-beta.corp.amazon.com
@@ -67404,6 +67428,7 @@ mypay.amazon.com
 myperformance.corp.amazon.com
 myperformance.integ.amazon.com
 myr-es-proxy-na-beta.corp.amazon.com
+myra.audible.amazon.dev.amazon.com
 myreward.amazon.com
 myriad-corp.aea.amazon.com
 myriad-service-corp.aea.amazon.com
@@ -69509,6 +69534,8 @@ opf-latency-test.amazon.com
 opf-masterconfig-testing.amazon.com
 opf-mdns-validation01.amazon.in
 opf-mdns-validation02.amazon.in
+opf-mdns-validation03.amazon.in
+opf-mdns-validation04.amazon.in
 opf-music.amazon.com
 opf-na.amazon.com
 opf-offboarding-testing0.amazon.com
@@ -69777,6 +69804,9 @@ origin-amazonpay.amazon.in
 origin-amegs-eu.amazon.com
 origin-amegs-fe.amazon.com
 origin-amegs-na.amazon.com
+origin-amexg-eu.amazon.com
+origin-amexg-fe.amazon.com
+origin-amexg-na.amazon.com
 origin-amztrack.amazon.co.jp
 origin-antaresmapper.amazon.com
 origin-apac.account.amazon.com
@@ -70016,6 +70046,8 @@ origin-odcs-na-master-extern-opf.amazon.com
 origin-one.amazon.com
 origin-opf-mdns-validation01.amazon.in
 origin-opf-mdns-validation02.amazon.in
+origin-opf-mdns-validation03.amazon.in
+origin-opf-mdns-validation04.amazon.in
 origin-opf-onboardingz-test-v3.amazon.com
 origin-opf-onboardingz-test-v6.amazon.com
 origin-opf-skpars-sanity-validation.amazon.com
@@ -73510,6 +73542,7 @@ prod.nautilus.amazon.cn
 prod.occentral.legal.amazon.com
 prod.oricojp.urlsign.globalinstallmentlending.amazon.com
 prod.prismdiscovery.amazon.com
+prod.sedi-https-internal.lra.amazon.com
 prod.transactions.paymentservices.amazon.com
 prod.urlsign.epspyopcheckoutservice.amazon.dev.amazon.com
 prod.us-east-1.client.usbankvendorservice.amazon.com
@@ -76299,6 +76332,9 @@ route53-information-search-zhy.aka.amazon.com
 route53-information-search.aka.pdt.amazon.com
 route53-information-search.amazon.com
 route53-rpd-information-search-beta.corp.amazon.com
+route53-rpd-information-search-gamma-dub.aka.amazon.com
+route53-rpd-information-search-gamma-gru.aka.amazon.com
+route53-rpd-information-search-gamma-hkg.aka.amazon.com
 route53resolver.aws.amazon.com
 routediver-apac-beta-jlb.corp.amazon.com
 routediver-dub.dub.proxy.amazon.com

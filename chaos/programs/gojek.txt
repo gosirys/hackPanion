@@ -414,6 +414,7 @@ di-partner-stg.gojekapi.com
 di-partner.gojekapi.com
 diditest-04nov.gopayapi.com
 digi-web-auth-service.staging.gopayapi.com
+dira-adapter-voice-staging.gopayapi.com
 dira-adapter.gopayapi.com
 discovery-cards-stg.gopayapi.com
 discovery-cards.gopayapi.com
@@ -674,6 +675,7 @@ identity.id.gopayapi.com
 identity.id.sandbox.gopayapi.com
 identity.id.staging.gopayapi.com
 idsp-api-staging.gopayapi.com
+idsp-api.gopayapi.com
 images-get.gojekapi.com
 images-goviet.gojekapi.com
 images-govietstaging.gojekapi.com
@@ -711,6 +713,7 @@ infrastructure-engineering.foundation.team.failure-injection-testing.gopayapi.co
 infrastructure-engineering.foundation.team.gojekapi.com
 infrastructure-engineering.foundation.team.gopay-web-page.gopayapi.com
 infrastructure-engineering.foundation.team.gopay-web-page.staging.gopayapi.com
+infrastructure-engineering.foundation.team.poc-global-accelerator-stg.gopayapi.com
 infrastructure-engineering.foundation.team.poc-global-accelerator.stg.gopayapi.com
 infrastructure-engineering.foundation.team.privatebin.ods.gopayapi.com
 infrastructure-engineering.foundation.team.server-alert-hub.staging.gopayapi.com
@@ -1454,6 +1457,7 @@ pin-web-client.gopayapi.com
 pinjam-hermes-staging.findaya.co.id
 platform-boss-staging.findaya.co.id
 platform-boss-staging.mab.co.id
+poc-global-accelerator-stg.gopayapi.com
 poc-global-accelerator.stg.gopayapi.com
 portal-api.gojek.co.id
 portal-aux.gocollect.findaya.com

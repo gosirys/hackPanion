@@ -1249,6 +1249,7 @@ acs-amplify.corp.adobe.com
 acs-brandconcierge.corp.adobe.com
 acs-copilot.corp.adobe.com
 acs-dashboard.corp.adobe.com
+acs-forecast-planner-prod.corp.adobe.com
 acs-gdc-rnr.adobe.com
 acs-gdc.adobe.com
 acs-prism-dev.corp.adobe.com
@@ -2077,6 +2078,7 @@ aem-poc.chase.adobecqms.net
 aem-quality-tracking.dev.corp.adobe.com
 aem-quality-tracking.prod.corp.adobe.com
 aem-quality-tracking.stage.corp.adobe.com
+aem-repository.corp.adobe.com
 aem-sites-newsletter.adobe.com
 aem-workforce.corp.adobe.com
 aem.adobe.com
@@ -4414,6 +4416,7 @@ arhaus.scene7.com
 arhealthwellness.com.ssl.sc.omtrdc.net
 arhostmgr.stage.adobeconnect.com
 ari-tap.corp.adobe.com
+ari.adobe.com
 ari.corp.adobe.com
 ariba.com.ssl.sc.omtrdc.net
 ariba.d1.sc.omtrdc.net
@@ -16535,6 +16538,7 @@ dev.seatsa.adobecqms.net
 dev.securian.adobecqms.net
 dev.selfridges.adobecqms.net
 dev.sephora-65.adobecqms.net
+dev.service-experts.adobecqms.net
 dev.service-new-brunswick.adobecqms.net
 dev.servicenow-assets.adobecqms.net
 dev.servicenow-sites-2.adobecqms.net
@@ -44771,6 +44775,11 @@ pip.es.omniture.com
 pip.lon5.omniture.com
 pip.sj1.omniture.com
 pipeexpress.adobe.com
+pipeline-console-dev.corp.adobe.com
+pipeline-console-int.corp.adobe.com
+pipeline-console-od.corp.adobe.com
+pipeline-console-stage.corp.adobe.com
+pipeline-console.corp.adobe.com
 pipeline-dev.corp.adobe.com
 pipeline-int.corp.adobe.com
 pipeline-od.corp.adobe.com
@@ -45216,6 +45225,7 @@ portfolio.corp.adobe.com
 portfolio.stage.cloud.adobe.io
 portfolioexcelpackagingcom.dns.proofhq.com
 portico-dev.adobe.com
+portico.adobe.com
 portosecuro.adobecqms.net
 portoseguro-dev64.adobecqms.net
 portoseguro-prod64a.adobecqms.net

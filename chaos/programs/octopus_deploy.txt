@@ -137,6 +137,7 @@ m2m.auth.e2etest.dev.octopus.com
 m2m.auth.e2etsta.dev.octopus.com
 m2m.auth.e2etstb.dev.octopus.com
 m2m.auth.localcb.dev.octopus.com
+m2m.auth.localcvd.dev.octopus.com
 m2m.auth.localdev.dev.octopus.com
 m2m.auth.localeng.dev.octopus.com
 m2m.auth.locallm.dev.octopus.com

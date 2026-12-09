@@ -1368,6 +1368,7 @@ eftp.ual.com
 eftpdev.ual.com
 eftps.ual.com
 eftpsdev.ual.com
+egate-lounge-prd.united.com
 egate-lounge-stg.united.com
 ejabberd-dev.ual.com
 ejabberd-devbe.ual.com
@@ -1608,6 +1609,7 @@ gateinfo-api-qa.uia.ual.com
 gateinfo.dev.uia.aws.ual.com
 gateinfo.prd.uia.aws.ual.com
 gateinfo.qa.uia.aws.ual.com
+gateway-ext.prd.aws.ual.com
 gateway-ext.stg.aws.ual.com
 gateway-qa-dyl.aws.ual.com
 gateway.dev-ma.ucd.aws.ual.com
@@ -1621,6 +1623,7 @@ gateway.dev.ucd.aws.ual.com
 gateway.prd.eyh.aws.ual.com
 gateway.prd.fbj.aws.ual.com
 gateway.prd.ffv.aws.ual.com
+gateway.prd.fgi.aws.ual.com
 gateway.prd.fgl.aws.ual.com
 gateway.prd.hsec.eyo.agd.ual.com
 gateway.qa.devqa.eyo.ndc.agd-devqa.ual.com
@@ -3282,16 +3285,22 @@ solace-ero-us-east-2.dev-ma.eim.aws.ual.com
 solace-ero-us-east-2.prd.eim.aws.ual.com
 solace-ero-us-east-2.stg.eim.aws.ual.com
 solace-us-east-1.dev.exs.aws.ual.com
+solace-us-east-1.prd.ebt.aws.ual.com
 solace-us-east-1.prd.exs.aws.ual.com
+solace-us-east-1.qa.ebt.aws.ual.com
 solace-us-east-1.stg.exs.aws.ual.com
 solace-us-east-2.dev.exs.aws.ual.com
+solace-us-east-2.prd.ebt.aws.ual.com
 solace-us-east-2.prd.exs.aws.ual.com
+solace-us-east-2.qa.ebt.aws.ual.com
 solace-us-east-2.stg.exs.aws.ual.com
 solace.dev.ero.aws.ual.com
 solace.dev.exs.aws.ual.com
 solace.prd.dgy.aws.ual.com
+solace.prd.ebt.aws.ual.com
 solace.prd.ero.aws.ual.com
 solace.qa.dgy.aws.ual.com
+solace.qa.ebt.aws.ual.com
 solace.qa.ero.aws.ual.com
 solace.stg.duz.aws.ual.com
 solace.stg.ero.aws.ual.com
@@ -4055,6 +4064,7 @@ us-east-1.gateway.dev.foq.aws.ual.com
 us-east-1.gateway.dev.ucd.aws.ual.com
 us-east-1.gateway.prd.eyh.aws.ual.com
 us-east-1.gateway.prd.ffv.aws.ual.com
+us-east-1.gateway.prd.fgi.aws.ual.com
 us-east-1.gateway.prd.fgl.aws.ual.com
 us-east-1.gateway.qa.ffv.aws.ual.com
 us-east-1.gateway.qa.fgl.aws.ual.com
@@ -4083,6 +4093,7 @@ us-east-2.gateway.dev.foq.aws.ual.com
 us-east-2.gateway.dev.ucd.aws.ual.com
 us-east-2.gateway.prd.eyh.aws.ual.com
 us-east-2.gateway.prd.ffv.aws.ual.com
+us-east-2.gateway.prd.fgi.aws.ual.com
 us-east-2.gateway.prd.fgl.aws.ual.com
 us-east-2.gateway.qa.ffv.aws.ual.com
 us-east-2.gateway.qa.fgl.aws.ual.com

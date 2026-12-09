@@ -12786,6 +12786,7 @@ cluster-0b4cd834-dcfd-4.idps.intuit.com
 cluster-0b6bc71a-36ab-4.idps.intuit.com
 cluster-0b6daba2-a512-4.idps.intuit.com
 cluster-0b6eeecb-22aa-4.idps.intuit.com
+cluster-0b742957-d2cf-4.idps.intuit.com
 cluster-0b757088-b92d-4.idps.intuit.com
 cluster-0b7a14fb-c9e3-4.idps.intuit.com
 cluster-0b7ad637-090b-4.idps.intuit.com
@@ -12958,6 +12959,7 @@ cluster-19a75b55-3245-4.idps.intuit.com
 cluster-19d09205-8e61-4.idps.intuit.com
 cluster-19e1ac81-c33e-4.idps.intuit.com
 cluster-1a024184-6509-4.idps.intuit.com
+cluster-1a222840-b055-4.idps.intuit.com
 cluster-1a3317bd-3168-4.idps.intuit.com
 cluster-1a3fec6b-f37d-4.idps.intuit.com
 cluster-1a547801-3b2a-4.idps.intuit.com
@@ -18367,6 +18369,7 @@ cws.payrollboppdusw2.iks2.a.intuit.com
 cws.payrollppduse2.iks2.a.intuit.com
 cws.payrollppdusw2.iks2.a.intuit.com
 cws.qbcapitalppdusw2.iks2.a.intuit.com
+cws.t4ippdusw2.iks2.a.intuit.com
 cws.techaippduse2.iks2.a.intuit.com
 cws.techaippdusw2.iks2.a.intuit.com
 cws.techpippdusw2.iks2.a.intuit.com
@@ -26059,9 +26062,11 @@ embedded-partner-platformops.sbgcompprdusw2.iks2.a.intuit.com
 embeddedtax-prd-chime-ams.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-chime-ams.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-partner-identity-test-svc.cgtax2prdusw2.iks2.a.intuit.com
+embeddedtax-prd-partner-tax-data-mgr.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-turbodawn.cgtax2prdusw2.iks2.a.intuit.com
+embeddedtax-stg-chime-ams.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
 embedding-er-pipeline-appint.ipifdp2produsw2.iks2.a.intuit.com
@@ -31850,6 +31855,7 @@ go-tax-expert.training.a.intuit.com
 go.artifactory-us-west.a.intuit.com
 go.artifactory.a.intuit.com
 go.dp.intuit.com
+go.dpm.intuit.com
 go.e.mailchimp.com
 go.e2e.qbo.intuit.com
 go.ilb.intuit.com
@@ -47283,6 +47289,8 @@ jg110226-dev.intuit.com
 jg11032026a-dev.intuit.com
 jg110326-dev.intuit.com
 jg110526-dev.intuit.com
+jg120726.intuit.com
+jg120726a.intuit.com
 jganntest.intuit.com
 jgrevokeme060926.intuit.com
 jgtest111226.intuit.com
@@ -56020,6 +56028,7 @@ partner-supply-proc-practiceop.vepprdusw2.iks2.a.intuit.com
 partner-support-portal-fdp.fdpprdusw2.iks2.a.intuit.com
 partner-support-portal-fdp.ifdp-prod-usw2.iks.a.intuit.com
 partner-tank.perf.a.intuit.com
+partner-tax-data-mgr-ttappfound.cgtax2prdusw2.iks2.a.intuit.com
 partner-tax-service-ttappfound.cgtax2prduse2.iks2.a.intuit.com
 partner-tax-service-ttappfound.cgtax2prdusw2.iks2.a.intuit.com
 partner.b2bqa.citi.com.platform.intuit.com
@@ -69762,7 +69771,9 @@ razatest-may001-san05.intuit.com
 razatest-may001-san06.intuit.com
 razatest-may001-san07.intuit.com
 razatest-may001-san08.intuit.com
+razatest-may001-san88.intuit.com
 razatest-may001.intuit.com
+razatest-vy0003.intuit.com
 razatest-vy001.intuit.com
 razatest-vy002-san01.intuit.com
 razatest-vy002.intuit.com
@@ -100360,6 +100371,7 @@ workforce.wes.a.intuit.com
 workforceauthzsvc-e2e.a.intuit.com
 workforceauthzsvc-e2e.beyondtrust.a.intuit.com
 workforceauthzsvc-qal.beyondtrust.a.intuit.com
+workforceauthzsvc.a.intuit.com
 workforcedev.platform.intuit.com
 workforceperf.platform.intuit.com
 workforceqa.platform.intuit.com

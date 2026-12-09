@@ -235,6 +235,7 @@ alb-hr-qa.sche-conv.projects.epam.com
 alb-ls-dev.aws.sche-digi.projects.epam.com
 alb-ls-qa.aws.sche-digi.projects.epam.com
 alb.epam.com
+aldi.az.epm-dce.projects.epam.com
 alejandro.amdd-azd.projects.epam.com
 alertmanager.dev.norn-city.projects.epam.com
 alertmanager.dev.supernova.telescope.epam.com
@@ -1794,6 +1795,7 @@ continuuminnovation-web-dev.aemcloud.epam.com
 continuuminnovation-web-stage.aemcloud.epam.com
 continuuminnovation.staging.epm-iass.projects.epam.com
 contract.dev.epm-ccms.projects.epam.com
+contract.devrc.epm-ccms.projects.epam.com
 contract.qa.epm-ccms.projects.epam.com
 contract.stage2.epm-ccms.projects.epam.com
 contracts.epam.com
@@ -5390,6 +5392,7 @@ notification-qa.epm-ppa.projects.epam.com
 notification-service.dev.epm-msrv.projects.epam.com
 notification-service.qa.epm-msrv.projects.epam.com
 notification.dev.epm-ccms.projects.epam.com
+notification.devrc.epm-ccms.projects.epam.com
 notification.qa.epm-ccms.projects.epam.com
 notification.stage2.epm-ccms.projects.epam.com
 notifications-hub.connect.epm-plx.projects.epam.com
@@ -6951,6 +6954,9 @@ selenium-talk.epm-talk.projects.epam.com
 selenium.epm-talk.projects.epam.com
 self-service-app.epm-isdp.projects.epam.com
 self-service.app.epam.com
+semantic-bridge-service-dev.epm-know.projects.epam.com
+semantic-bridge-service-stage.epm-know.projects.epam.com
+semantic-bridge-service.epm-know.projects.epam.com
 semantic-search.aida-demo.lab.epam.com
 semanticbridge-dev.epm-know.projects.epam.com
 semanticbridge-old.epm-know.projects.epam.com

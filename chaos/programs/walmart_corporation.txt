@@ -636,6 +636,7 @@ apm0011410.pricing-1p-pipelines.prod.kafka-clients.walmart.com
 apm0013184.gatekeeper.dev.kafka-clients.walmart.com
 apm0013979.zoom-manager.prod.kafka-clients.walmart.com
 apm0014034.glbl-inventory-avail.prod.kafka-clients.walmart.com
+apm0015693.druid.dev.kafka-clients.walmart.com
 apm0015725.adtech-rtdp-taas-events.walmart.com
 apm0017060.rwi-resources-manager.prod.walmart.com
 apm0017060.rwi-resources-manager.stg.walmart.com
@@ -1141,6 +1142,7 @@ azure-test.ca.walmart.com
 b.affil.walmart.com
 b.affiliates.buynow.stg.walmart.com
 b.affiliates.walmart.com
+b.ath.qa.walmart.com
 b.business-stage.walmart.com
 b.business-teflon.walmart.com
 b.business.walmart.com

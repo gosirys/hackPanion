@@ -28987,6 +28987,7 @@ aec-excel.officeapps.live.com
 aec-powerpoint.officeapps.live.com
 aec-word-view.officeapps.live.com
 aec0a-1.x.cp.wd.microsoft.com
+aec0a.dk8s-ingress.scanner.microsoft.com
 aec0a.re-ext-prd.microsoft.com
 aecanecas-my.sharepoint.com
 aecar.sharepoint.com
@@ -29143,6 +29144,7 @@ aemos.sharepoint.com
 aen.followerkustoapi.pipe.prod.microsoft.com
 aen.internalkustoapi.pipe.prod.microsoft.com
 aen0a-1.x.cp.wd.microsoft.com
+aen0a.dk8s-ingress.scanner.microsoft.com
 aen0a.partnerapis.fp.wd.microsoft.com
 aen0a.re-ext-prd.microsoft.com
 aen2elvas-my.sharepoint.com
@@ -37497,6 +37499,7 @@ aoyu.spaces.live.com
 aoyuway.spaces.live.com
 aozora-petal.spaces.live.com
 ap-afd-b.portal.office.com
+ap-blp.windowsautopilot.microsoft.com
 ap-dunningresolutions.cp.microsoft.com
 ap-dunningresolutionsjournal.cp.microsoft.com
 ap-mira-b.portal.office.com
@@ -44547,6 +44550,7 @@ aue-config.officeapps.live.com
 aue-dc.pptservicescast.officeapps.live.com
 aue-odc.officeapps.live.com
 aue.assist.microsoft.com
+aue.dk8s-ingress.scanner.microsoft.com
 aue.followerkustoapi.pipe.prod.microsoft.com
 aue.internalkustoapi.pipe.prod.microsoft.com
 aue.learningapp.microsoft.com
@@ -44779,6 +44783,7 @@ aus.complianceposturemanagement.office.com
 aus.csf.int.whiteboard.microsoft.com
 aus.csf.whiteboard.microsoft.com
 aus.delve.office.com
+aus.dk8s-ingress.scanner.microsoft.com
 aus.followerkustoapi.pipe.prod.microsoft.com
 aus.int.whiteboard.microsoft.com
 aus.internalkustoapi.pipe.prod.microsoft.com
@@ -113535,6 +113540,7 @@ autodiscover167836932.myworkspace.microsoft.com
 autodiscovermsupportlab.myworkspace.microsoft.com
 autoelectric.live.com
 autoenginepower.spaces.live.com
+autoflight-dev.microsoft.com
 autoflight-staging.microsoft.com
 autoflight.microsoft.com
 autogen.microsoft.com
@@ -126962,6 +126968,8 @@ bmcj2415.live.com
 bmco365.sharepoint.com
 bmcoll.sharepoint.com
 bmcolonna.live.com
+bmcotw-triage-staging.microsoft.com
+bmcotw-triage.microsoft.com
 bmcsoftware-my.sharepoint.com
 bmcsoftware.sharepoint.com
 bmcsupport.glbdns2.microsoft.com
@@ -201183,6 +201191,7 @@ dev.mail.live.com
 dev.mapindia.live.com
 dev.marketplace.intelgraph.microsoft.com
 dev.mbspartner.microsoft.com
+dev.mcp.engopscenter.microsoft.com
 dev.mcp.purview.microsoft.com
 dev.mdaas.microsoft.com
 dev.me.cascadeauth.microsoft.com
@@ -217910,6 +217919,7 @@ eu.bingads.microsoft.com
 eu.businessassist.microsoft.com
 eu.c.care.ais.wsd.microsoft.com
 eu.care.ais.wsd.microsoft.com
+eu.cea.microsoft.com
 eu.checkin.dm-beta.microsoft.com
 eu.checkin.dm-dogfood.microsoft.com
 eu.checkin.dm-mig.microsoft.com
@@ -225702,6 +225712,7 @@ fluffysteph.spaces.live.com
 fluffythesnake.spaces.live.com
 flugger-admin.sharepoint.com
 flugger.sharepoint.com
+flui.microsoft.com
 fluid.microsoft.com
 fluid.office.com
 fluida10.spaces.live.com
@@ -267786,6 +267797,7 @@ lab5.integration.yammer.com
 lab6.integration.yammer.com
 lab6.sbx.enablon.ehs.microsoft.com
 lab7.integration.yammer.com
+lab7.sbx.enablon.ehs.microsoft.com
 lab8.integration.yammer.com
 lab9.integration.yammer.com
 labann.sharepoint.com
@@ -291770,6 +291782,7 @@ metopaepjoe.spaces.live.com
 metricalapi-dev.corp.microsoft.com
 metricalapi.corp.microsoft.com
 metrics-wcus-2.stg.fabric.prisma.microsoft.com
+metrics-wcus.prod.atlas.prisma.microsoft.com
 metrics-wcus.stg.fabric.prisma.microsoft.com
 metrics.cortana.msai.microsoft.com
 metrics.geneva.keyvault.cosmic.prod.yammer.com
@@ -298831,6 +298844,7 @@ msit-partnerportal.microsoft.com
 msit-teams.outlook.office.com
 msit-web.chaosorchestrator.microsoft.com
 msit-web.chaosorchestrator.teams.microsoft.com
+msit-webhook.teams.microsoft.com
 msit-westus2.delve.office.com
 msit.apac.infra.teams.microsoft.com
 msit.apac.reader.avs.infra.teams.microsoft.com
@@ -302420,6 +302434,8 @@ musredrr1an2xb.network.microsoft.com
 musredrr1an2xc.network.microsoft.com
 musredrr1an2xd.network.microsoft.com
 musredrr1an2xe.network.microsoft.com
+musredrr1an2xf.network.microsoft.com
+musredrr1an2xg.network.microsoft.com
 musredrr1an2y1.network.microsoft.com
 musredrr1an2y2.network.microsoft.com
 musredrr1an2y3.network.microsoft.com
@@ -317843,6 +317859,8 @@ onessppe.microsoft.com
 onesstorusteamsigningcertkey.office.com
 onestepclosertothestars.spaces.live.com
 onestic.sharepoint.com
+onestop-dev.microsoft.com
+onestop.microsoft.com
 onestore-int.microsoft.com
 onestore-load.microsoft.com
 onestore-load2.microsoft.com
@@ -327412,6 +327430,7 @@ plbernues.spaces.live.com
 plbrandgroup.sharepoint.com
 plc-www.sway.com
 plc.dk8s-ingress.scanner-stg.microsoft.com
+plc.dk8s-ingress.scanner.microsoft.com
 plc.followerkustoapi.pipe.prod.microsoft.com
 plc.internalkustoapi.pipe.prod.microsoft.com
 plc365-public.sharepoint.com
@@ -333300,6 +333319,7 @@ prod.events.teams.internal.office.com
 prod.evergreenpush.microsoft.com
 prod.expertmatching.microsoft.com
 prod.fasttrack-internal-integrations-api.microsoft.com
+prod.faultline.corp.microsoft.com
 prod.fieldforce.microsoft.com
 prod.fleet.goobers.microsoft.com
 prod.flworchestrator.teams.internal.office.com
@@ -336860,6 +336880,7 @@ qa.da.microsoft.com
 qa.dealworkspace.microsoft.com
 qa.fasttrack.microsoft.com
 qa.federatedprofile.teams.microsoft.com
+qa.flui.microsoft.com
 qa.forumsapi.contentservices.msdn.microsoft.com
 qa.gallery.technet.microsoft.com
 qa.ideas.fabric.microsoft.com
@@ -356456,6 +356477,7 @@ sebyx9o.spaces.live.com
 sec-excel.officeapps.live.com
 sec-word-view.officeapps.live.com
 sec.dk8s-ingress.scanner-stg.microsoft.com
+sec.dk8s-ingress.scanner.microsoft.com
 sec.followerkustoapi.pipe.prod.microsoft.com
 sec.internalkustoapi.pipe.prod.microsoft.com
 sec.sa.live.com
@@ -391828,6 +391850,7 @@ tusqui001rcp01.corp.microsoft.com
 tusqui001rcp02.corp.microsoft.com
 tusqui001rcp03.corp.microsoft.com
 tusqui001rmm02.network.microsoft.com
+tusred031ci670.network.microsoft.com
 tusred032a7201.network.microsoft.com
 tusred032c9308.network.microsoft.com
 tusred032c9402.network.microsoft.com
@@ -393938,6 +393961,7 @@ ukw-azsc-000.ocws.officeapps.live.com
 ukw-azsc-000.roaming.officeapps.live.com
 ukw-azsc-config.officeapps.live.com
 ukw-config.officeapps.live.com
+ukw.dk8s-ingress.scanner.microsoft.com
 ukw.followerkustoapi.pipe.prod.microsoft.com
 ukw.internalkustoapi.pipe.prod.microsoft.com
 ukw.re-ext-prd.microsoft.com
@@ -397391,6 +397415,7 @@ utilitas-my.sharepoint.com
 utilitas.sharepoint.com
 utilities.ite3.mlx.microsoft.com
 utilititesdirect.sharepoint.com
+utility.augloop-msit.office.com
 utility.augloop.office.com
 utility.dev.guardianai.microsoft.com
 utility.msit.guardianai.microsoft.com
@@ -404737,6 +404762,7 @@ wcus.consent.config.office.com
 wcus.dedup.microsoft.com
 wcus.dk8s-ingress.scanner-can.microsoft.com
 wcus.dk8s-ingress.scanner-stg.microsoft.com
+wcus.dk8s-ingress.scanner.microsoft.com
 wcus.msftguest.microsoft.com
 wcus.msftguestuat.microsoft.com
 wcus.promopolicy.mp.microsoft.com
@@ -412150,6 +412176,7 @@ wus2.directorycacheservice.office365.com
 wus2.displaycatalog-int.mp.microsoft.com
 wus2.dk8s-ingress.scanner-can.microsoft.com
 wus2.dk8s-ingress.scanner-stg.microsoft.com
+wus2.dk8s-ingress.scanner.microsoft.com
 wus2.elasticsearch.dev.ediscovery.office365.com
 wus2.elasticsearch.ediscovery.office365.com
 wus2.federation.entitlements-int.commerce.microsoft.com

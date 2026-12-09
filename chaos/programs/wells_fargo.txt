@@ -986,6 +986,7 @@ apigw-nonprod.wellsfargo.com
 apigw-opsdev-paa-te.np.wellsfargo.com
 apigw-prod.wellsfargo.com
 apigw-uat-v1.wellsfargo.com
+apigw-uat.wellsfargo.com
 apigw-v1.wellsfargo.com
 apigwng-staging.wellsfargo.com
 apigwng.wellsfargo.com
@@ -12037,6 +12038,7 @@ sf-lc-oxmoor.wellsfargo.com
 sf-lc-shoreview.wellsfargo.com
 sf-lc-silas.wellsfargo.com
 sf-lc.wellsfargo.com
+sf023-pocib-opportunity-nonprod.wellsfargo.com
 sf023dp2025.wellsfargo.com
 sf1-naan-ixb-ah.wellsfargo.com
 sf1-qaapp-pfb-oatl.wellsfargo.com
@@ -12576,6 +12578,8 @@ static.evetest.wellsfargo.com
 static.staging.wellsfargo.com
 static.wellsfargo.com
 static6.evetest.wellsfargo.com
+stds-external-np.wellsfargo.com
+stds-external.wellsfargo.com
 stealthwatch-ox.wellsfargo.com
 stealthwatch-sv.wellsfargo.com
 stealthwatch.wellsfargo.com

@@ -19,6 +19,7 @@ am-editeur.monespacesante.fr
 am-ncp.recbb.monespacesante.fr
 am.developer.monespacesante.fr
 am.editeur.preprod.monespacesante.fr
+am.formation.monespacesante.fr
 am.int.monespacesante.fr
 am.intnext.monespacesante.fr
 am.monespacesante.fr
@@ -32,6 +33,7 @@ am.securite.monespacesante.fr
 api-editeur.monespacesante.fr
 api.developer.monespacesante.fr
 api.editeur.preprod.monespacesante.fr
+api.formation.monespacesante.fr
 api.int.monespacesante.fr
 api.intnext.monespacesante.fr
 api.monespacesante.fr
@@ -69,6 +71,7 @@ bookinfo.factory-dev.cnam-mesdmp.monespacesante.fr
 cms-http.intnext.monespacesante.fr
 cms-http.recbb.monespacesante.fr
 cms.developer.monespacesante.fr
+cms.formation.monespacesante.fr
 cms.int.monespacesante.fr
 cms.intnext.monespacesante.fr
 cms.monespacesante.fr
@@ -89,6 +92,7 @@ dockerhub.factory-dev.cnam-mesdmp.monespacesante.fr
 editeur.am.monespacesante.fr
 editeur.api.monespacesante.fr
 editeurs.developer.monespacesante.fr
+editeurs.formation.monespacesante.fr
 editeurs.int.monespacesante.fr
 editeurs.intnext.monespacesante.fr
 editeurs.monespacesante.fr
@@ -106,6 +110,7 @@ ens-usage-knowage.recbb.monespacesante.fr
 ens-websockets-support.intnext.monespacesante.fr
 ens-websockets-support.recbb.monespacesante.fr
 fhir.developer.monespacesante.fr
+fhir.formation.monespacesante.fr
 fhir.int.monespacesante.fr
 fhir.intnext.monespacesante.fr
 fhir.monespacesante.fr
@@ -116,6 +121,7 @@ fhir.preprod2.monespacesante.fr
 fhir.rec.monespacesante.fr
 fhir.recbb.monespacesante.fr
 fhir.securite.monespacesante.fr
+formation.monespacesante.fr
 gcr.factory-dev.cnam-mesdmp.monespacesante.fr
 gitlab-black.factory-dev.cnam-mesdmp.monespacesante.fr
 gitlab-proxy-registry.factory-dev.cnam-mesdmp.monespacesante.fr
@@ -164,10 +170,13 @@ portail-admin-front-slave.intnext.monespacesante.fr
 portail-admin-front-slave.recbb.monespacesante.fr
 portail-admin-front.intnext.monespacesante.fr
 portail-admin-front.recbb.monespacesante.fr
+portail-dmp.int.monespacesante.fr
+portail-dmp.intnext.monespacesante.fr
 portail-dmp.preprod.monespacesante.fr
 portail-dmp.preprod1.monespacesante.fr
 portail-dmp.preprod2.monespacesante.fr
 portail-dmp.rec.monespacesante.fr
+portail-dmp.recbb.monespacesante.fr
 portail-editeur.intnext.monespacesante.fr
 portail-editeur.recbb.monespacesante.fr
 preprod.am.monespacesante.fr
@@ -238,6 +247,7 @@ wps-psc.dmp.monespacesante.fr
 wps-psc.pre1.dmp.monespacesante.fr
 wps-psc.pre2.dmp.monespacesante.fr
 www.developer.monespacesante.fr
+www.formation.monespacesante.fr
 www.int.monespacesante.fr
 www.intnext.monespacesante.fr
 www.monespacesante.fr
