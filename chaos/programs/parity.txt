@@ -98,6 +98,7 @@ b.r-test-2.parity-lab.parity.io
 backend.parity-stg.parity.io
 bash-executor.parity-stg.parity.io
 batch-executor.parity-stg.parity.io
+bebop-dev.product.parity.io
 beefy-bashful-activity-westend-696dd4-2460-dd1a243.pdp-prod-scw.parity.io
 billowy-full-scientist-westend-b5e469-2458-p2p.pdp-stg-scw.parity.io
 billowy-full-scientist-westend-b5e469-2458.pdp-stg-scw.parity.io
@@ -212,6 +213,7 @@ data.parity.io
 deafening-putrid-sunset-westend-7c4cea-2382-25be81d.pdp-stg-scw.parity.io
 debian-playground.parity.io
 defeated-round-rain-paseo-c7d424-5000-3b010bb.pdp-stg-scw.parity.io
+dehydration.stg.security.parity.io
 deliveries.parity.io
 delivery-partners.parity.io
 demo-product.parity-prod.parity.io
@@ -548,6 +550,7 @@ notary.parity-lab.parity.io
 nova-workshop-berlin-westend-2357-bebe091.pdp-prod-scw.parity.io
 nutty-tart-insurance-westend-32c113-2392-b0b0e77.pdp-prod-scw.parity.io
 oasis-webhook.stg.security.parity.io
+odoo-dev.product.parity.io
 old-api.multisig-commander.parity-prod.parity.io
 old-hq.parity-prod.parity.io
 old-multisig-commander.parity-prod.parity.io

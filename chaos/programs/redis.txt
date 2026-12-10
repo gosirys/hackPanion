@@ -997,6 +997,7 @@ ci-stage.edu.redislabs.com
 ci.demo.gallery.redis.com
 ci.edu.redislabs.com
 click-button-game-internal.k8s-dev.sm-qa.qa.redislabs.com
+clocker-internal.cloud-ops-engineering.sm-qa.qa.redislabs.com
 cloud-account-manager.qa.redislabs.com
 cloud-auth-k8s-idm.sm-qa.qa.redislabs.com
 cloud-automation-test-reports.dev.redislabs.com

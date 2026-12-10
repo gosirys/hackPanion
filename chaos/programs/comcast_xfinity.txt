@@ -2026,6 +2026,7 @@ account-info-tool-qa.np.digital.business.comcast.com
 account-info-tool-stg-or.np.digital.business.comcast.com
 account-info-tool-stg-va.np.digital.business.comcast.com
 account-linking-ui-dev.np.digital.business.comcast.com
+account-linking-ui-pqa.np.digital.business.comcast.com
 account-new-api-dev.np.salesx.comcast.com
 account-selector-dev.np.digital.business.comcast.com
 account-selector-pqa.np.digital.business.comcast.com
@@ -2847,6 +2848,22 @@ advdb-wc-b3p-vip.cable.comcast.com
 advdb-wc-b4p-vip.cable.comcast.com
 advdb-wc-b5p-vip.cable.comcast.com
 advertisingepm.comcast.com
+advesx-as-a01p.cable.comcast.com
+advesx-as-a02p.cable.comcast.com
+advesx-as-a03p.cable.comcast.com
+advesx-as-a04p.cable.comcast.com
+advesx-as-a05p.cable.comcast.com
+advesx-as-a06p.cable.comcast.com
+advesx-as-a07p.cable.comcast.com
+advesx-as-a08p.cable.comcast.com
+advesx-as-a09p.cable.comcast.com
+advesx-as-a10p.cable.comcast.com
+advesx-as-a11p.cable.comcast.com
+advesx-as-a12p.cable.comcast.com
+advesx-as-a13p.cable.comcast.com
+advesx-as-a14p.cable.comcast.com
+advesx-as-a15p.cable.comcast.com
+advesx-as-a16p.cable.comcast.com
 advesx-ho-c01p.cable.comcast.com
 advesx-ho-c02p.cable.comcast.com
 advesx-ho-c03p.cable.comcast.com
@@ -18111,6 +18128,7 @@ dbcstub-as-01d.cable.comcast.com
 dbfarm-cmc-a3p-con.cable.comcast.com
 dbfarm-cmc-a4p-con.cable.comcast.com
 dbfarm-cmc-a5p-con.cable.comcast.com
+dbinventory-service.dev.sm.comcast.com
 dbp2012-as-1d.cable.comcast.com
 dbp2017-po-1d-b.cable.comcast.com
 dbp2017-po-1d.cable.comcast.com
@@ -68104,6 +68122,7 @@ ucportaleu-sso.comcast.com
 ucportaleu.comcast.com
 ucportalus-lb.comcast.com
 ucportalus-sso.comcast.com
+ucportalus.cbg.comcast.com
 ucportalus.comcast.com
 ucsfi-as-01-a.cable.comcast.com
 ucsfi-as-01-b.cable.comcast.com
@@ -71524,6 +71543,7 @@ voice-media-ipv4-ch2-01p.slb.comcast.com
 voice-media-ipv6-as-01p.slb.comcast.com
 voice-media-ipv6-ch2-01p.slb.comcast.com
 voice-prod.gslb4.xfinity.com
+voice-reg-ui-dev.np.digital.business.comcast.com
 voice-security-content-dev.np.digital.business.comcast.com
 voice-security-content-int.np.digital.business.comcast.com
 voice-security-content-pqa.np.digital.business.comcast.com
@@ -73271,6 +73291,7 @@ wdxocosscms.cable.comcast.com
 wdxocosslinks.cable.comcast.com
 wdxocsurvey.cable.comcast.com
 wdxpeoplesearch.comcast.com
+wdxpeoplesearchprd.comcast.com
 web-analytics-or.np.digital.business.comcast.com
 web-analytics.digital.business.comcast.com
 web-analytics.np.digital.business.comcast.com

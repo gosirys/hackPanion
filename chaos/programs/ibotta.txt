@@ -635,6 +635,8 @@ timeline-automation-api-gateway.gateway.int.ibops.net
 timeline-automation-api-gateway.gateway.int.staging.ibops.net
 toil-platform.ops.int.ibops.net
 toil-platform.ops.int.staging.ibops.net
+tool-telemetry.ops.ibops.net
+tool-telemetry.ops.staging.ibops.net
 tracking.ibotta.com
 tracking.int.staging.ibops.net
 travis-test.sandbox.ibops.net

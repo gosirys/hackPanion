@@ -13506,6 +13506,7 @@ admin-internal.dev.publish.nike.com
 admin-internal.dev2.publish.nike.com
 admin-internal.pr-559.preview.publish.nike.com
 admin-internal.pr-599.preview.publish.nike.com
+admin-internal.publish.nike.com
 admin-internal.staging.publish.nike.com
 admin-portal-customer-soap-services.nike.net
 admin-portal-datastore-pumper.nike.net
@@ -31172,6 +31173,7 @@ consumerinsights.nike.com
 consumerordergen.nike.com
 consumersignals-test.services.nike.com
 consumersignals.services.nike.com
+content-api.content-studio-staging.nike.com
 content-api.content-studio-test.nike.com
 content-asset-delivery.w2.nmk-staging.platforms.nike.com
 content-dam-author-stg.nike.net
@@ -68009,6 +68011,7 @@ prd.portal-prd.nike.net
 prd3.cognos.nike.com
 prdv-srch-search.nike.com
 pre-prod-staging.preprod.dam.nike.com
+pre.flow-dev.nike.com
 precision-influence.nike.com
 predelivery.nike.com
 preferences-dev.nike.net

@@ -784,6 +784,7 @@ marketing.ad.paytm.com
 marketing.ads.paytm.com
 mas-log.paas.paytm.com
 mayassar-prod.mypaytm.com
+mcp.ocl.inference.pi.mypaytm.com
 merchant-engage.pai.mypaytm.com
 merchant-engage.staging.pai.mypaytm.com
 merchant-staging.paytm.com
@@ -888,12 +889,14 @@ ocl-central-grafana-nonprod.mypaytm.com
 ocl-central-loki-api-nonprod.mypaytm.com
 ocl-central-loki-nonprod.mypaytm.com
 ocl-central-loki-queryfrontend-nonprod.mypaytm.com
+ocl-central-monitoring-argocd-prod.mypaytm.com
 ocl-central-monitoring-prometheus-api-nonprod.mypaytm.com
 ocl-central-monitoring-prometheus-nonprod.mypaytm.com
 ocl-central-prometheus-api-nonprod.mypaytm.com
 ocl-central-prometheus-api.mypaytm.com
 ocl-central-prometheus-nonprod.mypaytm.com
 ocl-central-thanos-nonprod.mypaytm.com
+ocl-cm-prod-alb.mypaytm.com
 ocl.risk.pai.mypaytm.com
 ocr-stg.mypaytm.com
 ocr.mypaytm.com

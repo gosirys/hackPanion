@@ -2515,6 +2515,7 @@ dev-dawapi-edf-eus.bentley.com
 dev-dawapi-edf.bentley.com
 dev-designintelligenceplatform-api-eus-staging.bentley.com
 dev-designintelligenceplatform-api-eus.bentley.com
+dev-developer-hub-eus.bentley.com
 dev-developer.bentley.com
 dev-digital-twin-design-challenge.bentley.com
 dev-discussion-eus2.bentley.com
@@ -3386,6 +3387,8 @@ dp-pw.bentley.com
 dr-cp.bentley.com
 dreso-pw-tmp-ws.bentley.com
 dreso-pw-tmp.bentley.com
+dreso-pw-ws.bentley.com
+dreso-pw.bentley.com
 drmp-pw-tmp-ws.bentley.com
 drmp-pw-tmp.bentley.com
 drmp-pw-ws.bentley.com
@@ -4107,6 +4110,7 @@ imodelsynccleanup-san.bentley.com
 imodelsynccleanup-sea.bentley.com
 imodelsynccleanup-uks.bentley.com
 imodelsynccleanup-weu.bentley.com
+imodelsyncmcp.bentley.com
 imodeltransformations-aue-staging.bentley.com
 imodeltransformations-aue.bentley.com
 imodeltransformations-cac-staging.bentley.com
@@ -5484,6 +5488,8 @@ pr-1039-dev-api-eus.bentley.com
 pr-1042-dev-api-eus.bentley.com
 pr-1043-dev-api-eus.bentley.com
 pr-1044-dev-api-eus.bentley.com
+pr-1047-dev-api-eus.bentley.com
+pr-1048-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -7939,6 +7945,7 @@ service-edf.bentley.com
 service-eus-staging.dev-pwdm.bentley.com
 service-eus-staging.pwdm.bentley.com
 service-eus-staging.qa-pwdm.bentley.com
+service-eus-staging2.dev-pwdm.bentley.com
 service-eus.dev-pwdm.bentley.com
 service-eus.pwdm.bentley.com
 service-eus.qa-pwdm.bentley.com

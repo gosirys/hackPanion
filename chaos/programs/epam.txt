@@ -222,6 +222,7 @@ airflow.ofp.gcp.gnrg-osdu.projects.epam.com
 airflow.ref.gcp.gnrg-osdu.projects.epam.com
 airflow.reference.gcp.gnrg-osdu.projects.epam.com
 airflow.slbdemo.gcp.gnrg-osdu.projects.epam.com
+airun4sales.epam.com
 airun4sales.lab.epam.com
 airuntime.epm-aldo.projects.epam.com
 airuntime.lab.epam.com
@@ -1725,6 +1726,7 @@ cn-web-dev.aemcloud.epam.com
 cn-web-stage.aemcloud.epam.com
 cn.epam-com.staging.epm-iass.projects.epam.com
 cn.epamcom-prestaging.dev-pub.epm-web.projects.epam.com
+code-sign.epm-ces.projects.epam.com
 codellama-api.llm.lab.epam.com
 codemie-grafana.gke-sandbox-cl2.epmd-edp-anthos.eu.gcp.cloudapp.epam.com
 codemie-preview-oss-standalone.gke-sandbox-cl2.epmd-edp-anthos.eu.gcp.cloudapp.epam.com
@@ -3360,6 +3362,7 @@ es-web-dev.aemcloud.epam.com
 es-web-stage.aemcloud.epam.com
 esg.epam.com
 esign.epam.com
+esmc-ops-agent-board.greenhouse.lab.epam.com
 estimator.epam.com
 etcd-discovery-1.cloud.epam.com
 etcd-discovery-2.cloud.epam.com
@@ -5565,6 +5568,7 @@ opensearch-v6-501.aws.radar.stage.epam.com
 opensearch-v6-503.aws.radar.stage.epam.com
 opensearch-v6-504.aws.radar.stage.epam.com
 opensearch-v6-505.aws.radar.stage.epam.com
+opensearch-v6-506.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -7593,6 +7597,7 @@ test.support.epam.com
 test.supportnow.epam.com
 test.teamsbot.itsec.epam.com
 test.test.lab.epam.com
+test.test1.lab.epam.com
 test.tfda-dial.projects.epam.com
 test.tkd-dwai.projects.epam.com
 test.tkm-fbb.projects.epam.com
@@ -7989,6 +7994,7 @@ wca-feedback-test.greenhouse.lab.epam.com
 wca-feedback-worker-test.greenhouse.lab.epam.com
 wca-feedback-worker.greenhouse.lab.epam.com
 wca-feedback.greenhouse.lab.epam.com
+wca-ops-tool.greenhouse.lab.epam.com
 wca-to.greenhouse.lab.epam.com
 wcmsq.epam.com
 wddms.osdu-gcp.go3-nrg.projects.epam.com

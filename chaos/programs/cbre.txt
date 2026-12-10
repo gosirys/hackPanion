@@ -565,6 +565,7 @@ avacs-uat.cbre.com
 avacs.cbre.com
 avm.cbre.com
 awtr01.mydevices.cbre.com
+awx.devops.cbre.com
 axiscp-dev.cbre.com
 axiscp-test.cbre.com
 az.experience.cbre.com
@@ -842,6 +843,7 @@ cbresupporttest.cbre.com
 cbreuat.locator.cbre.com
 cbrexc-dev.cbre.com
 cbreyardi.cbre.com
+ccc-dr.serviceinsight.cbre.com
 ccc-gateway.serviceinsight.cbre.com
 ccc-uk-gateway.serviceinsight.cbre.com
 ccc-uk.serviceinsight.cbre.com
@@ -1164,6 +1166,7 @@ demo-assetview.cbre.com
 demo.gopulse.cbre.com
 demo.locator.cbre.com
 depositary-cbreglobalinvestors.glb.cbre.com
+design-system.cbre.com
 deuatext.cbre.com
 dev-1.smartfm.cbre.com
 dev-agile.cbre.com
@@ -1172,6 +1175,7 @@ dev-agilebubble.cbre.com
 dev-agilesso.cbre.com
 dev-api-tops2-analytics.cbre.com
 dev-api-tops2.cbre.com
+dev-api-ukplatform.cbre.com
 dev-api.avm.cbre.com
 dev-api.facilitysource.cbre.com
 dev-api.fmpilot2.cbre.com
@@ -1287,6 +1291,7 @@ dev.api.webdataagents.cbre.com
 dev.artifactory.gcsonp.cbre.com
 dev.autobuild.cbre.com
 dev.avm.cbre.com
+dev.awx.devops.cbre.com
 dev.benchmarker.cbre.com
 dev.bff.marketiq.cbre.com
 dev.bluesky.cbre.com
@@ -1899,6 +1904,7 @@ experience-center-room-dc-srv2-local.cbre.com
 experience-center-room-dc-srv2.cbre.com
 experience-center-room-dc-srv3.cbre.com
 experience.cbre.com
+experienceinsights.cbre.com
 exta.cbre.com
 external-marketcanvas-dev.cbre.com
 external-marketcanvas-qa.cbre.com
@@ -2948,6 +2954,7 @@ marketing.cbre.com
 marketing.trammellcrow.com
 marketingapi.cbre.com
 marketingapi.nonprod.cbre.com
+marketingcommunication.cbre.com
 marketingcommunication.nonprod.cbre.com
 marketingstudio.cbre.com
 marketingtools.cbre.com
@@ -3671,6 +3678,7 @@ prometheus-mc-uat.cbre.com
 proofpoint.cbre.com
 propertcentral-test.cbre.com
 properties.cbre.com
+properties.indonesia.cbre.com
 propertycentral-test.cbre.com
 propertycentral.cbre.com
 propertypules-dr.cbre.com
@@ -4242,6 +4250,7 @@ siteiq.cbre.com
 siteiqai.staging.cbre.com
 siteiqdev-media.cbre.com
 siteiqdev.cbre.com
+siteiqnonprod-media.cbre.com
 siteiqpes.cbre.com
 siteiqqa-media.cbre.com
 siteiqqa.cbre.com
@@ -4597,6 +4606,7 @@ test.myproperty.cbre.com
 test.pm.builder.cbre.com
 test.pm.forecaster.cbre.com
 test.pm.locator.cbre.com
+test.properties.indonesia.cbre.com
 test.report.capitalflows.cbre.com
 test.spaces.cbre.com
 test.storybook.emerald.cbre.com
@@ -4893,6 +4903,7 @@ uat.cdt.cbre.com
 uat.coa.cbre.com
 uat.convergestudio.cbre.com
 uat.das.cbre.com
+uat.dbsiteiq.cbre.com
 uat.dealstream.cbre.com
 uat.deliverable.brokerhub.cbre.com
 uat.developer.ifmhub.cbre.com
@@ -5088,6 +5099,7 @@ us.eip-webhook-uat.cbre.com
 us.eip-webhook.cbre.com
 usaccessedge.cbre.com
 usaccessedge02.cbre.com
+usadcacm01.ext.us.cbre.com
 usadcsbc02.cbre.com
 usb2be.cbre.com
 usb2be01.cbre.com
@@ -5161,6 +5173,7 @@ vas-plat-apis.cbre.com
 vas-platform-dev.cbre.com
 vas-platform-uat.cbre.com
 vas-platform.cbre.com
+vas-rolltide-np.cbre.com
 vas-rolltide.cbre.com
 vas-stg.cbre.com
 vas-tops-api-sit.cbre.com

@@ -3767,6 +3767,7 @@ appm.pool.ucverse.com
 apps.8x8.com
 apps.8x8staging.com
 appservice-1.p.8x8.com
+appstore-mcp.chaos.jitsi.net
 appstore.8x8.vc
 appstore.chaos.jitsi.net
 appstore.stage.8x8.vc
@@ -4377,6 +4378,7 @@ cloud8tools.aws.infra8.8x8cloud.net
 cloudapp.dxi.eu
 cloudflare-resolve-to.dxi.eu
 cloudflare-test.8x8staging.com
+cloudflare.chaos.jitsi.net
 cloudflare.jitsi.net
 cloudgrid.8x8.com
 cloudmgmt-atlantis-aws-svc-roles.cloud-mgmt.8x8cloud.net
@@ -4936,6 +4938,7 @@ f4c6089d937d5d962e7ab0145c981215.dxi.eu
 f5.dxi.eu
 fa1bd213ee2455d36b5566ae405eb7ff.dxi.eu
 fairmontsteel.4.8x8.com
+fallback.chaos.jitsi.net
 fast-beige-centipede-01.pool.ucverse.com
 fastballllcenv001.p.8x8.vc
 fatih.dxi.eu
@@ -6322,8 +6325,13 @@ moto-road-rash-3d.ro.ucverse.com
 mp-fulfillment-test.ro.ucverse.com
 mploy.dxi.eu
 mq.dxi.eu
+mqtt.sg2.pvp.packet8.net
 mqtt.stg1.staging.pvp.packet8.net
+mqtt.sy2.pvp.packet8.net
+mqtt.uk4.pvp.packet8.net
+mqtt.us3.pvp.packet8.net
 mqtt.us3.staging.pvp.packet8.net
+mqtt.us4.pvp.packet8.net
 mr.8x8.com
 mr1.dxi.eu
 mrtg.dxi.eu
@@ -8127,6 +8135,7 @@ university.8x8.com
 univie.dxi.eu
 unix-exec.dxi.eu
 unociao.ro.ucverse.com
+unreal-agents.chaos.jitsi.net
 unreal-agents.jitsi.net
 unsbc.8x8.com
 unsw.dxi.eu

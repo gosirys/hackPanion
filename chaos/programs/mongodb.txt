@@ -72,6 +72,7 @@ agentengine-qa.mongodb.com
 agentengine-staging.mongodb.com
 agentengine.mongodb.com
 agentic-ai-deep-dive.ts-apac.staging.corp.mongodb.com
+agentic-demand-forecasting.industrysolutions.prod.corp.mongodb.com
 agentic-mcp-demo-dtw.industrysolutions.prod.corp.mongodb.com
 agentic-mcp-demo-dtw.industrysolutions.staging.corp.mongodb.com
 agentic-mcp-demo-ibn.industrysolutions.prod.corp.mongodb.com
@@ -145,6 +146,7 @@ airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
 airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-subhro-airflow3.analytics.staging.corp.mongodb.com
@@ -239,6 +241,7 @@ amp-dashboard-rohit.app-mod-rnd.prod.corp.mongodb.com
 amp-dashboard-shilpa.app-mod-rnd.prod.corp.mongodb.com
 amp-dashboard.app-mod-rnd.staging.corp.mongodb.com
 amp-deliverables.app-mod-rnd.staging.corp.mongodb.com
+amp-distribution.app-mod-rnd.staging.corp.mongodb.com
 amp-docs.prod.corp.mongodb.com
 amp-estimator.amp-delivery.staging.corp.mongodb.com
 amp-fleet-dashboard.app-mod-rnd.staging.corp.mongodb.com
@@ -850,6 +853,7 @@ beacon-reports.dataplatform.prod.corp.mongodb.com
 beacon-reports.dataplatform.staging.corp.mongodb.com
 beacon.dataplatform.prod.corp.mongodb.com
 beacon.dataplatform.staging.corp.mongodb.com
+benchdb.sa.staging.corp.mongodb.com
 benchmarkingclient.datawarehouse.staging.corp.mongodb.com
 benchmarkingserver.datawarehouse.staging.corp.mongodb.com
 benchmarq.gtm-systems.staging.corp.mongodb.com
@@ -1024,6 +1028,7 @@ claim-check.sa.staging.corp.mongodb.com
 clickhouse-intel-metrics-poc.corp.mongodb.com
 cloud-atlas-search.prod.corp.mongodb.com
 cloud-atlas-search.staging.corp.mongodb.com
+cloud-bot.cloud-build.prod.corp.mongodb.com
 cloud-bot.cloud-build.staging.corp.mongodb.com
 cloud-bot.corp.mongodb.com
 cloud-build.prod.corp.mongodb.com
@@ -1438,6 +1443,7 @@ distributed-systems.product.prod.corp.mongodb.com
 distributed-systems.product.staging.corp.mongodb.com
 distribution-registry-internal.devprod-infra.staging.corp.mongodb.com
 dl.mongodb.com
+dlagent-braintrust.dataplatform.staging.corp.mongodb.com
 dlagent-latency.dataplatform.staging.corp.mongodb.com
 dlagent-preprod.dataplatform.prod.corp.mongodb.com
 dlagent.dataplatform.prod.corp.mongodb.com
@@ -1858,6 +1864,7 @@ flb-hc-qa.mongodb.com
 flb-hc.mongodb.com
 fleet-commander-test.ts-amer.prod.corp.mongodb.com
 fleet-commander.ts-amer.prod.corp.mongodb.com
+fleet-util-asc-dsc.analytics.staging.corp.mongodb.com
 fleetdm-managed.corp.mongodb.com
 fleetdm-test-1.corp.mongodb.com
 fleetdm.corp.mongodb.com
@@ -2022,6 +2029,7 @@ hackernews-bot.salesops.staging.corp.mongodb.com
 hacktrucks.sa.prod.corp.mongodb.com
 hacktrucks.sa.staging.corp.mongodb.com
 hapley.corp.mongodb.com
+harrier.infosec.staging.corp.mongodb.com
 health-check-app.ts-emea.staging.corp.mongodb.com
 health-insurance-backend.industrysolutions.prod.corp.mongodb.com
 health-insurance-backend.industrysolutions.staging.corp.mongodb.com
@@ -2322,6 +2330,7 @@ kanopy-docs-uat-istio-mesh4.devops.staging.corp.mongodb.com
 kanopy-docs-uat-istio-migration.devops.staging.corp.mongodb.com
 kanopy-docs-uat-termination-policy.devops.staging.corp.mongodb.com
 kanopy-docs-uat-traefik-deprecation.devops.staging.corp.mongodb.com
+kanopy-docs-uat-traefik.devops.staging.corp.mongodb.com
 kanopy-hello-world.corps.staging.corp.mongodb.com
 kanopy-sample-app.pna.staging.corp.mongodb.com
 kanopy-session-backend.industrysolutions.staging.corp.mongodb.com
@@ -5793,6 +5802,7 @@ mars-e2e-26749.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26751.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26753.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26756.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26759.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -7050,8 +7060,11 @@ tcs.dataplatform.staging.corp.mongodb.com
 tdt.corp.mongodb.com
 tdt.rsc.prod.corp.mongodb.com
 tdt.rsc.staging.corp.mongodb.com
+team-code-map.billing-platform.staging.corp.mongodb.com
 technology-catalog.corp.mongodb.com
 techpm-analytics.ts-apac.staging.corp.mongodb.com
+telco-network-gateway.industrysolutions.prod.corp.mongodb.com
+telco-network-gateway.industrysolutions.staging.corp.mongodb.com
 teleport-test-1.corp.mongodb.com
 tempo-dev.corp.mongodb.com
 temporal-frontend.cloud-ops.prod.corp.mongodb.com

@@ -12727,6 +12727,7 @@ cluster-06c71f83-41d3-4.idps.intuit.com
 cluster-06ca42a8-eb61-4.idps.intuit.com
 cluster-06cdedd0-9a0e-4.idps.intuit.com
 cluster-0717abb0-7156-4.idps.intuit.com
+cluster-071ad3c4-6687-4.idps.intuit.com
 cluster-072cc701-024a-4.idps.intuit.com
 cluster-073e3735-61d2-4.idps.intuit.com
 cluster-075db9df-76a0-4.idps.intuit.com
@@ -13884,6 +13885,7 @@ cluster-60dbc50b-b977-4.idps.intuit.com
 cluster-60e2fbfe-c618-4.idps.intuit.com
 cluster-60ec929c-1324-4.idps.intuit.com
 cluster-60fa6525-48c7-4.idps.intuit.com
+cluster-60fda916-77f1-4.idps.intuit.com
 cluster-6105586d-115a-4.idps.intuit.com
 cluster-6125cc05-a66f-4.idps.intuit.com
 cluster-61263c3c-39de-4.idps.intuit.com
@@ -26066,6 +26068,7 @@ embeddedtax-prd-partner-tax-data-mgr.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-turbodawn.cgtax2prdusw2.iks2.a.intuit.com
+embeddedtax-stg-chime-ams.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-stg-chime-ams.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
@@ -47228,7 +47231,9 @@ jca-lv-brm.ilb.intuit.com
 jca-qy-brm.ilb.intuit.com
 jction-83bgkt.pd.idps.a.intuit.com
 jdcu.flb.intuit.com
+jedi-alpha.intuit.com
 jedi-e2e.intuit.com
+jedi-ppd.intuit.com
 jeeves-dev.dev.sdm.a.intuit.com
 jeeves-prod.sdm.a.intuit.com
 jeeves.dev.sdm.a.intuit.com
@@ -71323,6 +71328,7 @@ roshi-ui-stack-prd.roshi-prd.a.intuit.com
 roshi-ui-stack-stg.roshi-prd.a.intuit.com
 roshi.intuit.com
 roster-domain-service-workforce.t4iprdusw2.iks2.a.intuit.com
+rougehooks.kaos.a.intuit.com
 route-experience-exptplatform.growthprduse2.iks2.a.intuit.com
 route-experience-exptplatform.growthprdusw2.iks2.a.intuit.com
 route-experience-exptplatform.growthstgusw2.iks2.a.intuit.com
@@ -98359,6 +98365,7 @@ venafiactivity05.intuit.com
 venafiactivity06.intuit.com
 venafiactivity07.intuit.com
 venafiactivity08.intuit.com
+venafiactivity12.intuit.com
 venafiactivity14.intuit.com
 venafiactivity15.intuit.com
 venafiactivity16.intuit.com
@@ -100372,6 +100379,7 @@ workforceauthzsvc-e2e.a.intuit.com
 workforceauthzsvc-e2e.beyondtrust.a.intuit.com
 workforceauthzsvc-qal.beyondtrust.a.intuit.com
 workforceauthzsvc.a.intuit.com
+workforceauthzsvc.beyondtrust.a.intuit.com
 workforcedev.platform.intuit.com
 workforceperf.platform.intuit.com
 workforceqa.platform.intuit.com

@@ -69536,6 +69536,8 @@ opf-mdns-validation01.amazon.in
 opf-mdns-validation02.amazon.in
 opf-mdns-validation03.amazon.in
 opf-mdns-validation04.amazon.in
+opf-mdns-validation05.amazon.in
+opf-mdns-validation06.amazon.in
 opf-music.amazon.com
 opf-na.amazon.com
 opf-offboarding-testing0.amazon.com
@@ -70048,6 +70050,8 @@ origin-opf-mdns-validation01.amazon.in
 origin-opf-mdns-validation02.amazon.in
 origin-opf-mdns-validation03.amazon.in
 origin-opf-mdns-validation04.amazon.in
+origin-opf-mdns-validation05.amazon.in
+origin-opf-mdns-validation06.amazon.in
 origin-opf-onboardingz-test-v3.amazon.com
 origin-opf-onboardingz-test-v6.amazon.com
 origin-opf-skpars-sanity-validation.amazon.com
@@ -74443,6 +74447,9 @@ radian-gamma-na.corp.amazon.com
 radian-jp.corp.amazon.com
 radian-na.corp.amazon.com
 radixaid-sel-decoder-alpha.corp.amazon.com
+radovicd.beta.apps.mcp.music.amazon.com
+radovicd.beta.mcp.music.amazon.com
+radovicd.beta.portkey.mcp.music.amazon.com
 rafs-eu.amazon.com
 rafs-fe.amazon.com
 rafs.amazon.com
@@ -78907,6 +78914,7 @@ sewalungma.amazon.com
 sfdcprodintegration.amazon.com
 sfdcuatintegration.amazon.com
 sfl1-portal.amazon.com
+sflang-goa-assets.dev.connect.stage-business.amazon.com
 sfn91ndqovkoz9sj.000897634598.jobs.amazon.in
 sfn91ndqovkoz9sj.054fdropbox-2.jobs.amazon.in
 sfo-a-orca.amazon.com
@@ -88045,6 +88053,7 @@ vpds-gamma-bsf-explorer-iad.iad.proxy.amazon.com
 vpdscn-gamma-bsf-explorer-pek.pek.proxy.amazon.com
 vpdscn-prod-bsf-explorer-pek.pek.proxy.amazon.com
 vpdsfe-gamma-bsf-explorer-pdx.pdx.proxy.amazon.com
+vpe-alpha.aka.amazon.com
 vpe-alpha.aka.corp.amazon.com
 vpe-app-alpha.aka.amazon.com
 vpe-app-alpha.amazon.com
@@ -90027,6 +90036,7 @@ www.services.amazon.fr
 www.services.amazon.in
 www.services.amazon.it
 www.sesblog.amazon.com
+www.sflang-goa-assets.dev.connect.stage-business.amazon.com
 www.sheeponline.0.jobs.amazon.in
 www.shipping.verification.page.support.app.amazon.com
 www.shopbop.cdn.amazon.com

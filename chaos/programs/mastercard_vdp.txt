@@ -3862,6 +3862,7 @@ mgw2stl1admin.mastercard.com
 mgw4stl0.mastercard.com
 mgw4stl1.mastercard.com
 mi.mastercard.com
+mia-dashboard.max.mastercard.com
 migrate-pki.eu.gateway.mastercard.com
 migrate.eu.gateway.mastercard.com
 migs-b.mastercard.com.au
@@ -4687,6 +4688,7 @@ origin-mtf.mastercard.com
 origin-mtf.onehubxbsfss.mastercard.com
 origin-mtf.priceless.com
 origin-mtf.startpath.mastercard.com
+origin-mtf.transaction-enrichment.mastercard.com
 origin-nonp.ghec.external.azure.mastercard.com
 origin-nonp.ghec.external.mastercard.com
 origin-perf.api-mpms.mastercard.com

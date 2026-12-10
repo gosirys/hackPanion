@@ -26541,11 +26541,13 @@ gps-eps-te1-rr2.us.dell.com
 gps-eps-te2-rr2.us.dell.com
 gps-eps-te3-rr2.us.dell.com
 gps-sit-aps-eps.us.dell.com
+gpvpn-fln.federal.dell.com
 gpvpn-gw1.federal.dell.com
 gpvpn-gw2.federal.dell.com
 gpvpn-gw3.federal.dell.com
 gpvpn-gw4.federal.dell.com
 gpvpn-gw5.federal.dell.com
+gpvpn-pc1.federal.dell.com
 gpvpn.federal.dell.com
 gpvpnsupport.federal.dell.com
 gql-int.testapis.dell.com
@@ -27086,6 +27088,8 @@ guest.emc.com
 guest.isus.emc.com
 guesta101.dell.com
 guesta102.dell.com
+guestc101.dell.com
+guestc102.dell.com
 guestl101.dell.com
 guestl102.dell.com
 guestp101.dell.com
@@ -56031,6 +56035,7 @@ servicelogging.sit3.us.dell.com
 servicelogging.sit4.us.dell.com
 servicenow-okta-jwt.dell.com
 servicenow-sharepoint-jwt.dell.com
+servicenow-sharepoint-subprod-jwt.dell.com
 servicepartners.emc.com
 serviceplus.dell.com
 serviceplusprd-ps3.us.dell.com
@@ -59099,12 +59104,15 @@ tdm-apcc.us.dell.com
 tdm-brazil.us.dell.com
 tdm-ccc.us.dell.com
 tdm-dr1.us.dell.com
+tdm-pc1.dell.com
+tdm-ps3.dell.com
 tdm-sdev.us.dell.com
 tdm-taz.ins.dell.com
 tdm-taz.us.dell.com
 tdm-tpr.us.dell.com
 tdm-tps.us.dell.com
 tdm.dell.com
+tdm.ins.dell.com
 tdm01.us.dell.com
 tdnsolns.dell.com
 tdp.dell.com

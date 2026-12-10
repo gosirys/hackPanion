@@ -39707,6 +39707,7 @@ appdev.microsoft.com
 appdev.royalties.microsoft.com
 appdev.sharepoint.com
 appdev365.sharepoint.com
+appdrop.microsoft.com
 appencorp-my.sharepoint.com
 appencorp.sharepoint.com
 appergroup.sharepoint.com
@@ -201198,6 +201199,7 @@ dev.me.cascadeauth.microsoft.com
 dev.measurement-internal.microsoft.com
 dev.mec.infra.teams.microsoft.com
 dev.mediastorage.voiceapps.infra.teams.microsoft.com
+dev.medic.teams.internal.office.com
 dev.merchants-int.microsoft.com
 dev.merge.microsoft.com
 dev.metadatacatalog.wd.csp.microsoft.com
@@ -205408,6 +205410,7 @@ dogfood.devicemgmt-ppe.teams.microsoft.com
 dogfood.devicemgmt-test.teams.microsoft.com
 dogfood.eastus2.api.medeina.defender.microsoft.com
 dogfood.edm.dataclassification.office.com
+dogfood.hostedcache.teams.internal.office.com
 dogfood.keys.ml.teams.microsoft.com
 dogfood.login.skype.com
 dogfood.main.ml.teams.microsoft.com
@@ -209552,6 +209555,7 @@ eastus-p2.storage.yammer.com
 eastus-ppe.easm.defender.microsoft.com
 eastus-prod-2.notifications.teams.microsoft.com
 eastus-s3.storage.yammer.com
+eastus-sandbox.leapi.lens.microsoft.com
 eastus-sandbox.ppe.leapi.lens.microsoft.com
 eastus-speech0-prod7-dpp-frontend.dpp.speech.microsoft.com
 eastus-speech3-prod7-dpp-frontend.dpp.speech.microsoft.com
@@ -291784,6 +291788,7 @@ metricalapi.corp.microsoft.com
 metrics-wcus-2.stg.fabric.prisma.microsoft.com
 metrics-wcus.prod.atlas.prisma.microsoft.com
 metrics-wcus.stg.fabric.prisma.microsoft.com
+metrics-wus2.prod.atlas.prisma.microsoft.com
 metrics.cortana.msai.microsoft.com
 metrics.geneva.keyvault.cosmic.prod.yammer.com
 metrics.geneva.keyvault.cosmic.staging.yammer.com
@@ -309591,6 +309596,7 @@ networkmonitoring.cscp.blockchain.microsoft.com
 networkmonitoring.cscp.blockchainppe.microsoft.com
 networknc.sharepoint.com
 networkp2p.dev.microsoft.com
+networkp2p.ppe.microsoft.com
 networkp2p.test.microsoft.com
 networkprogramming.spaces.live.com
 networkrail-my.sharepoint.com
@@ -315203,6 +315209,8 @@ obrvideocatalogimport-api.microsoft.com
 obrvideocatalogimportuat-api.microsoft.com
 obs-my.sharepoint.com
 obs.sharepoint.com
+obsbc-useae2e.sdg.teams.microsoft.com
+obsbc-uswee2e.sdg.teams.microsoft.com
 obsbissb.extest.microsoft.com
 obsbisssbvaultaccess.extest.microsoft.com
 obscs.extest.microsoft.com
@@ -330499,6 +330507,7 @@ ppe.api.ssod.microsoft.com
 ppe.api.surface.partner.microsoft.com
 ppe.apim.coreidentity.microsoft.com
 ppe.appcenter.watson.microsoft.com
+ppe.appdrop.microsoft.com
 ppe.appsuggestions.teams.microsoft.com
 ppe.appsvc.commercemgmt.m365.microsoft.com
 ppe.ar-imar.microsoft.com
@@ -330536,6 +330545,7 @@ ppe.centralus.api.medeina-ppe.defender.microsoft.com
 ppe.cfar.microsoft.com
 ppe.changeguard.fcm.azure.microsoft.com
 ppe.cirah.microsoft.com
+ppe.cisodevstudio.microsoft.com
 ppe.cisograph.microsoft.com
 ppe.class.microsoft.com
 ppe.classroom.microsoft.com
@@ -333555,6 +333565,7 @@ prod.rushmore.microsoft.com
 prod.safety.caai.microsoft.com
 prod.salesproductivity.dynamics.microsoft.com
 prod.salestracker.mmd.microsoft.com
+prod.sandboxclient.leapi.lens.microsoft.com
 prod.sanya.cmfd.geneva.keyvault.microsoft.com
 prod.sapsearch.microsoft.com
 prod.sapuploadfunctions.microsoft.com
@@ -357484,6 +357495,7 @@ senri-823-w.spaces.live.com
 sensata2com-my.sharepoint.com
 sensata2com.sharepoint.com
 senscapeventures.sharepoint.com
+sensconfig.can.cane.cwp.opt.securitycenter.microsoft.com
 senscot.sharepoint.com
 sense-it.spaces.live.com
 sense27.spaces.live.com
@@ -358121,6 +358133,7 @@ servicenow.sharepoint.com
 servicentreguitartsl-my.sharepoint.com
 servicentreguitartsl.sharepoint.com
 serviceops.blackwidow.mediacreation.microsoft.com
+serviceops.hawkeye.mediacreation.microsoft.com
 serviceops.hulk.mediacreation.microsoft.com
 serviceops.stable.mediacreation.microsoft.com
 serviceops.thor.mediacreation.microsoft.com
@@ -379210,6 +379223,7 @@ taluftriyw.spaces.live.com
 talulahcomau.sharepoint.com
 talus.devices.microsoft.com
 talusdashboard.microsoft.com
+talusdebugger.devices.microsoft.com
 tam3.sharepoint.com
 tamaddux.live.com
 tamaggo.sharepoint.com
@@ -387451,6 +387465,7 @@ tohyunchie.spaces.live.com
 toihealth-my.sharepoint.com
 toihealth.sharepoint.com
 toil-lens.cao.microsoft.com
+toil.cao.microsoft.com
 toilet4.spaces.live.com
 toimijaverkko.sharepoint.com
 toinc.sharepoint.com
@@ -394719,6 +394734,7 @@ unifiedactionsfpa-can.securitycenter.microsoft.com
 unifiedactionsfpa-prd.securitycenter.microsoft.com
 unifiedactiontracker.microsoft.com
 unifiedcommunicationrus.spaces.live.com
+unifieddashboard.microsoft.com
 unifiedfeedback-gbl.office.com
 unifiedfeedback-ppe.office.com
 unifiedfeedback.outlook.office.com

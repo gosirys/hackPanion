@@ -16670,6 +16670,7 @@ otel-collector.auto-ops.us-east-1.aws.console.staging.cld.elstc.co
 otel-collector.auto-ops.us-east-2.aws.cloud.elastic.co
 otel-collector.auto-ops.us-west-2.aws.cloud.elastic.co
 otel-it.zocalo.inf.elasticnet.co
+otel-river.zocalo.inf.elasticnet.co
 otel.demo.elastic.co
 otel.staging.demo.elastic.co
 otel.zocalo.inf.elasticnet.co
@@ -20015,6 +20016,16 @@ www-elastic-co-pr-4189-ci.app.elstc.co
 www-elastic-co-pr-4189.app.elstc.co
 www-elastic-co-pr-4192-ci.app.elstc.co
 www-elastic-co-pr-4192.app.elstc.co
+www-elastic-co-pr-4194-ci.app.elstc.co
+www-elastic-co-pr-4194.app.elstc.co
+www-elastic-co-pr-4195-ci.app.elstc.co
+www-elastic-co-pr-4195.app.elstc.co
+www-elastic-co-pr-4199-ci.app.elstc.co
+www-elastic-co-pr-4199.app.elstc.co
+www-elastic-co-pr-4205-ci.app.elstc.co
+www-elastic-co-pr-4205.app.elstc.co
+www-elastic-co-pr-4207-ci.app.elstc.co
+www-elastic-co-pr-4207.app.elstc.co
 www-gcp.elastic.co
 www.api.swiftype.com
 www.apm-ci.elastic.co

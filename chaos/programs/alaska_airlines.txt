@@ -1947,6 +1947,7 @@ gatewaycallback.alaskaair.com
 gatewaysf.alaskaair.com
 gcp-api-lb.test.sdp.alaskaair.com
 gcp-web-lb.test.sdp.alaskaair.com
+gdo.pilots.alaskaair.com
 gdo.pilots.qa.alaskaair.com
 gdo.pilots.test.alaskaair.com
 gdsminutestoboarding.w2.its-prod-aks.alaskaair.com
@@ -2639,6 +2640,7 @@ pdxappdeploy.app.bc.alaskaair.com
 phishsim.alaskaair.com
 pilots.alaskaair.com
 pilotweb.qa.alaskaair.com
+plannedabsence.pilots.alaskaair.com
 plannedabsence.pilots.qa.alaskaair.com
 plannedabsence.pilots.test.alaskaair.com
 platform.w2.ecomm-qa-aks.alaskaair.com
@@ -2704,6 +2706,7 @@ psmc.qa.alaskaair.com
 psmc.test.alaskaair.com
 psmc.webservice.bc.alaskaair.com
 pushchannel.alaskaair.com
+pvm.pilots.alaskaair.com
 pvm.pilots.qa.alaskaair.com
 pvm.pilots.test.alaskaair.com
 qa.alaskaair.com
@@ -2993,6 +2996,7 @@ spinv2.w2.its-test-aks.alaskaair.com
 spoton.alaskaair.com
 spoton.qa.alaskaair.com
 spoton.test.alaskaair.com
+srb.pilots.alaskaair.com
 srb.pilots.qa.alaskaair.com
 srb.pilots.test.alaskaair.com
 sre-dotnetcore-k8s.w2.ecomm-test-aks.alaskaair.com
@@ -3133,10 +3137,12 @@ uswest1-api-lb.test.sdp.alaskaair.com
 uswest1-web-lb.df.sdp.alaskaair.com
 uswest1-web-lb.test.sdp.alaskaair.com
 v.alaskaair.com
+vacationmaintenance.inflight.alaskaair.com
 vacationmaintenance.inflight.qa.alaskaair.com
 vacationmaintenance.inflight.test.alaskaair.com
 vacations.alaskaair.com
 vacations.bc.alaskaair.com
+vacationtrading.pilots.alaskaair.com
 vacationtrading.pilots.qa.alaskaair.com
 vacationtrading.pilots.test.alaskaair.com
 vault.alaskaair.com

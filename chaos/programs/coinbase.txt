@@ -15,6 +15,7 @@ admin.cbhq.net
 advanced-trade-ws-user.coinbase.com
 advanced-trade-ws.coinbase.com
 advanced.coinbase.com
+agentcockpit-preview.aws-dev.cbhq.net
 agora-preview.cbhq.net
 akash-mainnet-k8-prod.cbhq.net
 akash-mainnet-k8s-dev.cbhq.net
@@ -153,6 +154,7 @@ base-mainnet-full-k8s-prod.cbhq.net
 base-mainnet-proofs-k8s-dev.cbhq.net
 base-mainnet-proofs-k8s-prod.cbhq.net
 base-mainnet-rosetta-k8s-dev.cbhq.net
+base-mainnet-rosetta-k8s.cbhq.net
 base-mainnet-scw-k8s-prod.cbhq.net
 base-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 base-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
@@ -161,6 +163,7 @@ base-sepolia-archive-k8s-prod.cbhq.net
 base-sepolia-canary-k8s-dev.cbhq.net
 base-sepolia-full-k8s-prod.cbhq.net
 base-sepolia-rosetta-k8s-dev.cbhq.net
+base-sepolia-rosetta-k8s.cbhq.net
 base-sepolia.rosetta-api-v2.us-east-1.development.cbhq.net
 base-sepolia.rosetta-api-v2.us-east-1.production.cbhq.net
 batches.base.org
@@ -314,6 +317,8 @@ citi-v2-sign.coinbase.com
 citi-v2-transport-dev.coinbase.com
 citi-v2-transport-staging.coinbase.com
 citi-v2-transport.coinbase.com
+citi-workato-treasury-dev.coinbase.com
+citi-workato-treasury-signing-dev.coinbase.com
 ckms-es-dev.cbhq.net
 ckms-es.cbhq.net
 claims.coinbase.com

@@ -111,6 +111,7 @@ cvpn-endpoint-production-vpc.production.traderepublic.com
 cvpn-endpoint-transit-vpc.production.traderepublic.com
 data-catalog.data-dev.traderepublic.com
 data-catalog.data-stage.traderepublic.com
+data-catalog.data.traderepublic.com
 datahub.data-dev.traderepublic.com
 datahub.data-stage.traderepublic.com
 datahub.data.traderepublic.com

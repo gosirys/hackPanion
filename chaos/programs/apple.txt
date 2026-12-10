@@ -11081,7 +11081,13 @@ alt.siri.apple.com
 alt2.siri.apple.com
 alt3.siri.apple.com
 alt4.siri.apple.com
+alta-prod.mdn.spbz.apple.com
+alta-prod.rno.spbz.apple.com
 alta-profil.comitunes.apple.com
+alta-uat-stage.mdn.spbz.apple.com
+alta-uat-stage.rno.spbz.apple.com
+alta-uat.apple.com
+alta.apple.com
 altach.s.apple.com
 altrix.aiv.vpg.apple.com
 alula.apple.com
@@ -11920,6 +11926,7 @@ api-siri-carry-ause2b.smoot.apple.com
 api-siri-carry-ause2c.smoot.apple.com
 api-siri-carry-ausw2b.smoot.apple.com
 api-siri-carry-ausw2c.smoot.apple.com
+api-siri-carry-stg.smoot.apple.com
 api-siri-carry.apple.com
 api-siri-carry.smoot.apple.com
 api-siri-ci.smoot.apple.com
@@ -33099,6 +33106,8 @@ onetoone-new.apple.com
 onetoone.apple.com
 onetoonet.apple.com
 online.apple.com
+onlinerepairws-it1-ausw2-3pbz.awusw2.spbz.apple.com
+onlinerepairws-it1-ausw2-3pbz.spbz.apple.com
 onlinetravel.apple.com
 ono3r.ck.icloud.com
 ontology.health.apple.com
@@ -59978,6 +59987,7 @@ partnerhubnextgen-test.apple.com
 partnerhubnextgen-test.cs.ist.apple.com
 partnernetwork-stg.apple.com
 partnernetwork.apple.com
+partnerrelay-supplier.awusw2.spbz.apple.com
 partnerresources-mdn.apple.com
 partnerresources-nwk.apple.com
 partners-developer-mdn.apple.com
@@ -69350,6 +69360,7 @@ tdp-stg.apple.com
 tdp.apple.com
 tdra.apple.com
 tdra.awusw2.sbz.apple.com
+tdsrcs-ci77-hc.ls.apple.com
 tdsrcs-ci77.ls.apple.com
 tdsrcs-ms12-hc.ls.apple.com
 tdsrcs-ms12.ls.apple.com
