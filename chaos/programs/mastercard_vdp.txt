@@ -4415,6 +4415,7 @@ mtf.test.direct.services.mastercard.com
 mtf.test.psd2.mtls.client.mastercard.com
 mtf.theaustralianplus.com.au.mastercard.com
 mtf.track.mastercard.com
+mtf.transaction-enrichment.mastercard.com
 mtf.truaxis.mastercard.com
 mtf.ul.mngs.mastercard.com
 mtf.ulds.miserver.mastercard.com
@@ -7885,6 +7886,7 @@ www.mastercard.com.br
 www.mastercardbiz.ca
 www.mastercardbiz.com
 www.mc.mastercard.com
+www.mccdcdel.mastercard.com
 www.mccdpmgr.mastercard.com
 www.mccdppnq.mastercard.com
 www.mcd.gateway.mastercard.com

@@ -150,6 +150,7 @@ airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-subhro-airflow3.analytics.staging.corp.mongodb.com
+airflow3-dev-yg.datawarehouse.staging.corp.mongodb.com
 airflow3.datawarehouse.staging.corp.mongodb.com
 airflow3.dw-sensitive.staging.corp.mongodb.com
 aisec-jet.enterprise-security.prod.corp.mongodb.com
@@ -392,6 +393,8 @@ amp.cloud.mongodb.com
 ampcontrol.mf-assistant-kb.staging.corp.mongodb.com
 amphora.corp.mongodb.com
 amundsen-acme.devops.test.corp.mongodb.com
+analytics-airflow.analytics.prod.corp.mongodb.com
+analytics-airflow.analytics.staging.corp.mongodb.com
 analytics-airflow3.analytics.prod.corp.mongodb.com
 analytics-airflow3.analytics.staging.corp.mongodb.com
 analytics-deet3190.deet.staging.corp.mongodb.com
@@ -1098,6 +1101,7 @@ coe-release-manager.cloud-ops.staging.corp.mongodb.com
 coe-release-manager.prod.corp.mongodb.com
 coe-release-manager.staging.corp.mongodb.com
 coe-schemas-testing.cloud-ops.staging.corp.mongodb.com
+coe-schemas.cloud-ops.prod.corp.mongodb.com
 coe-schemas.cloud-ops.staging.corp.mongodb.com
 coe.dsplatform.staging.corp.mongodb.com
 coeai.cloud-ops.staging.corp.mongodb.com
@@ -2371,6 +2375,7 @@ keystone.corp.mongodb.com
 keystone.officeit.prod.corp.mongodb.com
 keystone.officeit.staging.corp.mongodb.com
 kiali.corp.mongodb.com
+kingconsole.cloud-security.prod.corp.mongodb.com
 kingconsole.cloud-security.staging.corp.mongodb.com
 kms.dplat-security.prod.corp.mongodb.com
 kms.dplat-security.staging.corp.mongodb.com
@@ -6252,6 +6257,7 @@ pastery.customer-observability.staging.corp.mongodb.com
 patchmatch.skunkworks.staging.corp.mongodb.com
 pathway.mongodb.com
 pct-bot.corp.mongodb.com
+pct-bot.staging.corp.mongodb.com
 pct.cloud-build.prod.corp.mongodb.com
 pct.cloud-build.staging.corp.mongodb.com
 pd-schedule-sync.ts-apac.staging.corp.mongodb.com
@@ -6277,6 +6283,7 @@ pft.infosec.prod.corp.mongodb.com
 pft.infosec.staging.corp.mongodb.com
 pgp.mongodb.com
 phalanx-docs-api.cloud-security.staging.corp.mongodb.com
+phalanx-poc.cloud-security.prod.corp.mongodb.com
 phalanx-poc.cloud-security.staging.corp.mongodb.com
 phalanx.cloud-security.prod.corp.mongodb.com
 phalanx.cloud-security.staging.corp.mongodb.com
@@ -7066,6 +7073,7 @@ techpm-analytics.ts-apac.staging.corp.mongodb.com
 telco-network-gateway.industrysolutions.prod.corp.mongodb.com
 telco-network-gateway.industrysolutions.staging.corp.mongodb.com
 teleport-test-1.corp.mongodb.com
+template-cicd-version2-smoke-test.industrysolutions.staging.corp.mongodb.com
 tempo-dev.corp.mongodb.com
 temporal-frontend.cloud-ops.prod.corp.mongodb.com
 temporal-frontend.cloud-ops.staging.corp.mongodb.com
@@ -7506,6 +7514,7 @@ whereis.corps.prod.corp.mongodb.com
 whereis.corps.staging.corp.mongodb.com
 whereis.internal-tools.prod.corp.mongodb.com
 whereis.internal-tools.staging.corp.mongodb.com
+whiplash.infosec.staging.corp.mongodb.com
 whm.mongodb.com
 whoami-istio-029cbd8c.testrouting.test.corp.mongodb.com
 whoami-istio-03a4d495.gateway.test.corp.mongodb.com

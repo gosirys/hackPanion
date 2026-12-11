@@ -31666,6 +31666,7 @@ alexa.amazon.it
 alexa.amazon.nl
 alexa.integ.amazon.com
 alexaactual.amazon.com
+alexaagent.amazon.com
 alexaanswers.amazon.ca
 alexaanswers.amazon.co.jp
 alexaanswers.amazon.co.uk
@@ -47863,6 +47864,7 @@ ebook-vendor-portal.integ.amazon.com
 ebookers.01.jobs.amazon.in
 ebookers.amazon.co.uk
 ebs-dev-agent.aka.corp.amazon.com
+ebs-forge.aka.corp.amazon.com
 ebs-sherlock.corp.amazon.com
 ebs-stats-dub.amazon.com
 ebs-stats-gamma-dub.amazon.com
@@ -69538,6 +69540,7 @@ opf-mdns-validation03.amazon.in
 opf-mdns-validation04.amazon.in
 opf-mdns-validation05.amazon.in
 opf-mdns-validation06.amazon.in
+opf-mdns-validation07.amazon.in
 opf-music.amazon.com
 opf-na.amazon.com
 opf-offboarding-testing0.amazon.com
@@ -69800,6 +69803,7 @@ origin-alexa-hho-kitchen.amazon.com
 origin-alexa-partners.amazon.com
 origin-alexa-voice-service-setup.amazon.com
 origin-alexa.amazon.co.jp
+origin-alexaagent.amazon.com
 origin-alexaanswers.04f01a85e.jobs.amazon.in
 origin-amazonpay-insurance.0c04a0fe5.jobs.amazon.in
 origin-amazonpay.amazon.in
@@ -70052,6 +70056,7 @@ origin-opf-mdns-validation03.amazon.in
 origin-opf-mdns-validation04.amazon.in
 origin-opf-mdns-validation05.amazon.in
 origin-opf-mdns-validation06.amazon.in
+origin-opf-mdns-validation07.amazon.in
 origin-opf-onboardingz-test-v3.amazon.com
 origin-opf-onboardingz-test-v6.amazon.com
 origin-opf-skpars-sanity-validation.amazon.com
@@ -70180,6 +70185,7 @@ origin-texmex-eu-preprod.amazon.com
 origin-trace.amazon.com
 origin-track.04f01a85e.jobs.amazon.in
 origin-transmitter-1.amazon.co.uk
+origin-transmitter-10.amazon.co.uk
 origin-transmitter-2.amazon.co.uk
 origin-transmitter-3.amazon.co.uk
 origin-transmitter-4.amazon.co.uk
@@ -78701,6 +78707,7 @@ sellonfig.0.jobs.amazon.in
 sellover.0.jobs.amazon.in
 selltoconfig.0.jobs.amazon.in
 selltodiscover.0.jobs.amazon.in
+selvankr-bys.dev.creatorstudio.amazon.com
 sem-kibana-eu-beta.integ.amazon.com
 sem-kibana-eu-gamma.integ.amazon.com
 sem-kibana-eu-prod.integ.amazon.com
@@ -81529,6 +81536,7 @@ snack-beta-corp.aea.amazon.com
 snack-beta.corp.amazon.com
 snack-corp.aea.amazon.com
 snack.corp.amazon.com
+snap-sellerapp.aka.corp.amazon.com
 snap.contracts.amazon.com
 snapiservice-integ.aka.dub.amazon.com
 snapiservice-integ.aka.pdx.amazon.com
@@ -85113,6 +85121,7 @@ tkhk9wwgyyfita6x.0c6d3b76e.jobs.amazon.in
 tkhk9wwgyyfita6x.fe.04f01a85e.jobs.amazon.in
 tldraw.aka.amazon.com
 tlgfoxhhiatcinge.00hcxgyij34nfz47.jobs.amazon.in
+tlp-transparency.amazon.com
 tls-assoc-datafeeds-cn.amazon.com
 tls-assoc-datafeeds-eu.amazon.com
 tls-assoc-datafeeds-fe.amazon.com
@@ -85613,6 +85622,7 @@ translayer.aka.corp.amazon.com
 translayer.corp.amazon.com
 translogistics.amazon.cn
 transmitter-1.amazon.co.uk
+transmitter-10.amazon.co.uk
 transmitter-2.amazon.co.uk
 transmitter-3.amazon.co.uk
 transmitter-4.amazon.co.uk

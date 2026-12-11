@@ -506,6 +506,9 @@ changestream-manager-grpc.rbx.com
 changestream-manager-stage-grpc.rbx.com
 changestream-manager-stage.rbx.com
 changestream-manager.rbx.com
+character-control-ktlo.rbx.com
+character-control-ktlo.st1.rbx.com
+character-control-ktlo.st3.rbx.com
 chat-ai-demo.st1.rbx.com
 chat-ai-demo.st3.rbx.com
 chat.roblox.com
@@ -609,6 +612,7 @@ creator-analytics-internal-tools.st1.rbx.com
 creator-analytics-internal-tools.st3.rbx.com
 creator-business-test-tools.st1.rbx.com
 creator-business-test-tools.st3.rbx.com
+creator-compute-admin.rbx.com
 creator-compute-admin.st1.rbx.com
 creator-compute-admin.st3.rbx.com
 creator-docs-staging-cdn.roblox.com
@@ -1280,6 +1284,7 @@ midas-webpay.roblox.com
 midas.roblox.com
 migrate-bd2-75.roblox.com
 mira-dev.rbx.com
+mira.rbx.com
 misc.roblox.com
 mkatestone-barista-sandbox.st1.rbx.com
 mkatestone-barista-sandbox.st3.rbx.com

@@ -39198,6 +39198,7 @@ aoz.qq.com
 ap-api-tc-yixing.tencent.com
 ap-beijing.wedata.cloud.tencent.com
 ap-bfc-supplier.tencent.com
+ap-etms-proxy.tencent.com
 ap-guangzhou.cds.tencent.com
 ap-guangzhou.pre.cds.tencent.com
 ap-hongkong-intl.cds.tencent.com
@@ -40911,6 +40912,7 @@ awn.ke.qq.com
 awn.qq.com
 awo.qq.com
 awo6e.qq.com
+aworld.qq.com
 awp.qq.com
 awpadm.qq.com
 aws.qq.com
@@ -44246,6 +44248,7 @@ cdn-bot.hunyuan.tencent.com
 cdn-ceo.qq.com
 cdn-dati.yinfashouhusec.tencent.com
 cdn-debug.qq.com
+cdn-dev.aworld.qq.com
 cdn-download.ca.qq.com
 cdn-download.tymobile.qq.com
 cdn-go.cn.cloud.tc.qq.com
@@ -44274,6 +44277,7 @@ cdn-public-dev.community-platform.qq.com
 cdn-public-test.community-platform.qq.com
 cdn-public.community-platform.qq.com
 cdn-qa.oms.qq.com
+cdn-repo.poe.game.qq.com
 cdn-resource.ca.cloud.tc.qq.com
 cdn-resource.ca.qq.com
 cdn-test.app.open.cloud.tc.qq.com
@@ -44294,6 +44298,7 @@ cdn.app.open.qq.com
 cdn.ark.cloud.tc.qq.com
 cdn.ark.qq.com
 cdn.atuin.tencent.com
+cdn.aworld.qq.com
 cdn.b.cloud.tc.qq.com
 cdn.b.qq.com
 cdn.b2.cloud.tc.qq.com
@@ -51211,6 +51216,7 @@ etxljk.ke.qq.com
 ety.qq.com
 eu-api-tc-yixing.tencent.com
 eu-bfc-supplier.tencent.com
+eu-etms-proxy.tencent.com
 eu-frankfurt.cds.tencent.com
 eu-frankfurt.pre.cds.tencent.com
 eu-idc-jarvis.tencent.com
@@ -53194,6 +53200,7 @@ fwxusg.7666.gumowl.qq.com
 fwxusg.7678.gumoxl.qq.com
 fwxusg.7686.gumoxl.qq.com
 fwxusg.7688.gumoxl.qq.com
+fx-api.qq.com
 fx.cloud.tc.qq.com
 fx.qq.com
 fx666.ke.qq.com
@@ -69941,6 +69948,7 @@ n9hhf.qq.com
 n9y7r9.1260.p3wcpx.qq.com
 na-api-tc-yixing.tencent.com
 na-bfc-supplier.tencent.com
+na-etms-proxy.tencent.com
 na-idc-jarvis.tencent.com
 na-jarvis-i18n.tencent.com
 na-sms-bidding-supplier.tencent.com
@@ -85614,6 +85622,7 @@ test-antileech.video.qq.com
 test-antool.tencent.com
 test-ap-api-tc-yixing.tencent.com
 test-ap-bfc-supplier.tencent.com
+test-ap-etms-proxy.tencent.com
 test-ap-fund.partner.tencent.com
 test-ap-scf.tencent.com
 test-ap-sms-bidding.supplier.tencent.com
@@ -85714,6 +85723,7 @@ test-esm.tencent.com
 test-etms-bank.tencent.com
 test-etms-proxy.tencent.com
 test-eu-api-tc-yixing.tencent.com
+test-eu-etms-proxy.tencent.com
 test-eu-sms-bidding-supplier.tencent.com
 test-eu-sms-bidding.supplier.tencent.com
 test-eu-sms-bidding.tencent.com
@@ -85790,6 +85800,7 @@ test-na-api-tc-yixing.tencent.com
 test-na-bfc-shopping.tencent.com
 test-na-bfc-supplier-ui.tencent.com
 test-na-bfc-supplier.tencent.com
+test-na-etms-proxy.tencent.com
 test-na-sms-bidding-supplier-ui.tencent.com
 test-na-sms-bidding.supplier.tencent.com
 test-na-sms-bidding.tencent.com

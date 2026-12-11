@@ -24848,6 +24848,7 @@ adm.p01.wus.titles.sdf.mos.microsoft.com
 adm.p01.wus.titles.testtse.mos.microsoft.com
 adm.p01.wus2.titles.msit.mos.microsoft.com
 adm.p02.cpl.titles.prod.mos.microsoft.com
+adm.p02.wcu.titles.msit.mos.microsoft.com
 adm.p02.wcu.titles.prod.mos.microsoft.com
 adm.sharepoint.com
 adm2.sharepoint.com
@@ -45052,6 +45053,8 @@ auth.int.pu.microsoft.com
 auth.live.com
 auth.location.live.net
 auth.microsoft.com
+auth.motehub.microsoft.com
+auth.motes-apps.microsoft.com
 auth.mpnppe.microsoft.com
 auth.ms-acdc-autod.office.com
 auth.ms-acdc.office.com
@@ -136022,6 +136025,7 @@ cat.p01.wus.titles.sdf.mos.microsoft.com
 cat.p01.wus.titles.testtse.mos.microsoft.com
 cat.p01.wus2.titles.msit.mos.microsoft.com
 cat.p02.cpl.titles.prod.mos.microsoft.com
+cat.p02.wcu.titles.msit.mos.microsoft.com
 cat.p02.wcu.titles.prod.mos.microsoft.com
 cat.pilot.wincomms.microsoft.com
 cat.pr02.wus.titles.sdf.mos.microsoft.com
@@ -138324,6 +138328,7 @@ cela.ai.dev.microsoft.com
 cela.ai.microsoft.com
 cela.ai.ppe.microsoft.com
 celacampaigncentral.microsoft.com
+celacneaistudio.microsoft.com
 celadkmphilanthropy.microsoft.com
 celadon.osikevlartorus.office.com
 celadongroup.sharepoint.com
@@ -181331,6 +181336,12 @@ cjptok2chan7k1.network.microsoft.com
 cjptok2chan7k2.network.microsoft.com
 cjptok2chf5b71.network.microsoft.com
 cjptok2chf5b72.network.microsoft.com
+cjptoko29a7250.network.microsoft.com
+cjptoko29a7251.network.microsoft.com
+cjptoko29an1m1.network.microsoft.com
+cjptoko38a7250.network.microsoft.com
+cjptoko38a7251.network.microsoft.com
+cjptoko38an1m1.network.microsoft.com
 cjptokt30an1m1.network.microsoft.com
 cjptokt30cn910.network.microsoft.com
 cjptokt31an1m1.network.microsoft.com
@@ -184016,6 +184027,7 @@ cnskk-my.sharepoint.com
 cnskk.sharepoint.com
 cnssgabon.sharepoint.com
 cnsst.sharepoint.com
+cnstaticresource.ui.ads.microsoft.com
 cnsunsky.spaces.live.com
 cntaditech-my.sharepoint.com
 cntaditech.sharepoint.com
@@ -215697,6 +215709,7 @@ eoghan_kenny1.live.com
 eoh-my.sharepoint.com
 eoh.sharepoint.com
 eoh948.sharepoint.com
+eoiq.microsoft.com
 eol.sharepoint.com
 eolano.live.com
 eolbvba.sharepoint.com
@@ -217976,6 +217989,7 @@ eu.hub.microsoft.com
 eu.i.wut.smartscreen.microsoft.com
 eu.iccs.iris.api.microsoft.com
 eu.icp.ids.api.iris.microsoft.com
+eu.ideas.iccs.iris.api.microsoft.com
 eu.ids.api.iris.microsoft.com
 eu.int.classroom.microsoft.com
 eu.int.signing.dtmnebula.microsoft.com
@@ -242588,6 +242602,8 @@ home.mcfs.microsoft.com
 home.membercenter.office.microsoft.com
 home.microsoft.com
 home.mobile.live.com
+home.motehub.microsoft.com
+home.motes-apps.microsoft.com
 home.ms-acdc-autod.office.com
 home.ms-acdc.office.com
 home.office.com
@@ -284261,6 +284277,13 @@ mainlinemarketing.sharepoint.com
 mainonenet-my.sharepoint.com
 mainonenet.sharepoint.com
 mainostajat.sharepoint.com
+mainsbc-usea.spots-ppe.microsoft.com
+mainsbc-useae2e.sdg.teams.microsoft.com
+mainsbc-useae2e2.sdg.teams.microsoft.com
+mainsbc-uswe.spots-ppe.microsoft.com
+mainsbc-uswe2.spots-ppe.microsoft.com
+mainsbc-uswee2e.sdg.teams.microsoft.com
+mainsbc-uswee2e2.sdg.teams.microsoft.com
 mainstaygroup.sharepoint.com
 mainstcapitaltx-my.sharepoint.com
 mainstcapitaltx.sharepoint.com
@@ -284739,6 +284762,7 @@ man.p01.wus.titles.sdf.mos.microsoft.com
 man.p01.wus.titles.testtse.mos.microsoft.com
 man.p01.wus2.titles.msit.mos.microsoft.com
 man.p02.cpl.titles.prod.mos.microsoft.com
+man.p02.wcu.titles.msit.mos.microsoft.com
 man.p02.wcu.titles.prod.mos.microsoft.com
 man.sharepoint.com
 man4ss.spaces.live.com
@@ -297293,7 +297317,11 @@ motebang.live.com
 motecbvba-my.sharepoint.com
 motecbvba.sharepoint.com
 motedu.sharepoint.com
+motehub.microsoft.com
 motekas.sharepoint.com
+motes-apps.microsoft.com
+motes-pulse.motehub.microsoft.com
+motes-pulse.motes-apps.microsoft.com
 motes.microsoft.com
 motessori.sharepoint.com
 motherdfv.sharepoint.com
@@ -315209,7 +315237,10 @@ obrvideocatalogimport-api.microsoft.com
 obrvideocatalogimportuat-api.microsoft.com
 obs-my.sharepoint.com
 obs.sharepoint.com
+obsbc-usea.spots-ppe.microsoft.com
 obsbc-useae2e.sdg.teams.microsoft.com
+obsbc-uswe.spots-ppe.microsoft.com
+obsbc-uswe2.spots-ppe.microsoft.com
 obsbc-uswee2e.sdg.teams.microsoft.com
 obsbissb.extest.microsoft.com
 obsbisssbvaultaccess.extest.microsoft.com
@@ -315986,8 +316017,12 @@ oemimarlik.sharepoint.com
 oemmaas.microsoft.com
 oemmaasdemo.microsoft.com
 oemmaasdev.microsoft.com
+oemmaasdpc.microsoft.com
+oemmaasoembi.microsoft.com
 oemmaaspmeppe.microsoft.com
 oemmaasppe.microsoft.com
+oemmaasppedpc.microsoft.com
+oemmaasppeoembi.microsoft.com
 oemmaasship.microsoft.com
 oemmaaswcfppe.microsoft.com
 oemmaaswcfprod.microsoft.com
@@ -326687,6 +326722,7 @@ piotrkowice.sharepoint.com
 piotrsowa.spaces.live.com
 piovecolsole.spaces.live.com
 piovra.spaces.live.com
+pip-bl-ppe-pkcs-s6733-mgmt-1-3.northcentralus.pkcs-ppe.microsoft.com
 pip017.spaces.live.com
 pipamerica-my.sharepoint.com
 pipamerica.sharepoint.com
@@ -326980,6 +327016,7 @@ pkbikepri-my.sharepoint.com
 pkbikepri.sharepoint.com
 pkbof.bndhsa.co.sharepoint.com
 pkcgroupfi.sharepoint.com
+pkcs-portal-ncus.pkcs-ppe.microsoft.com
 pkeystats.v2.ppe.sls.microsoft.com
 pkeystats.v2.sls.microsoft.com
 pkface.spaces.live.com
@@ -330760,6 +330797,7 @@ ppe.manage.microsoft.com
 ppe.manage.quantum.microsoft.com
 ppe.mc.microsoft.com
 ppe.mcp.cisograph.microsoft.com
+ppe.mcp.engopscenter.microsoft.com
 ppe.mct.microsoft.com
 ppe.mdaas.microsoft.com
 ppe.mdeapi.microsoft.com
@@ -330915,6 +330953,8 @@ ppe.supplierportal.supplychain.microsoft.com
 ppe.supplychain.microsoft.com
 ppe.support.microsoft.com
 ppe.supportabilityhub.microsoft.com
+ppe.surface.ams-developer.microsoft.com
+ppe.surface.ams.microsoft.com
 ppe.surface.managementservices.microsoft.com
 ppe.surface.partner.microsoft.com
 ppe.surface.programportal.microsoft.com
@@ -331180,6 +331220,7 @@ pqteo.spaces.live.com
 pqtestrunner.pq-df.microsoft.com
 pr-577-3bghwti-4mz4vkw2gx6rk.us.platfhawk1.sharepoint.com
 pr-and-an-espresso.spaces.live.com
+pr-explainer.motehub.microsoft.com
 pr-lgtm.corp.microsoft.com
 pr-provisioning-pk3.ensdevsec.mp.microsoft.com
 pr-provisioning-pk3ensdevsec.mp.glbdns2.microsoft.com
@@ -333427,6 +333468,7 @@ prod.glsclient.scimconsumption.office.com
 prod.gradingplatform.microsoft.com
 prod.heatpump.aesir.office.com
 prod.horizon.domains.microsoft.com
+prod.hostedcache.teams.internal.office.com
 prod.hrlegal.crm.microsoft.com
 prod.iap.microsoft.com
 prod.icbm.microsoft.com
@@ -333481,6 +333523,7 @@ prod.mds.educonnect.microsoft.com
 prod.mds.microsoft.com
 prod.mds.office.com
 prod.measurement-internal.microsoft.com
+prod.medic.teams.internal.office.com
 prod.membersite.microsoft.com
 prod.merlinbot.microsoft.com
 prod.mesh.microsoft.com
@@ -365749,6 +365792,7 @@ smocondado.sharepoint.com
 smogthecat.spaces.live.com
 smohan.live.com
 smoke.api.projectdenali.microsoft.com
+smoke.motes-apps.microsoft.com
 smoke.sharepoint.com
 smoke.skydrive.live.com
 smoke2.api.projectdenali.microsoft.com
@@ -366944,6 +366988,7 @@ sociedadgoetheana.sharepoint.com
 sociedadlimitadamasueco.spaces.live.com
 societa-my.sharepoint.com
 societa.sharepoint.com
+societas-bot.microsoft.com
 societas-lab.microsoft.com
 societas-test.microsoft.com
 societas.microsoft.com
@@ -379224,6 +379269,7 @@ talulahcomau.sharepoint.com
 talus.devices.microsoft.com
 talusdashboard.microsoft.com
 talusdebugger.devices.microsoft.com
+talusdebuggeruat.devices.microsoft.com
 tam3.sharepoint.com
 tamaddux.live.com
 tamaggo.sharepoint.com
@@ -385417,6 +385463,7 @@ tia.p01.wus.titles.sdf.mos.microsoft.com
 tia.p01.wus.titles.testtse.mos.microsoft.com
 tia.p01.wus2.titles.msit.mos.microsoft.com
 tia.p02.cpl.titles.prod.mos.microsoft.com
+tia.p02.wcu.titles.msit.mos.microsoft.com
 tia.p02.wcu.titles.prod.mos.microsoft.com
 tia.pr02.wus.titles.sdf.mos.microsoft.com
 tia.pr02.wus2.titles.testtse.mos.microsoft.com
@@ -386432,6 +386479,7 @@ titanmcp.microsoft.com
 titanmdx.corp.microsoft.com
 titannova-acstor-test.titannova.microsoft.com
 titannova-ch-test.titannova.microsoft.com
+titannova-staging.titannova.microsoft.com
 titannovach-test.geneva.keyvault.titannova.microsoft.com
 titanrenewables.sharepoint.com
 titans.live.com
@@ -396300,6 +396348,7 @@ us.mdelinux.endpoint.security.microsoft.com
 us.messaging.microsoft.com
 us.microsoft.com
 us.msit.harmony.microsoft.com
+us.npe.leeds.lens.microsoft.com
 us.npe.teams.lens.microsoft.com
 us.origin.static.glbdns.microsoft.com
 us.pipe.aria.microsoft.com

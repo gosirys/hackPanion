@@ -607,6 +607,7 @@ private.api.payments.grammarly.com
 private.grant.grammarly.io
 private.login.grammarly.com
 private.proofit.grammarly.io
+procurement-click-endpoint.pplane.grammarly.io
 prod-gnar-fridge-compact-spark.grammarly.io
 prod-gnar-fridge-index-spark.grammarly.io
 prod-gnar-gnar-ingestion-spark.grammarly.io
@@ -704,6 +705,7 @@ salomon-lab.pplane.grammarly.io
 sandbox.spellcheck.grammarly.com
 sbu.grammarly.com
 sdb.grammarly.com
+security-metrics.pplane.grammarly.io
 security.grammarly.com
 send.grammarly.com
 sensei.grammarly.com

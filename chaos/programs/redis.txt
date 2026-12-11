@@ -1353,6 +1353,7 @@ dns-api-internal.dns-api.sm-qa.qa.redislabs.com
 dns-api.k8s-dev.sm-qa.qa.redislabs.com
 dns-api.sm-qa.qa.redislabs.com
 dns01-full-test.dev-prometheus.dev.redislabs.com
+dockerhub-mirror-oss-prod.platform.dev.redislabs.com
 dockerhub-mirror-oss-staging.staging.platform.dev.redislabs.com
 dockerhub-mirror-oss-test.staging.platform.dev.redislabs.com
 dockerhub-mirror.platform.dev.redislabs.com
@@ -1447,6 +1448,7 @@ gapp-stg.redislabs.com
 gbn.cs.redislabs.com
 gcp-simulator-k8s-gcp.qa.redislabs.com
 get.redis.com
+ghcr-mirror-oss-prod.platform.dev.redislabs.com
 ghcr-mirror-oss-staging.staging.platform.dev.redislabs.com
 ghcr-mirror.platform.dev.redislabs.com
 ghcr-mirror.staging.platform.dev.redislabs.com
@@ -3043,6 +3045,7 @@ rundeck.qa.redislabs.com
 s3-build-deps-eu-central-1.dev.redislabs.com
 s3-build-deps.dev.redislabs.com
 safessh-enroll-internal.k8s-rcp.rcp-testing2.dev.redislabs.com
+safessh-enroll.redislabs.com
 sajidtest1.cs.redislabs.com
 search-service.redislabs.com
 security.redislabs.com
@@ -3092,6 +3095,7 @@ sm-mcp.k8s-psc.sm-qa.qa.redislabs.com
 sm-mcp.k8s-rcp.sm-qa.qa.redislabs.com
 sm-vault.dev.redislabs.com
 sm-vault.qa.redislabs.com
+solomon-oss-prod.platform.dev.redislabs.com
 solomon-oss-staging.staging.platform.dev.redislabs.com
 solomon-oss-test.staging.platform.dev.redislabs.com
 solomon.platform.dev.redislabs.com
@@ -4064,6 +4068,8 @@ thanos-cloud-k8s-staging.qa.redislabs.com
 thanos-grpc-cloud-k8s-staging.qa.redislabs.com
 thanos-grpc.dev-crossplane-management.dev.redislabs.com
 thanos-grpc.qa-crossplane-management.qa.redislabs.com
+thanos-grpc.report-portal-dev.dev.redislabs.com
+thanos-grpc.report-portal.dev.redislabs.com
 thanos-grpc.sm-qa.qa.redislabs.com
 thanos-grpc.staging-crossplane-management.qa.redislabs.com
 thanos.monitoring-tools.qa.redislabs.com

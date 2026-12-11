@@ -1875,6 +1875,8 @@ archiveplayback5.pat.azure.td.com
 archiving.gtdiq.api.td.com
 arconecloud.dev.registery.td.com
 arconecloud.dev.registry.td.com
+arconecloud.eng.registry.td.com
+arconecloud.registry.td.com
 arefa.dev.td.com
 arefa.dev1.td.com
 arefa.dev2.td.com
@@ -4021,6 +4023,11 @@ businesscentral.us.asp.dev1.td.com
 businesscentral.us.asp.dev3.td.com
 businesscentral.us.asp.dev4.td.com
 businesscentral.us.asp.dev5.td.com
+businesscentral.us.asp.pat1.td.com
+businesscentral.us.asp.pat2.td.com
+businesscentral.us.asp.pat3.td.com
+businesscentral.us.asp.pat4.td.com
+businesscentral.us.asp.pat5.td.com
 businesscentral.us.asp.sit1.td.com
 businesscentral.us.asp.sit2.td.com
 businesscentral.us.asp.sit3.td.com
@@ -6202,6 +6209,10 @@ dc.businesscentral.us.asp.dev1.td.com
 dc.businesscentral.us.asp.dev3.td.com
 dc.businesscentral.us.asp.dev4.td.com
 dc.businesscentral.us.asp.dev5.td.com
+dc.businesscentral.us.asp.pat1.td.com
+dc.businesscentral.us.asp.pat3.td.com
+dc.businesscentral.us.asp.pat4.td.com
+dc.businesscentral.us.asp.pat5.td.com
 dc.businesscentral.us.asp.sit1.td.com
 dc.businesscentral.us.asp.sit2.td.com
 dc.businesscentral.us.asp.sit3.td.com
@@ -6372,8 +6383,10 @@ depan06.fea.unicamp.td.com
 deperf2.gevtn.api.dev.td.com
 deperf2.ggeo.api.dev.td.com
 depositconductor.cddc.dev.azure.td.com
+depositconductor.cddc.pat.azure.td.com
 depositconductor.cddc.sit.azure.td.com
 depositconductor.cddca.dev.azure.td.com
+depositconductor.cddca.pat.azure.td.com
 depositconductor.cddca.sit.azure.td.com
 deposittermagreements-rpm.api.pat.td.com
 deposittermagreements-rpm.api.sys.td.com
@@ -9564,6 +9577,8 @@ ingress.aks-e0002-eastus2-valrs1.englab.azure.td.com
 ingress.amb.zone2.aks.dev.azure.td.com
 ingress.amb.zone2.aks.englab.azure.td.com
 ingress.azaks.zone2.aks.qa.azure.td.com
+ingress.cddc.aks.pat.azure.td.com
+ingress.cddca.aks.pat.azure.td.com
 ingress.d3040-eastus2-aks-cdpty-p1-1.dev.azure.td.com
 ingress.d3040-eastus2-aks-cdpty-p1-1.sit.azure.td.com
 ingress.d3090-centralus-aks-adjms-1.dev.azure.td.com
@@ -9590,6 +9605,10 @@ ingress.mss.zone2.aks.dev.azure.td.com
 ingress.mss.zone2.aks.pat.azure.td.com
 ingress.mvn.zone2.aks.dev.azure.td.com
 ingress.mvn.zone2.aks.englab.azure.td.com
+ingress.n4030-centralus-aks-cddc-p1-1.pat.azure.td.com
+ingress.n4030-centralus-aks-cddca-p1-1.pat.azure.td.com
+ingress.n4030-eastus2-aks-cddc-p1-1.pat.azure.td.com
+ingress.n4030-eastus2-aks-cddca-p1-1.pat.azure.td.com
 ingress.nginx.zone1.aks.pat.azure.td.com
 ingress.pcapi.zone2.aks.dev.azure.td.com
 ingress.pstnc.zone2.aks.azure.td.com
@@ -17138,6 +17157,7 @@ supernova.td.com
 survey.td.com
 swimm.dev.registry.td.com
 swimm.eng.registry.td.com
+swimm.registry.td.com
 sys.3pd.td.com
 sys.a2am.td.com
 sys.a2apayments.td.com

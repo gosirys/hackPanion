@@ -132,6 +132,7 @@ asdf.k8s.prod.us-east-1.blend.com
 asdfcert.k8s.beta.us-east-1.blend.com
 ase-blmsdn.blend.com
 ase-blprod.blend.com
+ashish.beta.blendlabs.com
 asm.beta.blendlabs.com
 asm.blendlabs.com
 assent.beta.blendlabs.com
@@ -1831,6 +1832,7 @@ kubernetes.k8s.prod.blend.com
 kwikmtg.blendlabs.com
 lakeview-dev.beta.blendlabs.com
 lakeview-test.beta.blendlabs.com
+lakeview-uat.beta.blendlabs.com
 lakeview.beta.blendlabs.com
 lakeview.blendlabs.com
 lakshmikant-test-bank.beta.blendlabs.com

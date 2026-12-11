@@ -1509,11 +1509,14 @@ gw.api.cloudinary.com
 gw.cloudinary.com
 gw.com.multicdn.cloudinary.com
 gw.com.san.cloudinary.com
+gw.console-eod4cldakita.cloudinary.com
 gw.console-eod4cldalpaca.cloudinary.com
+gw.console-eod4cldaphid.cloudinary.com
 gw.console-eod4cldautomation.cloudinary.com
 gw.console-eod4cldbamba.cloudinary.com
 gw.console-eod4cldbengal.cloudinary.com
 gw.console-eod4cldbison.cloudinary.com
+gw.console-eod4cldboa.cloudinary.com
 gw.console-eod4cldcoral.cloudinary.com
 gw.console-eod4clddog.cloudinary.com
 gw.console-eod4clddory.cloudinary.com
@@ -1541,8 +1544,10 @@ gw.console-eod4cldrat.cloudinary.com
 gw.console-eod4cldrelease.cloudinary.com
 gw.console-eod4cldsalmon.cloudinary.com
 gw.console-eod4cldsawfly.cloudinary.com
+gw.console-eod4cldsquid.cloudinary.com
 gw.console-eod4cldstag.cloudinary.com
 gw.console-eod4cldstud.cloudinary.com
+gw.console-eod4cldtomcat.cloudinary.com
 gw.console-eod4cldtoucan.cloudinary.com
 gw.console-eod4cldtuna.cloudinary.com
 gw.console-eod4cldwren.cloudinary.com
@@ -2851,6 +2856,9 @@ production-hydra-public-v2-us.cloudinary.com
 production-hydra-public-v2.cloudinary.com
 production-hydra-public.cloudinary.com
 production-insights-studio.cloudinary.com
+production-media-generation-bff.cloudinary.com
+production-media-generation-bff.console.cloudinary.com
+production-media-generation-landing.cloudinary.com
 production-media-management-bff-us-east-1.cloudinary.com
 production-media-management-bff-us.cloudinary.com
 production-media-management-bff.cloudinary.com
@@ -3338,6 +3346,7 @@ staging-hydra-public.cloudinary.com
 staging-konga-com-res.cloudinary.com
 staging-media-generation-bff.cloudinary.com
 staging-media-generation-bff.console-staging.cloudinary.com
+staging-media-generation-landing.cloudinary.com
 staging-media-management-bff-us-east-1.cloudinary.com
 staging-media-management-bff-us.cloudinary.com
 staging-media-management-bff.cloudinary.com

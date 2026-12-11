@@ -402,6 +402,8 @@ ask-uat-api.cbre.com
 ask-uat-vas-resi-api.cbre.com
 ask-uat-vas-resi.cbre.com
 ask-uat.cbre.com
+ask-vas-resi-api.cbre.com
+ask-vas-resi.cbre.com
 askawatch-test.cbre.com
 askcbre-acsummury-api-uat.cbre.com
 askcbre-acsummury-api.cbre.com
@@ -1201,7 +1203,9 @@ dev-ellisaicore.cbre.com
 dev-emailtagging.cbre.com
 dev-enterprise.serviceinsight.cbre.com
 dev-eos.cbre.com
+dev-ereg-gateway.ifmhub.cbre.com
 dev-ereg.ifmhub.cbre.com
+dev-eregistry.ifmhub.cbre.com
 dev-facilitysource.cbre.com
 dev-files.cbre.com
 dev-gateway.serviceinsight.cbre.com
@@ -3620,9 +3624,11 @@ preview-104.nonprod.cbre.com
 preview-preprod.nonprod.cbre.com
 preview-qa.nonprod.cbre.com
 preview-uat.nonprod.cbre.com
+preview.api.officeready.cbre.com
 preview.api.pjmtech.cbre.com
 preview.cbre.com
 preview.nonprod.cbre.com
+preview.officeready.cbre.com
 preview.pjmtech.cbre.com
 preview.uat.pjmtech-np.cbre.com
 preview.uatapi.pjmtech-np.cbre.com
@@ -3851,7 +3857,9 @@ qa-cmms.serviceinsight.cbre.com
 qa-cms.xc.cbre.com
 qa-dih.ifmhub.cbre.com
 qa-enterprise.serviceinsight.cbre.com
+qa-ereg-gateway.ifmhub.cbre.com
 qa-ereg.ifmhub.cbre.com
+qa-eregistry.ifmhub.cbre.com
 qa-facilitysource.cbre.com
 qa-gateway.serviceinsight.cbre.com
 qa-gw.cbreone.cbre.com
@@ -3886,6 +3894,7 @@ qa.api.templatehub.cbre.com
 qa.api.templater.cbre.com
 qa.api.user.miq.cbre.com
 qa.bff.marketiq.cbre.com
+qa.bluesky.cbre.com
 qa.brokerdashboard.cbre.com
 qa.brokerhub.cbre.com
 qa.cbre.com
@@ -3947,6 +3956,7 @@ qa2.api.property.miq.cbre.com
 qa2.api.survey.miq.cbre.com
 qa2.api.templater.cbre.com
 qa2.api.user.miq.cbre.com
+qa2.bluesky.cbre.com
 qa2.finishline.cbre.com
 qa2.gps-selfservice.cbre.com
 qa2.gpsapi.cbre.com
@@ -3981,6 +3991,7 @@ qa4.api.property.miq.cbre.com
 qa4.api.survey.miq.cbre.com
 qa4.api.templater.cbre.com
 qa4.api.user.miq.cbre.com
+qa4.bluesky.cbre.com
 qa4.media.miq.cbre.com
 qa4.miq.cbre.com
 qa4.mydeliverables.cbre.com
@@ -4959,6 +4970,7 @@ uat2.api.property.miq.cbre.com
 uat2.api.survey.miq.cbre.com
 uat2.api.templater.cbre.com
 uat2.api.user.miq.cbre.com
+uat2.bluesky.cbre.com
 uat2.das.cbre.com
 uat2.media.miq.cbre.com
 uat2.migrationlistener.miq.cbre.com
@@ -4975,6 +4987,7 @@ uat3.api.property.miq.cbre.com
 uat3.api.survey.miq.cbre.com
 uat3.api.templater.cbre.com
 uat3.api.user.miq.cbre.com
+uat3.bluesky.cbre.com
 uat3.das.cbre.com
 uat3.media.miq.cbre.com
 uat3.migrationlistener.miq.cbre.com
@@ -4991,6 +5004,7 @@ uat4.api.property.miq.cbre.com
 uat4.api.survey.miq.cbre.com
 uat4.api.templater.cbre.com
 uat4.api.user.miq.cbre.com
+uat4.bluesky.cbre.com
 uat4.media.miq.cbre.com
 uat4.miq.cbre.com
 uat4.mydeliverables.cbre.com
@@ -5108,6 +5122,7 @@ uscdcfin21.cbre.com
 uscdcfin241.cbre.com
 uscdcmix62.cbre.com
 uscdcpselk275.cbre.com
+uscdcpselk276.cbre.com
 uscdcpselk277.cbre.com
 uscdcsbc01.cbre.com
 usinsightreporting.cbre.com

@@ -14155,6 +14155,7 @@ cluster-755149a4-a78c-4.idps.intuit.com
 cluster-7583afde-4033-4.idps.intuit.com
 cluster-7587b9b8-90b2-4.idps.intuit.com
 cluster-7589e4c8-1eb4-4.idps.intuit.com
+cluster-758d9ae0-9d42-4.idps.intuit.com
 cluster-75a16de7-1712-4.idps.intuit.com
 cluster-75a9911c-fe33-4.idps.intuit.com
 cluster-75be3703-f068-4.idps.intuit.com
@@ -15676,6 +15677,7 @@ cluster-f2635cdc-26fd-4.idps.intuit.com
 cluster-f288cfbb-2d6e-4.idps.intuit.com
 cluster-f28a0587-1ec7-4.idps.intuit.com
 cluster-f2f0e6fa-e23f-4.idps.intuit.com
+cluster-f343eaf8-7b13-4.idps.intuit.com
 cluster-f349e303-8a93-4.idps.intuit.com
 cluster-f349f871-561f-4.idps.intuit.com
 cluster-f361d6b9-a401-4.idps.intuit.com
@@ -19447,6 +19449,9 @@ data-prd-dl-spok-prov-root.dngspokdlprdusw2.iks2.a.intuit.com
 data-prd-dl-spok-prov.dngspokdlprduse2.iks2.a.intuit.com
 data-prd-dl-spok-prov.dngspokdlprdusw2.iks2.a.intuit.com
 data-prd-donut2graph.dataengprdusw2.iks2.a.intuit.com
+data-prd-dpp-self-service-desired.dataengprdusw2.iks2.a.intuit.com
+data-prd-dpp-self-service-root.dataengprdusw2.iks2.a.intuit.com
+data-prd-dpp-self-service-stable.dataengprdusw2.iks2.a.intuit.com
 data-prd-dpp-self-service.dataengprdusw2.iks2.a.intuit.com
 data-prd-dppelasticsearch.dataengprduse2.iks2.a.intuit.com
 data-prd-dppelasticsearch.dataengprdusw2.iks2.a.intuit.com
@@ -25176,6 +25181,7 @@ educationcuhb.flb.intuit.com
 educatorcommunity.intuit.com
 educatorvirtualevents.intuit.com
 eduempcu.flb.intuit.com
+edulp.mkt.intuit.com
 edwardsfcu.flb.intuit.com
 eecuonlinebanking.flb.intuit.com
 eee-master.sbfs-slingshot-preprod-preprod.a.intuit.com
@@ -47232,6 +47238,7 @@ jca-qy-brm.ilb.intuit.com
 jction-83bgkt.pd.idps.a.intuit.com
 jdcu.flb.intuit.com
 jedi-alpha.intuit.com
+jedi-atom.intuit.com
 jedi-e2e.intuit.com
 jedi-ppd.intuit.com
 jeeves-dev.dev.sdm.a.intuit.com

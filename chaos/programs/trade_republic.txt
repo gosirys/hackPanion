@@ -26,6 +26,7 @@ alertmanager-eks.internal.production.traderepublic.com
 alertmanager.internal.production.traderepublic.com
 alertmanager.production.traderepublic.com
 altersvorsorgedepot.traderepublic.com
+amos-github-events.corp.traderepublic.com
 api-dev.corporate-it.traderepublic.com
 api-eks.production.traderepublic.com
 api.cartographer.internal.production.traderepublic.com
@@ -68,6 +69,7 @@ beta.claudius.traderepublic.com
 beta.family.traderepublic.com
 beta.forms.traderepublic.com
 beta.link.traderepublic.com
+beta.mtf.traderepublic.com
 beta.pro.production.traderepublic.com
 beta.pro.traderepublic.com
 bi.traderepublic.com
@@ -225,6 +227,7 @@ mlflow.data.traderepublic.com
 mobile-platform-docs.pages.traderepublic.com
 mosaic.internal.corp.traderepublic.com
 mp.traderepublic.com
+mtf.traderepublic.com
 n8n-build-check.internal.production.traderepublic.com
 n8n-build.internal.production.traderepublic.com
 n8n-burst.internal.production.traderepublic.com

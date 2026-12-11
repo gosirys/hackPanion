@@ -10650,6 +10650,7 @@ acmad-cdn.apple.com
 acmad-mdn-sh.apple.com
 acmad-sh.apple.com
 acmad.apple.com
+acmaudits.apple.com
 acmdm.apple.com
 acme-demo.corp.apple.com
 acme-etga-skuchain-stage.apple.com
@@ -10709,6 +10710,9 @@ acskldc-mdn.apple.com
 acsklmdn.apple.com
 acsp.apple.com
 acspm.apple.com
+acsurvey.apple.com
+acsurvey.mdn.sbz.apple.com
+acsurvey.prz.sbz.apple.com
 actaskforce-cp.corp.apple.com
 actaskforce-uat-cp.corp.apple.com
 actest.apple.com
@@ -18658,6 +18662,7 @@ ewfmws.apple.com
 ewfmwsmdn.apple.com
 ewm-slm-it.astra.apple.com
 ewm.astra.apple.com
+ewmwrapper-slm-uat.btp.sap.apple.com
 ewmwrapper-uat-ext.awuse1.sbz.apple.com
 ewmwrapper-uat.btp.sap.apple.com
 ex0-efax-226.apple.com
@@ -19995,6 +20000,8 @@ gr-api-apps-aeun1a.smoot.apple.com
 gr-api-apps-aeun1b.smoot.apple.com
 gr-api-apps-aeus1b.smoot.apple.com
 gr-api-apps-aeus1c.smoot.apple.com
+gr-api-apps-aeus2a.smoot.apple.com
+gr-api-apps-aeus2b.smoot.apple.com
 gr-api-apps-aeuw1a.smoot.apple.com
 gr-api-apps-aeuw1b.smoot.apple.com
 gr-api-apps-asae1a.smoot.apple.com
@@ -20023,6 +20030,8 @@ gr-api-apps-h-aeun1a.smoot.apple.com
 gr-api-apps-h-aeun1b.smoot.apple.com
 gr-api-apps-h-aeus1b.smoot.apple.com
 gr-api-apps-h-aeus1c.smoot.apple.com
+gr-api-apps-h-aeus2a.smoot.apple.com
+gr-api-apps-h-aeus2b.smoot.apple.com
 gr-api-apps-h-aeuw1a.smoot.apple.com
 gr-api-apps-h-aeuw1b.smoot.apple.com
 gr-api-apps-h-asae1a.smoot.apple.com
@@ -20082,6 +20091,8 @@ gr-api-de-aeun1a.smoot.apple.com
 gr-api-de-aeun1b.smoot.apple.com
 gr-api-de-aeus1b.smoot.apple.com
 gr-api-de-aeus1c.smoot.apple.com
+gr-api-de-aeus2a.smoot.apple.com
+gr-api-de-aeus2b.smoot.apple.com
 gr-api-de-aeuw1a.smoot.apple.com
 gr-api-de-aeuw1b.smoot.apple.com
 gr-api-de-asae1a.smoot.apple.com
@@ -20109,6 +20120,7 @@ gr-api-evs-aeun1a.smoot.apple.com
 gr-api-evs-aeun1b.smoot.apple.com
 gr-api-evs-aeus1b.smoot.apple.com
 gr-api-evs-aeus1c.smoot.apple.com
+gr-api-evs-aeus2a.smoot.apple.com
 gr-api-evs-aeuw1a.smoot.apple.com
 gr-api-evs-aeuw1b.smoot.apple.com
 gr-api-evs-asae1a.smoot.apple.com
@@ -20137,6 +20149,7 @@ gr-api-evs-stg-aeun1a.smoot.apple.com
 gr-api-evs-stg-aeun1b.smoot.apple.com
 gr-api-evs-stg-aeus1b.smoot.apple.com
 gr-api-evs-stg-aeus1c.smoot.apple.com
+gr-api-evs-stg-aeus2a.smoot.apple.com
 gr-api-evs-stg-aeuw1a.smoot.apple.com
 gr-api-evs-stg-aeuw1b.smoot.apple.com
 gr-api-evs-stg-asae1a.smoot.apple.com
@@ -20167,6 +20180,8 @@ gr-api-music-aeun1a.smoot.apple.com
 gr-api-music-aeun1b.smoot.apple.com
 gr-api-music-aeus1b.smoot.apple.com
 gr-api-music-aeus1c.smoot.apple.com
+gr-api-music-aeus2a.smoot.apple.com
+gr-api-music-aeus2b.smoot.apple.com
 gr-api-music-aeuw1a.smoot.apple.com
 gr-api-music-aeuw1b.smoot.apple.com
 gr-api-music-asae1a.smoot.apple.com
@@ -20195,6 +20210,7 @@ gr-api-music-h-aeun1a.smoot.apple.com
 gr-api-music-h-aeun1b.smoot.apple.com
 gr-api-music-h-aeus1b.smoot.apple.com
 gr-api-music-h-aeus1c.smoot.apple.com
+gr-api-music-h-aeus2a.smoot.apple.com
 gr-api-music-h-aeuw1a.smoot.apple.com
 gr-api-music-h-aeuw1b.smoot.apple.com
 gr-api-music-h-asae1a.smoot.apple.com
@@ -20224,6 +20240,7 @@ gr-api-music-r-aeun1a.smoot.apple.com
 gr-api-music-r-aeun1b.smoot.apple.com
 gr-api-music-r-aeus1b.smoot.apple.com
 gr-api-music-r-aeus1c.smoot.apple.com
+gr-api-music-r-aeus2a.smoot.apple.com
 gr-api-music-r-aeuw1a.smoot.apple.com
 gr-api-music-r-aeuw1b.smoot.apple.com
 gr-api-music-r-asae1a.smoot.apple.com
@@ -20280,6 +20297,7 @@ gr-api-sba-aeun1a.smoot.apple.com
 gr-api-sba-aeun1b.smoot.apple.com
 gr-api-sba-aeus1b.smoot.apple.com
 gr-api-sba-aeus1c.smoot.apple.com
+gr-api-sba-aeus2a.smoot.apple.com
 gr-api-sba-aeuw1a.smoot.apple.com
 gr-api-sba-aeuw1b.smoot.apple.com
 gr-api-sba-asae1a.smoot.apple.com
@@ -20309,6 +20327,7 @@ gr-api-siri-aeun1a.smoot.apple.com
 gr-api-siri-aeun1b.smoot.apple.com
 gr-api-siri-aeus1b.smoot.apple.com
 gr-api-siri-aeus1c.smoot.apple.com
+gr-api-siri-aeus2a.smoot.apple.com
 gr-api-siri-aeuw1a.smoot.apple.com
 gr-api-siri-aeuw1b.smoot.apple.com
 gr-api-siri-asae1a.smoot.apple.com
@@ -20335,6 +20354,7 @@ gr-api-siri-carry-aeun1a.smoot.apple.com
 gr-api-siri-carry-aeun1b.smoot.apple.com
 gr-api-siri-carry-aeus1b.smoot.apple.com
 gr-api-siri-carry-aeus1c.smoot.apple.com
+gr-api-siri-carry-aeus2a.smoot.apple.com
 gr-api-siri-carry-aeuw1a.smoot.apple.com
 gr-api-siri-carry-aeuw1b.smoot.apple.com
 gr-api-siri-carry-asae1a.smoot.apple.com
@@ -20364,6 +20384,7 @@ gr-api-siri-prod-aeun1a.smoot.apple.com
 gr-api-siri-prod-aeun1b.smoot.apple.com
 gr-api-siri-prod-aeus1b.smoot.apple.com
 gr-api-siri-prod-aeus1c.smoot.apple.com
+gr-api-siri-prod-aeus2a.smoot.apple.com
 gr-api-siri-prod-aeuw1a.smoot.apple.com
 gr-api-siri-prod-aeuw1b.smoot.apple.com
 gr-api-siri-prod-asae1a.smoot.apple.com
@@ -20392,6 +20413,7 @@ gr-api-sports-aeun1a.smoot.apple.com
 gr-api-sports-aeun1b.smoot.apple.com
 gr-api-sports-aeus1b.smoot.apple.com
 gr-api-sports-aeus1c.smoot.apple.com
+gr-api-sports-aeus2a.smoot.apple.com
 gr-api-sports-aeuw1a.smoot.apple.com
 gr-api-sports-aeuw1b.smoot.apple.com
 gr-api-sports-asae1a.smoot.apple.com
@@ -20421,6 +20443,7 @@ gr-api-video-aeun1a.smoot.apple.com
 gr-api-video-aeun1b.smoot.apple.com
 gr-api-video-aeus1b.smoot.apple.com
 gr-api-video-aeus1c.smoot.apple.com
+gr-api-video-aeus2a.smoot.apple.com
 gr-api-video-aeuw1a.smoot.apple.com
 gr-api-video-aeuw1b.smoot.apple.com
 gr-api-video-asae1a.smoot.apple.com
@@ -20449,6 +20472,7 @@ gr-api-video-h-aeun1a.smoot.apple.com
 gr-api-video-h-aeun1b.smoot.apple.com
 gr-api-video-h-aeus1b.smoot.apple.com
 gr-api-video-h-aeus1c.smoot.apple.com
+gr-api-video-h-aeus2a.smoot.apple.com
 gr-api-video-h-aeuw1a.smoot.apple.com
 gr-api-video-h-aeuw1b.smoot.apple.com
 gr-api-video-h-asae1a.smoot.apple.com
@@ -20479,6 +20503,7 @@ gr-api-wka-aeun1a.smoot.apple.com
 gr-api-wka-aeun1b.smoot.apple.com
 gr-api-wka-aeus1b.smoot.apple.com
 gr-api-wka-aeus1c.smoot.apple.com
+gr-api-wka-aeus2a.smoot.apple.com
 gr-api-wka-aeuw1a.smoot.apple.com
 gr-api-wka-aeuw1b.smoot.apple.com
 gr-api-wka-asae1a.smoot.apple.com
@@ -20514,6 +20539,7 @@ gr-carry-api-apps-aeun1a.smoot.apple.com
 gr-carry-api-apps-aeun1b.smoot.apple.com
 gr-carry-api-apps-aeus1b.smoot.apple.com
 gr-carry-api-apps-aeus1c.smoot.apple.com
+gr-carry-api-apps-aeus2a.smoot.apple.com
 gr-carry-api-apps-aeuw1a.smoot.apple.com
 gr-carry-api-apps-aeuw1b.smoot.apple.com
 gr-carry-api-apps-asae1a.smoot.apple.com
@@ -20543,6 +20569,7 @@ gr-carry-api-music-aeun1a.smoot.apple.com
 gr-carry-api-music-aeun1b.smoot.apple.com
 gr-carry-api-music-aeus1b.smoot.apple.com
 gr-carry-api-music-aeus1c.smoot.apple.com
+gr-carry-api-music-aeus2a.smoot.apple.com
 gr-carry-api-music-aeuw1a.smoot.apple.com
 gr-carry-api-music-aeuw1b.smoot.apple.com
 gr-carry-api-music-asae1a.smoot.apple.com
@@ -20571,6 +20598,7 @@ gr-carry-api-music-r-aeun1a.smoot.apple.com
 gr-carry-api-music-r-aeun1b.smoot.apple.com
 gr-carry-api-music-r-aeus1b.smoot.apple.com
 gr-carry-api-music-r-aeus1c.smoot.apple.com
+gr-carry-api-music-r-aeus2a.smoot.apple.com
 gr-carry-api-music-r-aeuw1a.smoot.apple.com
 gr-carry-api-music-r-aeuw1b.smoot.apple.com
 gr-carry-api-music-r-asae1a.smoot.apple.com
@@ -20601,6 +20629,7 @@ gr-carry-api-video-aeun1a.smoot.apple.com
 gr-carry-api-video-aeun1b.smoot.apple.com
 gr-carry-api-video-aeus1b.smoot.apple.com
 gr-carry-api-video-aeus1c.smoot.apple.com
+gr-carry-api-video-aeus2a.smoot.apple.com
 gr-carry-api-video-aeuw1a.smoot.apple.com
 gr-carry-api-video-aeuw1b.smoot.apple.com
 gr-carry-api-video-asae1a.smoot.apple.com
@@ -20632,6 +20661,7 @@ gr-dictionary-aeun1a.smoot.apple.com
 gr-dictionary-aeun1b.smoot.apple.com
 gr-dictionary-aeus1b.smoot.apple.com
 gr-dictionary-aeus1c.smoot.apple.com
+gr-dictionary-aeus2a.smoot.apple.com
 gr-dictionary-aeuw1a.smoot.apple.com
 gr-dictionary-aeuw1b.smoot.apple.com
 gr-dictionary-asae1a.smoot.apple.com
@@ -20658,6 +20688,7 @@ gr-dictionary-ci-aeun1a.smoot.apple.com
 gr-dictionary-ci-aeun1b.smoot.apple.com
 gr-dictionary-ci-aeus1b.smoot.apple.com
 gr-dictionary-ci-aeus1c.smoot.apple.com
+gr-dictionary-ci-aeus2a.smoot.apple.com
 gr-dictionary-ci-aeuw1a.smoot.apple.com
 gr-dictionary-ci-aeuw1b.smoot.apple.com
 gr-dictionary-ci-asae1a.smoot.apple.com
@@ -20715,6 +20746,7 @@ gr-loadtest-aeun1a.smoot.apple.com
 gr-loadtest-aeun1b.smoot.apple.com
 gr-loadtest-aeus1b.smoot.apple.com
 gr-loadtest-aeus1c.smoot.apple.com
+gr-loadtest-aeus2a.smoot.apple.com
 gr-loadtest-aeuw1a.smoot.apple.com
 gr-loadtest-aeuw1b.smoot.apple.com
 gr-loadtest-asae1a.smoot.apple.com
@@ -23691,6 +23723,7 @@ guzzoni-aeun1a.smoot.apple.com
 guzzoni-aeun1b.smoot.apple.com
 guzzoni-aeus1b.smoot.apple.com
 guzzoni-aeus1c.smoot.apple.com
+guzzoni-aeus2a.smoot.apple.com
 guzzoni-aeuw1a.smoot.apple.com
 guzzoni-aeuw1b.smoot.apple.com
 guzzoni-asae1a.smoot.apple.com
@@ -59985,6 +60018,9 @@ partnerhub.apple.com
 partnerhub3.apple.com
 partnerhubnextgen-test.apple.com
 partnerhubnextgen-test.cs.ist.apple.com
+partnerlink.msc.sbz.apple.com
+partnerlink.rno.sbz.apple.com
+partnerlink.sales.apple.com
 partnernetwork-stg.apple.com
 partnernetwork.apple.com
 partnerrelay-supplier.awusw2.spbz.apple.com

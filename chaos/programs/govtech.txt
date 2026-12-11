@@ -1330,6 +1330,7 @@ api.stg.pango.gov.sg
 api.stg.platform.wise.gov.sg
 api.stg.scout.experience.tech.gov.sg
 api.stg.sensei.gov.sg
+api.stg.services.intranet.search.gov.sg
 api.stg.services.search.gov.sg
 api.stg.services.suite.gov.sg
 api.stg.smartcompose.gov.sg
@@ -1731,6 +1732,7 @@ app.mccy.gov.sg
 app.mcys-volunteers.gov.sg
 app.mcys.gov.sg
 app.mda.gov.sg
+app.mddi.gov.sg
 app.mels.nea.gov.sg
 app.mewr.gov.sg
 app.mfa.gov.sg
@@ -1762,6 +1764,7 @@ app.osawic.mom.gov.sg
 app.paas.tech.gov.sg
 app.peb.gov.sg
 app.pep.mom.gov.sg
+app.pet-dev.mof.gov.sg
 app.picos.mfa.gov.sg
 app.pinpoint.gov.sg
 app.pmoevents.gov.sg
@@ -2072,6 +2075,7 @@ argocd.techu.lta.gov.sg
 argotestcurtis.app.optical.gov.sg
 argotestcurtis.staging.optical.gov.sg
 argus.security.internal-dev.ndi.gov.sg
+argus.security.internal-prd.ndi.gov.sg
 armnet-uat.nea.gov.sg
 armnet.nea.gov.sg
 armoury-stg.beta.gov.sg
@@ -2558,6 +2562,8 @@ beta-asc.acra.gov.sg
 beta-bpu.pub.gov.sg
 beta-dcp.sla.gov.sg
 beta-learning-moe-edu-sg-7acefa.origin.paas.tech.gov.sg
+beta-portal.siew.gov.sg
+beta-register.siew.gov.sg
 beta-staging.data.gov.sg
 beta-stg.learn.gov.sg
 beta-uat.hpb.gov.sg
@@ -4863,6 +4869,8 @@ dc.learn.gov.sg
 dc.moh.gov.sg
 dc3-dns-int.hive.gov.sg
 dc3.apex.gov.sg
+dcc-cam-dev.acra.gov.sg
+dcc-cam-uat.acra.gov.sg
 dcos.raid.gov.sg
 dcp.intranet.sla.gov.sg
 dcp.sla.gov.sg
@@ -6307,6 +6315,7 @@ eservices-shieldqa.pdpc.gov.sg
 eservices-sit.iac.gov.sg
 eservices-sit.ica.gov.sg
 eservices-sit.intranet.mom.gov.sg
+eservices-sit.intranet.sps.gov.sg
 eservices-sit.mha.gov.sg
 eservices-sit.mom.gov.sg
 eservices-sit.scdf.gov.sg
@@ -9343,6 +9352,7 @@ jtc-nec-itsm.jurongisland.gov.sg
 jtc-nec-monitoring.jurongisland.gov.sg
 jtc-nec-portal.jurongisland.gov.sg
 jtc-odp.stg.paas.sandbox.gov.sg
+jtc-others-adsl.stg.paas.sandbox.gov.sg
 jtc-others-capri.prd.paas.sandbox.gov.sg
 jtc-others-capri.stg.paas.sandbox.gov.sg
 jtc.gov.sg
@@ -10610,6 +10620,7 @@ mom-events.tst.ccube.gov.sg
 mom-fdw.id.gov.sg
 mom-gdp-workpass-integrated-system-wins.stg.paas.sandbox.gov.sg
 mom-gdt-oshd.stg.paas.sandbox.gov.sg
+mom-innovation-nexus.prd.paas.sandbox.gov.sg
 mom-innovation-nexus.stg.paas.sandbox.gov.sg
 mom.gov.sg
 momaris.app.optical.gov.sg
@@ -11651,8 +11662,11 @@ ops-h2.e01.container.stack.gov.sg
 ops.container.stack.gov.sg
 ops.e01.container.stack.gov.sg
 ops.gebiz.gov.sg
+ops.launchpad.tech.gov.sg
+ops.sit.launchpad.tech.gov.sg
 ops.stack.gov.sg
 ops.suite.gov.sg
+ops.uat.launchpad.tech.gov.sg
 ops241.raid.gov.sg
 ops2portal.sao.gov.sg
 opsargo.stack.gov.sg
@@ -12264,6 +12278,7 @@ play.isomer.gov.sg
 play.ops.suite.gov.sg
 play.techpass.suite.gov.sg
 play.techpay.suite.gov.sg
+playbooks-demo.mcp.ai.tech.gov.sg
 playbooks-mcp-nprd.mcp.ai.tech.gov.sg
 playbooks.aip.gov.sg
 playbooks.capdev.govtext.gov.sg
@@ -16089,6 +16104,7 @@ stg.docs.developer.gov.sg
 stg.docs.developer.tech.gov.sg
 stg.docs.gowhere.gov.sg
 stg.dps.tech.gov.sg
+stg.dsta.gov.sg
 stg.e01.app.gov.sg
 stg.e01.container.stack.gov.sg
 stg.ease-private.gov.sg
@@ -16105,6 +16121,7 @@ stg.estaging.emip.gov.sg
 stg.event.wise.gov.sg
 stg.experience.tech.gov.sg
 stg.ext.apply.gov.sg
+stg.external.datahive.gov.sg
 stg.fdp.gov.sg
 stg.fdp.tech.gov.sg
 stg.file.gov.sg
@@ -17488,6 +17505,7 @@ uat-bcaisps.bca.gov.sg
 uat-be.ifams.gov.sg
 uat-beta-elise.ema.gov.sg
 uat-beta.poweringlives.gov.sg
+uat-beta.siew.gov.sg
 uat-bgp.gov.sg
 uat-caie-archive.idsem.seab.gov.sg
 uat-caie-report.idsem.seab.gov.sg
@@ -18113,11 +18131,13 @@ uatncmsweb.nparks.gov.sg
 uatodr.statecourts.gov.sg
 uatone.ssnet.gov.sg
 uatpartner.msf.gov.sg
+uatportal-beta.siew.gov.sg
 uatportal.charities.gov.sg
 uatportal.siew.gov.sg
 uatppi-esurvey.singstat.gov.sg
 uatprjourney-cf.staging.optical.gov.sg
 uatprjourney.staging.optical.gov.sg
+uatregister-beta.siew.gov.sg
 uatregister.siew.gov.sg
 uatrms-internal.judiciary.gov.sg
 uatscms.mccy.gov.sg
@@ -18405,6 +18425,7 @@ visittest.pub.gov.sg
 visittestapi.pub.gov.sg
 vista-nprd.mcp.ai.tech.gov.sg
 vista-tableau-mcp-uat.singstat.gov.sg
+vista-tableau-mcp.singstat.gov.sg
 vista-uat.gov.sg
 vista.gov.sg
 vistasasrem-stg.nlb.gov.sg
@@ -19177,6 +19198,7 @@ www.appreciate.gov.sg
 www.appuat.ncss.gov.sg
 www.areyouready.gov.sg
 www.argus.security.internal-dev.ndi.gov.sg
+www.argus.security.internal-prd.ndi.gov.sg
 www.arms-msg.caas.gov.sg
 www.arms-uat.caas.gov.sg
 www.arms-uatmsg.caas.gov.sg

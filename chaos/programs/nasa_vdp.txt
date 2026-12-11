@@ -4740,6 +4740,7 @@ api.cumulus.nsidc.uat.earthdata.nasa.gov
 api.cumulus.podaac.uat.earthdata.nasa.gov
 api.cumulus.sit.earthdata.nasa.gov
 api.cumulus.uat.earthdata.nasa.gov
+api.dev-default.ronson.nmc.az.luna.nasa.gov
 api.dip-dev.amesaero.nasa.gov
 api.dip-stage.amesaero.nasa.gov
 api.dip.amesaero.nasa.gov
@@ -56300,6 +56301,7 @@ mco.arc.nasa.gov
 mcocsp-mission.grc.nasa.gov
 mcocsp.grc.nasa.gov
 mcote.arc.nasa.gov
+mcp.dev-default.ronson.nmc.az.luna.nasa.gov
 mcp.luna.dev-neluna.fast.luna.nasa.gov
 mcp.luna.staging.luna.nasa.gov
 mcp.luna.staging.staging-neluna.fast.luna.nasa.gov

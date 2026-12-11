@@ -1168,6 +1168,7 @@ api.lt-12030005.mds.tech.ec.europa.eu
 api.lt-12050004.mds.tech.ec.europa.eu
 api.lt-12070005.mds.tech.ec.europa.eu
 api.lt-12090005.mds.tech.ec.europa.eu
+api.lt-12100309.mds.tech.ec.europa.eu
 api.mediaingest.europarl.europa.eu
 api.mediaingestpp.europarl.europa.eu
 api.mr-101.dev.product-passport.ec.europa.eu
@@ -2215,10 +2216,12 @@ bzv-wsus-01.int.eppo.europa.eu
 c-0e488f8b006e.mds.tech.ec.europa.eu
 c-34e84fcab963.mds.tech.ec.europa.eu
 c-393a49e0547c.mds.tech.ec.europa.eu
+c-3fa16ac2fa12.mds.tech.ec.europa.eu
 c-4691ff1d7b64.mds.tech.ec.europa.eu
 c-50dbeed965fe.mds.tech.ec.europa.eu
 c-5389de60cd95.mds.tech.ec.europa.eu
 c-62aa0eadd5df.mds.tech.ec.europa.eu
+c-6bc2d42bbd8d.mds.tech.ec.europa.eu
 c-733eaee12232.mds.tech.ec.europa.eu
 c-833406ed3940.mds.tech.ec.europa.eu
 c-9d2b0cea5661.mds.tech.ec.europa.eu
@@ -3171,6 +3174,8 @@ confmissions.consilium.europa.eu
 conformance.cbam.ec.europa.eu
 conformance.combined-nomenclature.service.ec.europa.eu
 conformance.customs.ec.europa.eu
+conformance.e-tir.service.ec.europa.eu
+conformance.ioss-rtu.service.ec.europa.eu
 confportal-dev.efsa.europa.eu
 confportal-test.efsa.europa.eu
 confportal.efsa.europa.eu
@@ -3338,6 +3343,7 @@ cp.esm.europa.eu
 cpanel.esdc.europa.eu
 cpanel.eu-un.europa.eu
 cpki.ecb.europa.eu
+cpms2.service.ec.europa.eu
 cpoc.jrc.ec.europa.eu
 cps.a-pki.ecb.europa.eu
 cps.pki.ecb.europa.eu
@@ -4440,6 +4446,7 @@ dgdigitmds-integratio-ew1-3ec0bc.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-41533d.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-435a90.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-44e6eb.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-46fd2d.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-5b3882.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-5feae4.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-614534.mds.tech.ec.europa.eu
@@ -4461,10 +4468,12 @@ dgdigitmds-integratio-ew1-8e581b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-925a87.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-93dd67.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-97540c.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-9a8f3b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-9b36c0.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-a2005b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-a74ff5.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-afc7bf.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-b4d661.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b88b96.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-bb196e.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-ca4490.mds.tech.ec.europa.eu
@@ -4482,6 +4491,7 @@ dgdigitmds-integratio-ew1-e9ea93.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-f15a78.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-f22d2b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-f5dae8.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-f9c3ba.mds.tech.ec.europa.eu
 dgdigitmds-jardineaac-ew1-08b794.mds.tech.ec.europa.eu
 dgdigitmds-jardineaac-ew1-3f69cb.mds.tech.ec.europa.eu
 dgdigitmds-jardineaac-ew1-ff5f90.mds.tech.ec.europa.eu
@@ -5203,6 +5213,7 @@ dt-access-11030004.mds.tech.ec.europa.eu
 dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12012046.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12090815.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-access-12100004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-09051006.mds.tech.ec.europa.eu
 dt-backend-only-09070104.mds.tech.ec.europa.eu
 dt-backend-only-09071010.mds.tech.ec.europa.eu
@@ -5353,6 +5364,7 @@ dt-static-only-11010005.mds.tech.ec.europa.eu
 dt-static-only-11020005.mds.tech.ec.europa.eu
 dt-static-only-11030004.mds.tech.ec.europa.eu
 dt-static-only-12070005.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-static-only-12100004.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-09051006.mds.tech.ec.europa.eu
 dt-three-tier-09070104.mds.tech.ec.europa.eu
 dt-three-tier-09070727.mds.tech.ec.europa.eu
@@ -8700,6 +8712,7 @@ intranet.test-era.europa.eu
 intranet.test.eba.europa.eu
 investeu.europa.eu
 ioa.test-era.europa.eu
+ioss-rtu.service.ec.europa.eu
 ip-10-71-0-103.aws.cloud.tech.ec.europa.eu
 ip-cecis-ssn-prd.ec.europa.eu
 ip-dwp-star.ec.europa.eu
@@ -8917,6 +8930,7 @@ iwa.cdt.europa.eu
 ixion.imi.europa.eu
 jabber-auth.curia.europa.eu
 jade-accp.efca.europa.eu
+jade-poc.efca.europa.eu
 jade.efca.europa.eu
 james.iss.europa.eu
 jaspers.europa.eu
@@ -9470,6 +9484,8 @@ lt-12070005.mds.tech.ec.europa.eu
 lt-12090005-qa.mds.tech.ec.europa.eu
 lt-12090005.mds.tech.ec.europa.eu
 lt-12092215.mds.tech.ec.europa.eu
+lt-12100309-qa.mds.tech.ec.europa.eu
+lt-12100309.mds.tech.ec.europa.eu
 lt.audio.europarl.europa.eu
 lt.eige.europa.eu
 lt.preprod.cra-srp-pp.enisa.europa.eu
@@ -9501,6 +9517,8 @@ ltn-12070005.mds.tech.ec.europa.eu
 ltn-12090005-qa.mds.tech.ec.europa.eu
 ltn-12090005.mds.tech.ec.europa.eu
 ltn-12092216.mds.tech.ec.europa.eu
+ltn-12100310-qa.mds.tech.ec.europa.eu
+ltn-12100310.mds.tech.ec.europa.eu
 lu-fiu-demo.europol.europa.eu
 lu.fiu-demo.europol.europa.eu
 lu.preprod.cra-srp-pp.enisa.europa.eu
@@ -11441,6 +11459,7 @@ portainer.broker.iaas-paas.ec.europa.eu
 portainer.sam.broker.iaas-paas.ec.europa.eu
 portal-a.dataviz.ecb.europa.eu
 portal-encr.jrc.ec.europa.eu
+portal-nra.poc.srb.europa.eu
 portal-pp.emsa.europa.eu
 portal-retirees.consilium.europa.eu
 portal-stg.digital.euro.ecb.europa.eu
@@ -12357,6 +12376,7 @@ reports1.ecdc.europa.eu
 repos.ep-foundry-cloud.europarl.europa.eu
 repository-test.ema.europa.eu
 repository.ema.europa.eu
+repository.lab.product-passport.ec.europa.eu
 representation.ec.europa.eu
 representative-actions-collaboration.ec.europa.eu
 research-and-innovation.ec.europa.eu

@@ -206,6 +206,7 @@ aia-nonprd.hca.azure.epmc-stc.projects.epam.com
 aia-test-dial-admin.hca.azure.epmc-stc.projects.epam.com
 aiautomation-aiiatestingindia.epm-ease.projects.epam.com
 aib.se-hpc.projects.epam.com
+aice.lab.epam.com
 aida.aione.lab.epam.com
 aida.dial-demo.lab.epam.com
 aig.lab.epam.com
@@ -3949,6 +3950,7 @@ game-talk.data-gamer.lab.epam.com
 game-test.epm-bpmg.projects.epam.com
 garage.epam.com
 garage.lab.epam.com
+garden-hello.greenhouse.lab.epam.com
 gate.agfdevel-spinnaker.epm-gcp.projects.epam.com
 gate.agfdevel-spinnaker.stage.epm-gcp.projects.epam.com
 gate.mgmt-spinnaker.stage.epm-gcp.projects.epam.com
@@ -4331,6 +4333,7 @@ in.peoplecentral.peoplecentral.epam.com
 in.stg-people.epm-dce.projects.epam.com
 in.stg-people.epm-pcp.projects.epam.com
 in.time.epam.com
+inbox.sap.epam.com
 india-pilot-v2.greenhouse.lab.epam.com
 india-pilot.greenhouse.lab.epam.com
 indigo-eln-dev.test.lifescience.opensource.epam.com
@@ -5298,6 +5301,7 @@ mskrsi.msk-rsi2.projects.epam.com
 msnctrl.greenhouse.lab.epam.com
 msrv.lab.epam.com
 mssql.pol-dev.projects.epam.com
+mstasks-mcp-dev.epm-ppa.epam.com
 mstd-ai-academy.greenhouse.lab.epam.com
 msteams-bridge.zabbix.epam.com
 mstools-stage.epm-mnsp.projects.epam.com
@@ -5569,6 +5573,7 @@ opensearch-v6-503.aws.radar.stage.epam.com
 opensearch-v6-504.aws.radar.stage.epam.com
 opensearch-v6-505.aws.radar.stage.epam.com
 opensearch-v6-506.aws.radar.stage.epam.com
+opensearch-v6-507.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -5636,6 +5641,7 @@ opensearch-v6-627.aws.radar.epam.com
 opensearch-v6-628.aws.radar.epam.com
 opensearch-v6-629.aws.radar.epam.com
 opensearch-v6-630.aws.radar.epam.com
+opensearch-v6-631.aws.radar.epam.com
 opensearch-vtest.aws.radar.stage.epam.com
 opensearch.dev.epm-scld.projects.epam.com
 opensearch.etl-latest-test.aws.radar.stage.epam.com
@@ -5646,6 +5652,7 @@ opensearch.nonprod.infra.radar.epam.com
 openshift.epam-by2.mrcr-anfe.projects.epam.com
 opensource.epam.com
 opportunities.epam.com
+ops-knowledge.greenhouse.lab.epam.com
 opsbot.lab.epam.com
 opswat-cloudflare.epm-ssys.projects.epam.com
 opswat.test.epm-isrd.projects.epam.com

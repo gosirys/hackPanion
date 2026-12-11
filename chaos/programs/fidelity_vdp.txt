@@ -844,6 +844,7 @@ akamai.simulation.fidelity.com
 akamai.supplier.iws.fidelity.com
 akamai.sys.fidelity.com
 akamai.sysnonprod.fidelity.com
+akamai.telemetryxq1.fidelity.com
 akamai.testingautomation.fidelity.com
 akamai.testingpmcode.fidelity.com
 akamai.testqualtrics.fidelity.com
@@ -11488,6 +11489,7 @@ pr130.referrals.aw143.c.fidelity.com
 pr131.api.integrations-service.aw143.c.fidelity.com
 pr131.api.lookalike-service.aw143.c.fidelity.com
 pr131.api.marketplace.aw143.c.fidelity.com
+pr131.api.scruffy-service.aw144.c.fidelity.com
 pr131.internal.api.lookalike-service.aw143.c.fidelity.com
 pr131.internal.api.marketplace.aw143.c.fidelity.com
 pr131.internal.metrics.aw143.c.fidelity.com
@@ -12122,6 +12124,7 @@ pr28.api.referrals.aw143.c.fidelity.com
 pr28.ingestion.dev.aw177.c.fidelity.com
 pr28.internal.api.marketplace.aw143.c.fidelity.com
 pr28.internal.api.referrals.aw143.c.fidelity.com
+pr28.internal.identity.aw143.c.fidelity.com
 pr280-partner.aw143.c.fidelity.com
 pr280.api.marketplace.aw143.c.fidelity.com
 pr280.internal.api.marketplace.aw143.c.fidelity.com
@@ -12221,6 +12224,7 @@ pr290-partner.aw143.c.fidelity.com
 pr290.api.marketplace.aw143.c.fidelity.com
 pr290.internal.api.marketplace.aw143.c.fidelity.com
 pr2900.flywheel-web.aw143.c.fidelity.com
+pr2903.flywheel-web.aw143.c.fidelity.com
 pr291-partner.aw143.c.fidelity.com
 pr291.api.marketplace.aw143.c.fidelity.com
 pr291.internal.api.marketplace.aw143.c.fidelity.com
