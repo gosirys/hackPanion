@@ -4719,6 +4719,7 @@ api.qa.pulse.nokia.com
 api.refocus.nokia.com
 api.sit.nokia.com
 api.stable.locate.nokia.com
+api.stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com
 api.staging.digital-assistant.nokia.com
 api.staging.juniper.nokia.com
 api.staging.mosh.nokia.com
@@ -5513,6 +5514,7 @@ auth.narlat.wifi.nokia.com
 auth.nokia.com
 auth.psgcplab.corteca.nokia.com
 auth.sim.ni.nokia.com
+auth.stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com
 auth.west.us.dac.nokia.com
 authsb1.hosting.nokia.com
 auto.asslc.110.nokia.com
@@ -10180,6 +10182,7 @@ energy.tigohoni.g002.saas.nokia.com
 energy.tmobile.g002.saas.nokia.com
 enigma.ext.nokia.com
 enovia-nispace-dev2.ext.net.nokia.com
+enoviaportal.int.net.nokia.com
 enterprise-qa.ext.net.nokia.com
 enterpriseenrollment.mdm.nokia.com
 enterpriseenrollment.nokia.com
@@ -12177,6 +12180,7 @@ grafana.shon30.ice.dev.software.nokia.com
 grafana.shon40.ice.dev.software.nokia.com
 grafana.shonmgmt1.ice.dev.software.nokia.com
 grafana.shonmgmt2.ice.dev.software.nokia.com
+grafana.stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com
 grafana.techshon10.eu.dev.software.nokia.com
 grafana.techshon20.eu.dev.software.nokia.com
 grafana.techshon30.eu.dev.software.nokia.com
@@ -12754,6 +12758,7 @@ hesrv38ntc.ntc.nokia.com
 hewnt01ntc.ntc.nokia.com
 hf62dpnq.isim.saas.nokia.com
 hg.int.net.nokia.com
+hgic.fn-esp-ext-stage.ext.net.nokia.com
 hgic.prod-1.ext.net.nokia.com
 hie1.saas.nokia.com
 hint.nokia.com
@@ -13319,6 +13324,7 @@ industryanalysts.qa.nokia.com
 industryanalysts.stage.nokia.com
 industryanalysts.www.nokia.com
 inference.hgic.prod-1.ext.net.nokia.com
+inference.stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com
 info.networks.nokia.com
 info.publish.nokia.com
 info.thor.nokia.com
@@ -23043,6 +23049,7 @@ st.saas.nokia.com
 st1.saas.nokia.com
 sta00000001.us100.dev.software.nokia.com
 stable.venues.locate.nokia.com
+stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com
 stage-publish.networks.nokia.com
 stage-www.networks.nokia.com
 stage.ai.nokia.com

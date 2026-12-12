@@ -353,6 +353,7 @@ consumer-app-firehose-http-sink.gopayapi.com
 consumer-app.infra-and-safety.team.integration-gwk.gopayapi.com
 consumer-app.infra-and-safety.team.sandbox-gwk.gopayapi.com
 consumer-app.mobile-platform.team.aura-games-stg.gopayapi.com
+consumer-app.mobile-platform.team.gopay-quiz-stg.gopayapi.com
 consumer-app.mobile-platform.team.soundbox-gfma-stg.gopayapi.com
 consumer-app.mobile-platform.team.soundbox-stg.gopayapi.com
 coughing-starbender.gopayapi.com
@@ -568,6 +569,7 @@ gopay-portal-staging.gopayapi.com
 gopay-portal-staging.internal.gopayapi.com
 gopay-portal.gopayapi.com
 gopay-portal.internal.gopayapi.com
+gopay-quiz-stg.gopayapi.com
 gopay-referral-service.gopayapi.com
 gopay-support-board-test.gopayapi.com
 gopay-support-board.gopayapi.com
@@ -1141,6 +1143,7 @@ merchant-adapter-gateway1.staging.gopayapi.com
 merchant-api-staging.findaya.co.id
 merchant-api.findaya.co.id
 merchant-emoney.production.gopayapi.com
+merchant-emoney.staging.gopayapi.com
 merchant-partner-adapter-gateway1.gopayapi.com
 merchant-partner-adapter-gateway1.sandbox.gopayapi.com
 merchant-partner-adapter-gateway1.staging.gopayapi.com
@@ -1336,6 +1339,7 @@ mweb.alpha.gopayapi.com
 mweb.gopayapi.com
 mweb.integration.gopayapi.com
 mweb.sandbox.gopayapi.com
+mweb1.integration.gopayapi.com
 my-first-domain.testd.gopayapi.com
 my-public-domain-test.gopayapi.com
 my-test-subdomain-public-review-3.gopayapi.com
@@ -1817,6 +1821,7 @@ user-spend.transfers.team.mweb.alpha.gopayapi.com
 user-spend.transfers.team.mweb.gopayapi.com
 user-spend.transfers.team.mweb.integration.gopayapi.com
 user-spend.transfers.team.mweb.sandbox.gopayapi.com
+user-spend.transfers.team.mweb1.integration.gopayapi.com
 validate-steps.gopayapi.com
 vanguard-firehose-b.gopayapi.com
 vanguard-firehose-ip-staging.gopayapi.com

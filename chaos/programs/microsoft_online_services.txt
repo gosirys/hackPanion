@@ -35266,6 +35266,7 @@ amhp.rendering.glbdns.microsoft.com
 amhp.rendering.glbdns2.microsoft.com
 amhpianosltd-my.sharepoint.com
 amhpianosltd.sharepoint.com
+ami-wcus.stg.fabric.prisma.microsoft.com
 ami.cloud-dev.defender.microsoft.com
 amiamoincristo.spaces.live.com
 amiaowu.spaces.live.com
@@ -37513,6 +37514,7 @@ ap.mtm.microsoft.com
 ap.ppe.classroom.microsoft.com
 ap.ppe.leeds.lens.microsoft.com
 ap.rewards-out.prod.blr.microsoft.com
+ap.transfer.ppe.leeds.lens.microsoft.com
 ap01.manage.microsoft.com
 ap01.mtm.microsoft.com
 ap01.sfb2019lss.rtmp.selfhost.corp.microsoft.com
@@ -38064,6 +38066,8 @@ api-r0.uaen.avdarmprovider.wvd.microsoft.com
 api-r0.uaen.avdbroker.wvd.microsoft.com
 api-r0.uks.avdarmprovider.wvd.microsoft.com
 api-r0.uks.avdbroker.wvd.microsoft.com
+api-r0.ukw.avdarmprovider.wvd.microsoft.com
+api-r0.ukw.avdbroker.wvd.microsoft.com
 api-r0.wcus.avdarmprovider.wvd.microsoft.com
 api-r0.wcus.avdarmprovider.wvdselfhost.microsoft.com
 api-r0.wcus.avdbroker.wvd.microsoft.com
@@ -38123,6 +38127,7 @@ api-r1.sywus3.avdbroker.wvdselfhost.microsoft.com
 api-r1.uaec.avdbroker.wvd.microsoft.com
 api-r1.uaen.avdbroker.wvd.microsoft.com
 api-r1.uks.avdbroker.wvd.microsoft.com
+api-r1.ukw.avdbroker.wvd.microsoft.com
 api-r1.wcus.avdbroker.wvd.microsoft.com
 api-r1.wcus.avdbroker.wvdselfhost.microsoft.com
 api-r1.weu.avdbroker.wvd.microsoft.com
@@ -129005,6 +129010,7 @@ br.leeds.lens.microsoft.com
 br.ppe.classroom.microsoft.com
 br.ppe.leeds.lens.microsoft.com
 br.sharepoint.com
+br.transfer.ppe.leeds.lens.microsoft.com
 br1.sharepoint.com
 br1002dl50ed1a.002d.dedicated.lync.com
 br1002dl50me01.002d.dedicated.lync.com
@@ -132795,6 +132801,7 @@ ca.ppe.leeds.lens.microsoft.com
 ca.ppe.ocpcms.microsoft.com
 ca.prod.ocpcms.microsoft.com
 ca.sharepoint.com
+ca.transfer.ppe.leeds.lens.microsoft.com
 ca3-arr.officeapps.live.com
 ca3-rtc.officeapps.live.com
 ca365.sharepoint.com
@@ -139790,6 +139797,7 @@ ch.ppe.leeds.lens.microsoft.com
 ch.scanner.microsoft.com
 ch.sharepoint.com
 ch.surface.managementservices.microsoft.com
+ch.transfer.ppe.leeds.lens.microsoft.com
 ch0caho1ic.spaces.live.com
 ch0pr03ca0093.outlook.office365.com
 ch0pr03ca0183.outlook.office365.com
@@ -201054,6 +201062,7 @@ dev.corp.telemetry.escalationmanager.microsoft.com
 dev.cortana.office.com
 dev.cortex.microsoft.com
 dev.cosmos.aadmtq.microsoft.com
+dev.cpcompete.microsoft.com
 dev.create.oasis.microsoft.com
 dev.credentials.microsoft.com
 dev.cseowvd.microsoft.com
@@ -201206,6 +201215,7 @@ dev.marketplace.intelgraph.microsoft.com
 dev.mbspartner.microsoft.com
 dev.mcp.engopscenter.microsoft.com
 dev.mcp.purview.microsoft.com
+dev.mct.microsoft.com
 dev.mdaas.microsoft.com
 dev.me.cascadeauth.microsoft.com
 dev.measurement-internal.microsoft.com
@@ -218074,6 +218084,7 @@ eu.tippnrtdlpservice.teams.microsoft.com
 eu.tippreceiversvc.teams.microsoft.com
 eu.tr.skype.com
 eu.tr.teams.microsoft.com
+eu.transfer.ppe.leeds.lens.microsoft.com
 eu.turn.skype.com
 eu.turn.teams.microsoft.com
 eu.visualsupport.microsoft.com
@@ -222208,6 +222219,7 @@ fasttrackipaapi.microsoft.com
 fasttrackiq-mcp.microsoft.com
 fasttrackiq-uat.microsoft.com
 fasttrackiq.microsoft.com
+fasttrackmetadata.microsoft.com
 fasttracktcicom-my.sharepoint.com
 fasttracktcicom.sharepoint.com
 fastweb365-my.sharepoint.com
@@ -226965,6 +226977,7 @@ fr.ppe.leeds.lens.microsoft.com
 fr.sharepoint.com
 fr.storagecdn.actions.office365.com
 fr.teams.microsoft.com
+fr.transfer.ppe.leeds.lens.microsoft.com
 fr000880.spaces.live.com
 fr0p281ca0210.outlook.office365.com
 fr1-direct-ip.office.com
@@ -249316,6 +249329,7 @@ in.storagecdn.actions.office365.com
 in.storagecdn.edog.actions.office365.com
 in.storagecdn.int.actions.office365.com
 in.surface.managementservices.microsoft.com
+in.transfer.ppe.leeds.lens.microsoft.com
 in01.discovery.dm.microsoft.com
 in02.discovery.dm.microsoft.com
 in2concrete.sharepoint.com
@@ -274014,6 +274028,7 @@ lobolemes.spaces.live.com
 lobonethh.spaces.live.com
 loboselche.spaces.live.com
 lobosvd.sharepoint.com
+lobster.motehub.microsoft.com
 loc.cmspreview.wpswebx.glbdns2.microsoft.com
 loc.microsoft.com
 locachica-bdx.spaces.live.com
@@ -286438,6 +286453,7 @@ marialds.spaces.live.com
 marialidades.spaces.live.com
 marialopesandrade2.spaces.live.com
 marialuisa19-04-90.spaces.live.com
+mariam-testing-2.myworkspace.microsoft.com
 mariamadre.spaces.live.com
 mariamartinmencia.spaces.live.com
 mariamassa.spaces.live.com
@@ -288970,6 +288986,7 @@ mckpk-my.sharepoint.com
 mckpk.sharepoint.com
 mckpmatchingbkp.jarvistx.microsoft.com
 mckprealtime.microsoft.com
+mcl-d45a112e402da40432a6f134bf53e0b7.myworkspace.microsoft.com
 mcl-fw-dev.myworkspace.microsoft.com
 mcl-fw-pa.myworkspace.microsoft.com
 mcl168.spaces.live.com
@@ -289357,6 +289374,7 @@ mcp.hits-uat.microsoft.com
 mcp.hits.microsoft.com
 mcp.juno.microsoft.com
 mcp.microsoft.com
+mcp.p01.eus.titles.sdf.mos.microsoft.com
 mcp.p01.wus2.titles.testtse.mos.microsoft.com
 mcp.partners.extranet.microsoft.com
 mcp.ppe.cybertrack.microsoft.com
@@ -289373,6 +289391,7 @@ mcp.reltrack.microsoft.com
 mcp.revenue.fp.commerce.microsoft.com
 mcp.riskregister-dev.microsoft.com
 mcp.sdf.guardianai.microsoft.com
+mcp.sdf.mos.microsoft.com
 mcp.shopperservice-canary.microsoft.com
 mcp.shopperservice.microsoft.com
 mcp.sit.mscert.microsoft.com
@@ -304037,6 +304056,7 @@ mx.ppe.datatransfer.microsoft.com
 mx.ppe.leeds.lens.microsoft.com
 mx.sharepoint.com
 mx.skydrive.live.com
+mx.transfer.ppe.leeds.lens.microsoft.com
 mx0-covid19.live.com
 mx0-out.yammer.com
 mx0.sharepoint.com
@@ -332464,6 +332484,7 @@ prezio88.spaces.live.com
 preziosefollie.spaces.live.com
 prf01.int.cpcgateway.windows365.microsoft.com
 prfairagricultural.spaces.live.com
+prflow.motehub.microsoft.com
 prg-netem-poc.corp.microsoft.com
 prg-prdhlb01a.mfg.selfhost.corp.microsoft.com
 prg-prdhlb01b.mfg.selfhost.corp.microsoft.com
@@ -391983,6 +392004,8 @@ tusredrwep52e1.rotortest.microsoft.com
 tusredrwep52e2.network.microsoft.com
 tusredrwep52e2.rotortest.microsoft.com
 tusredrwep52v3.network.microsoft.com
+tusredrwep54s1.network.microsoft.com
+tusredrwep54s2.network.microsoft.com
 tusredrwer7201.network.microsoft.com
 tusredrwercp61.corp.microsoft.com
 tusredrwercp62.corp.microsoft.com
@@ -392831,6 +392854,7 @@ uat.mbspartner.microsoft.com
 uat.mcapsstart.microsoft.com
 uat.mcp.cisograph.microsoft.com
 uat.mcp.events.microsoft.com
+uat.mct.microsoft.com
 uat.microsoft.com
 uat.msapprovals.microsoft.com
 uat.mscert.microsoft.com
@@ -393866,6 +393890,7 @@ uk.test.daas.microsoft.com
 uk.tip0.rpadminssl.flow.microsoft.com
 uk.tip0.rpssl.flow.microsoft.com
 uk.tip1.flow.microsoft.com
+uk.transfer.ppe.leeds.lens.microsoft.com
 uk.webfolders.partners.extranet.microsoft.com
 uk1.prod.dex.microsoft.com
 uk2.sharepoint.com
@@ -396382,6 +396407,8 @@ us.tip2.flow.microsoft.com
 us.tip2.powerquery.microsoft.com
 us.tippnrtdlpservice.teams.microsoft.com
 us.tippreceiversvc.teams.microsoft.com
+us.transfer.npe.leeds.lens.microsoft.com
+us.transfer.ppe.leeds.lens.microsoft.com
 us.treasury-department.live.com
 us.vortex-win.data.microsoft.com
 us.whiteboard.microsoft.com
@@ -399544,6 +399571,10 @@ vdabcampus-my.sharepoint.com
 vdabcampus.sharepoint.com
 vdachina.sharepoint.com
 vdalpogetti.live.com
+vdapi-ppe-app.corp.microsoft.com
+vdapi-ppe-cus-app-staging.corp.microsoft.com
+vdapi-ppe-cus-app.corp.microsoft.com
+vdapi-ppe-eus2-app-staging.corp.microsoft.com
 vdbilt.sharepoint.com
 vdbos.sharepoint.com
 vdconline-my.sharepoint.com

@@ -561,6 +561,7 @@ grafana-external.quera-part-awsue1.quera.streaming.datastax.com
 grafana-external.quera-prod-awsue1.quera.streaming.datastax.com
 grafana-prod.metrics.infra.datastax.com
 grafana-test.metrics.infra.datastax.com
+grafana-traefik.bellburnell.dev.streaming.datastax.com
 grafana-vma.dev.cloud-tools.datastax.com
 grafana-vma.prod.cloud-tools.datastax.com
 grafana-vma.test.cloud-tools.datastax.com

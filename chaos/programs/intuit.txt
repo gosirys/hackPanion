@@ -2799,6 +2799,7 @@ airewokmigration-service.techpiprdusw2.iks2.a.intuit.com
 airis.intuit.com
 airloop-control-plane--0272324.ippaasprodusw2.iks2.a.intuit.com
 airloop1-qal-test-custom-ingress.ippaasppdusw2.iks2.a.intuit.com
+airloop2-qal-test-custom-ingress.ippaasppdusw2.iks2.a.intuit.com
 airmig-delme09-svcplatdev.ipmsaasprodusw2.iks2.a.intuit.com
 airmig-delme11-svcplatdev.devpmsaasprdusw2.iks2.a.intuit.com
 airmigrationsampleas-7615233.devpmsaasprdusw2.iks2.a.intuit.com
@@ -6898,6 +6899,7 @@ bff.a.intuit.com
 bff.prd.a.intuit.com
 bfgfcu.flb.intuit.com
 bfqmr-tsheets.sandbox.tsheetsprdusw2.iks2.a.intuit.com
+bfrj-agent-logs.ibp100.a.intuit.com
 bg.e1.prd.lvdc.intuit.com
 bg.e1.prd.qydc.intuit.com
 bg.e2.prd.qydc.intuit.com
@@ -12953,6 +12955,7 @@ cluster-18a42cc0-ec73-4.idps.intuit.com
 cluster-18c8a1a7-3ddd-4.idps.intuit.com
 cluster-18f0e96d-ad64-4.idps.intuit.com
 cluster-18ffa785-6ebc-4.idps.intuit.com
+cluster-1921dfa6-fe87-4.idps.intuit.com
 cluster-1933cf8a-3d98-4.idps.intuit.com
 cluster-19623c43-d300-4.idps.intuit.com
 cluster-198407c5-9bfc-4.idps.intuit.com
@@ -13439,6 +13442,7 @@ cluster-3feda04f-9680-4.idps.intuit.com
 cluster-3fef75e3-00a4-4.idps.intuit.com
 cluster-3ff39d33-1989-4.idps.intuit.com
 cluster-3ff753dc-e03e-4.idps.intuit.com
+cluster-3ffa2fd9-a349-4.idps.intuit.com
 cluster-3fff264f-1300-4.idps.intuit.com
 cluster-4.idps.intuit.com
 cluster-401e4195-8344-4.idps.intuit.com
@@ -14251,6 +14255,7 @@ cluster-7c3b4ad0-c393-4.idps.intuit.com
 cluster-7c40a221-f90b-4.idps.intuit.com
 cluster-7c7b58c3-17f1-4.idps.intuit.com
 cluster-7cb0276d-bf3c-4.idps.intuit.com
+cluster-7cb06724-d690-4.idps.intuit.com
 cluster-7ce6aaab-70c1-4.idps.intuit.com
 cluster-7cf3da3b-49a8-4.idps.intuit.com
 cluster-7d50f226-c0f0-4.idps.intuit.com
@@ -19505,6 +19510,7 @@ data-processingpt-prd-streamtohiveservice.dataengprdusw2.iks2.a.intuit.com
 data-processingpt-prd1-instru-jedi-api.dataengprduse2.iks2.a.intuit.com
 data-processingpt-prd1-instru-jedi-api.dataengprdusw2.iks2.a.intuit.com
 data-processingpt-stg-idp-policy-management.data-platform-prod-usw2.iks.a.intuit.com
+data-processingpt-stg-instru-jedi-api.dataengprduse2.iks2.a.intuit.com
 data-processingpt-stg-streamtohiveservice.data-platform-prod-usw2.iks.a.intuit.com
 data-processingpt-stg-streamtohiveservice.dataengprdusw2.iks2.a.intuit.com
 data-product-automation-data.data-pfm-usw2-prd.iks.a.intuit.com
@@ -26070,6 +26076,7 @@ embedded-partner-platformops.sbgcompprdusw2.iks2.a.intuit.com
 embeddedtax-prd-chime-ams.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-chime-ams.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-partner-identity-test-svc.cgtax2prdusw2.iks2.a.intuit.com
+embeddedtax-prd-partner-tax-data-mgr.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-data-mgr.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-prd-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
@@ -52258,6 +52265,7 @@ mophie.intuit.com
 mordor.kaos.a.intuit.com
 mos-preprod.a.intuit.com
 mos-prod.a.intuit.com
+mosaic-collab-editor-reporting.sbgcompprdusw2.iks2.a.intuit.com
 mosaic.intuit.com
 mosdi-conversati.sandbox.convoprdusw2.iks2.a.intuit.com
 motionfcuonline.flb.intuit.com
@@ -56040,6 +56048,7 @@ partner-supply-proc-practiceop.vepprdusw2.iks2.a.intuit.com
 partner-support-portal-fdp.fdpprdusw2.iks2.a.intuit.com
 partner-support-portal-fdp.ifdp-prod-usw2.iks.a.intuit.com
 partner-tank.perf.a.intuit.com
+partner-tax-data-mgr-ttappfound.cgtax2prduse2.iks2.a.intuit.com
 partner-tax-data-mgr-ttappfound.cgtax2prdusw2.iks2.a.intuit.com
 partner-tax-service-ttappfound.cgtax2prduse2.iks2.a.intuit.com
 partner-tax-service-ttappfound.cgtax2prdusw2.iks2.a.intuit.com
@@ -64792,6 +64801,7 @@ promoter.argopromoteprdusw2.iks2.a.intuit.com
 promotion-react-test.a.intuit.com
 promotionengine.intuitmarket.e2e.a.intuit.com
 promotionengine.intuitmarket.e2e.intuit.com
+promotions-e2e.a.intuit.com
 promotions.a.intuit.com
 promotions.intuitmarket.intuit.com
 promptfoo-e2e.a.intuit.com
@@ -65344,6 +65354,7 @@ publickey.ssh-e2e.a.intuit.com
 publickey.ssh-e2e.intuit.com
 publickey.ssh.a.intuit.com
 publickey.ssh.intuit.com
+publicpolicy-test1.intuit.com
 publicpolicy-test2.intuit.com
 publicpolicy.intuit.com
 publicsector.intuit.com
@@ -70818,6 +70829,7 @@ reporting-sharing-cff-data-pipeline-c360-usw2-prd-prd.ip-dl-spok-prod-usw2.iks.a
 reporting-sharing-prd-cff-svc.techaiprdusw2.iks2.a.intuit.com
 reporting-sharing-prd-dashboard-analytics.sbgqboprodusw2.iks2.a.intuit.com
 reporting-sharing-prd-kaleidoscope.sbgqboprodusw2.iks2.a.intuit.com
+reporting-sharing-prd-mosaic-collab-editor.sbgcompprdusw2.iks2.a.intuit.com
 reporting-sharing-prd-shardify-mgr-testing.sbgqboprodusw2.iks2.a.intuit.com
 reporting-sharing-prd-shardify-sbgcomp.sbgcompprdusw2.iks2.a.intuit.com
 reporting-sharing-prd-tax-error-checker.sbgqboprodusw2.iks2.a.intuit.com
@@ -83266,6 +83278,7 @@ taleo.intuit.com
 taleocareer.intuit.com
 taleoqa.intuit.com
 talk.mailchimp.com
+tally.intuit.com
 talon-adv.kaos.a.intuit.com
 talon-dev.kaos.a.intuit.com
 tals-playground-f1syyc.pd.idps.a.intuit.com
@@ -101119,6 +101132,7 @@ zoltar-service-intlgntsys.data-sgmnt-prod.iks.a.intuit.com
 zoltar-service-intlgntsys.growthprdapse2.iks2.a.intuit.com
 zoltar-service-intlgntsys.growthprduse2.iks2.a.intuit.com
 zoltar-service-intlgntsys.growthprdusw2.iks2.a.intuit.com
+zonetest-e2e.eventbusgw.a.intuit.com
 zoom-demote-script-iks-infrabase.t4iprdusw2.iks2.a.intuit.com
 zoom-webhook-sandbox.t4iprdusw2.iks2.a.intuit.com
 zootest1-deleteme-sandbox.paas-prod-east2.iks.a.intuit.com

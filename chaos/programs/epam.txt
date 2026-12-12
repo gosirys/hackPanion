@@ -7443,6 +7443,7 @@ system-qa-people.epm-pcp.projects.epam.com
 system-stg-people.epm-pcp.projects.epam.com
 system.alshaya.telescopeai.com
 system.altrata.telescopeai.com
+system.delivery.epam.com
 system.demo.delivery.epam.com
 system.epm-pcp-anthos-dev.eu.gcp.cloudapp.epam.com
 system.estimator.epam.com
@@ -8001,6 +8002,7 @@ wca-feedback-test.greenhouse.lab.epam.com
 wca-feedback-worker-test.greenhouse.lab.epam.com
 wca-feedback-worker.greenhouse.lab.epam.com
 wca-feedback.greenhouse.lab.epam.com
+wca-mcp.greenhouse.lab.epam.com
 wca-ops-tool.greenhouse.lab.epam.com
 wca-to.greenhouse.lab.epam.com
 wcmsq.epam.com

@@ -1987,6 +1987,7 @@ pitp.capitalfm.com
 pki.global.com
 plan-creation-service.dev.selfservice.global.com
 plan-creation-service.preprod.selfservice.global.com
+plan-creation-service.prod.selfservice.global.com
 plan-creation-service.qa.selfservice.global.com
 platform-test-20241002.dev.ctf.global.com
 platform.jenkins.shared.global.com
@@ -2343,6 +2344,7 @@ speedtest.global.com
 spike.global.com
 splash.dev.gdata.global.com
 splash.prod.gdata.global.com
+spring-boot-admin.ui-dev.audio.dax.global.com
 ssl.bigtop40.com
 ssl.capitalfm.com
 ssl.capitalxtra.com

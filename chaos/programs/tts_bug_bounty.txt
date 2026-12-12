@@ -3250,6 +3250,7 @@ docs.18f.gov
 docs.app.cloud.gov
 docs.cloud.gov
 docs.external-domains-production.cloud.gov
+docs.fcs.gsa.gov
 docs.fleet-dev.fcs.gsa.gov
 docs.fleet-stg.fcs.gsa.gov
 docs.fleet-test.fcs.gsa.gov
@@ -3921,6 +3922,7 @@ fcp-dev.gsa.gov
 fcp-test.gsa.gov
 fcp-training.gsa.gov
 fcs-erm-dev.development.fcs.gsa.gov
+fcs.gsa.gov
 fcsm.sites.usa.gov
 fcsm.sitesusa.app.cloud.gov
 fda1.sites.infr.search.usa.gov
@@ -73380,6 +73382,7 @@ portal.diagrams.fr.cloud.gov
 portal.dm.login.gov
 portal.eos.gsa.gov
 portal.fas.gsa.gov
+portal.fcs.gsa.gov
 portal.federalist-proxy.app.cloud.gov
 portal.grafana.fr.cloud.gov
 portal.idp.fr.cloud.gov

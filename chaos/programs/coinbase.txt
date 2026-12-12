@@ -325,6 +325,7 @@ claims.coinbase.com
 claims.dev.coinbase.com
 cloud-api.coinbase.com
 cloud.coinbase.com
+cockpit-consumer-preview-dev.cbhq.net
 cohort-service.crypto.coinbase.com
 coinbase-dev.cbhq.net
 coinbase-payments-bny-dev.external.coinbase.com
@@ -1044,6 +1045,7 @@ ws-feed.exchange.coinbase.com
 ws-feed.prime.coinbase.com
 ws-feed.pro.coinbase.com
 ws-md-retail.coinbase.com
+ws-md.api.drb-test.coinbase.com
 ws-md.coinbase.com
 ws-md.international.coinbase.com
 ws-md.n5e2.coinbase.com

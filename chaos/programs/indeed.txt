@@ -2121,6 +2121,7 @@ cl.indeed.com
 cl.smartapply.indeed.com
 claude-investigator-bb.awscmhqa5.k8s.indeed.tech
 claude-investigator.awscmhqa5.k8s.indeed.tech
+claude-managed-agents-qa.indeed.tech
 clear.indeed.com
 clickhouse.awscmhqa.k8s.indeed.tech
 clicktocall.labs.indeed.com
@@ -2344,6 +2345,7 @@ connect64137-701-c.vpn.indeed.com
 connected-native-apps-backend.indeed.com
 connectplat-test-portal.mcp.access.indeed.com
 connectplat-test-portal.ztna.indeed.tech
+connectplat-tools-portal.ztna.indeed.tech
 consent-classifier.aus.k8s.indeed.tech
 consent.indeed.com
 console.indeed.com
@@ -4630,6 +4632,7 @@ harborv2.awscmhinfra.k8s.indeed.tech
 hc-contact-form-application.indeed.com
 headless-test-portal.ztna.indeed.tech
 healthcarejobs.indeed.com
+healthcheck-istio-gateway-public.awscmhdev4.k8s.indeed.tech
 heartbeat.indeed.com
 hec.dev.wombat.indeed.tech
 hec.tst.wombat.indeed.tech
@@ -9445,6 +9448,7 @@ process-scheduler-uat.awscmhinfra2.k8s.indeed.tech
 processengine-services.cmhprod1.k8s.indeed.tech
 processengine-services.cmhprod2.k8s.indeed.tech
 processengine-services.cmhprod3.k8s.indeed.tech
+proctor-api.qa.awscmhqa4.k8s.indeed.tech
 proctor-api.qa.awscmhqa5.k8s.indeed.tech
 proctor-api.qa.indeed.tech
 proctor-api.qa.us-east-2.indeed.tech

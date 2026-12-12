@@ -39783,6 +39783,7 @@ apidev.qbox.cloud.tencent.com
 apigray.cps.yunxuan.qq.com
 apigray.cs.yunxuan.qq.com
 apigw-mtau.map.tencent.com
+apigw-ost.map.tencent.com
 apigw-pre.map.tencent.com
 apigw-trial.map.tencent.com
 apigw.devops.tencent.com
@@ -46494,6 +46495,7 @@ cos.chuangyi.qq.com
 cos.cloud.tencent.com
 cos.csig.cloud.tc.qq.com
 cos.csig.qq.com
+cos.databuddy.cloud.tencent.com
 cos.gdsarthub.qq.com
 cos.html5.qq.com
 cos.map.qq.com
@@ -50174,6 +50176,7 @@ dyn.qq.com
 dynamic.dd.myapp.com.cloud.tc.qq.com
 dynamic.qzone.qq.com
 dynamic185-13c.qzone.qq.com
+dynamicwarning.map.tencent.com
 dynamicwarning.qq.com
 dynasty.qq.com
 dyq.cloud.tc.qq.com
@@ -52316,6 +52319,7 @@ file.retail.tencent.com
 file.rocom.qq.com
 file.service.qq.com
 file.soho.qq.com
+file.sr.qq.com
 file.t.qq.com
 file.tav.qq.com
 file.test.nj.cloud.tc.qq.com
@@ -64138,6 +64142,7 @@ lhm.qq.com
 lhn.qq.com
 lhn4dh.3907.aw9c8e.qq.com
 lhp.ke.qq.com
+lhp.map.tencent.com
 lhp.qq.com
 lhpcdi.9235.vqz3uo.qq.com
 lhpcdi.9258.vrz3uo.qq.com
@@ -70725,6 +70730,7 @@ nlm.qq.com
 nlmfya67.qq.com
 nlp.cloud.tencent.com
 nlp.map.qq.com
+nlp.map.tencent.com
 nlp.qq.com
 nlp.tencent.com
 nlpai.ke.qq.com
@@ -83089,6 +83095,7 @@ srxgzs.ke.qq.com
 srxzcs.ke.qq.com
 srzypx.ke.qq.com
 ss.cloud.tc.qq.com
+ss.cps.qq.com
 ss.game.qq.com
 ss.gamebbs.qq.com
 ss.legate.qq.com
@@ -95558,6 +95565,7 @@ x52.tc.qq.com
 x52.tcdn.qq.com
 x52rks.4166.mnzdxg.qq.com
 x52rks.4173.mnzdxg.qq.com
+x5act.qq.com
 x5m.cloud.tc.qq.com
 x5m.game.qq.com
 x5m.img.qq.com

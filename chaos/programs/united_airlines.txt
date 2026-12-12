@@ -2325,6 +2325,9 @@ mystaff.lax.qa.groundstar-staff.ual.com
 mystaff.ord.dev.groundstar-staff.ual.com
 mystaff.ord.groundstar-staff.ual.com
 mystaff.ord.qa.groundstar-staff.ual.com
+mystaff.prd-dr.ecu.aws.ual.com
+mystaff.prd.ecu.aws.ual.com
+mystaff.qa.ecu.aws.ual.com
 mystaff.sfo.dev.groundstar-staff.ual.com
 mystaff.sfo.groundstar-staff.ual.com
 mystaff.sfo.qa.groundstar-staff.ual.com
@@ -3327,6 +3330,9 @@ solaceext.stg.eim.aws.ual.com
 solaceprddgy.ual.com
 solaceprddgy01.ual.com
 solaceprddgy02.ual.com
+solaceprdebt.ual.com
+solaceprdebt01.ual.com
+solaceprdebt02.ual.com
 solaceprdeim.ual.com
 solaceprdeim01.ual.com
 solaceprdeim02.ual.com
@@ -3335,7 +3341,13 @@ solaceprdexs01.ual.com
 solaceprdexs02.ual.com
 solaceqadgy.ual.com
 solaceqadgy02.ual.com
+solaceqaebt.ual.com
+solaceqaebt01.ual.com
+solaceqaebt02.ual.com
 solaceqaeim.ual.com
+solacestgebt.ual.com
+solacestgebt01.ual.com
+solacestgebt02.ual.com
 solacestgeim.ual.com
 solacestgeim01.ual.com
 solacestgeim02.ual.com
@@ -3970,6 +3982,7 @@ uia.dev.aws.ual.com
 uia.logging.dev.aws.ual.com
 uia.stg.aws.ual.com
 uia.united.com
+uma-dev.united.com
 uma-dev1.united.com
 uma-staging.united.com
 uma.united.com

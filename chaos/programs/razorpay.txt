@@ -111,6 +111,8 @@ hdfc-debitcards-emi-client.prod.razorpay.com
 hdfc-npci-upi.prod.razorpay.com
 hdfc.cards.razorpay.com
 hdfc.razorpay.com
+hdfcbank-collectnow-docs.razorpay.com
+hdfcbank-vas-docs.razorpay.com
 hdfcbankcollectnow.razorpay.com
 hermes.razorpay.com
 hsbc.razorpay.com
@@ -163,6 +165,7 @@ nessus.razorpay.com
 next.razorpay.com
 npci-canvas-dr.razorpay.com
 npci-canvas.razorpay.com
+npci-emandate-uat.razorpay.com
 npci-emandate.prod.razorpay.com
 oidc.razorpay.com
 onboarding-sdk.razorpay.com
@@ -307,6 +310,7 @@ www.llmrouter.concierge.razorpay.com
 www.mozart.razorpay.com
 www.npci-canvas-dr.razorpay.com
 www.npci-canvas.razorpay.com
+www.npci-emandate-uat.razorpay.com
 www.razorpay.com
 www.signing.razorpay.com
 www.signup.razorpay.com

@@ -17045,6 +17045,7 @@ api.prod02.uga.api.mtn.com
 api.prod02b.uga.api.mtn.com
 api.recovery.mtn.cm
 api.smartbiz.mtn.cm
+api.ssp.mtn.cm
 api.staging.gha.api.mtn.com
 api.staging.uga.api.mtn.com
 api.staging01.nga.api.mtn.com
@@ -213416,6 +213417,7 @@ sso.irancell.ir
 sso.mtn.ci
 sso.zik.mtn.bj
 sso2.mtncameroon.net
+ssp.mtn.cm
 sspc.mtn.bj
 ssrpm.mtn.com.gh
 st-gidns01.mtn.bj

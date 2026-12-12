@@ -2080,6 +2080,7 @@ containers-lantana.washington.palantircloud.com
 containers-latica.palantirfoundry.de
 containers-lavandin.palantirfoundry.com
 containers-legacy-griffin.palantircloud.com
+containers-lem.foundrygov.com
 containers-leyden.palantirgov.com
 containers-lhotse.palantirfoundry.com
 containers-limburger.palantirgov.com
@@ -3332,6 +3333,7 @@ foundry-euc-1.status.palantir.com
 foundry-euc-2.status.palantir.com
 foundry-euc-3.status.palantir.com
 foundry-euc-5.status.palantir.com
+foundry-eur-1.status.palantir.com
 foundry-euw-1.status.palantir.com
 foundry-euw-12.status.palantir.com
 foundry-euw-18.status.palantir.com
@@ -3361,6 +3363,12 @@ foundry-saw-1.status.palantir.com
 foundry-ukz-1.status.palantir.com
 foundry-ukz-2.status.palantir.com
 foundry-us-1.status.palantir.com
+foundry-us-10.status.palantir.com
+foundry-us-11.status.palantir.com
+foundry-us-12.status.palantir.com
+foundry-us-13.status.palantir.com
+foundry-us-14.status.palantir.com
+foundry-us-15.status.palantir.com
 foundry-us-2.status.palantir.com
 foundry-us-3.status.palantir.com
 foundry-us-4.status.palantir.com
@@ -3373,6 +3381,7 @@ foundry-usc-1.status.palantir.com
 foundry-usc-2.status.palantir.com
 foundry-usc-3.status.palantir.com
 foundry-usc-4.status.palantir.com
+foundry-usc-6.status.palantir.com
 foundry-usr-1.status.palantir.com
 foundry-usw-1.status.palantir.com
 foundry-usw-10.status.palantir.com
@@ -3385,6 +3394,8 @@ foundry-usw-23.status.palantir.com
 foundry-usw-24.status.palantir.com
 foundry-usw-25.status.palantir.com
 foundry-usw-26.status.palantir.com
+foundry-usw-27.status.palantir.com
+foundry-usw-28.status.palantir.com
 foundry-usw-3.status.palantir.com
 foundry-usw-7.status.palantir.com
 foundry-usw-8.status.palantir.com
@@ -4246,6 +4257,8 @@ ir-aip-uk.palantirfoundry.com
 irc.palantirfoundry.com
 iris-dev.crueton.palantirgov.com
 iris.crueton.palantirgov.com
+iris.palantir.tech
+iris.staging.palantir.tech
 irnerius.palantirfoundry.com
 iron-compute.palantircloud.com
 iron-container-registry.palantircloud.com
@@ -4257,6 +4270,7 @@ ironforge.palantirfoundry.com
 isabelline.palantircloud.com
 isaraerospace.palantirfoundry.com
 isomorphic.palantirfoundry.com
+issue-hub.ospilot.palantirgov.com
 issues-agent-console.farms.palantirgov.com
 isuzu.palantirfoundry.com
 itar.docker.ap-southeast-2.external.palantir.build
@@ -4757,6 +4771,10 @@ legal.palantir.com
 legendary-horsehair.palantirfoundry.com
 leidos-sandbox.palantirfoundry.com
 leidos.palantirgov.com
+lem-compute.foundrygov.com
+lem-container-registry.foundrygov.com
+lem-containers.foundrygov.com
+lem.foundrygov.com
 lembitu.palantircloud.com
 lemma-compute.palantirfoundry.com
 lennar-deprecated.palantirfoundry.com
@@ -6778,6 +6796,7 @@ raiderexpress.palantirfoundry.com
 rainmaker.palantirfoundry.com
 raisingcanespilot.palantirfoundry.com
 raizen.palantirfoundry.com
+rajiv.palantirfoundry.com
 ralliant.palantirgov.com
 rambler-compute.washington.palantircloud.com
 rambler-container-registry.palantirfoundry.com
@@ -6999,6 +7018,7 @@ rise8-gws.palantirgov.com
 rise8-rubix.palantircloud.com
 rise8-usgc-1.palantirgov.com
 rise8-usgc-2.palantirgov.com
+risk-flag-ledger-eng.hud.palantirfoundry.com
 risk-flag-ledger.hud.palantirfoundry.com
 riskintelplatform.greendot.palantirgov.com
 river.palantirfoundry.com
@@ -7309,6 +7329,7 @@ sandboxes-latica.palantirfoundry.de
 sandboxes-lava.palantircloud.com
 sandboxes-lavandin.palantirfoundry.com
 sandboxes-leche.palantirfoundry.com
+sandboxes-lem.foundrygov.com
 sandboxes-leyden.palantirgov.com
 sandboxes-lhotse.palantirfoundry.com
 sandboxes-limburger.palantirgov.com
@@ -7734,6 +7755,7 @@ snow-staging.palantircloud.com
 snow.palantircloud.com
 snowball.palantirfoundry.com
 snowflake.palantirfoundry.com
+snpgroupeu.palantirfoundry.com
 snpkyano.palantirfoundry.com
 snu.palantirfoundry.com
 snutu14may.palantirfoundry.com

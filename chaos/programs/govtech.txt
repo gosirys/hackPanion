@@ -1192,6 +1192,7 @@ api.paas.mddi.gov.sg
 api.paas.tech.gov.sg
 api.pacommunityportal.gov.sg
 api.pango.gov.sg
+api.parking-enforcement-sit.nicehomes.gov.sg
 api.parking-management-uat.nicehomes.gov.sg
 api.parking-operations-sit.nicehomes.gov.sg
 api.parking-operations-uat.nicehomes.gov.sg
@@ -3962,6 +3963,7 @@ cms.psdservicesg.staging.optical.gov.sg
 cms.psgproj.staging.optical.gov.sg
 cms.pslf.staging.optical.gov.sg
 cms.ptc.staging.optical.gov.sg
+cms.ptnclaim.staging.optical.gov.sg
 cms.pub.staging.optical.gov.sg
 cms.pwptrl.staging.optical.gov.sg
 cms.ravishankar.staging.optical.gov.sg
@@ -6333,6 +6335,7 @@ eservices-uat.cnb.gov.sg
 eservices-uat.gra.gov.sg
 eservices-uat.iac.gov.sg
 eservices-uat.intranet.mom.gov.sg
+eservices-uat.intranet.sps.gov.sg
 eservices-uat.mha.gov.sg
 eservices-uat.mom.gov.sg
 eservices-uat.muis.gov.sg
@@ -6662,6 +6665,7 @@ fedservice.ip2.ipos.gov.sg
 fedservice.rps.ipos.gov.sg
 fee62j81o90aj5e0ng76zcfc3bj3zf2.consultdbc.lta.gov.sg
 feedback-portal-uat-mock-saml.fcms-stg.judiciary.gov.sg
+feedback-portal-uat.fcms-stg.judiciary.gov.sg
 feedback-uat.mpa.gov.sg
 feedback.csc.gov.sg
 feedback.fcms.judiciary.gov.sg
@@ -7826,6 +7830,7 @@ gvt-databricks-uat.data.tech.gov.sg
 gvt-edr-aws-prd.gcc.gov.sg
 gvt-edr-aws-qa.gcc.gov.sg
 gvt-gdp-aiso.prd.paas.sandbox.gov.sg
+gvt-gdp-cwp-migration.prd.paas.sandbox.gov.sg
 gvt-gdp-cwp-migration.stg.paas.sandbox.gov.sg
 gvt-gdp-dp-uqd.prd.paas.sandbox.gov.sg
 gvt-gdp-dp-uqd.stg.paas.sandbox.gov.sg
@@ -7835,6 +7840,7 @@ gvt-gdp-ecmp-internal.stg.paas.sandbox.gov.sg
 gvt-gdp-ops360.stg.paas.sandbox.gov.sg
 gvt-gdp-sgdp.prd.paas.sandbox.gov.sg
 gvt-gdp-sgdp.stg.paas.sandbox.gov.sg
+gvt-gdp-ship-hats.stg.paas.sandbox.gov.sg
 gvt-gdp-singpass-security.stg.paas.sandbox.gov.sg
 gvt-gdp-una.prd.paas.sandbox.gov.sg
 gvt-gdp-una.stg.paas.sandbox.gov.sg
@@ -8442,6 +8448,7 @@ idpiz.mims.moe.gov.sg
 idsem.seab.gov.sg
 idsem.uat.seab.gov.sg
 idvault.mims.moe.gov.sg
+idvc.imda.gov.sg
 ie.enterprisesg.gov.sg
 ieasa-applb.moegcc.moe.gov.sg
 ieasa.moe.gov.sg
@@ -9352,6 +9359,7 @@ jtc-nec-itsm.jurongisland.gov.sg
 jtc-nec-monitoring.jurongisland.gov.sg
 jtc-nec-portal.jurongisland.gov.sg
 jtc-odp.stg.paas.sandbox.gov.sg
+jtc-others-adsl.prd.paas.sandbox.gov.sg
 jtc-others-adsl.stg.paas.sandbox.gov.sg
 jtc-others-capri.prd.paas.sandbox.gov.sg
 jtc-others-capri.stg.paas.sandbox.gov.sg
@@ -9550,6 +9558,7 @@ langfuse.maia.tech.gov.sg
 langfuse.sp-ai-eval.sandbox.gov.sg
 langfuse.stg.csg.tech.gov.sg
 langfuse.tech.lta.gov.sg
+langsmith.ai.tech.gov.sg
 lapi-uat.ces.gov.sg
 lapi.ces.gov.sg
 lasting-letters.hack2026.gov.sg
@@ -9840,6 +9849,7 @@ lta-acm.dsp.sandbox.gov.sg
 lta-cam.prd.paas.sandbox.gov.sg
 lta-cam.stg.paas.sandbox.gov.sg
 lta-eden.gov.sg
+lta-others-project-intelligence.prd.paas.sandbox.gov.sg
 lta-rwc.dsp.sandbox.gov.sg
 lta.gov.sg
 ltaacademy.gov.sg
@@ -10273,6 +10283,7 @@ media2.internet.gov.sg
 media3.internet.gov.sg
 mediahub-internal.judiciary.gov.sg
 mediahub.judiciary.gov.sg
+medical-temp.caas.gov.sg
 medical-uat.caas.gov.sg
 medical-uat2.caas.gov.sg
 medical.caas.gov.sg
@@ -11297,6 +11308,7 @@ nrdo.gov.sg
 nrds-uat.hpb.gov.sg
 nrds.hpb.gov.sg
 nrf.gov.sg
+nrfu-test.mas.gov.sg
 nrp.gov.sg
 nrs-uat.moh.gov.sg
 nrs-uat2.moh.gov.sg
@@ -11777,6 +11789,7 @@ oscar-uat.hsa.gov.sg
 oscar.hsa.gov.sg
 oscar2-dev.hsa.gov.sg
 oscar2-lifetime.hsa.gov.sg
+oscar2-staging.hsa.gov.sg
 oscar2-uat.hsa.gov.sg
 oscar2.hsa.gov.sg
 oscars-stg.ica.gov.sg
@@ -11858,6 +11871,7 @@ outsystems-dev.hsa.gov.sg
 outsystems-dev.intra.mddi.gov.sg
 outsystems-lifetime.ccs.gov.sg
 outsystems-prod.hsa.gov.sg
+outsystems-staging.hsa.gov.sg
 outsystems-uat.hsa.gov.sg
 outsystemspoc.lifetime.sao.gov.sg
 outsystemspoc.prod.sao.gov.sg
@@ -13267,6 +13281,7 @@ qa.singpassmobile.gov.sg
 qa.tpgateway.gov.sg
 qae.iexams.seab.gov.sg
 qaelicensing-alb.mas.gov.sg
+qaelicensing.cld.mas.gov.sg
 qaelicensing.mas.gov.sg
 qammo.mas.gov.sg
 qasb2cosmc.mas.gov.sg
@@ -18715,6 +18730,7 @@ webhook.idsem.seab.gov.sg
 webhook.mfa.gov.sg
 webhook.qa.esp.dev.myskillsfuture.gov.sg
 webhook.sit.launchpad.tech.gov.sg
+webhook.stg-v3.cft.stack.gov.sg
 webhook.uat-esp.myskillsfuture.gov.sg
 webhook.uat.idsem.seab.gov.sg
 webhook.wise.gov.sg

@@ -5590,6 +5590,7 @@ slingshot-appstore-dev.clouddqtext.capitalone.com
 slingshot-auth-dev.capitalone.com
 slingshot-auth-dev.clouddqtext.capitalone.com
 slingshot-auth-qa.capitalone.com
+slingshot-auth-qa.clouddqtext.capitalone.com
 slingshot-auth-uat.capitalone.com
 slingshot-auth-uat.clouddqtext.capitalone.com
 slingshot-auth.capitalone.com
@@ -5615,7 +5616,9 @@ slingshot-e2e.clouddqtext.capitalone.com
 slingshot-logrocket-dev.capitalone.com
 slingshot-logrocket-dev.clouddqtext.capitalone.com
 slingshot-logrocket-qa.capitalone.com
+slingshot-logrocket-qa.clouddqtext.capitalone.com
 slingshot-logrocket-uat.capitalone.com
+slingshot-logrocket-uat.clouddqtext.capitalone.com
 slingshot-logrocket.capitalone.com
 slingshot-perf.capitalone.com
 slingshot-perf.clouddqtext.capitalone.com

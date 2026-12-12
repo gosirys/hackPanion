@@ -33111,6 +33111,8 @@ apexconsole-integ.corp.amazon.com
 apexconsole.corp.amazon.com
 apf.corp.amazon.com
 apf.integ.amazon.com
+api-0-itl.eu-west-1.adminservice.beta.docs.amazon.com
+api-1-itl.eu-west-1.adminservice.beta.docs.amazon.com
 api-amazonalexa-gamma.amazon.com
 api-amazondevices-cn.amazon.cn
 api-amazondevices-cn.amazon.com
@@ -33257,6 +33259,7 @@ api-ems-orchestration-gamma.pdx.amazon.com
 api-ems-orchestration-pdx.pdx.proxy.amazon.com
 api-ems-orchestration.pdx.amazon.com
 api-eu-south-2.amazonalexa.com.cdn.amazon.com
+api-eu.amazon.com
 api-euppt.corp.amazon.com
 api-fips.ca-central-1.quicksight.aws.amazon.com
 api-fips.us-east-1.quicksight.aws.amazon.com
@@ -56216,6 +56219,7 @@ ht.lpujknj2yuef42lypqt64ay6z5hdwgwd._domainkey.business.amazon.in
 htgsolutions.signin.aws.amazon.com
 https-basic-sedi-devo.amazon.com
 https-basic-sedi-qa.amazon.com
+https-eu-ats.amazon.com
 https-eu-bak.amazon.com
 https-inbound-eu-implementation.amazon.com
 https-inbound-eu.amazon.com
@@ -63721,6 +63725,7 @@ logs.07z0k8r4zm.jobs.amazon.in
 logs.0ae8rnmcyer5deir.jobs.amazon.in
 logs.af-south-1.amazon.com
 logs.ca-central-1.amazonaws.com.amazon.com
+logs.sa-west-1.api.aws.amazon.com
 logviewer-awsbc-estimated.corp.amazon.com
 logzilla-beta.corp.amazon.com
 logzilla.corp.amazon.com
@@ -72075,6 +72080,7 @@ pegasusweb-qa.aka.amazon.com
 pegasusweb-uat.aka.amazon.com
 peijiexitest.amazon.com
 peijiexitest00.amazon.com
+peijiexitest10.amazon.com
 peijiexitest111.amazon.com
 peijiexitest113.amazon.com
 peijiexitest114.amazon.com
@@ -74017,6 +74023,7 @@ purchase.beta.fan.music.amazon.ca
 purchase.beta.fan.music.amazon.com
 purchase.fan.amazon.com
 purchase.fan.music.amazon.ca
+purchase.fan.music.amazon.com
 purdue.amazon.com
 purus-eu.amazon.com
 purus-na.amazon.com
@@ -82921,6 +82928,8 @@ stream.appstream2-gamma-fips.us-east-1.aws.amazon.com
 stream.appstream2-gamma.us-east-1.aws.amazon.com
 stream.appstream2-prod.eu-west-3.aws.amazon.com
 stream.appstream2.eu-west-3.aws.amazon.com
+streaming-logs.sa-west-1.amazonaws.com.amazon.com
+streaming-logs.sa-west-1.api.aws.amazon.com
 streaming-rekognition-alpha.us-west-2.purumala.people.aws.dev.amazon.com
 streaming-rekognition-alpha.us-west-2.swambala.people.amazon.com
 streaming-rekognition-fips-alpha.us-west-2.purumala.people.aws.dev.amazon.com
@@ -84521,6 +84530,7 @@ tests.act-shell-ui-playwright.na.prod.app.act.legal.amazon.com
 tests.beta.aicompanion.legal.amazon.com
 tests.playwright.aicompanion.legal.amazon.com
 tests.playwright.beta.aicompanion.legal.amazon.com
+tests.playwright.cicero.legal.amazon.com
 tests.playwright.gamma.aicompanion.legal.amazon.com
 tests.playwright.na.gamma.app.act.legal.amazon.com
 tests.playwright.us-east-1.beta.word.ai.legal.amazon.com

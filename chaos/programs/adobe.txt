@@ -1228,6 +1228,7 @@ acroipm2.adobe.com
 acrojourney.acropulse.corp.adobe.com
 acrolaw.host.adobe.com
 acromac-cbt03.corp.adobe.com
+acromancersmain.corp.adobe.com
 acromessageportal.corp.adobe.com
 acromon-or1-vip.stage.adobe.com
 acromon.adobe.com
@@ -2269,6 +2270,7 @@ agenticops-mct-stg.corp.adobe.com
 agenticops-mct.corp.adobe.com
 agenticops-stg.corp.adobe.com
 agenticops.corp.adobe.com
+agenticpdfedit.corp.adobe.com
 agenticworkflowmetric.corp.adobe.com
 agentiops-dev.corp.adobe.com
 agentnexus-stage.corp.adobe.com
@@ -4559,6 +4561,7 @@ as-lb-ap-southeast.tubemogul.com
 as-lb-tm-ams.tubemogul.com
 as-lb-tm-iad.tubemogul.com
 as-lb-us-east.tubemogul.com
+as-management.corp.adobe.com
 as-prod.centerparcs.adobecqms.net
 as-pub.tubemogul.com
 as-qa.centerparcs.adobecqms.net
@@ -10610,6 +10613,7 @@ changehealthcareoperationsllc.sc.omtrdc.net
 changehealthprod.change-healthcare-operations-llc.adobecqms.net
 changes-manager-int.identity-stage.adobe.com
 changes-manager-int.identity.adobe.com
+changes-manager-ui.identity-stage.adobe.com
 changes-manager-ui.identity.adobe.com
 changes-manager.identity-stage.adobe.com
 changes-manager.identity.adobe.com
@@ -11993,6 +11997,7 @@ commerce-augs.adobe.com
 commerce-beta.adobe.io
 commerce-dev.adobe.com
 commerce-hub.adobe.com
+commerce-infrachangeconsole.corp.adobe.com
 commerce-inhouse.corp.adobe.com
 commerce-int.adobe.io
 commerce-keygen.adobe.io
@@ -14787,6 +14792,7 @@ db-colo-fw-vip.adobe.com
 db-colo-gfw-1.adobe.com
 db-colo-gfw-2.adobe.com
 db-colo-gfw-vip.adobe.com
+db-demo.adobecqms.net
 db-dev.adobecqms.net
 db-fernverkehr.com.ssl.sc.omtrdc.net
 db-int.adobecqms.net
@@ -70466,6 +70472,7 @@ vc-sj1-sz2.corp.adobe.com
 vc-vptlab01-sz1.corp.adobe.com
 vc-vum-test.corp.adobe.com
 vc.adobeconnect.com
+vcc.corp.adobe.com
 vcccdsign.na2.documents.adobe.com
 vcd-noi-01-pxy.corp.adobe.com
 vcd-noi-01.corp.adobe.com

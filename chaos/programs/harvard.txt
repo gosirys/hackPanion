@@ -2360,6 +2360,7 @@ ai-chat.dev.ea.huit.harvard.edu
 ai-chat.ea.huit.harvard.edu
 ai-commons.hms.harvard.edu
 ai-course-tutor-prod.fas.cloud.huit.harvard.edu
+ai-dashboard.ea.huit.harvard.edu
 ai-dev.hms.harvard.edu
 ai-hr.cyber.harvard.edu
 ai.api.ea.huit.harvard.edu
@@ -19575,6 +19576,8 @@ cx700spa.bwh.harvard.edu
 cx700spb.bwh.harvard.edu
 cxc-dmz-prev.cfa.harvard.edu
 cxc-dmz-test.cfa.harvard.edu
+cxc-git-pages.cfa.harvard.edu
+cxc-git-test-pages.cfa.harvard.edu
 cxc-git-test.cfa.harvard.edu
 cxc-git.cfa.harvard.edu
 cxc-newtest.cfa.harvard.edu
@@ -60589,6 +60592,7 @@ ensur.cbar.harvard.edu
 ent-test.coyote.dce.harvard.edu
 ent-test.coyote.university.harvard.edu
 ent.arp.harvard.edu
+entappauth.atsapex.oci.huit.harvard.edu
 entappauth.dev.atsapex.oci.huit.harvard.edu
 entappauth.dev.campusservices.oci.huit.harvard.edu
 entappauth.dev.huit.harvard.edu
@@ -69299,6 +69303,7 @@ inline.seas.harvard.edu
 innateimmunity.mcb.harvard.edu
 inner.mgh.harvard.edu
 inno-dad-jokes.spark.huit.harvard.edu
+inno-dsl-finder.spark.huit.harvard.edu
 inno-model-atlas-mcp.spark.huit.harvard.edu
 inno-otherworlds.spark.huit.harvard.edu
 inno-platform.spark.huit.harvard.edu
@@ -141115,6 +141120,7 @@ www.detections.alvarezlab.wjh.harvard.edu
 www.dev-admin.gsd.harvard.edu
 www.dev-compass.gse.harvard.edu
 www.dev-dfciapgen.dfci.harvard.edu
+www.dev-evals.dfci.harvard.edu
 www.dev-signoretti-lab.bwh.harvard.edu
 www.dev-temp.gsd.harvard.edu
 www.dev.blogs.harvard.edu
@@ -142440,6 +142446,7 @@ www.stage-admin.gsd.harvard.edu
 www.stage-dfciapgen.dfci.harvard.edu
 www.stage-dfciservicerequest.dfci.harvard.edu
 www.stage-esp.keycloak.dfci.harvard.edu
+www.stage-evals.dfci.harvard.edu
 www.stage-oi.mgh.harvard.edu
 www.stage-temp.gsd.harvard.edu
 www.stage.cria.itatti.harvard.edu

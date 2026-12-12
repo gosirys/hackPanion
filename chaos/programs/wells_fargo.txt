@@ -4479,6 +4479,7 @@ dtdapp-mitek-st.wellsfargo.com
 dtdapp-mitek-uat-gl.wellsfargo.com
 dtdapp-mitek-uat-ms.wellsfargo.com
 dtdapp-mitek-uat.wellsfargo.com
+dtdapp-mitek.wellsfargo.com
 dtdapp-web-fix.wellsfargo.com
 dtdapp-web-sit.wellsfargo.com
 dtdapp-web-uat-gl.wellsfargo.com
@@ -7140,6 +7141,7 @@ infoaccess-svdc.wellsfargo.com
 infoaccess-tmpe.wellsfargo.com
 infoaccess-uat.wellsfargo.com
 infoaccess.wellsfargo.com
+infomax-nonprod.wellsfargo.com
 infomax.wellsfargo.com
 infra.wellsfargo.com
 ins-temp1-prod.wellsfargo.com
@@ -12500,6 +12502,8 @@ snq-test.wellsfargo.com
 snq-vir.wellsfargo.com
 snq.wellsfargo.com
 sns-dcgl-npaa-test.wellsfargo.com
+sns-dcgl-ppaa-test1.wellsfargo.com
+sns-dcgl-ppaa-test2.wellsfargo.com
 sns-dclv-ppaa-test.wellsfargo.com
 sns-dcms-npaa-test-2.wellsfargo.com
 sns-dcms-npaa-test.wellsfargo.com

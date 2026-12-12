@@ -12788,6 +12788,7 @@ api.l.google.com
 api.maps.google.com
 api.plus.google.com
 api.script.google.com
+api.signalpath.com
 api.sites.google.com
 api.v4.google.com
 api.youtube.com
@@ -64168,6 +64169,8 @@ kovmrks5t5bt27ztlrved5tyborlwputxuvxi7cqb6ryveuiiuzq.mx-verification.google.com
 kowva7lfothzrjp6krp5ew5jqau7bt6gttvgvmnzjwfenufb6kaq.mx-verification.google.com
 koyrx53xgrz35g74ui57zxqehy3umsow6rtemz3euh4yzhtqti5a.mx-verification.google.com
 koywboukaglj4tlhuki53lg7hwlrsui7i2gjoevg7l6wk62eprca.mx-verification.google.com
+kp-api.signalpath.com
+kp-validation-api.signalpath.com
 kp-validation-viewpoint-api.signalpath.com
 kp-validation.signalpath.com
 kp-viewpoint-api.signalpath.com
@@ -121704,7 +121707,9 @@ stacksinfrastructurecatalog-googleapis.corp.google.com
 stadia-jira.mtv.corp.google.com
 stadia.google.com
 stage-crosscloud.gcp.signalpath.com
+stage-external-api.gcp.signalpath.com
 stage-kp-crosscloud.gcp.signalpath.com
+stage-kp-external-api.gcp.signalpath.com
 stage-kp-viewpoint-api.gcp.signalpath.com
 stage-kp.gcp.signalpath.com
 stage-viewpoint-api.gcp.signalpath.com
@@ -126581,6 +126586,7 @@ valentine.corp.google.com
 valhallash.sbo.corp.google.com
 valiant-color.corp.google.com
 valiant-color.printer.corp.google.com
+validation-api.signalpath.com
 validation-report-dev.api.verily.com
 validation-viewpoint-api.signalpath.com
 validation.signalpath.com

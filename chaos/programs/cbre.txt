@@ -4806,6 +4806,7 @@ uat-emsoffice.cbre.com
 uat-enterprise-gw.serviceinsight.cbre.com
 uat-enterprise.serviceinsight.cbre.com
 uat-eos.cbre.com
+uat-experienceinsights.cbre.com
 uat-f5auth.cbre.com
 uat-files.cbre.com
 uat-function-email-sender.harbour.cbre.com
@@ -5425,6 +5426,7 @@ www.borrowerportal.dev.cbre.com
 www.borrowerportal.qa.cbre.com
 www.borrowerportal.uat.cbre.com
 www.borrowerservices.cbre.com
+www.borrowerservices.dev.cbre.com
 www.borrowerservices.qa.cbre.com
 www.borrowerservices.uat.cbre.com
 www.bossearch-dev.cbre.com
@@ -6067,6 +6069,7 @@ www.vantage-analytics-training.cbre.com
 www.vantage-analytics.cbre.com
 www.vantage-langfuse-qa.cbre.com
 www.vantage-langfuse.cbre.com
+www.vantage-test-results.cbre.com
 www.vantageanalytics.cbre.com
 www.vas-columbia-stg.cbre.com
 www.vas-columbia-uat.cbre.com

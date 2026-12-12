@@ -330,6 +330,7 @@ api.graduate-search-qat.monash.edu
 api.graduate-search.monash.edu
 api.hm.erc.monash.edu
 api.m3-desktop.erc.monash.edu
+api.m3-strudel3.apps-dev.erc.monash.edu
 api.monash.edu
 api.password-hpc.erc.monash.edu
 api.pcos.erc.monash.edu
@@ -4926,6 +4927,8 @@ ise-psn-tac1-prod-cimc.net.monash.edu
 ise-psn-tac1.its.monash.edu
 ise-psn-tac2-prod-cimc.net.monash.edu
 ise-psn-tac2.its.monash.edu
+ise-pxg1.its.monash.edu
+ise-pxg2.its.monash.edu
 isobel-romero-shaw.physics.monash.edu
 isops-app05-v01.its.monash.edu
 isops-app05-v02.its.monash.edu
@@ -5235,6 +5238,7 @@ m3-desktop.erc.monash.edu
 m3-metric-c1.erc.monash.edu
 m3-metric-c2.erc.monash.edu
 m3-metric.erc.monash.edu
+m3-strudel3.apps-dev.erc.monash.edu
 m3.docs.erc.monash.edu
 maas.erc.monash.edu
 mada-registration.monash.edu

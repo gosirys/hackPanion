@@ -26558,6 +26558,8 @@ grafana.koa.delltechnologies.com
 grafana.mcsgcloudops.dell.com
 grafana.mcsgcloudopsdev.dell.com
 grafana.sqe.dell.com
+graph-internal-kob.dell.com
+graph-kob.dell.com
 graphs.secureworks.com
 grat1fp1-cimc.corp.emc.com
 grat1fp1-drac.corp.emc.com
@@ -28176,6 +28178,10 @@ host12.rsa.com
 host13.rsa.com
 host14.rsa.com
 host9.rsa.com
+hostedfields-pc1.dell.com
+hostedfields-ps3.dell.com
+hostedfields.dell.com
+hostedfields.ins.dell.com
 hostmaster.hostmaster.hostmaster.hostmaster.hostmaster.hostmaster.gen-wiki.dell.com
 hotel.taegis.secureworks.com
 hoteldirectory.emc.com
@@ -47537,6 +47543,7 @@ odm-jenkins.pgre.dell.com
 odm.us.dell.com
 odstest.us.dell.com
 odw-pc1.us.dell.com
+odwai-np.kgwz.dell.com
 odwai.kgwz-np.dell.com
 odwai.kgwz.dell.com
 oe.dell.com
@@ -59106,6 +59113,7 @@ tdm-apcc.us.dell.com
 tdm-brazil.us.dell.com
 tdm-ccc.us.dell.com
 tdm-dr1.us.dell.com
+tdm-kob.dell.com
 tdm-pc1.dell.com
 tdm-ps3.dell.com
 tdm-sdev.us.dell.com

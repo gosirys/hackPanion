@@ -216,6 +216,7 @@ gr-taxmodel-backend-sn-sta.t07.migration-aap.abraxas-apis.ch
 gr-taxmodel-backend.sta.sn.abraxas-apis.ch
 gr.dev.dekl.txa.abraxas-apis.ch
 gr.dev.txa.abraxas-apis.ch
+gr.hotfix-prod.txa.abraxas-apis.ch
 gr.pre.dekl.txa.abraxas-apis.ch
 gr.pre.txa.abraxas-apis.ch
 gr.rc-bugfix-pre.dekl.txa.abraxas-apis.ch
@@ -692,6 +693,7 @@ testjira.eia.abraxas.ch
 tg.dev.txa.abraxas-apis.ch
 tg.edu.txa.abraxas-apis.ch
 tg.egv.abraxas-apis.ch
+tg.hotfix-prod.txa.abraxas-apis.ch
 tg.pre.egv.abraxas-apis.ch
 tg.pre.txa.abraxas-apis.ch
 tg.prv.txa.abraxas-apis.ch

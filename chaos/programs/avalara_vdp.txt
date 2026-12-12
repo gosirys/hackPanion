@@ -415,6 +415,7 @@ asm.elr.sbx.avalara.com
 aspx.excise.avalara.io
 aspx.excise.dev.avalara.io
 aspx.excise.qa.avalara.io
+aspx.excise.sbx.avalara.io
 aspx.excise.stg.avalara.io
 assessment.dev.smallbusiness-europe.avalara.com
 assessment.qa.smallbusiness-europe.avalara.com
@@ -2804,6 +2805,7 @@ qaq6.exciseqa.avalara.net
 qasyncserver.dev.impendulo.avalara.io
 qbd-connector.dev.avalara.io
 qboapp.connector.int.avalara.com
+qboapp.connector.sbx.avalara.com
 qboextractor.trustfile.avalara.com
 qbowebapp.connector.int.avalara.com
 qdrant.midgard.stg.avalara.io

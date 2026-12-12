@@ -1224,6 +1224,7 @@ qa-aminodat.evonik.com
 qa-aminolab-registration.evonik.com
 qa-ana3-plugin.evonik.com
 qa-ana3.evonik.com
+qa-api-ext.evonik.com
 qa-api-gw.evonik.com
 qa-api-legacy.evonik.com
 qa-api-mgmt.evonik.com
@@ -1514,6 +1515,7 @@ vpstest.maximum.nl
 vvt.maximum.nl
 web.join.evonik.com
 webhook.azure.evonik.com
+webhook.juniper.evonik.com
 webhook.rubrik.evonik.com
 webmail.maximum.nl
 webmail.werkenbijdefensie.nl
