@@ -134362,6 +134362,7 @@ canary.config.office.com
 canary.consent.config.office.com
 canary.controlplane.engops.microsoft.com
 canary.cp.microsoft.com
+canary.daes.securitysignals.microsoft.com
 canary.designer.microsoft.com
 canary.dsr.privacy.purview-service.microsoft.com
 canary.eastus.userdiscovery.permission.teams.microsoft.com
@@ -189304,6 +189305,7 @@ cowley0.sharepoint.com
 cowleyfineart.sharepoint.com
 cowo365-my.sharepoint.com
 cowo365.sharepoint.com
+cowork.motehub.microsoft.com
 coworksupport.microsoft.com
 cowpe.sharepoint.com
 cows.config.office.com
@@ -201014,6 +201016,7 @@ dev.bing.microsoft.com
 dev.bizappsdemos.microsoft.com
 dev.buzzboard.hive.microsoft.com
 dev.cam.bingads.microsoft.com
+dev.cap-services.microsoft.com
 dev.capeiq-mcp.microsoft.com
 dev.carbonremoval.microsoft.com
 dev.careerhub.microsoft.com
@@ -297339,6 +297342,7 @@ motedu.sharepoint.com
 motehub.microsoft.com
 motekas.sharepoint.com
 motes-apps.microsoft.com
+motes-pr-velocity.motehub.microsoft.com
 motes-pulse.motehub.microsoft.com
 motes-pulse.motes-apps.microsoft.com
 motes.microsoft.com
@@ -324027,6 +324031,7 @@ pd00275.sharepoint.com
 pd1.lync.mds.microsoft.com
 pda.live.com
 pda.sharepoint.com
+pdahub.microsoft.com
 pdaigl.spaces.live.com
 pdam-canary.microsoft.com
 pdam-dev.microsoft.com
@@ -330590,6 +330595,7 @@ ppe.businesslearning.microsoft.com
 ppe.c3po.client.contenvalidation.cpe.microsoft.com
 ppe.cab.watson.microsoft.com
 ppe.caliber.engops.microsoft.com
+ppe.cap-services.microsoft.com
 ppe.catalyst.microsoft.com
 ppe.cbs.purview.service.scimconsumption.office.com
 ppe.cdflab.microsoft.com
@@ -399575,6 +399581,7 @@ vdapi-ppe-app.corp.microsoft.com
 vdapi-ppe-cus-app-staging.corp.microsoft.com
 vdapi-ppe-cus-app.corp.microsoft.com
 vdapi-ppe-eus2-app-staging.corp.microsoft.com
+vdapi-ppe-eus2-app.corp.microsoft.com
 vdbilt.sharepoint.com
 vdbos.sharepoint.com
 vdconline-my.sharepoint.com

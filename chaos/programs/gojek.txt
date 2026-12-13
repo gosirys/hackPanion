@@ -1143,6 +1143,7 @@ merchant-adapter-gateway1.staging.gopayapi.com
 merchant-api-staging.findaya.co.id
 merchant-api.findaya.co.id
 merchant-emoney.production.gopayapi.com
+merchant-emoney.sandbox.gopayapi.com
 merchant-emoney.staging.gopayapi.com
 merchant-partner-adapter-gateway1.gopayapi.com
 merchant-partner-adapter-gateway1.sandbox.gopayapi.com

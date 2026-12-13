@@ -12,7 +12,10 @@
 5factortech-pw-ws.bentley.com
 5factortech-pw.bentley.com
 _18.bentley.com
+a4-pw-ws.bentley.com
+a4-pw.bentley.com
 aatral.sbx.corp.bentley.com
+abb-fi-pw.bentley.com
 abc.bentley.com
 ablog.bentley.com
 access-cp.bentley.com
@@ -61,6 +64,8 @@ aecom-as-pw-ws.bentley.com
 aecom-as-pw.bentley.com
 aecom-au-pw-ws.bentley.com
 aecom-au-pw.bentley.com
+aecom-eu-pw-ws.bentley.com
+aecom-eu-pw.bentley.com
 aecom-in-pw-ws.bentley.com
 aecom-in-pw.bentley.com
 aecom-me-pw-ws.bentley.com
@@ -145,6 +150,8 @@ alpo-pwe.bentley.com
 alpo.bentley.com
 alstom-au-pw-ws.bentley.com
 alstom-au-pw.bentley.com
+alstom-pw-ws.bentley.com
+alstom-pw.bentley.com
 altalink-pw-tmp-ws.bentley.com
 altalink-pw-ws.bentley.com
 altalink-pw.bentley.com
@@ -166,6 +173,8 @@ american-pw-tmp.bentley.com
 amey-pw-ws.bentley.com
 amey-pw.bentley.com
 amsprdsba01.bentley.com
+amsterdam-pw-ws.bentley.com
+amsterdam-pw.bentley.com
 amt-pw-tmp-ws.bentley.com
 amt-pw-tmp.bentley.com
 amt-pw-ws.bentley.com
@@ -176,6 +185,8 @@ amtrak-pw-ws.bentley.com
 amtrak-pw.bentley.com
 amulettest1-amt.bentley.com
 amulettest2-amt.bentley.com
+anas-cde-pw-ws.bentley.com
+anas-cde-pw.bentley.com
 anglo-apm.bentley.com
 anglo-au-pw-ws.bentley.com
 anglo-au-pw.bentley.com
@@ -250,6 +261,8 @@ arcadis-au-pwc.bentley.com
 arcadis-br-pw-ws.bentley.com
 arcadis-br-pw.bentley.com
 arcadis-dev-aw.bentley.com
+arcadis-eu-pw-ws.bentley.com
+arcadis-eu-pw.bentley.com
 arcadis-qa-aw.bentley.com
 arcadis-sg-pw-cs.bentley.com
 arcadis-sg-pw-ws.bentley.com
@@ -289,6 +302,8 @@ arup-aus-pw-ws.bentley.com
 arup-aus-pw.bentley.com
 arup-can-pw-ws.bentley.com
 arup-can-pw.bentley.com
+arup-eur-pw-ws.bentley.com
+arup-eur-pw.bentley.com
 arup-sin-pw-tmp-ws.bentley.com
 arup-sin-pw-tmp.bentley.com
 arup-sin-pw-ws.bentley.com
@@ -711,6 +726,8 @@ cityofcalgary-pw-tmp-ws.bentley.com
 cityofcalgary-pw-tmp.bentley.com
 cityofcalgary-pw-ws.bentley.com
 cityofcalgary-pw.bentley.com
+civilcorp-pw-ws.bentley.com
+civilcorp-pw.bentley.com
 civiltech-pw-tmp-ws.bentley.com
 civiltech-pw-tmp.bentley.com
 civiltech-pw-ws.bentley.com
@@ -1703,8 +1720,12 @@ cpb-au-pw-ws.bentley.com
 cpb-au-pw.bentley.com
 cph-pw-tmp-ws.bentley.com
 cph-pw-tmp.bentley.com
+cph-pw-ws.bentley.com
+cph-pw.bentley.com
 cpk-pw-tmp-ws.bentley.com
 cpk-pw-tmp.bentley.com
+cpk-pw-ws.bentley.com
+cpk-pw.bentley.com
 crashanalyzerbridge-eus2.bentley.com
 crashreportreceiver-eus2.bentley.com
 crc-pw-ws.bentley.com
@@ -1857,6 +1878,8 @@ demonstration.bentley.com
 demosvr1.bentley.com
 demovbp.bentley.com
 demovpw.bentley.com
+denhaag-pw-ws.bentley.com
+denhaag-pw.bentley.com
 denverwater-pw-tmp.bentley.com
 denverwater-pw-ws.bentley.com
 denverwater-pw.bentley.com
@@ -3469,6 +3492,8 @@ docs.es.bentley.com
 documentattributeexplorer-staging.bentley.com
 documentattributeexplorer.bentley.com
 doiti-acme-pw.bentley.com
+domo-eu-pw-ws.bentley.com
+domo-eu-pw.bentley.com
 dotr-l9-pw-ws.bentley.com
 dotr-l9-pw.bentley.com
 dowl-pw-tmp-ws.bentley.com
@@ -3560,10 +3585,14 @@ edms-nsrp-uat-aw.bentley.com
 edp-pw.bentley.com
 edpr-apac-pw-ws.bentley.com
 edpr-apac-pw.bentley.com
+edpr-eu-pw-ws.bentley.com
+edpr-eu-pw.bentley.com
 edpr-na-pw-ws.bentley.com
 edpr-na-pw.bentley.com
 edpr-sa-pw-ws.bentley.com
 edpr-sa-pw.bentley.com
+edpspain-pw-ws.bentley.com
+edpspain-pw.bentley.com
 education-api-sea.bentley.com
 education-api-weu.bentley.com
 education-api.bentley.com
@@ -3584,6 +3613,8 @@ egis-br1-pw-ws.bentley.com
 egis-br1-pw.bentley.com
 egis-eu1-pw-tmp-ws.bentley.com
 egis-eu1-pw-tmp.bentley.com
+egis-eu1-pw-ws.bentley.com
+egis-eu1-pw.bentley.com
 egis-eus1-pw-ws.bentley.com
 egis-eus1-pw.bentley.com
 egis-in1-pw-ws.bentley.com
@@ -3679,6 +3710,8 @@ envops-dev.aw-cs.bentley.com
 envops.aw-cs.bentley.com
 enwave-demo-apm.bentley.com
 enwave-poc-apm.bentley.com
+epoc-pw-ws.bentley.com
+epoc-pw.bentley.com
 erp-ec.bentley.com
 erp-mkt.bentley.com
 ers2pr-pw-ws.bentley.com
@@ -3742,6 +3775,8 @@ executor-edf.bentley.com
 executor.dev-edf.bentley.com
 executor.dev.edf.bentley.com
 executor.qa-edf.bentley.com
+exolum-pw-ws.bentley.com
+exolum-pw.bentley.com
 exor-us-awl01.bentley.com
 exor.assetwiseonline.bentley.com
 exp-pw-ws.bentley.com
@@ -3834,6 +3869,8 @@ filestorage.dev.bentley.com
 filestorage.eus.bentley.com
 filestorage.qa.bentley.com
 filestorage.uks.bentley.com
+fincantieri-pw-ws.bentley.com
+fincantieri-pw.bentley.com
 finnmapinfra-pw-tmp-ws.bentley.com
 finnmapinfra-pw-tmp.bentley.com
 finnmapinfra-pw-ws.bentley.com
@@ -3995,6 +4032,8 @@ hadrpw26-pw.bentley.com
 haes-apm.bentley.com
 haes-dev-apm.bentley.com
 haes-qa-apm.bentley.com
+halff-pw-ws.bentley.com
+halff-pw.bentley.com
 hansoninc-pw-tmp-ws.bentley.com
 hansoninc-pw-tmp.bentley.com
 hansoninc-pw-ws.bentley.com
@@ -4021,6 +4060,8 @@ hatch-scus-pw-ws.bentley.com
 hatch-scus-pw.bentley.com
 hatch-uae-pw-ws.bentley.com
 hatch-uae-pw.bentley.com
+hatch-weu-pw-ws.bentley.com
+hatch-weu-pw.bentley.com
 hatch-wus-pw-ws.bentley.com
 hatch-wus-pw.bentley.com
 hatch-zan-pw-ws.bentley.com
@@ -4628,6 +4669,8 @@ kiergroup-pw-ws.bentley.com
 kiergroup-pw.bentley.com
 kiewit-ca-pw-ws.bentley.com
 kiewit-ca-pw.bentley.com
+kiewit-us-pw-ws.bentley.com
+kiewit-us-pw.bentley.com
 kjce-pw-tmp.bentley.com
 kjce-pw-ws.bentley.com
 kjce-pw.bentley.com
@@ -4873,6 +4916,8 @@ messagebus.eus.bentley.com
 messagebus.qa.bentley.com
 messagebus.uks.bentley.com
 metra-uat-aw.bentley.com
+metrarail-pw-tmp-ws.bentley.com
+metrarail-pw-tmp.bentley.com
 metrarail-pw-ws.bentley.com
 metrarail-pw.bentley.com
 metrarail-qa-aw.bentley.com
@@ -4960,6 +5005,8 @@ mott-use-pw-ws.bentley.com
 mott-use-pw.bentley.com
 mott-zan-pw-ws.bentley.com
 mott-zan-pw.bentley.com
+movares-pw-ws.bentley.com
+movares-pw.bentley.com
 mpls-pw-ws.bentley.com
 mpls-pw.bentley.com
 mprsc-pw-ws.bentley.com
@@ -5129,6 +5176,8 @@ nrts-pw-ws.bentley.com
 nrts-pw.bentley.com
 ns-pw-ws.bentley.com
 ns-pw.bentley.com
+ns-stations-pw-ws.bentley.com
+ns-stations-pw.bentley.com
 ns1.bentley.com
 ns2.bentley.com
 nscorp-pw-ws.bentley.com
@@ -5199,6 +5248,8 @@ olsson-pw-tmp-ws.bentley.com
 olsson-pw-tmp.bentley.com
 olsson-pw-ws.bentley.com
 olsson-pw.bentley.com
+one-pw-ws.bentley.com
+one-pw.bentley.com
 onecde-01-pw-ws.bentley.com
 onecde-01-pw.bentley.com
 onecde-02-pw-ws.bentley.com
@@ -5291,6 +5342,8 @@ pancanal-pw-tmp.bentley.com
 pancanal-pw-ws.bentley.com
 pancanal-pw.bentley.com
 pap.ims.int.dev.identity.bentley.com
+papedawson-pw-ws.bentley.com
+papedawson-pw.bentley.com
 par1244.cm.bentley.com
 parrish-pw-tmp-ws.bentley.com
 parrish-pw-tmp.bentley.com
@@ -5749,6 +5802,7 @@ pr-1049-dev-api-eus.bentley.com
 pr-1050-dev-api-eus.bentley.com
 pr-1051-dev-api-eus.bentley.com
 pr-1052-dev-api-eus.bentley.com
+pr-1056-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -5858,9 +5912,11 @@ pr-825-dev-api-eus.bentley.com
 pr-826-dev-api-eus.bentley.com
 pr-827-dev-api-eus.bentley.com
 pr-829-dev-api-eus.bentley.com
+pr-831-dev-api-eus.bentley.com
 pr-833-dev-api-eus.bentley.com
 pr-836-dev-api-eus.bentley.com
 pr-842-dev-api-eus.bentley.com
+pr-844-dev-api-eus.bentley.com
 pr-846-dev-api-eus.bentley.com
 pr-848-dev-api-eus.bentley.com
 pr-854-dev-api-eus.bentley.com
@@ -7956,10 +8012,18 @@ quiddity-pw.bentley.com
 quigg-pw-ws.bentley.com
 quigg-pw.bentley.com
 quiz-app.sbx.corp.bentley.com
+railbaltica-pw-ws.bentley.com
+railbaltica-pw.bentley.com
 railpros-pw-ws.bentley.com
 railpros-pw.bentley.com
 raizen-pw-ws.bentley.com
 raizen-pw.bentley.com
+ramboll-bim-nl-pw-ws.bentley.com
+ramboll-bim-nl-pw.bentley.com
+ramboll-dev-pw-ws.bentley.com
+ramboll-dev-pw.bentley.com
+ramboll-nl-pw-ws.bentley.com
+ramboll-nl-pw.bentley.com
 ramboll-uk-pw-ws.bentley.com
 ramboll-uk-pw.bentley.com
 ramboll-uk2-pw-ws.bentley.com
@@ -8047,6 +8111,8 @@ rmchin-pw.bentley.com
 rolls-royce-smr-pw-ws.bentley.com
 rolls-royce-smr-pw.bentley.com
 rootca.bentley.com
+royalihc-pw-ws.bentley.com
+royalihc-pw.bentley.com
 rsandh-pw-tmp-ws.bentley.com
 rsandh-pw-tmp.bentley.com
 rsandh-pw-ws.bentley.com
@@ -8077,6 +8143,8 @@ rve-pw-ws.bentley.com
 rve-pw.bentley.com
 sabesp-pw-ws.bentley.com
 sabesp-pw.bentley.com
+sag-fasods-pw-ws.bentley.com
+sag-fasods-pw.bentley.com
 saiengr-pw-ws.bentley.com
 saiengr-pw.bentley.com
 salesloft.bentley.com
@@ -8168,6 +8236,7 @@ search.dev.bentley.com
 search.eus.bentley.com
 search.qa.bentley.com
 search.uks.bentley.com
+seas-pwm.bentley.com
 seas.aw-cs.bentley.com
 seas.aw-demo.bentley.com
 seas.es-cs.bentley.com
@@ -8275,10 +8344,13 @@ siemens-mo-hk-pw-tmp-ws.bentley.com
 siemens-mo-hk-pw-tmp.bentley.com
 siemens-mo-hk-pw-ws.bentley.com
 siemens-mo-hk-pw.bentley.com
+siemens-mo-pw.bentley.com
 siemens-ri-uk-pw-ws.bentley.com
 siemens-ri-uk-pw.bentley.com
 siemens-za-pw-ws.bentley.com
 siemens-za-pw.bentley.com
+siemensstadt2-pw-ws.bentley.com
+siemensstadt2-pw.bentley.com
 signingservice-staging.bentley.com
 signingservice.bentley.com
 signingservicerightscompliant-staging.bentley.com
@@ -8460,6 +8532,8 @@ supplychainstructureservice-staging.bentley.com
 supplychainstructureservice.bentley.com
 swc-pw-ws.bentley.com
 swc-pw.bentley.com
+sweco-pw-ws.bentley.com
+sweco-pw.bentley.com
 sweco-uk-pw-ws.bentley.com
 sweco-uk-pw.bentley.com
 sws-pw-ws.bentley.com
@@ -8615,6 +8689,8 @@ synchroreportservices-staging.bentley.com
 synchroreportservices.bentley.com
 synchrotranscriptportal-staging.bentley.com
 synchrotranscriptportal.bentley.com
+systra-eu-pw-ws.bentley.com
+systra-eu-pw.bentley.com
 systra-ie-ltd-pw.bentley.com
 systra-in-pw-ws.bentley.com
 systra-in-pw.bentley.com
@@ -9021,6 +9097,7 @@ westeurope-dev.insite.bentley.com
 westwoodps-pw-ws.bentley.com
 westwoodps-pw.bentley.com
 weu-iiot.bentley.com
+weu-pwm.bentley.com
 wga-pw-ws.bentley.com
 wga-pw.bentley.com
 wginc-pw-tmp.bentley.com
@@ -9051,6 +9128,8 @@ wmca-pw-tmp.bentley.com
 wmca-pw-ws.bentley.com
 wmca-pw.bentley.com
 wms01-aw.bentley.com
+wood-asia-pw-tmp-ws.bentley.com
+wood-asia-pw-tmp.bentley.com
 wood-asia-pw-ws.bentley.com
 wood-asia-pw.bentley.com
 wood-demo-apm.bentley.com
@@ -9093,6 +9172,8 @@ wsp-aus-pwc-ws.bentley.com
 wsp-aus-pwc.bentley.com
 wsp-ca-pw-ws.bentley.com
 wsp-ca-pw.bentley.com
+wsp-ce-pw-ws.bentley.com
+wsp-ce-pw.bentley.com
 wsp-ind-pw-tmp-ws.bentley.com
 wsp-ind-pw-tmp.bentley.com
 wsp-ind-pw-ws.bentley.com
@@ -9103,6 +9184,8 @@ wsp-nz-pw-ws.bentley.com
 wsp-nz-pw.bentley.com
 wsp-pb-se-pw-tmp-ws.bentley.com
 wsp-pb-se-pw-tmp.bentley.com
+wsp-pb-se-pw-ws.bentley.com
+wsp-pb-se-pw.bentley.com
 wsp-pb-uk-pw-ws.bentley.com
 wsp-pb-uk-pw.bentley.com
 wsp-sin-pw-tmp-ws.bentley.com

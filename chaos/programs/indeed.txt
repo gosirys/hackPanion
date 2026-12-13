@@ -3952,6 +3952,10 @@ experiment-decisions.qa.awscmhqa4.k8s.indeed.tech
 experiment-decisions.qa.awscmhqa5.k8s.indeed.tech
 experiment-decisions.qa.indeed.tech
 experiment-decisions.qa.us-east-2.indeed.tech
+experiments-discovery.qa.awscmhqa4.k8s.indeed.tech
+experiments-discovery.qa.awscmhqa5.k8s.indeed.tech
+experiments-discovery.qa.indeed.tech
+experiments-discovery.qa.us-east-2.indeed.tech
 expert.indeed.com
 explore-skills.indeed.com
 explore-webapp.aus.k8s.indeed.tech

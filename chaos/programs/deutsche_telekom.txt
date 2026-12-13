@@ -9893,6 +9893,7 @@ demo0.demo-dev.gc.telekom.de
 demo0811-1691741835501.trap.prod.tap.telekom.de
 demo0811.trap.prod.tap.telekom.de
 demo1-1765872176318.trap.prod.tap.telekom.de
+demo1.cgs.telekom.net
 demo1.mtls.sdp.telekom.net
 demo1.trap.prod.tap.telekom.de
 demo1440-1688042532536.trap.prod.tap.telekom.de
@@ -24081,6 +24082,7 @@ grpc-0abc88de-de26-426d-93ca-21d0f2526c88.caas-p3413.telekom.de
 grpc-0ad41aa7-75da-481e-bc32-159ed772fae0.caas-p3413.telekom.de
 grpc-0b02b244-520e-4274-bfb0-6cc58ae9d8b2.caas-t3413.telekom.de
 grpc-0b1410dc-d701-453a-9f8e-6369cedbb541.caas-p3413.telekom.de
+grpc-0b4b4abf-a562-4e82-a09e-180be8908e4d.caas-p3413.telekom.de
 grpc-0b8a56e1-e818-4093-8d37-726b6dc60341.caas-t3413.telekom.de
 grpc-0bb8c9c9-906d-461d-a180-8c62da60d041.caas-t3413.telekom.de
 grpc-0bc011ad-7628-42b9-b4a4-1d4ec2147f3f.caas-p3413.telekom.de
@@ -24284,6 +24286,7 @@ grpc-30793dd9-9993-465c-a7f8-288781d18a20.caas-t3413.telekom.de
 grpc-30ab3d95-50e8-43a2-8655-08950cbb2e0d.caas-t3413.telekom.de
 grpc-30f04481-e004-4ab2-85c5-dc9f65e2597a.caas-p3413.telekom.de
 grpc-30f900e3-8756-472c-98a8-da43c28c1918.caas-t3413.telekom.de
+grpc-310abd0e-8f2e-4c1e-b1f5-1fc89f63980e.caas-p3413.telekom.de
 grpc-313835c3-c402-415f-9b71-d2158f4ecda5.caas-t3413.telekom.de
 grpc-318903d2-ad15-4ad7-b47f-82db5fd82605.caas-t3413.telekom.de
 grpc-31be61a6-e205-4f91-a6b1-5aac76ce4c32.caas-p3413.telekom.de
@@ -24809,6 +24812,7 @@ grpc-8904bec4-1740-41cc-b682-637899e9d534.caas-p3413.telekom.de
 grpc-896114ac-6520-4608-8d35-064caff42759.caas-t3413.telekom.de
 grpc-897844dc-dcbc-4e16-9721-37b377aafee4.caas-t3413.telekom.de
 grpc-8982c2ce-4aa4-4909-ab51-d20967fb8192.caas-t3413.telekom.de
+grpc-898ca420-0c51-49eb-aad8-e5950782173c.caas-t3413.telekom.de
 grpc-89edda73-4e47-4f68-9e79-78b3f16d81f8.caas-p3413.telekom.de
 grpc-8a0b1d9b-352e-4575-a36f-a477c86cc36b.caas-p3413.telekom.de
 grpc-8a19746e-4ab3-4cd4-8ad2-28f8e7cf0e70.caas-t3413.telekom.de
@@ -25020,6 +25024,7 @@ grpc-abf73fea-0ab0-4936-b647-5f0fc7476560.caas-p3413.telekom.de
 grpc-ac481906-ef11-484c-a1e2-76219ea36f3e.caas-p3413.telekom.de
 grpc-ac782076-f9ff-496d-a59f-f9c1d55fadd2.caas-t3413.telekom.de
 grpc-ac8a2b77-d1b3-4fb0-ad5d-826cf0d0c37d.caas-t3413.telekom.de
+grpc-acbb760a-e08b-40a6-93e6-5ac78d30f717.caas-p3413.telekom.de
 grpc-acf75d3b-4d0a-4c56-8da2-6a000317b880.caas-p3413.telekom.de
 grpc-ad17ceed-7a34-4696-914c-8310dbd58785.caas-t3413.telekom.de
 grpc-ad25b50d-0e45-4204-a3cc-54d07197f324.caas-p3413.telekom.de
@@ -26838,6 +26843,7 @@ http-35b93c43-0136-4064-bfeb-5de1e0d03034.caas-t3413.telekom.de
 http-35e96cd9-3dca-430c-b1b3-5289ad8c4f54.caas-p3413.telekom.de
 http-35ef9c5d-7d8e-49b4-a692-73acae904e6c.caas-p3413.telekom.de
 http-36912f33-a2b2-4bb3-a198-491b21e74d35.caas-t3413.telekom.de
+http-36b0f0c4-5c22-465c-a888-13d9d925492d.caas-p3413.telekom.de
 http-36fb0e6d-4df7-4050-a6c5-9d54930785cb.caas-p3413.telekom.de
 http-370f8348-a71a-4b4d-9e65-a1f79b732c64.caas-t3413.telekom.de
 http-372110c1-e0a4-47ad-9fc8-beeac91a649a.caas-t3413.telekom.de
@@ -31368,6 +31374,7 @@ langfuse.ai4cdevgcp-dev.gc.telekom.de
 langfuse.dcpo-agent.dev.gsus.telekom.net
 langfuse.dcpo-agent.gsus.telekom.net
 langfuse.dcpo-agent.qa.gsus.telekom.net
+langfuse.dcpo.telekom.net
 langfuse.dev.dcpo.telekom.net
 langfuse.dev.gaia.telekom.de
 langfuse.dev.gsus.telekom.net
@@ -40787,6 +40794,7 @@ prometheus.riam-ref.infracloud.telekom.de
 prometheus.riam-test.infracloud.telekom.de
 prometheus.riam.infracloud.telekom.de
 prometheus.roc.dev.tap.telekom.de
+prometheus.roct-test.aws.telekom.de
 prometheus.roct.aws.telekom.de
 prometheus.saas.staging.marketplace.otc.t-systems.com
 prometheus.sas.dev.aws.telekom.de
@@ -46041,6 +46049,7 @@ rf-approval-renovate-pip-compile-refresh-qmnuyipu.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-riiwzvnt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-sffjeeny.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-slnrznks.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-tripfgzq.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-tsyvfxhl.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-tzqjmpvv.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-uaptznmv.aws.telekom.de
@@ -61524,6 +61533,7 @@ wl1.p.aws.dot.telekom.de
 wl9.np.aws.dot.telekom.de
 wlc-erp-01-n.laboratories.telekom.de
 wlc-erp-02-n.laboratories.telekom.de
+wlc-wfd-01-n.laboratories.telekom.de
 wls.test.hotspot.telekom.net
 wm-tippspiel.telekom.com
 wmf-service-pin-1757337911111.trap.prod.tap.telekom.de
@@ -61630,6 +61640,7 @@ workforce-resource-cit2.caas-t313.telekom.de
 workforce-resource-cit4.caas-t313.telekom.de
 workforce-resource-dev-3264.caas-t313.telekom.de
 workforce-resource-dev-35210.caas-t313.telekom.de
+workforce-resource-dev-92143.caas-t313.telekom.de
 workforce-resource-preprod.caas-t313.telekom.de
 workforce-resource-preview-sit.caas-t313.telekom.de
 workforce-resource-service-cit2.caas-t313.telekom.de

@@ -342,6 +342,7 @@ aethex-dev.raid.gov.sg
 afm-nec-itsm.sgnet.gov.sg
 afm-nec-portal.sgnet.gov.sg
 afterbell-digital-moe-gov-sg-b3f7fb.origin.paas.tech.gov.sg
+afterbell-preview.digital.moe.gov.sg
 afterbell-stg-digital-moe-gov-sg-e126be.origin.paas.tech.gov.sg
 afterbell-stg.digital.moe.gov.sg
 afterbell.digital.moe.gov.sg
@@ -7458,6 +7459,7 @@ gitlab-uat.ship.gov.sg
 gitlab.apps.ace.gov.sg
 gitlab.sao.gov.sg
 gitlab.ship.gov.sg
+gitops-hf-nonprd.moh.gov.sg
 gitops-hf.moh.gov.sg
 gitops-test-dev.raid.gov.sg
 glass-uat.gra.gov.sg
@@ -7863,6 +7865,7 @@ gvt-gto-pmp.stg.paas.sandbox.gov.sg
 gvt-gto-seed-fleetdm.stg.paas.sandbox.gov.sg
 gvt-gto-swe-practice-omnigent.prd.paas.sandbox.gov.sg
 gvt-gto-swe-practice-omnigent.stg.paas.sandbox.gov.sg
+gvt-ndi-data-science-ai.stg.paas.sandbox.gov.sg
 gvt-pim-aws-prd.gcc.gov.sg
 gvt-pim-aws-qa.gcc.gov.sg
 gvt-pim-azure-prd.gcc.gov.sg

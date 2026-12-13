@@ -14637,6 +14637,7 @@ data.email.coworker.adobe.com
 data.email.podcast.adobe.com
 data.emaillpb.adobe.com
 data.employeecommunications.adobe.com
+data.es.test.ajo.adobe.com
 data.etihadpoc.test.ajo.adobe.com
 data.ey.test.ajo.adobe.com
 data.falcochannelsva6.test.ajo.adobe.com
@@ -34498,6 +34499,7 @@ mobilityresearch.adobeconnect.com
 mod-stage.social.omniture.com
 modagram.com.ssl.ldc.d3.sc.omtrdc.net
 modelgroup.tt.omtrdc.net
+modelrouter.adobe.com
 moderation-beta.social.omniture.com
 moderation-perf.social.omniture.com
 moderation-qa.social.omniture.com
@@ -45860,6 +45862,7 @@ preview.gcp.proofhq.com
 preview.gtp.adobe.com
 preview.guided.adobe.com
 preview.illustrator.adobe.com
+preview.inside.adobe.com
 preview.keybank.adobecqms.net
 preview.marketing.adobe.com
 preview.or4.proofhq.com
@@ -58531,6 +58534,9 @@ seceng-jenkinsrstd-dev.corp.adobe.com
 seceng-jenkinsrstd.corp.adobe.com
 secgovgroup.adobeconnect.com
 secgrc-dev.corp.adobe.com
+secgrc-sandbox.corp.adobe.com
+secgrc-stage.corp.adobe.com
+secgrc.corp.adobe.com
 secil.tt.omtrdc.net
 secor.adobeconnect.com
 secrets-hygiene.corp.adobe.com

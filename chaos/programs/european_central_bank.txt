@@ -724,6 +724,7 @@ admin.dt-three-tier-10290005.mds.tech.ec.europa.eu
 admin.dt-three-tier-10300004.mds.tech.ec.europa.eu
 admin.dt-three-tier-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.dt-three-tier-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+admin.dt-three-tier-12120004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.europol.europa.eu
 admin.event-works.europa.eu
 admin.ew.scic.tech.ec.europa.eu
@@ -1104,6 +1105,7 @@ api.dt-backend-only-11020004.mds.tech.ec.europa.eu
 api.dt-backend-only-11030004.mds.tech.ec.europa.eu
 api.dt-backend-only-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-backend-only-12110005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+api.dt-backend-only-12120005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-09241548.mds.tech.ec.europa.eu
 api.dt-three-tier-09250916.mds.tech.ec.europa.eu
 api.dt-three-tier-09260104.mds.tech.ec.europa.eu
@@ -1133,6 +1135,7 @@ api.dt-three-tier-10290005.mds.tech.ec.europa.eu
 api.dt-three-tier-10300004.mds.tech.ec.europa.eu
 api.dt-three-tier-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+api.dt-three-tier-12120004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.eba.europa.eu
 api.ecb.europa.eu
 api.een.ec.europa.eu
@@ -1173,6 +1176,7 @@ api.lt-12070005.mds.tech.ec.europa.eu
 api.lt-12090005.mds.tech.ec.europa.eu
 api.lt-12100309.mds.tech.ec.europa.eu
 api.lt-12110004.mds.tech.ec.europa.eu
+api.lt-12120004.mds.tech.ec.europa.eu
 api.mediaingest.europarl.europa.eu
 api.mediaingestpp.europarl.europa.eu
 api.mr-101.dev.product-passport.ec.europa.eu
@@ -2220,27 +2224,36 @@ bzv-edel-02-t.int.eppo.europa.eu
 bzv-smtprelay-01.int.eppo.europa.eu
 bzv-wsus-01.int.eppo.europa.eu
 c-0e488f8b006e.mds.tech.ec.europa.eu
+c-2df093d0f73e.mds.tech.ec.europa.eu
 c-34e84fcab963.mds.tech.ec.europa.eu
 c-393a49e0547c.mds.tech.ec.europa.eu
 c-3fa16ac2fa12.mds.tech.ec.europa.eu
+c-421783a82fe2.mds.tech.ec.europa.eu
 c-4550e4a34326.mds.tech.ec.europa.eu
 c-4691ff1d7b64.mds.tech.ec.europa.eu
+c-4695955d8bb5.mds.tech.ec.europa.eu
+c-4e7f52da806b.mds.tech.ec.europa.eu
 c-50dbeed965fe.mds.tech.ec.europa.eu
 c-5389de60cd95.mds.tech.ec.europa.eu
+c-5802d3a72821.mds.tech.ec.europa.eu
 c-5803ce2ec881.mds.tech.ec.europa.eu
 c-62aa0eadd5df.mds.tech.ec.europa.eu
 c-6bc2d42bbd8d.mds.tech.ec.europa.eu
 c-733eaee12232.mds.tech.ec.europa.eu
+c-80450c0e92a7.mds.tech.ec.europa.eu
 c-81205df17dac.mds.tech.ec.europa.eu
 c-8202bffa6829.mds.tech.ec.europa.eu
 c-833406ed3940.mds.tech.ec.europa.eu
 c-8e420a2e004b.mds.tech.ec.europa.eu
+c-964737ee4d20.mds.tech.ec.europa.eu
 c-9ceead9a5dd7.mds.tech.ec.europa.eu
 c-9d2b0cea5661.mds.tech.ec.europa.eu
 c-a04c3f962872.mds.tech.ec.europa.eu
 c-a1e0b8c487d3.mds.tech.ec.europa.eu
+c-b6de6d1b42e1.mds.tech.ec.europa.eu
 c-be0430032658.mds.tech.ec.europa.eu
 c-bfb553d4b131.mds.tech.ec.europa.eu
+c-c8ff2c305b17.mds.tech.ec.europa.eu
 c-d80b54982ab4.poc-11170846.mds.tech.ec.europa.eu
 c-d8e8dcd5a4d6.mds.tech.ec.europa.eu
 c-da0940ec7f39.mds.tech.ec.europa.eu
@@ -4446,6 +4459,7 @@ dgdigitmds-guebelch2-ew1-q-c6f0c.mds.tech.ec.europa.eu
 dgdigitmds-guebelch2-ew1-q-e3b9f.mds.tech.ec.europa.eu
 dgdigitmds-guebelch2-ew1-q-e6d78.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-0127ff.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-06f1fb.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-0c4cf6.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-0c650b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-0dfe15.mds.tech.ec.europa.eu
@@ -4453,12 +4467,14 @@ dgdigitmds-integratio-ew1-0f6b48.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-0fc872.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-13c12e.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-140840.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-1e1f1c.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-2084b9.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-26c512.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-2b3959.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-2d0e2b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-333694.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-37b692.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-3ad713.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-3adf6e.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-3ec0bc.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-41533d.mds.tech.ec.europa.eu
@@ -4482,6 +4498,7 @@ dgdigitmds-integratio-ew1-7c65d8.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-7d7589.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-82571a.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-876fe7.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-8a0770.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-8e581b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-925a87.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-93dd67.mds.tech.ec.europa.eu
@@ -4489,8 +4506,10 @@ dgdigitmds-integratio-ew1-97540c.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-9a8f3b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-9b36c0.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-a2005b.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-a70ef8.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-a74ff5.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-afc7bf.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-b0fad4.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b4d661.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b88b96.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-bb196e.mds.tech.ec.europa.eu
@@ -5237,6 +5256,7 @@ dt-access-12090815.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12100004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12110804.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-access-12120004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-09051006.mds.tech.ec.europa.eu
 dt-backend-only-09070104.mds.tech.ec.europa.eu
 dt-backend-only-09071010.mds.tech.ec.europa.eu
@@ -5306,10 +5326,12 @@ dt-backend-only-11020004.mds.tech.ec.europa.eu
 dt-backend-only-11030004.mds.tech.ec.europa.eu
 dt-backend-only-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-12110005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-backend-only-12120005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12020723.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12061819.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-lb-base-12120005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-09051006.mds.tech.ec.europa.eu
 dt-static-only-09051146.mds.tech.ec.europa.eu
 dt-static-only-09051553.mds.tech.ec.europa.eu
@@ -5391,6 +5413,7 @@ dt-static-only-11030004.mds.tech.ec.europa.eu
 dt-static-only-12070005.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-12100004.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-12110005.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-static-only-12120005.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-09051006.mds.tech.ec.europa.eu
 dt-three-tier-09070104.mds.tech.ec.europa.eu
 dt-three-tier-09070727.mds.tech.ec.europa.eu
@@ -5464,6 +5487,7 @@ dt-three-tier-11020004.mds.tech.ec.europa.eu
 dt-three-tier-11030004.mds.tech.ec.europa.eu
 dt-three-tier-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-three-tier-12120004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dtc.jrc.ec.europa.eu
 dteb.eda.europa.eu
 dtraining.easo.europa.eu
@@ -7265,6 +7289,7 @@ extranetlux.in.ep.europa.eu
 extranetluxpp.in.ep.in.ep.europa.eu
 extranetportal.frontex.europa.eu
 extranetpp.ep.europa.eu
+extranetstage.acer.europa.eu
 extratest.srb.europa.eu
 extvpn.echa.europa.eu
 extvpn.euipo.europa.eu
@@ -9228,6 +9253,7 @@ layout.frontex.europa.eu
 lb.dt-access-11301453.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb.dt-access-12012046.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb.dt-access-12110004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+lb.dt-access-12120004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb11162231.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lbswitch-poc.dev.labroni1.dgdigitmdsc.mds.tech.ec.europa.eu
 lbweb-winproxy.eea.europa.eu
@@ -9517,6 +9543,9 @@ lt-12100309.mds.tech.ec.europa.eu
 lt-12110004-qa.mds.tech.ec.europa.eu
 lt-12110004.mds.tech.ec.europa.eu
 lt-12111430.mds.tech.ec.europa.eu
+lt-12120004-qa.mds.tech.ec.europa.eu
+lt-12120004.mds.tech.ec.europa.eu
+lt-12121902.mds.tech.ec.europa.eu
 lt.audio.europarl.europa.eu
 lt.eige.europa.eu
 lt.preprod.cra-srp-pp.enisa.europa.eu
@@ -9551,6 +9580,9 @@ ltn-12092216.mds.tech.ec.europa.eu
 ltn-12100310-qa.mds.tech.ec.europa.eu
 ltn-12100310.mds.tech.ec.europa.eu
 ltn-12111430.mds.tech.ec.europa.eu
+ltn-12120005-qa.mds.tech.ec.europa.eu
+ltn-12120005.mds.tech.ec.europa.eu
+ltn-12121902.mds.tech.ec.europa.eu
 lu-fiu-demo.europol.europa.eu
 lu.fiu-demo.europol.europa.eu
 lu.preprod.cra-srp-pp.enisa.europa.eu
@@ -10112,6 +10144,7 @@ merlin.eea.europa.eu
 merope.net1.enisa.europa.eu
 mesa.jrc.ec.europa.eu
 metabase-duckdb.sam.broker.iaas-paas.ec.europa.eu
+metabase-stg.cedefop.europa.eu
 metabase.cedefop.europa.eu
 metabase.sam.broker.iaas-paas.ec.europa.eu
 metadata-ai-tools.estat.aws.cloud.tech.ec.europa.eu
@@ -12156,6 +12189,8 @@ rancher.broker.iaas-paas.ec.europa.eu
 rancher.eba.europa.eu
 rancher.eea.europa.eu
 rancher.eionet.europa.eu
+rancher.threatspot.enisa.europa.eu
+rancher.threatspotpp.enisa.europa.eu
 range.catch.tech.ec.europa.eu
 rapc-dev.efsa.europa.eu
 rapc-test.efsa.europa.eu
@@ -15277,6 +15312,7 @@ upgradetest.ema.europa.eu
 upgradetest2.euipo.europa.eu
 upload-request.europarl.europa.eu
 uploads.github.eeas.europa.eu
+uptime.acme.efca.europa.eu
 uptime.cbe.europa.eu
 uptime.lab.ep.europa.eu
 urban-mobility-observatory.transport.ec.europa.eu
@@ -16742,6 +16778,8 @@ www.qa.cofe.fpfis.tech.ec.europa.eu
 www.qcc.enisa.europa.eu
 www.ra.ecb.europa.eu
 www.rail-research.europa.eu
+www.rancher.threatspot.enisa.europa.eu
+www.rancher.threatspotpp.enisa.europa.eu
 www.range.catch.tech.ec.europa.eu
 www.recon.cedefop.europa.eu
 www.recreational-fishing.ec.europa.eu
@@ -16759,6 +16797,8 @@ www.results.elections.europa.eu
 www.rg-ibs.ecb.europa.eu
 www.rtdev.euspa.europa.eu
 www.rtmon.euspa.europa.eu
+www.s3-a.eu-1.iaas.open-science-cloud.ec.europa.eu
+www.s3.eu-1.iaas.open-science-cloud.ec.europa.eu
 www.sas.frontex.europa.eu
 www.satcen.europa.eu
 www.scribo.europarl.europa.eu
@@ -16833,6 +16873,8 @@ www.test.icoco.tech.ec.europa.eu
 www.test2.cordis.europa.eu
 www.test27072026.eurofound.europa.eu
 www.test3.cordis.europa.eu
+www.threatspot.enisa.europa.eu
+www.threatspotpp.enisa.europa.eu
 www.tmview.europa.eu
 www.toad.cor.europa.eu
 www.toad.eesc.europa.eu
