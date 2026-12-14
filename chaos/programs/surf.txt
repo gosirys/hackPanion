@@ -2186,6 +2186,7 @@ ci-1297-search.dev.cxp.surf.nl
 ci-1298-moris.dev.sdp.surf.nl
 ci-1298-record-harvester.dev.sdp.surf.nl
 ci-1298-search.dev.cxp.surf.nl
+ci-1299-moris.dev.sdp.surf.nl
 ci-1299-record-harvester.dev.sdp.surf.nl
 ci-1299-search.dev.cxp.surf.nl
 ci-12c299af21169d09-monitoring.dev.sdp.surf.nl
@@ -2210,18 +2211,24 @@ ci-130-use-edusources.dev.cxp.surf.nl
 ci-1300-moris.dev.sdp.surf.nl
 ci-1300-record-harvester.dev.sdp.surf.nl
 ci-1300-search.dev.cxp.surf.nl
+ci-1301-moris.dev.sdp.surf.nl
 ci-1301-record-harvester.dev.sdp.surf.nl
 ci-1301-search.dev.cxp.surf.nl
+ci-1302-moris.dev.sdp.surf.nl
 ci-1302-record-harvester.dev.sdp.surf.nl
 ci-1302-search.dev.cxp.surf.nl
+ci-1303-moris.dev.sdp.surf.nl
 ci-1303-record-harvester.dev.sdp.surf.nl
 ci-1303-search.dev.cxp.surf.nl
+ci-1304-moris.dev.sdp.surf.nl
 ci-1304-record-harvester.dev.sdp.surf.nl
 ci-1304-search.dev.cxp.surf.nl
 ci-1305-record-harvester.dev.sdp.surf.nl
 ci-1305-search.dev.cxp.surf.nl
+ci-1306-moris.dev.sdp.surf.nl
 ci-1306-record-harvester.dev.sdp.surf.nl
 ci-1306-search.dev.cxp.surf.nl
+ci-1307-moris.dev.sdp.surf.nl
 ci-1307-record-harvester.dev.sdp.surf.nl
 ci-1307-search.dev.cxp.surf.nl
 ci-1308-record-harvester.dev.sdp.surf.nl
@@ -2724,6 +2731,7 @@ ci-146-prompt-library.dev.sdp.surf.nl
 ci-146-retrieve.dev.cxp.surf.nl
 ci-146-svaii-authenticatie.dev-int.sdp.surf.nl
 ci-146-svaii-configuratie.dev-int.sdp.surf.nl
+ci-146-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-146-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-146-use-edusources.dev.cxp.surf.nl
 ci-1460-record-harvester.dev.cxp.surf.nl
@@ -3713,6 +3721,7 @@ ci-203-nkph2.dev.sdp.surf.nl
 ci-203-ori-dashboards.dev.sdp.surf.nl
 ci-203-prompt-library.dev.sdp.surf.nl
 ci-203-retrieve.dev.cxp.surf.nl
+ci-203-svaii-configuratie.dev-int.sdp.surf.nl
 ci-203-svaii-formulier.dev-int.sdp.surf.nl
 ci-203-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-203-waterstof-api.dev.sdp.surf.nl
@@ -3877,6 +3886,7 @@ ci-217-ori-dashboards.dev.sdp.surf.nl
 ci-217-prompt-library.dev.sdp.surf.nl
 ci-217-retrieve.dev.cxp.surf.nl
 ci-217-svaii-formulier.dev-int.sdp.surf.nl
+ci-217-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-217-waterstof-api.dev.sdp.surf.nl
 ci-217-waterstof.dev.sdp.surf.nl
 ci-218-admin.dev.cxp.surf.nl
@@ -4071,6 +4081,7 @@ ci-238-anatomytool.dev.sdp.surf.nl
 ci-238-crc-frontend.dev.sdp.surf.nl
 ci-238-nkph2-api.dev.sdp.surf.nl
 ci-238-nkph2.dev.sdp.surf.nl
+ci-238-ori-dashboards.dev.sdp.surf.nl
 ci-238-prompt-library.dev.sdp.surf.nl
 ci-238-svaii-formulier.dev-int.sdp.surf.nl
 ci-238-waterstof-api.dev.sdp.surf.nl
@@ -4080,6 +4091,7 @@ ci-239-anatomytool.dev.sdp.surf.nl
 ci-239-crc-frontend.dev.sdp.surf.nl
 ci-239-nkph2-api.dev.sdp.surf.nl
 ci-239-nkph2.dev.sdp.surf.nl
+ci-239-ori-dashboards.dev.sdp.surf.nl
 ci-239-prompt-library.dev.sdp.surf.nl
 ci-239-waterstof-api.dev.sdp.surf.nl
 ci-239-waterstof.dev.sdp.surf.nl
@@ -4092,6 +4104,7 @@ ci-24-ori-dashboards.dev.sdp.surf.nl
 ci-240-admin.dev.cxp.surf.nl
 ci-240-anatomytool.dev.sdp.surf.nl
 ci-240-crc-frontend.dev.sdp.surf.nl
+ci-240-ori-dashboards.dev.sdp.surf.nl
 ci-240-prompt-library.dev.sdp.surf.nl
 ci-240-svaii-formulier.dev-int.sdp.surf.nl
 ci-2409a957ea5f98ef-monitoring.dev.sdp.surf.nl
@@ -4629,6 +4642,7 @@ ci-329-anatomytool.dev.sdp.surf.nl
 ci-329-prompt-library.dev.sdp.surf.nl
 ci-329-statistic-snapshots.dev.cxp.surf.nl
 ci-33-anatomytool.dev.sdp.surf.nl
+ci-33-cocos-student-gallery.dev.sdp.surf.nl
 ci-33-copyrightcheck-backend.dev-int.sdp.surf.nl
 ci-33-edurep-mcp.dev.cxp.surf.nl
 ci-33-edusources.dev.cxp.surf.nl
@@ -4674,6 +4688,7 @@ ci-339-statistic-snapshots.dev.cxp.surf.nl
 ci-33df4ac7ad5b8996-monitoring.dev.sdp.surf.nl
 ci-34-anatomytool.dev.sdp.surf.nl
 ci-34-chat.dev.cxp.surf.nl
+ci-34-cocos-student-gallery.dev.sdp.surf.nl
 ci-34-copyrightcheck-backend.dev-int.sdp.surf.nl
 ci-34-edurep-mcp.dev.cxp.surf.nl
 ci-34-edusources.dev.cxp.surf.nl
@@ -5630,7 +5645,12 @@ ci-457-kb.dev.sdp.surf.nl
 ci-457-prompt-library.dev.sdp.surf.nl
 ci-457-student-gallery.dev.sdp.surf.nl
 ci-457-text-extraction.dev.cxp.surf.nl
+ci-458-avans.dev.sdp.surf.nl
+ci-458-edusources.dev.sdp.surf.nl
+ci-458-han.dev.sdp.surf.nl
+ci-458-kb.dev.sdp.surf.nl
 ci-458-prompt-library.dev.sdp.surf.nl
+ci-458-student-gallery.dev.sdp.surf.nl
 ci-458-text-extraction.dev.cxp.surf.nl
 ci-459-prompt-library.dev.sdp.surf.nl
 ci-459-text-extraction.dev.cxp.surf.nl
@@ -7589,6 +7609,7 @@ ci-758-edugenai-user-manual.dev.sdp.surf.nl
 ci-758-material-review.dev.cxp.surf.nl
 ci-758-material-statistics.dev.cxp.surf.nl
 ci-758-monitoring.dev.sdp.surf.nl
+ci-759-edugenai-chat.dev.sdp.surf.nl
 ci-759-material-review.dev.cxp.surf.nl
 ci-759-material-statistics.dev.cxp.surf.nl
 ci-759-monitoring.dev.sdp.surf.nl
@@ -9127,6 +9148,7 @@ cn.cst-cf.oidf.lab.surf.nl
 cn1.liza.surf.nl
 cn11.liza.surf.nl
 co.colfire.oidf.lab.surf.nl
+cocos-student-gallery.dev.sdp.surf.nl
 cocos-student-gallery.playground.sdp.surf.nl
 cocos-student-gallery.test.sdp.surf.nl
 code.cluster-dev-int.sdp.surf.nl

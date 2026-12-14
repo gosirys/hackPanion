@@ -3766,6 +3766,7 @@ api.int.xfinity.com
 api.internal.k8s.non-prod.cms.xfinity.com
 api.internal.k8s.prod.cms.xfinity.com
 api.internal.npe2-aps.cms.xfn-ops.xfinity.com
+api.inventory.de.comcast.com
 api.iotplatform-int.xfinity.com
 api.k8s.prod.cms.xfinity.com
 api.kaleidoscope.comcast.com
@@ -36045,6 +36046,7 @@ jbm-scl-yocto-build-099m.scl.svic.comcast.com
 jbm-scl-yocto-build-100m.scl.svic.comcast.com
 jbm-scl-yocto-build-101m.scl.svic.comcast.com
 jbm-scl-yocto-build-102m.scl.svic.comcast.com
+jbm-scl-yocto-build-103m.scl.svic.comcast.com
 jbm-scl-yocto-build-104m.scl.svic.comcast.com
 jbm-scl-yocto-build-105m.scl.svic.comcast.com
 jbm-scl-yocto-build-106m.scl.svic.comcast.com

@@ -54390,6 +54390,7 @@ dstroiki-rpc-inst-tasks-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgm-kafka-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgmkafka-26316-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgmkafka-e-dap-gateway-nprd-pls.azprv.3pc.att.com
+dstroiki-tgmkafka-int-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-wl-execpol-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-wl-expol-dap-gateway-nprd-pls.azprv.3pc.att.com
 dsvtxk8svip.cci.att.com
@@ -64728,8 +64729,10 @@ geolink-hmail-nprd.az.3pc.att.com
 geolink-hmail-prd.az.3pc.att.com
 geolink-icp-bld01.dev.att.com
 geolink-igw-nprd.eastus.cloud.att.com
+geolink-igw-prod.eastus.cloud.att.com
 geolink-igw-test.att.com
 geolink-igw-test.cloud.att.com
+geolink-igw.att.com
 geolink-igw.cloud.att.com
 geolink-ist.stage.att.com
 geolink-lgw.it.att.com
@@ -68000,6 +68003,7 @@ gsw1.voicetone.att.com
 gsx.officeathand.att.com
 gt-test.test.att.com
 gt3-pandorasbox.web.att.com
+gt3.web.att.com
 gt3tools.web.att.com
 gta.atmcsp.tnet.att.com
 gta.attsit.tnet.att.com
@@ -209474,6 +209478,7 @@ protectioncenter.att.com
 protectioncontrol.wireless.att.com
 protectionplan.connectech.att.com
 proto.research.att.com
+protrack.web.att.com
 prov-austcn01-eda.mpsl.labs.att.com
 provider-signin-pre.att.com
 provider-signin-pre.clogin.att.com
@@ -283073,6 +283078,7 @@ uqt.local.att.com
 uqt.test.att.com
 uqt.web.att.com
 urbnohu0-ems.it.att.com
+uriel-ga-dyn-26211-nprd-dap-gateway-nprd-pls.azprv.3pc.att.com
 url.dev.att.com
 urllog.wayport.net.att.com
 urlrp1d2.az.3pc.att.com

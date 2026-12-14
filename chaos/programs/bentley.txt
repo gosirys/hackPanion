@@ -192,6 +192,7 @@ anglo-au-pw-ws.bentley.com
 anglo-au-pw.bentley.com
 anglo-br-pw-ws.bentley.com
 anglo-br-pw.bentley.com
+anglo-qa-apm.bentley.com
 anglo-qa-aw.bentley.com
 anglo-sbx-apm.bentley.com
 anglo-uat-aw.bentley.com
@@ -530,6 +531,8 @@ bmapi.dev.edf.bentley.com
 bmb-pw-tmp-ws.bentley.com
 bmb-pw-tmp.bentley.com
 bmb-pw.bentley.com
+bmrc-pw-ws.bentley.com
+bmrc-pw.bentley.com
 bn-pw-ws.bentley.com
 bn-pw.bentley.com
 bolton-menk-pw-tmp-ws.bentley.com
@@ -1822,6 +1825,8 @@ dawapi-edf.bentley.com
 dawapi.dev.edf.bentley.com
 dawapitest.dev.edf.bentley.com
 dawtest.dev.edf.bentley.com
+dayzim-pw-ws.bentley.com
+dayzim-pw.bentley.com
 db-ec-ind-pw-ws.bentley.com
 db-ec-ind-pw.bentley.com
 dbmaintenance-aue.pwdm.bentley.com
@@ -3544,6 +3549,8 @@ dubprdwac01.bentley.com
 dubprdwac02.bentley.com
 dubweblync.bentley.com
 dubweblyncdir.bentley.com
+duravermeer-pw-ws.bentley.com
+duravermeer-pw.bentley.com
 dw-2810-1-certmanager-test.bentley.com
 dw-2810-3-certmanager-test.bentley.com
 dw-3110-1-certmanager-test.bentley.com
@@ -3642,7 +3649,9 @@ ejm-pw-ws.bentley.com
 ejm-pw.bentley.com
 ekfb-pw-ws.bentley.com
 ekfb-pw.bentley.com
+element6-apm.bentley.com
 element6-ascot-apm.bentley.com
+element6-ascot-qa-apm.bentley.com
 element6-qa-apm.bentley.com
 element6-qa-aw.bentley.com
 element6-temp-apm.bentley.com
@@ -3704,6 +3713,7 @@ entitlementsearchservice-sea.bentley.com
 entitlementsearchservice-weu.bentley.com
 entitlementsearchservice.bentley.com
 envalior-apm.bentley.com
+envalior-qa-apm.bentley.com
 envalior-sbx-apm.bentley.com
 envelope.bentley.com
 envops-dev.aw-cs.bentley.com
@@ -3738,6 +3748,8 @@ etiennetest3.bentley.com
 ets.bentley.com
 eu.opencitiesplanner.bentley.com
 euroscope.bentley.com
+eurovia-svc-pw-ws.bentley.com
+eurovia-svc-pw.bentley.com
 eus-pwm.bentley.com
 eus.aw-cs-eap.bentley.com
 eus2-prd-eim-app-lb01.bentley.com
@@ -5106,6 +5118,7 @@ ng-pw-dw12.bentley.com
 ng-pw-hadr16c.bentley.com
 ngc.cm.bentley.com
 ngm-prd-apm.bentley.com
+ngm-qa-apm.bentley.com
 ngm-sbx-apm.bentley.com
 ngrid-pw-tmp-ws.bentley.com
 ngrid-pw-tmp.bentley.com
@@ -5192,6 +5205,7 @@ nwmo-pw-ws.bentley.com
 nwmo-pw.bentley.com
 nwmo-qa-aw.bentley.com
 nwmo-uat-aw.bentley.com
+nymta-dob-apm.bentley.com
 nymta-dob-qa-apm.bentley.com
 nymta-sbx2-apm.bentley.com
 nysdot-pw-ws.bentley.com
@@ -5802,6 +5816,7 @@ pr-1049-dev-api-eus.bentley.com
 pr-1050-dev-api-eus.bentley.com
 pr-1051-dev-api-eus.bentley.com
 pr-1052-dev-api-eus.bentley.com
+pr-1055-dev-api-eus.bentley.com
 pr-1056-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
@@ -8127,6 +8142,8 @@ rsync.bentley.com
 rsync2.bentley.com
 rt-poc-apm.bentley.com
 rta-dev-aw.bentley.com
+rta-me-pw-tmp-ws.bentley.com
+rta-me-pw-tmp.bentley.com
 rta-me-pw.bentley.com
 rta-qa-aw.bentley.com
 rtd-pw-tmp.bentley.com
@@ -8147,6 +8164,7 @@ sag-fasods-pw-ws.bentley.com
 sag-fasods-pw.bentley.com
 saiengr-pw-ws.bentley.com
 saiengr-pw.bentley.com
+sales-demo-apm.bentley.com
 salesloft.bentley.com
 sam-staging.bentley.com
 sam.bentley.com
@@ -8955,10 +8973,13 @@ ulasproductinformationservice.bentley.com
 ulasseq.bentley.com
 ulteig-pw-ws.bentley.com
 ulteig-pw.bentley.com
+umicore-apm.bentley.com
+umicore-qa-apm.bentley.com
 umicore-sbx-apm.bentley.com
 uml-pw-ws.bentley.com
 uml-pw.bentley.com
 united-util-dev-aw.bentley.com
+united-util-qa-apm.bentley.com
 united-util-uat-aw.bentley.com
 us.opencitiesplanner.bentley.com
 user-ind.bentley.com

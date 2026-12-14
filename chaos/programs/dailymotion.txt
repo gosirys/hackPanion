@@ -1888,6 +1888,7 @@ data-analytics-api-322.ci.dailymotion.com
 data-analytics-ssl.data-kub.dev.gcp.dailymotion.com
 data-analytics-ssl.data-kub.gcp.dailymotion.com
 data-analytics-ssl.data-kub.stage.gcp.dailymotion.com
+data-analytics-ssl.data.dailymotion.com
 data-analytics-ssl.stg.data.dailymotion.com
 data-analytics.data-kub.gcp.dailymotion.com
 data-analytics.data-kub.stage.gcp.dailymotion.com
@@ -4631,6 +4632,7 @@ internaltools-legacy-299.ci.dailymotion.com
 internaltools-legacy-301.ci.dailymotion.com
 internaltools-legacy-302.ci.dailymotion.com
 internaltools-legacy-303.ci.dailymotion.com
+internaltools-legacy-304.ci.dailymotion.com
 internaltools-legacy-305.ci.dailymotion.com
 internaltools-legacy-306.ci.dailymotion.com
 internaltools-legacy-307.ci.dailymotion.com

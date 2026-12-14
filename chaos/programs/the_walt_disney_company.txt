@@ -95532,6 +95532,7 @@ latest.pkgentitlement-rmq.wdprapps.disney.com
 latest.pkgticketavail-dlr.wdprapps.disney.com
 latest.pkgticketavail-wdw.wdprapps.disney.com
 latest.pkgticketavail.wdprapps.disney.com
+latest.plandisney-ingest.wdprapps.disney.com
 latest.platformpackage.wdw.wdprapps.disney.com
 latest.play-avatar-render-gateway.dcl.wdpr.disney.com
 latest.play-avatar-renderer.dcl.wdpr.disney.com
@@ -105970,6 +105971,7 @@ origin.keyring-selfie.wdprapps.disney.com
 origin.latest-payments-ui-orchestrator.wdprapps.disney.com
 origin.latest.a2s-svc.wdprapps.disney.com
 origin.latest.accurascan.wdprapps.disney.com
+origin.latest.adpmtadyenprocessor.wdprapps.disney.com
 origin.latest.adv-dlr-itin-ha-use1.gam-dev.wdprapps.disney.com
 origin.latest.adv-dlr-itin-ha-usw2.gam-dev.wdprapps.disney.com
 origin.latest.adv-dlr-itin-ha.gam-dev.wdprapps.disney.com

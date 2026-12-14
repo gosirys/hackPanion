@@ -6977,6 +6977,7 @@ edgex.cvshealth.com
 edm-betadev.cvshealth.com
 edm-betapreprod.cvshealth.com
 edm-betaqa.cvshealth.com
+edm-cdc-e.dev.cvshealth.com
 edm-dev-api-java.cvshealth.com
 edm-dev-e.cvshealth.com
 edm-dev.cvshealth.com
@@ -32565,6 +32566,7 @@ test-azure.cvshealth.com
 test-cert-process.cdn.cvshealth.com
 test-contacts.cvs.com
 test-createnewcert.cvs.com
+test-dec12.x42.qa.cvshealth.com
 test-dec4.x42.qa.cvshealth.com
 test-dev-33.corp.cvs.com
 test-dev-mlops.corp.cvs.com

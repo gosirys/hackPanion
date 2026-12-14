@@ -2385,6 +2385,7 @@ apparea-partymanagement-cit2.caas-t527.telekom.de
 apparea-partymanagement-cit4.caas-t527.telekom.de
 apparea-partymanagement-dev.caas-t527.telekom.de
 apparea-partymanagement-prod.caas-p541.telekom.de
+apparea-portal-dev.caas-t527.telekom.de
 apparea-s3service-dev.caas-t527.telekom.de
 apparea-s3service-etau.caas-t527.telekom.de
 apparea-work-cit2.caas-t527.telekom.de
@@ -8476,6 +8477,7 @@ contin-125c0f1c-de.shared.dih.telekom.com
 contin-f6090c66-de.shared.dih.telekom.com
 contingency-plan-cit2.caas-t313.telekom.de
 contingency-plan-cit4.caas-t313.telekom.de
+contingency-plan-dev-3264.caas-t313.telekom.de
 contingency-plan-preprod.caas-t313.telekom.de
 contingency-plan-sit.caas-t313.telekom.de
 contingency-plan.caas-p313.telekom.de
@@ -9944,6 +9946,8 @@ densomanufacturingcz-2d8c0a0a.shared.dih.telekom.com
 dependencies.devops.telekom.de
 dependency-flow.caas-t13.telekom.de
 dependency-stats.test.devops.telekom.de
+depl-board.das-schiff.telekom.de
+depl-board.schiff.telekom.de
 deploy-0138db3c-1719919650377.trap.uat.tap.telekom.de
 deploy-0138db3c.trap.uat.tap.telekom.de
 deploy-02795631-1760966137131.uat-trap.prod.tap.telekom.de
@@ -31523,10 +31527,12 @@ legacy-code-migration-1759405250491.qwe.trap.dev.tap.telekom.de
 legacy-code-migration.qwe.trap.dev.tap.telekom.de
 legacy-megaresource-cit2.caas-t313.telekom.de
 legacy-megaresource-cit4.caas-t313.telekom.de
+legacy-megaresource-dev-3264.caas-t313.telekom.de
 legacy-megaresource-preprod.caas-t313.telekom.de
 legacy-megaresource-sit.caas-t313.telekom.de
 legacy-megaresource-ui-b4f-cit2.caas-t313.telekom.de
 legacy-megaresource-ui-b4f-cit4.caas-t313.telekom.de
+legacy-megaresource-ui-b4f-dev-3264-nossl.caas-t313.telekom.de
 legacy-megaresource-ui-b4f-playground-nossl.caas-t313.telekom.de
 legacy-megaresource-ui-b4f-playground.caas-t313.telekom.de
 legacy-megaresource-ui-b4f-preprod.caas-t313.telekom.de
@@ -32716,6 +32722,7 @@ masikcloud-1738850491585.test-app.review-trap-prod.dev.tap.telekom.de
 masikcloud.test-app.review-trap-prod.dev.tap.telekom.de
 massenrecherche-vbs.telekom.de
 master-bc.caas-p02.telekom.de
+master-sms-rbm-bic.caas-p02.telekom.de
 master-vault.dev.tvpp.res.telekom.de
 master.dev.tvpp.res.telekom.de
 master.lab.intelligent.telekom.net
@@ -46030,6 +46037,7 @@ rf-approval-renovate-pip-compile-refresh-kgpigkbh.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-kttkzcku.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ljfjbmjs.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lophytkp.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-lteevkfx.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lwxywlbt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lzmeynjq.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mdevnayp.aws.telekom.de
@@ -51294,6 +51302,7 @@ tdp-test-tekton.dev.tap.telekom.de
 tdp.dev.devops.telekom.de
 tdp.devops.telekom.de
 tds-acceptance.idm-dev.telekom.de
+tds-acceptance.int.idm-dev.telekom.de
 tds-argocd-preprod.caas-t13.telekom.de
 tds-argocd-preprod.caas-t27.telekom.de
 tds-argocd.caas-p27.telekom.de
@@ -61672,6 +61681,7 @@ workforce-resource-ui-b4f-dev-33175-nossl.caas-t313.telekom.de
 workforce-resource-ui-b4f-dev-33175.caas-t313.telekom.de
 workforce-resource-ui-b4f-dev-35210-nossl.caas-t313.telekom.de
 workforce-resource-ui-b4f-dev-35210.caas-t313.telekom.de
+workforce-resource-ui-b4f-dev-6933-nossl.caas-t313.telekom.de
 workforce-resource-ui-b4f-dev-92143-nossl.caas-t313.telekom.de
 workforce-resource-ui-b4f-dev-92143.caas-t313.telekom.de
 workforce-resource-ui-b4f-playground-nossl.caas-t313.telekom.de
