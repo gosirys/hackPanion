@@ -4319,6 +4319,7 @@ aihub.dn-prod.ext.net.nokia.com
 aihub.dn-qa.ext.net.nokia.com
 aihwsen001.dv.ber01.locn.s.nokia.com
 ail.ntc.nokia.com
+airflow-fpr-tss-prod.ext.net.nokia.com
 airlite.int.net.nokia.com
 airtelaf.isim.saas.nokia.com
 aitools.int.net.nokia.com
@@ -5640,6 +5641,8 @@ aws-ushare.qa.nokia.com
 aws-weekly-candidates.norc.dev.software.nokia.com
 awsfo.norc.dev.software.nokia.com
 awx.dev.int.nokia.com
+axion-gdb-poc.int.net.nokia.com
+axion-mcp-poc.int.net.nokia.com
 az00001111.us100.dev.software.nokia.com
 az1010101010.us100.dev.software.nokia.com
 az11119999.us100.dev.software.nokia.com
@@ -8249,6 +8252,7 @@ dpop-camunda-optimize.ext.net.nokia.com
 dpop-camunda-qa.ext.net.nokia.com
 dpop-devops.jenkins.ext.net.nokia.com
 dpop-qa-devops.jenkins.ext.net.nokia.com
+dpp.nokia.com
 dppdev.nokia.com
 dproxy.199e8c6a.eu.dev.software.nokia.com
 dproxy.dev-cust-02.eu.dev.software.nokia.com
@@ -10098,6 +10102,7 @@ energy.avatestlk1.g002.saas.nokia.com
 energy.avatestmn1.g002.saas.nokia.com
 energy.avatestmn3.g002.saas.nokia.com
 energy.avatestram1.g002.saas.nokia.com
+energy.avatestuk1.g002.saas.nokia.com
 energy.avatestv15.g002.saas.nokia.com
 energy.avatestv16.g002.saas.nokia.com
 energy.avatestvipv6-9.g002.saas.nokia.com
@@ -10802,6 +10807,7 @@ farsi.prod.shop.web.nokia.com
 farsi.qa.shop.nokia.com
 farsi.sit.shop.nokia.com
 farsi.uat.shop.nokia.com
+fastapi-fpr-tss-prod.ext.net.nokia.com
 fastmile1.ext.net.nokia.com
 fastory.ext.net.nokia.com
 fb.link.nokia.com
@@ -11032,6 +11038,7 @@ fr.uat.shop.web.nokia.com
 fredtest.euro1.music.nokia.com
 freebsd.nokia.com
 friendview.nokia.com
+frontend-fpr-tss-prod.ext.net.nokia.com
 frontv6.health.nokia.com
 fsm.console.int.net.nokia.com
 ftp-placesrepository-stg.lbs.maps.nokia.com
@@ -14349,6 +14356,7 @@ licensing.se.pvw.musicstore.glb.nokia.com
 licensing.se.sro1.musicstore.glb.nokia.com
 licensing.uk.pvw.musicstore.glb.nokia.com
 licensing.uk.sro1.musicstore.glb.nokia.com
+light-fpr-tss-prod.ext.net.nokia.com
 limes.int.net.nokia.com
 link.eda.nokia.com
 link.nbcm.nokia.com
@@ -14952,6 +14960,7 @@ mgw.nce.nokia.com
 mh.nokia.com
 mi-ci-qa.int.nokia.com
 mi-ci.int.nokia.com
+mi.docs.ext.net.nokia.com
 mialserver.nokia.com
 microsites.nokia.com
 midas.ext.nokia.com
@@ -17290,6 +17299,7 @@ nokiaosdp-cndp.ext.net.nokia.com
 nokiaosdp-cpd.ext.net.nokia.com
 nokiaosdp-design-studio.ext.net.nokia.com
 nokiaosdp-execute-ppr.ext.net.nokia.com
+nokiaosdp-fpr-tss-prod.ext.net.nokia.com
 nokiaosdp-genbi-poc.ext.net.nokia.com
 nokiaosdp-gsd-commonrbc-prod.ext.net.nokia.com
 nokiaosdp-gsd-eur-res-prod.ext.net.nokia.com
@@ -23227,6 +23237,7 @@ sunbeam.nokia.com
 sundqvist.ntc.nokia.com
 sunflower.cutlass.nokia.com
 sunrise.fni.saas.nokia.com
+superset-fpr-tss-prod.ext.net.nokia.com
 superset.andemo2611.saas-gbc-demo.g002.saas.nokia.com
 superset.andemoanuinm.saas-gbc-demo.g002.saas.nokia.com
 superset.anf-d15087fd.an-one-nz-poc.g002.saas.nokia.com
@@ -23519,6 +23530,7 @@ system.avatestlk1.g002.saas.nokia.com
 system.avatestmn1.g002.saas.nokia.com
 system.avatestmn3.g002.saas.nokia.com
 system.avatestram1.g002.saas.nokia.com
+system.avatestuk1.g002.saas.nokia.com
 system.avatestv15.g002.saas.nokia.com
 system.avatestv16.g002.saas.nokia.com
 system.avatestvipv6-6.g002.saas.nokia.com
@@ -23614,6 +23626,7 @@ teamnokia.qa.b2b.nokia.com
 teampass.svl.int.nokia.com
 teamtrack.nokia.com
 teamtrack.qa.nokia.com
+tech-qa.int.nokia.com
 tech.nokia.com
 techai-qa.int.nokia.com
 techai.int.nokia.com
@@ -24042,6 +24055,7 @@ ug-ume-2.canopy-eur-qa.int.net.nokia.com
 ui-tests.portal.incubator.aut.sdf.saas.nokia.com
 ui.demo.isa.iot.nokia.com
 ui.dev.isa.iot.nokia.com
+ui.hgic.prod-1.ext.net.nokia.com
 ui.ioteu.saas.nokia.com
 ui.sectest.iot.nokia.com
 ui.stage-1.hgic.fn-esp-ext-stage.ext.net.nokia.com

@@ -104,6 +104,8 @@ d.ca.sardine.ai
 d.dev.sardine.ai
 d.eu.sardine.ai
 d.in.sardine.ai
+d.jp.sardine.ai
+d.mufg.sardine.ai
 d.poppy1.sardine.ai
 d.poppy2.sardine.ai
 d.sandbox.eu.sardine.ai
@@ -176,6 +178,7 @@ integration.sardine.ai
 ipv6api.dev.sardine.ai
 iu8a4702ei4ennygh4r8jnn8bwpk4r7i.d.eu.sardine.ai
 ja08mxs3pexkteg3011mzhgv176y5qtz.d.sardine.ai
+jp.sardine.ai
 kibana-eck-poc.dev.sardine.ai
 kswwvajrylvcy0ts0g6t2khcuvmkps7l.d.eu.sardine.ai
 link.sandbox.sardine.ai
@@ -190,6 +193,7 @@ metabase.private.poppy2.sardine.ai
 mg7pf76mq77wc7vhabpnh6217c6d0hg8.d.sardine.ai
 mlflow.dev.sardine.ai
 mta-sts.sardine.ai
+mufg.sardine.ai
 mxixuxwn3i7znxd9pz35qet2uion2emj.d.sardine.ai
 netmaker-exporter.netmaker.dev.sardine.ai
 netmaker-exporter.sathish.dev.sardine.ai

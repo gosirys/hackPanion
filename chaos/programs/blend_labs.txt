@@ -2415,6 +2415,7 @@ regions.blendlabs.com
 regionsqa.beta.blendlabs.com
 registry.k8s.prod.blend.com
 registry.k8s.prod.us-east-1.blend.com
+regression-automation-flame.beta.blendlabs.com
 regression-bilt.beta.blendlabs.com
 regression-consumer-lending.beta.blendlabs.com
 regression-income-truework.beta.blendlabs.com
@@ -2966,6 +2967,7 @@ wellsfargo.beta.blendlabs.com
 wellsfargopilot-check.beta.blendlabs.com
 wellsfargopilot.beta.blendlabs.com
 wellsfargopilot.blendlabs.com
+wf-homeloans-ctb-sit.beta.blendlabs.com
 wf-lending-beta.blendlabs.com
 wf-lending-check.blendlabs.com
 wfm-service.k8s.prod.blend.com

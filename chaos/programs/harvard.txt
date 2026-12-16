@@ -76056,6 +76056,7 @@ lists.hmdc.harvard.edu
 lists.iq.harvard.edu
 lists.ksg.harvard.edu
 lists.law.harvard.edu
+lists.med.harvard.edu
 lists.medsoc.harvard.edu
 lists.rwj.harvard.edu
 lists.seas.harvard.edu
@@ -77338,6 +77339,8 @@ mai-pub-v371.tch.harvard.edu
 mai06-pub-v356.tch.harvard.edu
 mai07-pub-v357.tch.harvard.edu
 maiasaurus.bwh.harvard.edu
+maida-reader-dev.aws.dbmi.hms.harvard.edu
+maida-reader-dev.aws.hms.harvard.edu
 mail-1.hmdc.harvard.edu
 mail-2.hmdc.harvard.edu
 mail-3.hmdc.harvard.edu
@@ -90865,6 +90868,7 @@ ppq.sagepub.com.ezp-prod1.hul.harvard.edu
 ppr.iq.harvard.edu
 pprmint.nmr.mgh.harvard.edu
 pptest.university.harvard.edu
+pqc-dev.itsec.harvard.edu
 pql.eecs.harvard.edu
 pr-581.twist.childrens.harvard.edu
 pr-583.twist.childrens.harvard.edu
@@ -91264,6 +91268,7 @@ print-structneuro-lj2550.mclean.harvard.edu
 print-structneuro-lj4550.mclean.harvard.edu
 print.design.harvard.edu
 print.hks.harvard.edu
+print.nmr.mgh.harvard.edu
 print0.seas.harvard.edu
 print1.joslin.harvard.edu
 print1chc.mgh.harvard.edu
@@ -96066,6 +96071,7 @@ sauron.cfa.harvard.edu
 sauron.dfci.harvard.edu
 sav-srv1.cadm.harvard.edu
 sav.med.harvard.edu
+savapage.nmr.mgh.harvard.edu
 save-care.mgh.harvard.edu
 save.lib.harvard.edu
 saverics02.bwh.harvard.edu
@@ -99502,6 +99508,7 @@ somm-1200.mgh.harvard.edu
 sommgw-238.mgh.harvard.edu
 sonar.gmas.harvard.edu
 sonarqube.datastage.hms.harvard.edu
+sonarqubehc.tch.harvard.edu
 sonarray.mgh.harvard.edu
 songhuiyao.hul.harvard.edu
 sonia.mgh.harvard.edu
@@ -99573,6 +99580,7 @@ southorizon.cfa.harvard.edu
 southport.mgh.harvard.edu
 southwestskies.cfa.harvard.edu
 southwing.fas.harvard.edu
+sovereignai.seas.harvard.edu
 sox.cfa.harvard.edu
 sozo-lom.cfa.harvard.edu
 sozo.cfa.harvard.edu
@@ -107673,6 +107681,7 @@ transfer.bidmc.harvard.edu
 transfer.dfci.harvard.edu
 transfer.hbsp.harvard.edu
 transfer.med.harvard.edu
+transfer.nmr.mgh.harvard.edu
 transfer.orchestra.med.harvard.edu
 transfer.rc.fas.harvard.edu
 transfer.rc.hms.harvard.edu
@@ -140690,6 +140699,7 @@ www.api-cciconsults.bwh.harvard.edu
 www.api-dcr-ew.mgh.harvard.edu
 www.api-dcr.mgh.harvard.edu
 www.api-elasticwork.mgh.harvard.edu
+www.api-mip-os.mgh.harvard.edu
 www.api-wellman-os.mgh.harvard.edu
 www.apin.harvard.edu
 www.apj.fas.harvard.edu
@@ -140878,6 +140888,7 @@ www.cbio-next.ksg-dev.dfci.harvard.edu
 www.cbio-next.ksg-stage.dfci.harvard.edu
 www.cbio-next.ksg.dfci.harvard.edu
 www.cbio-stage.dfci.harvard.edu
+www.cbioportal.dfci.harvard.edu
 www.cbr.med.harvard.edu
 www.cbrcadmin-dev.mgh.harvard.edu
 www.cbrcadmin.mgh.harvard.edu
@@ -141089,6 +141100,7 @@ www.dalite.harvardx.harvard.edu
 www.dao.fas.harvard.edu
 www.das.harvard.edu
 www.data.harvard.edu
+www.datacatalog-ds.dfci.harvard.edu
 www.datacollection.fas.harvard.edu
 www.datamanagement.hms.harvard.edu
 www.datascience.harvard.edu

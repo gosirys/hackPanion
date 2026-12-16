@@ -10286,6 +10286,7 @@ ac-ink.corp.apple.com
 ac-insights-app.corp.apple.com
 ac-insights-proxy.corp.apple.com
 ac-netstorage.apple.com
+ac.object-storage.apple.com
 ac01p01uw-msbadger01100.apple.com
 ac01p01uw-msbadger01102.apple.com
 ac01p01uw-msbadger01103.apple.com
@@ -13250,6 +13251,8 @@ attachet-int.corp.apple.com
 attachet-ws1.apple.com
 attachet-ws2.apple.com
 attachet.apple.com
+attachment-prod-carecloud-health.awuse2.sbz.apple.com
+attachment-prod-carecloud-health.awusw2.sbz.apple.com
 attacreatet-ws1.apple.com
 attester.gateway.icloud.com
 attribution-ingest-uw2-prd.apple.com
@@ -13430,6 +13433,8 @@ aut75-3-82-227-119yd2-ve-vfe-005.ts.apple.com
 auth-assistant.apple.com
 auth-assistant.g.apple.com
 auth-it.astra.apple.com
+auth-prod-carecloud-health.awuse2.sbz.apple.com
+auth-prod-carecloud-health.awusw2.sbz.apple.com
 auth-sandbox.itunes.apple.com
 auth-uat.astra.apple.com
 auth-uat.astrax.apple.com
@@ -13481,6 +13486,8 @@ availability-ic1.icloud.com
 availability-ic2.icloud.com
 availability-ic3.icloud.com
 availability-ic4.icloud.com
+availability-prod-carecloud-health.awuse2.sbz.apple.com
+availability-prod-carecloud-health.awusw2.sbz.apple.com
 availability.icloud.com
 avatars.github.pie.apple.com
 avcontrol.apple.com
@@ -14853,6 +14860,8 @@ cdnpriv-store-037.blobstore.apple.com
 cdnpriv-store-200.blobstore.apple.com
 cdog.apple.com
 cdp-osv-pbz.g.apple.com
+cdp-prod-carecloud-health.awuse2.sbz.apple.com
+cdp-prod-carecloud-health.awusw2.sbz.apple.com
 cds-apse1.apple.com
 cds-euw1.apple.com
 cds-g.apple.com
@@ -15062,6 +15071,8 @@ chat-nc1.mmap.apple.com
 chat-nwk-stage.mmap-shield.apple.com
 chat-nwk.mmap-shield.apple.com
 chat-nwk.mmap.apple.com
+chat-prod-carecloud-health.awuse2.sbz.apple.com
+chat-prod-carecloud-health.awusw2.sbz.apple.com
 chat-uat.apple.com
 chat-xe00.apple.com
 chat.info.apple.com
@@ -15733,6 +15744,8 @@ connppp1.apple.com
 connppp2.apple.com
 connppp3.apple.com
 conntest.apple.com
+consent-prod-carecloud-health.awuse2.sbz.apple.com
+consent-prod-carecloud-health.awusw2.sbz.apple.com
 console.marketingtools.apple.com
 console1.apple.com
 console2.apple.com
@@ -17981,6 +17994,8 @@ employeeclubs.apple.com
 employeesonitunes-origin.apple.com
 employeesonitunes.apple.com
 employment.apple.com
+encounter-prod-carecloud-health.awuse2.sbz.apple.com
+encounter-prod-carecloud-health.awusw2.sbz.apple.com
 encounterdinosaurs.apple.com
 enews.apple.com
 eng.euro.apple.com
@@ -18576,6 +18591,8 @@ evcs.ls.apple.com
 event-65-50-213-38.venue.apple.com
 event-ingestion-ext-cert.apple.com
 event-ingestion-ext-prod.apple.com
+event-prod-carecloud-health.awuse2.sbz.apple.com
+event-prod-carecloud-health.awusw2.sbz.apple.com
 events-admin-corp.apple.com
 events-admin-stage.msc.sbz.apple.com
 events-admin.apple.com
@@ -21352,7 +21369,9 @@ gsp126.ls.apple.com
 gsp13-cn-ssl.ls.apple.com
 gsp13-cn.apple.com
 gsp13-cn.ls.apple.com
+gsp131-pv50-2.ls.apple.com
 gsp131-pv50.ls.apple.com
+gsp131-st14-2.ls.apple.com
 gsp131-st14.ls.apple.com
 gsp131.ls.apple.com
 gsp16-bm23-ssl.ls.apple.com
@@ -28383,6 +28402,7 @@ mcf-api.corp.apple.com
 mcf.research.apple.com
 mcp-staging-erfc3koiu2oh9kj.uts.tv.apple.com
 mcp.music.apple.com
+mcp.podcasts.apple.com
 mcp.uts.tv.apple.com
 md-cybersecurity.tsa.ops.apple.com
 md1.isoproxy.apple.com
@@ -29321,6 +29341,8 @@ morpheusvideo-prod.awusw2.sbz.apple.com
 mosaic-external-ingestion-gateway-telemetry.mdn.sbz.apple.com
 mosaic-external-ingestion-gateway-telemetry.msc.sbz.apple.com
 mosaic-external-ingestion-gateway-telemetry.rno.sbz.apple.com
+mosaic-proxy-prod-carecloud-health.awuse2.sbz.apple.com
+mosaic-proxy-prod-carecloud-health.awusw2.sbz.apple.com
 mosquero.apple.com
 motion-events.apple.com
 motion.apple.com
@@ -32233,6 +32255,8 @@ notification-kit-uat-prz.apple.com
 notification-kit-uat-rno.apple.com
 notification-kit-uat.apple.com
 notification-kit.apple.com
+notification-prod-carecloud-health.awuse2.sbz.apple.com
+notification-prod-carecloud-health.awusw2.sbz.apple.com
 notifications-qa.apple.com
 notrealyapple.applebot.apple.com
 nova-admin.corp.apple.com
@@ -60050,8 +60074,14 @@ partnerresources-nwk.apple.com
 partners-developer-mdn.apple.com
 partners-developer-nwk.apple.com
 partners-developer-rno.apple.com
+partners-stage.awusw2.sbz.apple.com
+partners-stage.tv.apple.com
+partners-uat.awusw2.sbz.apple.com
+partners-uat.tv.apple.com
+partners.awusw2.sbz.apple.com
 partners.developer.apple.com
 partners.marketingtools.apple.com
+partners.tv.apple.com
 partnertraining.apple.com
 partnerweb-mdn.apple.com
 partnerweb-prz.apple.com
@@ -60085,6 +60115,8 @@ patents-byok.apple.com
 patents.apple.com
 patents.corp.apple.com
 patents.rno.apple.com
+patient-prod-carecloud-health.awuse2.sbz.apple.com
+patient-prod-carecloud-health.awusw2.sbz.apple.com
 patms-prod1.rno.apple.com
 patms-prod2.rno.apple.com
 pay.apple.com
@@ -61383,6 +61415,8 @@ prosupport02.info.apple.com
 proteus-qa1.awusw2.sbz.apple.com
 prototypepit.corp.apple.com
 provider-api.health.apple.com
+provider-prod-carecloud-health.awuse2.sbz.apple.com
+provider-prod-carecloud-health.awusw2.sbz.apple.com
 provider-search-api.health.apple.com
 providersharing-staging.health.apple.com
 providersharing.health.apple.com
@@ -66882,6 +66916,17 @@ speedybuy.podcasts.apple.com
 speedybuy.podcastsconnect.apple.com
 speedybuy.tv.apple.com
 speedysub-asps.itunes.apple.com
+speedysub-pdc.apps.apple.com
+speedysub-pdc.books.apple.com
+speedysub-pdc.commerce-business.apple.com
+speedysub-pdc.commerce-embed.apple.com
+speedysub-pdc.commerce-school.apple.com
+speedysub-pdc.itunes.apple.com
+speedysub-pdc.link.apple.com
+speedysub-pdc.music.apple.com
+speedysub-pdc.podcasts.apple.com
+speedysub-pdc.podcastsconnect.apple.com
+speedysub-pdc.tv.apple.com
 speedysub.apps.apple.com
 speedysub.books.apple.com
 speedysub.commerce-business.apple.com
@@ -68653,6 +68698,8 @@ stats-td4.apple.com
 stats.gc.apple.com
 status-api.cirrus.apple.com
 status-itunesconnect.apple.com
+status-prod-carecloud-health.awuse2.sbz.apple.com
+status-prod-carecloud-health.awusw2.sbz.apple.com
 stbenrollment.apple.com
 stconfig.apple.com
 steve.apple.com
@@ -69398,6 +69445,7 @@ taskengine.security.apple.com
 tasks-service-mdn.apple.com
 tasks-service-rno.apple.com
 tasks-service.apple.com
+tasks.eval.apple.com
 tatsu-tss-internal-nwk.corp.apple.com
 tatsu-tss-internal.apple.com
 taxrecon-irecon.corp.apple.com

@@ -86,6 +86,7 @@ actest5.palantirfoundry.com
 actest7.palantirfoundry.com
 actest9.palantirfoundry.com
 actionlayer-dev.trout.palantirfoundry.com
+actionlayer.trout.palantirfoundry.com
 actionthisday.palantirfoundry.com
 actis.palantirfoundry.com
 acuitas.palantirfoundry.co.uk
@@ -1401,6 +1402,7 @@ buckler.palantirfoundry.com
 buckman.palantirfoundry.com
 bucks-ticketing.palantirfoundry.com
 bucks.palantirfoundry.com
+buddytheelf.palantirfoundry.com
 budgetnavigator.palantirfoundry.com
 buenosaires.foundrygov.com
 buffoon.palantirfoundry.com
@@ -2500,6 +2502,7 @@ decant.palantirfoundry.com
 dechertllp.palantirfoundry.com
 decho-sandbox.palantirfoundry.com
 decillion.palantirfoundry.com
+decisionview-portal.greendot.palantirgov.com
 deep.palantirfoundry.com
 deepmedical.palantirfoundry.co.uk
 deepwater.palantirfoundry.com
@@ -2578,8 +2581,10 @@ detransp.palantirfoundry.com
 detroitbootcamp.palantirfoundry.com
 deuce.palantirfoundry.com
 dev-buckler.palantirfoundry.com
+dev-congressional.ospilot.palantirgov.com
 dev-csp-dashboard.habanero.palantircloud.com
 dev-diamond-chart.geaerospace-dsc.palantirgov.com
+dev-env.staging.palantir.build
 dev-publicstandards.jointcommission.palantirgov.com
 dev-react-hugs-rap.hud.palantirfoundry.com
 dev-relations-internal.palantirfoundry.com
@@ -4601,6 +4606,7 @@ komatsu-azure.palantirfoundry.com
 komatsu-deprecated.palantirfoundry.com
 komatsu.palantirfoundry.com
 kona.palantirfoundry.com
+konas.palantirfoundry.com
 korea-recruiting.palantirfoundry.com
 korea-test-1.palantirfoundry.com
 korea-test.palantirfoundry.com
@@ -5472,6 +5478,7 @@ mmdp.palantirgov.com
 mmec.palantirgov.com
 mmojito.palantirfoundry.com
 mmv3-dev-internal-2.palantirfoundry.com
+mmv3-test.feddev.palantir.tech
 mnbtcmp.palantirfoundry.com
 mnemonic-daybreak.palantirfoundry.com
 moat-compute.palantirgov.com
@@ -5805,6 +5812,7 @@ ngc2-integration-sheprd.palantirgov.com
 ngc2-integration-shift5.palantirgov.com
 ngc2-integration-startguides.palantirgov.com
 ngc2-integration-stilman.palantirgov.com
+ngc2-integration-til.palantirgov.com
 ngc2-integration-tno.palantirgov.com
 ngc2-integration-trident.palantirgov.com
 ngc2-integration-turn-immersivewisdom.palantirgov.com
@@ -6428,6 +6436,7 @@ pineapple.palantirfoundry.com
 pinnacleinfotech.palantirfoundry.com
 pinot-broker.mcs-integration-raft.palantirgov.com
 pinot-controller.mcs-integration-raft.palantirgov.com
+pioneer.palantirfoundry.com
 pisc.palantirfoundry.com
 pison.palantirfoundry.com
 piston.palantir.com
@@ -6632,6 +6641,7 @@ projectgatoraid.palantirfoundry.com
 projektpiecza.foundrygov.com
 projetosortimentohering.palantirfoundry.com
 prometheus.palantirfoundry.com
+prompt-playground.greendot.palantirgov.com
 proper-raindrop.palantirfoundry.com
 proposal-analysis.alpha.palantirgov.com
 proposal-portal.lmco.palantirgov.com
@@ -6770,6 +6780,7 @@ quilt-staging.palantircloud.com
 quilt.palantircloud.com
 quinnemanuel.palantirfoundry.com
 quinoa-usgc-1.palantirgov.com
+quorum.palantirfoundry.com
 quotewell.palantirfoundry.com
 qureai.palantirfoundry.co.uk
 qwickets.palantirfoundry.com
@@ -7170,6 +7181,7 @@ saavi.palantirfoundry.com
 sabesp.palantirfoundry.com
 sabic.palantirfoundry.com
 sableeagle.palantirfoundry.co.uk
+sabrinal-test.palantirfoundry.com
 saeinternational.palantirfoundry.com
 sagard-migrate.palantirfoundry.com
 sagard.palantirfoundry.com
@@ -7496,6 +7508,7 @@ scoutmotors.palantirfoundry.com
 screening.palantirfoundry.com
 scrm.palantirgov.com
 scryai.palantirfoundry.com
+sct-mockup.l3harris.palantirfoundry.com
 scuba.geaerospace-dsc.palantirgov.com
 sddp.palantirfoundry.com
 sdo-poc.palantirfoundry.com
@@ -7965,6 +7978,7 @@ status.palantirfoundry.co.uk
 status.staging.palantir.tech
 statuspage-redirect-prod.dmz.palantir.tech
 statuspage-redirect-staging.dmz.staging.palantir.tech
+stc-cert.faa.palantirgov.com
 steel-legacy.palantircloud.com
 steel-staging.palantircloud.com
 steel.palantircloud.com
@@ -8394,6 +8408,7 @@ tmi.palantirfoundry.com
 tmobileus.palantirfoundry.com
 tmus.palantirfoundry.com
 tn.greendot.palantirgov.com
+tnc-partners.palantirfoundry.com
 tngtech.palantirfoundry.com
 tnp-sandbox.palantirfoundry.com
 tnstate.palantirgov.com
@@ -8828,6 +8843,7 @@ vayuai.palantirfoundry.com
 vbi.palantirfoundry.co.uk
 vbs.palantirfoundry.com
 vcenter.substrate.corp.palantir.tech
+vcluster-test.palantircloud.com
 vcna.palantirfoundry.com
 vdi.palantir.tech
 vdi.staging.palantir.tech
@@ -9014,6 +9030,7 @@ walmart.palantirfoundry.com
 walshgroup-new.palantirfoundry.com
 walshgroup.palantirfoundry.com
 waltz.palantirgov.com
+war-room-ops.epirus.palantirgov.com
 wardrobe.palantirfoundry.com
 warfighterai.palantirfoundry.com
 warspite.palantirfoundry.com

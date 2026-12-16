@@ -87,6 +87,7 @@ approved-task-pusher.oanda-uat-fx-dmz-cluster-1.gcp.oanda.com
 arch-kafka01.vm.u.gcp.oanda.com
 arch-kafka02.vm.u.gcp.oanda.com
 arch-kafka03.vm.u.gcp.oanda.com
+architecture-15-tx-report-service.k8s-prod-use4.p.gcp.oanda.com
 architecture-15-tx-report-service.k8s-stg-usc1.s.gcp.oanda.com
 architecture-15-tx-report-service.k8s-uat-usc1.u.gcp.oanda.com
 architecture-diagramming-ui.k8s-uat-usc1.u.gcp.oanda.com

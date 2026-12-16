@@ -1352,6 +1352,7 @@ accounts.bp-6b102b5d1252c3d7b5d6057a.brand-portals.cmp.optimizely.com
 accounts.bp-6b12c06d5c78bcbae04fb303.brand-portals.cmp.optimizely.com
 accounts.bp-6b16862491cc76dd8ec2888b.brand-portals.cmp.optimizely.com
 accounts.bp-6b197d36e1240d62f34734ca.brand-portals.cmp.optimizely.com
+accounts.bp-6b1fe387ea795f38d047bb1b.brand-portals.cmp.optimizely.com
 accounts.bp-spikeggfgaa-custom.brand-portals.cmp-dev.optimizely.com
 accounts.bp-spikeggfgaa.brand-portals.cmp-dev.optimizely.com
 accounts.cmp-dev.optimizely.com
@@ -1609,6 +1610,7 @@ app.prep.srm-batch.optimizely.com
 app.qtletttest0o886bprod.cmstest.optimizely.com
 app.reporting.optimizely.com
 app.results-page-mfe.optimizely.com
+app.shopify.campaign.optimizely.com
 app.snippets-manager.optimizely.com
 app.srm-batch.optimizely.com
 app.stage.reporting.optimizely.com
@@ -2242,6 +2244,7 @@ bgra06aap582pe.dxp.optimizely.com
 bgzkwm.files.cmp.optimizely.com
 bidg01mstr04qb7.dxp.optimizely.com
 bidw02mstr5j9y1.dxp.optimizely.com
+bifrost-mcp.optimizely.com
 bigndxctngn364xm.dxptest.optimizely.com
 billing-api.optimizely.com
 bilu01paast2vja9.dxp.optimizely.com
@@ -2326,6 +2329,8 @@ bp-6aff9137f0c346f2b0f29040.brand-portals.cmp-dev.optimizely.com
 bp-6b09bc49565f7be709f7c107.brand-portals.cmp-dev.optimizely.com
 bp-6b113175c1a603022c05b8d4.brand-portals.cmp-dev.optimizely.com
 bp-6b12c06d5c78bcbae04fb303.brand-portals.cmp.optimizely.com
+bp-6b1fe387ea795f38d047bb1b.brand-portals.cmp.optimizely.com
+bp-6b217cb91a3ca958b8c9aa9b.brand-portals.cmp-dev.optimizely.com
 bp22dxctruna0a0a.dxptest.optimizely.com
 bp2jdxctngndtd53.dxptest.optimizely.com
 bpfs01mstrd0h7a.dxp.optimizely.com
@@ -2628,6 +2633,7 @@ cdn.cdn.optimizely.com
 cdn.cmp-dev.optimizely.com
 cdn.opal.optimizely.com
 cdn.optimizely.com
+cdn.run-dev.optimizely.com
 cdn1.optimizely.com
 cdn2.optimizely.com
 cdn3.optimizely.com
@@ -2787,6 +2793,7 @@ clerk.bp-6b102b5d1252c3d7b5d6057a.brand-portals.cmp.optimizely.com
 clerk.bp-6b12c06d5c78bcbae04fb303.brand-portals.cmp.optimizely.com
 clerk.bp-6b16862491cc76dd8ec2888b.brand-portals.cmp.optimizely.com
 clerk.bp-6b197d36e1240d62f34734ca.brand-portals.cmp.optimizely.com
+clerk.bp-6b1fe387ea795f38d047bb1b.brand-portals.cmp.optimizely.com
 clerk.bp-spikeggfgaa-custom.brand-portals.cmp-dev.optimizely.com
 clerk.bp-spikeggfgaa.brand-portals.cmp-dev.optimizely.com
 clhi02mstr8q33s.dxp.optimizely.com
@@ -12875,6 +12882,7 @@ pr4155.assets.flags.optimizely.com
 pr4156.assets.flags.optimizely.com
 pr4163.assets.flags.optimizely.com
 pr4173.assets.flags.optimizely.com
+pr4180.assets.flags.optimizely.com
 pr5xdxctadmxk807.dxptest.optimizely.com
 prab02aap7xb55.dxp.optimizely.com
 pras02mstrcg2w8.dxp.optimizely.com

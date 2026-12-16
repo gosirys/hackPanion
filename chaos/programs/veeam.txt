@@ -3132,6 +3132,7 @@ datacenter.admin.stage.cloud.veeam.com
 datacenter.dev.cloud.veeam.com
 datacenter.qa.cloud.veeam.com
 datacenter.stage.cloud.veeam.com
+dcc-sandbox.internal.dev.cloud.veeam.com
 dd-0.dev.azure.kasten.io
 dd-1.dev.azure.kasten.io
 dd-1.dev.do.kasten.io
@@ -6949,6 +6950,9 @@ vdc-m365-otlp-gateway.internal.stage.cloud.veeam.com
 vdc-otlp-gateway.internal.cloud.veeam.com
 vdc-otlp-gateway.internal.dev.cloud.veeam.com
 vdc-otlp-gateway.internal.stage.cloud.veeam.com
+vdc-pe-otlp-gateway.internal.cloud.veeam.com
+vdc-pe-otlp-gateway.internal.dev.cloud.veeam.com
+vdc-pe-otlp-gateway.internal.stage.cloud.veeam.com
 vdc-sdp-otlp-gateway.internal.cloud.veeam.com
 vdc-sdp-otlp-gateway.internal.dev.cloud.veeam.com
 vdc-sdp-otlp-gateway.internal.stage.cloud.veeam.com

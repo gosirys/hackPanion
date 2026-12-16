@@ -30,6 +30,7 @@ api-grill.coop.ch
 api-nettoshop-entw-external.coop.ch
 api-nettoshop-prod-external.coop.ch
 api-nettoshop-test-external.coop.ch
+api-promo.coop.ch
 api-recruiting.coop.ch
 api-staging-recruiting.coop.ch
 api-weihnachten.coop.ch
@@ -287,6 +288,7 @@ image.nl.coop.ch
 image.politik.coop.ch
 image.retail-media.coop.ch
 image.wirtschaftspolitik.coop.ch
+images-promo.coop.ch
 images-weihnachten.coop.ch
 images.datascout.coop.ch
 images.ds-monitor.datascout.coop.ch
@@ -452,6 +454,7 @@ privacy.coop.ch
 privacy.onetrust-test.coop.ch
 prod-beta-redirecttool.sz.coop.ch
 prod-cloud.coop.ch
+promo.coop.ch
 promozione-raccolta.coop.ch
 proxy110.coop.ch
 proxy111.coop.ch
@@ -527,7 +530,9 @@ sponsoring.coop.ch
 spring.coop.ch
 srvssm002.fust.coop.ch
 ssl.supercardplus-win.coop.ch
+stage-api-promo.coop.ch
 stage-api-weihnachten.coop.ch
+stage-promo.coop.ch
 stage-relaunch-grill.coop.ch
 stage-weihnachten.coop.ch
 staging-api-grill.coop.ch

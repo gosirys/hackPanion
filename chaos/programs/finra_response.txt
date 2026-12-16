@@ -1005,6 +1005,10 @@ coref.dev.finra.org
 coref.finra.org
 coref.pa.finra.org
 coref.qa.finra.org
+corpfin.ct.finra.org
+corpfin.dev.finra.org
+corpfin.finra.org
+corpfin.qa.finra.org
 corpmail.finra.org
 covetd.dev.finra.org
 covetd.finra.org
@@ -2795,6 +2799,7 @@ jiranmls.dev.finra.org
 jiranmls.finra.org
 jiranmls.pa.finra.org
 jiranmls.qa.finra.org
+jkong.qa.finra.org
 join.finra.org
 kaseware.ct.finra.org
 kaseware.dev.finra.org

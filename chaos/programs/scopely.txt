@@ -1976,6 +1976,7 @@ jira.scopely.com
 jira.scopely.io
 jobs.scopely.com
 journals.beta.electrum.scopely.com
+journals.dev.electrum.scopely.com
 journals.electrum.scopely.com
 jp-startrekfleetcommand.scopely.com
 junktest.tophat.scopely.io
@@ -2071,6 +2072,18 @@ nats-gs-3.gs1-ane1.electrum.scopely.com
 nats-gs-3.gs1-euw1.electrum.scopely.com
 nats-gs-3.gs1-usw2.electrum.scopely.com
 nats-gs-3.sandbox1-euw1.sandbox.electrum.scopely.com
+nats-gs-al.gs1-ane1.electrum.scopely.com
+nats-gs-al.gs1-euw1.electrum.scopely.com
+nats-gs-al.gs1-usw2.electrum.scopely.com
+nats-gs-al1.gs1-ane1.electrum.scopely.com
+nats-gs-al1.gs1-euw1.electrum.scopely.com
+nats-gs-al1.gs1-usw2.electrum.scopely.com
+nats-gs-al2.gs1-ane1.electrum.scopely.com
+nats-gs-al2.gs1-euw1.electrum.scopely.com
+nats-gs-al2.gs1-usw2.electrum.scopely.com
+nats-gs-al3.gs1-ane1.electrum.scopely.com
+nats-gs-al3.gs1-euw1.electrum.scopely.com
+nats-gs-al3.gs1-usw2.electrum.scopely.com
 nats-gs.sandbox1-euw1.sandbox.electrum.scopely.com
 nats-gs1-ane1.gs1-ane1.electrum.scopely.com
 nats-gs1-euw1.gs1-euw1.electrum.scopely.com
@@ -2108,6 +2121,10 @@ nats-plat-3.plat1-usw2.electrum.scopely.com
 nats-plat-3.sandbox1-euw1.sandbox.electrum.scopely.com
 nats-plat-4.sandbox1-euw1.sandbox.electrum.scopely.com
 nats-plat-5.sandbox1-euw1.sandbox.electrum.scopely.com
+nats-plat-al.plat1-usw2.electrum.scopely.com
+nats-plat-al1.plat1-usw2.electrum.scopely.com
+nats-plat-al2.plat1-usw2.electrum.scopely.com
+nats-plat-al3.plat1-usw2.electrum.scopely.com
 nats-plat-js-0.sandbox1-euw1.sandbox.electrum.scopely.com
 nats-plat-js-1.sandbox1-euw1.sandbox.electrum.scopely.com
 nats-plat-js-2.sandbox1-euw1.sandbox.electrum.scopely.com
@@ -3676,6 +3693,7 @@ wildcard.ua.adev.scopely.io
 wildcard.ua.aprod.scopely.io
 withboard.aprod.scopely.io
 withboard.scopely.io
+wiz-inventory.shared-services.electrum.scopely.com
 wof.b.scopely.io
 wood19.api.dev.odyssey.withbuddies.com
 wordpress.hyperion.scopely.io

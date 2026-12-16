@@ -428,6 +428,7 @@ assets.admin.web.avalara.io
 assets.avalara.com
 assets.avalara.io
 assets.prod.admin.web.avalara.io
+atc-ui-api-prd.content.avalara.com
 atecontent.exciseqa.avalara.net
 atetestharness.exciseqa.avalara.net
 ati-voluntarycompliance.avalara.com
@@ -522,6 +523,7 @@ avagateway.edge.dev.us-west-2.aws.avalara.io
 avagateway.edge.qa.us-east-1.aws.avalara.io
 avagateway.edge.qa.us-east1.gcp.avalara.io
 avajitter.avalara.com
+avalara-1099.versori.avalara.com
 avalara-award.registrations-dev.avalara.net
 avalara-award.registrations-qa.avalara.net
 avalara-gp2.avalara.com
@@ -2346,6 +2348,7 @@ mr.impendulo.avalara.io
 mrc.avalara.com
 mrs-identity-qa2.dev.vr.avalara.net
 ms-sts.avalara.com
+mtcc.classification.avalara.net
 mtls-demo.identity.ci.avalara.io
 mtls-lifecycle.identity.ci.avalara.io
 mw01-prod.inposia.com
@@ -2804,9 +2807,11 @@ qaq6.avalara.net
 qaq6.exciseqa.avalara.net
 qasyncserver.dev.impendulo.avalara.io
 qbd-connector.dev.avalara.io
+qboapp.connector.avalara.com
 qboapp.connector.int.avalara.com
 qboapp.connector.sbx.avalara.com
 qboextractor.trustfile.avalara.com
+qbowebapp.connector.avalara.com
 qbowebapp.connector.int.avalara.com
 qdrant.midgard.stg.avalara.io
 qs.gpxportal.inposia.com

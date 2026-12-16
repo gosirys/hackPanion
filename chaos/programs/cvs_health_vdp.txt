@@ -5133,6 +5133,7 @@ dealshub-qa3.cvshealth.com
 dealshub-qa4.cvshealth.com
 dealshub-qa5.cvshealth.com
 dealshub.cvshealth.com
+dec14-test.x42.qa.cvshealth.com
 default-tenant.app.iguazio-rxpdev.cvshealth.com
 defender.cvshealth.com
 delivery.cvs.com
@@ -6837,6 +6838,7 @@ e.mig.cdn.cvs.com
 e.pharmacy.cvs.com
 e1-test.cvs.com
 e2-test.cvs.com
+e2e-test.x42.qa.cvshealth.com
 e2e.cvs.com
 e2eas2.cvs.com
 e2edev.cvs.com
@@ -10844,6 +10846,7 @@ internal-argocd-prod.pdev-rst-fin-gke.cvshealth.com
 internal-argocd-prod.pdev-rst-hcb-gke.cvshealth.com
 internal-argocd-prod.pdev-rst-hcd-gke.cvshealth.com
 internal-argocd-prod.pdev-rst-hrm-gke.cvshealth.com
+internal-argocd-prod.pdev-rst-pbm-gke-02.cvshealth.com
 internal-argocd-prod.pdev-rst-pbm-gke.cvshealth.com
 internal-argocd-prod.pdev-rst-ret-gke.cvshealth.com
 internal-argocd-prod.pharmacy-dr-gke.cvshealth.com
@@ -12447,6 +12450,7 @@ internal-grafana-prod.pdev-rst-fin-gke.cvshealth.com
 internal-grafana-prod.pdev-rst-hcb-gke.cvshealth.com
 internal-grafana-prod.pdev-rst-hcd-gke.cvshealth.com
 internal-grafana-prod.pdev-rst-hrm-gke.cvshealth.com
+internal-grafana-prod.pdev-rst-pbm-gke-02.cvshealth.com
 internal-grafana-prod.pdev-rst-pbm-gke.cvshealth.com
 internal-grafana-prod.pdev-rst-ret-gke.cvshealth.com
 internal-grafana-prod.pharmacy-dr-gke.cvshealth.com
@@ -13432,6 +13436,7 @@ internal-kiali-prod.pdev-rst-fin-gke.cvshealth.com
 internal-kiali-prod.pdev-rst-hcb-gke.cvshealth.com
 internal-kiali-prod.pdev-rst-hcd-gke.cvshealth.com
 internal-kiali-prod.pdev-rst-hrm-gke.cvshealth.com
+internal-kiali-prod.pdev-rst-pbm-gke-02.cvshealth.com
 internal-kiali-prod.pdev-rst-pbm-gke.cvshealth.com
 internal-kiali-prod.pdev-rst-ret-gke.cvshealth.com
 internal-kiali-prod.pharmacy-dr-gke.cvshealth.com
@@ -14927,6 +14932,7 @@ internal-prod.pdev-rst-fin-gke.cvshealth.com
 internal-prod.pdev-rst-hcb-gke.cvshealth.com
 internal-prod.pdev-rst-hcd-gke.cvshealth.com
 internal-prod.pdev-rst-hrm-gke.cvshealth.com
+internal-prod.pdev-rst-pbm-gke-02.cvshealth.com
 internal-prod.pdev-rst-pbm-gke.cvshealth.com
 internal-prod.pdev-rst-ret-gke.cvshealth.com
 internal-prod.pharmacy-dr-gke.cvshealth.com
@@ -15714,6 +15720,7 @@ internal-prometheus-kubemetrics.pdev-rst-fin-gke.cvshealth.com
 internal-prometheus-kubemetrics.pdev-rst-hcb-gke.cvshealth.com
 internal-prometheus-kubemetrics.pdev-rst-hcd-gke.cvshealth.com
 internal-prometheus-kubemetrics.pdev-rst-hrm-gke.cvshealth.com
+internal-prometheus-kubemetrics.pdev-rst-pbm-gke-02.cvshealth.com
 internal-prometheus-kubemetrics.pdev-rst-pbm-gke.cvshealth.com
 internal-prometheus-kubemetrics.pdev-rst-ret-gke.cvshealth.com
 internal-prometheus-kubemetrics.pe-perfos-use4.cvshealth.com
@@ -17084,6 +17091,7 @@ internal-tracing-prod.pdev-rst-fin-gke.cvshealth.com
 internal-tracing-prod.pdev-rst-hcb-gke.cvshealth.com
 internal-tracing-prod.pdev-rst-hcd-gke.cvshealth.com
 internal-tracing-prod.pdev-rst-hrm-gke.cvshealth.com
+internal-tracing-prod.pdev-rst-pbm-gke-02.cvshealth.com
 internal-tracing-prod.pdev-rst-pbm-gke.cvshealth.com
 internal-tracing-prod.pdev-rst-ret-gke.cvshealth.com
 internal-tracing-prod.pharmacy-dr-gke.cvshealth.com
@@ -19670,11 +19678,13 @@ oms-pt-internal.cvshealth.com
 oms-pt.cvshealth.com
 oms-qa-internal.cvshealth.com
 oms-qa.cvshealth.com
+onb-test-dec13.x42.qa.cvshealth.com
 onb1-test.x42.qa.cvshealth.com
 onboardingtest.x42.qa.cvshealth.com
 onecm.healthcloud.nonprod.cvshealth.com
 onecm.healthcloud.prod.cvshealth.com
 onestop-sre.cvshealth.com
+onestop.cvshealth.com
 onetime-import-qpd-ahm-dev-pophealth.cvshealth.com
 onetime-import-qpd-prod-ahm.cvshealth.com
 onetime-import-qpd-qa.cvshealth.com
@@ -22664,6 +22674,7 @@ qa-ecomm.cvshealth.com
 qa-fs.cvs.com
 qa-ftslinq.cvshealth.com
 qa-grafana.bellcenter.cvshealth.com
+qa-h100dnsvalidator-api.cvshealth.com
 qa-h100dnsvalidator.cvshealth.com
 qa-iaem.cvs.com
 qa-internal-cvsassets.cvshealth.com
@@ -33081,6 +33092,7 @@ uaa.sys.wpr.pcf.cvs.com
 uaa.system.pcf.cic.cvshealth.com
 uat-acert-twopoint.cvs.com
 uat-appt.cvs.com
+uat-auth-mystudy.cvshealth.com
 uat-flu.cvs.com
 uat-ftslinq.cvshealth.com
 uat-mystudy.cvshealth.com

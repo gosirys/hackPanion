@@ -188,6 +188,8 @@ amulettest2-amt.bentley.com
 anas-cde-pw-ws.bentley.com
 anas-cde-pw.bentley.com
 anglo-apm.bentley.com
+anglo-au-pw-tmp-ws.bentley.com
+anglo-au-pw-tmp.bentley.com
 anglo-au-pw-ws.bentley.com
 anglo-au-pw.bentley.com
 anglo-br-pw-ws.bentley.com
@@ -3589,6 +3591,8 @@ edgece-oc-pw-ws.bentley.com
 edgece-oc-pw.bentley.com
 edms-nsrp-qa-aw.bentley.com
 edms-nsrp-uat-aw.bentley.com
+edp-pw-tmp-ws.bentley.com
+edp-pw-tmp.bentley.com
 edp-pw.bentley.com
 edpr-apac-pw-ws.bentley.com
 edpr-apac-pw.bentley.com
@@ -4741,6 +4745,8 @@ ljbinc-pw-ws.bentley.com
 ljbinc-pw.bentley.com
 llm.sbx.corp.bentley.com
 llvm-cert1.bentley.com
+lmnts-pw-ws.bentley.com
+lmnts-pw.bentley.com
 lms.bentley.com
 lncns-pw-ws.bentley.com
 lncns-pw.bentley.com
@@ -5818,6 +5824,14 @@ pr-1051-dev-api-eus.bentley.com
 pr-1052-dev-api-eus.bentley.com
 pr-1055-dev-api-eus.bentley.com
 pr-1056-dev-api-eus.bentley.com
+pr-1058-dev-api-eus.bentley.com
+pr-1060-dev-api-eus.bentley.com
+pr-1062-dev-api-eus.bentley.com
+pr-1064-dev-api-eus.bentley.com
+pr-1066-dev-api-eus.bentley.com
+pr-1069-dev-api-eus.bentley.com
+pr-1071-dev-api-eus.bentley.com
+pr-1073-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -6090,6 +6104,8 @@ prod-eduportaluserupload.bentley.com
 prod-entadminsvc-eus2-staging.bentley.com
 prod-entadminsvc-eus2.bentley.com
 prod-entadminsvc-staging.bentley.com
+prod-entadminsvc-weu-staging.bentley.com
+prod-entadminsvc-weu.bentley.com
 prod-entadminsvc.bentley.com
 prod-enterprisesystems-grafana-aue.bentley.com
 prod-enterprisesystems-grafana-eus.bentley.com
@@ -8362,6 +8378,8 @@ siemens-mo-hk-pw-tmp-ws.bentley.com
 siemens-mo-hk-pw-tmp.bentley.com
 siemens-mo-hk-pw-ws.bentley.com
 siemens-mo-hk-pw.bentley.com
+siemens-mo-pw-tmp-ws.bentley.com
+siemens-mo-pw-tmp.bentley.com
 siemens-mo-pw.bentley.com
 siemens-ri-uk-pw-ws.bentley.com
 siemens-ri-uk-pw.bentley.com
@@ -9065,6 +9083,8 @@ vrx-pw-ws.bentley.com
 vrx-pw.bentley.com
 vst-pw-ws.bentley.com
 vst-pw.bentley.com
+vwgroup-eu-dev2-pw-ws.bentley.com
+vwgroup-eu-dev2-pw.bentley.com
 vwgroup-eu-development-pw-ws.bentley.com
 vwgroup-eu-development-pw.bentley.com
 vwgroup-eu-pw-ws.bentley.com

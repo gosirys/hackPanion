@@ -2752,6 +2752,7 @@ ai-oncall-assistant-datainsts.dataengprdusw2.iks2.a.intuit.com
 ai-powered-guidance-python-css.vepprdusw2.iks2.a.intuit.com
 ai-quick-reply-opranaltics.t4iprdusw2.iks2.a.intuit.com
 ai-summarization-prd-summarisation-service.dataengprdusw2.iks2.a.intuit.com
+ai-workbnch-svc-mlplatform.techaiprduse2.iks2.a.intuit.com
 ai-workbnch-svc-mlplatform.techaiprdusw2.iks2.a.intuit.com
 ai.mailchimp.com
 aiapps.a.intuit.com
@@ -5087,6 +5088,7 @@ appfabric-prd-intuit-preference-service.devpuxfabricprduse2.iks2.a.intuit.com
 appfabric-prd-intuit-preference-service.devpuxfabricprdusw2.iks2.a.intuit.com
 appfabric-prd-oicms-ssr-renderer.uxfabric2prduse2.iks2.a.intuit.com
 appfabric-prd-oicms-ssr-renderer.uxfabric2prdusw2.iks2.a.intuit.com
+appfabric-prd-tapestry-svc.uxfabric2prdusw2.iks2.a.intuit.com
 appfabric-preload.app.intuit.com
 appfabric-snow-app.ippaasproduse2.iks2.a.intuit.com
 appfabric-stg-appfabric-snow.ippaasproduse2.iks2.a.intuit.com
@@ -13320,6 +13322,7 @@ cluster-352f8775-321e-4.idps.intuit.com
 cluster-3544aaba-3289-4.idps.intuit.com
 cluster-356d0620-1ea5-4.idps.intuit.com
 cluster-357b116d-6069-4.idps.intuit.com
+cluster-3591746c-a68e-4.idps.intuit.com
 cluster-35aa81ec-fc2e-4.idps.intuit.com
 cluster-35c0c40b-1638-4.idps.intuit.com
 cluster-35c9482f-cc1a-4.idps.intuit.com
@@ -13386,6 +13389,7 @@ cluster-3b40dece-9e35-4.idps.intuit.com
 cluster-3b471949-a169-4.idps.intuit.com
 cluster-3b5920ab-7d83-4.idps.intuit.com
 cluster-3b7577cd-f116-4.idps.intuit.com
+cluster-3b981bc0-0b9e-4.idps.intuit.com
 cluster-3ba1a904-e962-4.idps.intuit.com
 cluster-3ba1cc0f-060c-4.idps.intuit.com
 cluster-3ba74d61-98f5-4.idps.intuit.com
@@ -14607,6 +14611,7 @@ cluster-98f6b306-53da-4.idps.intuit.com
 cluster-991cf755-069d-4.idps.intuit.com
 cluster-9924a299-f997-4.idps.intuit.com
 cluster-9937fb57-dda8-4.idps.intuit.com
+cluster-9951267f-9b54-4.idps.intuit.com
 cluster-9998d3db-c4a1-4.idps.intuit.com
 cluster-99acaec3-ddc5-4.idps.intuit.com
 cluster-99ad923c-bcaf-4.idps.intuit.com
@@ -15668,6 +15673,7 @@ cluster-f0c323b0-afb5-4.idps.intuit.com
 cluster-f0d6150c-d15b-4.idps.intuit.com
 cluster-f0d83fb2-c666-4.idps.intuit.com
 cluster-f14b84e0-2483-4.idps.intuit.com
+cluster-f15a86d7-a81c-4.idps.intuit.com
 cluster-f188a12a-c53e-4.idps.intuit.com
 cluster-f1b3516d-cb06-4.idps.intuit.com
 cluster-f1bceb03-4619-4.idps.intuit.com
@@ -26087,6 +26093,8 @@ embeddedtax-prd-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-prd-turbodawn.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-stg-chime-ams.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-stg-chime-ams.cgtax2prdusw2.iks2.a.intuit.com
+embeddedtax-stg-partner-tax-data-mgr.cgtax2prduse2.iks2.a.intuit.com
+embeddedtax-stg-partner-tax-data-mgr.cgtax2prdusw2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prduse2.iks2.a.intuit.com
 embeddedtax-stg-partner-tax-service.cgtax2prdusw2.iks2.a.intuit.com
 embedding-er-pipeline-appint.ipifdp2produsw2.iks2.a.intuit.com
@@ -26184,6 +26192,7 @@ endpoint.ips-olap-dgx-prd.a.intuit.com
 endpoint.ips-olap-fint-e2e.a.intuit.com
 endpoint.ips-olap-fint-prd.a.intuit.com
 endpoint.ips-olap-fint-stg.a.intuit.com
+endpoint.ips-olap-ips-qal-ue2.a.intuit.com
 endpoint.ips-olap-ips-stg.a.intuit.com
 endpoint.ips-olap-pdx-prd.a.intuit.com
 endpoint.ips-olap-vep-prd.a.intuit.com
@@ -45026,6 +45035,7 @@ intlgntsys-mlappl-stg-qboa-upgrade-month.ip-dl-spok-prod-usw2.iks.a.intuit.com
 intlgntsys-mlappl-stg-qboav-churn-month.ip-dl-spok-prod-usw2.iks.a.intuit.com
 intlgntsys-mlappl-stg-qboav-features.ip-dl-spok-prod-usw2.iks.a.intuit.com
 intlgntsys-mlappl-yib-features-pl-usw2-prd-prd.ip-dl-spok-prod-usw2.iks.a.intuit.com
+intlgntsys-mlplatform-prd-ai-workbnch-svc.techaiprduse2.iks2.a.intuit.com
 intlgntsys-mlplatform-prd-ai-workbnch-svc.techaiprdusw2.iks2.a.intuit.com
 intlgntsys-mlplatform-stg-ai-workbnch-svc.techaiprdusw2.iks2.a.intuit.com
 intlgntsys-mlservices-ck-srf-genos-svc.techaiprdusw2.iks2.a.intuit.com
@@ -45090,6 +45100,8 @@ intlgntsys-mlservices-prdc-clickhouse.techaiprduse2.iks2.a.intuit.com
 intlgntsys-mlservices-prdc-clickhouse.techaiprdusw2.iks2.a.intuit.com
 intlgntsys-mlservices-prdc-langfuse.techaiprduse2.iks2.a.intuit.com
 intlgntsys-mlservices-prdc-langfuse.techaiprdusw2.iks2.a.intuit.com
+intlgntsys-mlservices-prde-clickhouse.techaiprdusw2.iks2.a.intuit.com
+intlgntsys-mlservices-prde-langfuse.techaiprdusw2.iks2.a.intuit.com
 intlgntsys-mlservices-prds-clickhouse.techaiprduse2.iks2.a.intuit.com
 intlgntsys-mlservices-prds-clickhouse.techaiprdusw2.iks2.a.intuit.com
 intlgntsys-mlservices-prds-langfuse.techaiprduse2.iks2.a.intuit.com
@@ -72413,6 +72425,7 @@ sandbox-sandbox-prd-videoassistrest.futures-prod-usw2.iks.a.intuit.com
 sandbox-sandbox-prd-vutky-payment.payment-sgmnt-prod-pci-use2.iks.a.intuit.com
 sandbox-sandbox-prd-vutky-payment.payment-sgmnt-prod-pci-usw2.iks.a.intuit.com
 sandbox-sandbox-prd-wavefront-screening.paymentprdusw2.iks2.a.intuit.com
+sandbox-sandbox-prd-wei-deleteme-12142601.ipdevintppduse2.iks2-dev.a.intuit.com
 sandbox-sandbox-prd-wsvrh-idp.iks-ibp100-use2.iks.a.intuit.com
 sandbox-sandbox-prd-yasensvc.ipmsaasprodusw2.iks2.a.intuit.com
 sandbox-sandbox-prd-ymyhq-conversati.convoprdusw2.iks2.a.intuit.com
@@ -72667,6 +72680,7 @@ sandbox-sandbox-stg-videoassistrest.futures-prod-usw2.iks.a.intuit.com
 sandbox-sandbox-stg-vutky-payment.payment-sgmnt-prod-pci-use2.iks.a.intuit.com
 sandbox-sandbox-stg-vutky-payment.payment-sgmnt-prod-pci-usw2.iks.a.intuit.com
 sandbox-sandbox-stg-wavefront-screening.paymentprdusw2.iks2.a.intuit.com
+sandbox-sandbox-stg-wei-deleteme-12142601.ipdevintppduse2.iks2-dev.a.intuit.com
 sandbox-sandbox-stg-wsvrh-idp.iks-ibp100-use2.iks.a.intuit.com
 sandbox-sandbox-stg-yasensvc.ipmsaasprodusw2.iks2.a.intuit.com
 sandbox-sandbox-stg-ymyhq-conversati.convoprdusw2.iks2.a.intuit.com
@@ -83293,6 +83307,7 @@ tank.intuit.com
 tank.perf.a.intuit.com
 tao-production-4icv35.pd.idps.a.intuit.com
 taperf.intuit.com
+tapestry-svc-mobappdev.uxfabric2prdusw2.iks2.a.intuit.com
 target-management-gotomarket.cgmoneyprdusw2.iks2.a.intuit.com
 tarsier-mcmktg.mlchmpmonoprduse2.iks2.a.intuit.com
 task-e2e-lvdc.business.intuit.com
@@ -99597,6 +99612,7 @@ webvision-agentcore-viewer.a.intuit.com
 wedbushbank.flb.intuit.com
 weekofservice.intuit.com
 weest-2.a.intuit.com
+wei-deleteme-1214-6208344.ipdevintppduse2.iks2-dev.a.intuit.com
 welostkevinagain-pre-production-n9kfwp.pd.idps.a.intuit.com
 wes-aws-preprod.intuit.com
 wes-aws-prod.intuit.com
@@ -100951,6 +100967,7 @@ wzhang2.iks.a.intuit.com
 x-gateway4.ctf.a.intuit.com
 xai-demo.tech-ai-2-prod-usw2.iks.a.intuit.com
 xai.kdd2019.a.intuit.com
+xco-store.techpiprduse2.iks2.a.intuit.com
 xco-store.techpiprdusw2.iks2.a.intuit.com
 xds-dg-custeng.growthprdusw2.iks2.a.intuit.com
 xds-production-x4kemb.pd.idps.a.intuit.com

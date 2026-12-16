@@ -1133,6 +1133,7 @@ cluster.yacine-default.demo.redislabs.com
 cluster1.openshift.qa.redislabs.com
 cm-ops-hub-internal.cloud-ops-engineering.sm-qa.qa.redislabs.com
 cm-reviewer-internal.cm-reviewer.sm-qa.qa.redislabs.com
+comparix.cloud-utils.sm-qa.qa.redislabs.com
 concourse-stage.edu.redislabs.com
 concourse.edu.redislabs.com
 connect.redislabs.com

@@ -1087,6 +1087,7 @@ bff-api-48.ci.dailymotion.com
 bff-api-480.ci.dailymotion.com
 bff-api-481.ci.dailymotion.com
 bff-api-482.ci.dailymotion.com
+bff-api-483.ci.dailymotion.com
 bff-api-484.ci.dailymotion.com
 bff-api-485.ci.dailymotion.com
 bff-api-486.ci.dailymotion.com
@@ -2121,6 +2122,7 @@ data-dynamic-floor-prices-271.ci.dailymotion.com
 data-dynamic-floor-prices-274.ci.dailymotion.com
 data-dynamic-floor-prices-275.ci.dailymotion.com
 data-dynamic-floor-prices-276.ci.dailymotion.com
+data-dynamic-floor-prices-278.ci.dailymotion.com
 data-dynamic-floor-prices-279.ci.dailymotion.com
 data-dynamic-floor-prices-280.ci.dailymotion.com
 data-dynamic-floor-prices-281.ci.dailymotion.com
@@ -2134,6 +2136,7 @@ data-dynamic-floor-prices-288.ci.dailymotion.com
 data-dynamic-floor-prices-289.ci.dailymotion.com
 data-dynamic-floor-prices-29.ci.dailymotion.com
 data-dynamic-floor-prices-290.ci.dailymotion.com
+data-dynamic-floor-prices-292.ci.dailymotion.com
 data-dynamic-floor-prices-293.ci.dailymotion.com
 data-dynamic-floor-prices-294.ci.dailymotion.com
 data-dynamic-floor-prices-295.ci.dailymotion.com
@@ -3733,6 +3736,7 @@ hydra-core-434.ci.dailymotion.com
 hydra-core-436.ci.dailymotion.com
 hydra-core-437.ci.dailymotion.com
 hydra-core-438.ci.dailymotion.com
+hydra-core-439.ci.dailymotion.com
 hydra-core-441.ci.dailymotion.com
 hydra-core-api-staging.k8s.dm.gg
 hydra-core-api.k8s.dm.gg
@@ -6293,6 +6297,7 @@ netcheck.ext.dailymotion.com
 netflow.vip.dc3.dailymotion.com
 nettool-02.dailymotion.com
 neuftv.dailymotion.com
+neural-models-tensorflow-serving.data.dailymotion.com
 news.dailymotion.com
 newsletters.dailymotion.com
 nextvlad.data-dev.gcp.dailymotion.com
@@ -6541,6 +6546,7 @@ partner-podcast-316.ci.dailymotion.com
 partner-podcast-318.ci.dailymotion.com
 partner-podcast-323.ci.dailymotion.com
 partner-podcast-325.ci.dailymotion.com
+partner-podcast-ci.k8s.dm.gg
 partner-podcast-pub.k8s.dm.gg
 partner-podcast-staging.k8s.dm.gg
 partner-podcast.k8s.dm.gg

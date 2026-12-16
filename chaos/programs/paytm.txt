@@ -895,6 +895,7 @@ ocl-central-monitoring-prometheus-nonprod.mypaytm.com
 ocl-central-prometheus-api-nonprod.mypaytm.com
 ocl-central-prometheus-api.mypaytm.com
 ocl-central-prometheus-nonprod.mypaytm.com
+ocl-central-prometheus.mypaytm.com
 ocl-central-thanos-nonprod.mypaytm.com
 ocl-cm-prod-alb.mypaytm.com
 ocl.risk.pai.mypaytm.com

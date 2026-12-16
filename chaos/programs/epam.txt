@@ -1344,6 +1344,7 @@ auth.codemie.lab.epam.com
 auth.crm.epam.com
 auth.dev.settlement.epam.com
 auth.df.epm-daso.projects.epam.com
+auth.mcp.git.epam.com
 auth.prod.df.epm-daso.projects.epam.com
 auth.settlement-d.lab.epam.com
 auth.settlement.epam.com
@@ -1393,6 +1394,7 @@ aws-perf-cluster1.amdd-azd.projects.epam.com
 aws-qa-cluster1.amdd-azd.projects.epam.com
 aws-stage.epmp-aos.projects.epam.com
 aws-test-cluster1.amdd-azd.projects.epam.com
+aws-tunnel-drp.epm-aloa.projects.epam.com
 aws.dev.epm-cti.projects.epam.com
 aws.epm-cti.projects.epam.com
 aws.epm-hire.projects.epam.com
@@ -1458,6 +1460,7 @@ bdf.epm-gpt.projects.epam.com
 bdrk-prod.projects.epam.com
 beacon.nbs-mask.projects.epam.com
 beau-allegro.phlp-acp1.projects.epam.com
+bench-insights.greenhouse.lab.epam.com
 benchmark.llm.lab.epam.com
 benefits.epam.com
 bestpracticetest.lab.epam.com
@@ -1940,6 +1943,7 @@ dbt-docs-prod.epm-data.projects.epam.com
 dc-ai-lab.az.epm-dce.projects.epam.com
 dc.lab.epam.com
 dca.epmc-emb.projects.epam.com
+dcheck.stage.epam.com
 ddo.perfx.telescopeai.com
 de-web-dev.aemcloud.epam.com
 de-web-stage.aemcloud.epam.com
@@ -2131,6 +2135,7 @@ dev.cloud.api.epm-gess.projects.epam.com
 dev.cloud.epam.com
 dev.customersupport.epam.com
 dev.datacatalog.epam.com
+dev.deps.epam.com
 dev.digitalworkplace.epam.com
 dev.discovermie.lab.epam.com
 dev.ecobites.lab.epam.com
@@ -2437,6 +2442,7 @@ ebb.lab.epam.com
 ebn.epam.com
 echo.qa-01.connect.epm-plx.projects.epam.com
 eci.epamcom-prestaging.dev-pub.epm-web.projects.epam.com
+ecl-mcp-prod.epm-palx.projects.epam.com
 ecl-mcp-staging.epm-palx.projects.epam.com
 ecs000031a5a.epam.com
 ecsa00100012.epam.com
@@ -3363,7 +3369,9 @@ es-web-dev.aemcloud.epam.com
 es-web-stage.aemcloud.epam.com
 esg.epam.com
 esign.epam.com
+esmc-backlog.greenhouse.lab.epam.com
 esmc-ops-agent-board.greenhouse.lab.epam.com
+esmc-roadmap.greenhouse.lab.epam.com
 estimator.epam.com
 etcd-discovery-1.cloud.epam.com
 etcd-discovery-2.cloud.epam.com
@@ -3977,6 +3985,7 @@ gcp-palm-010.epm-mooc.projects.epam.com
 gcp-palm-010.epm-tmc.projects.epam.com
 gcp-palm-qa-alpha.epm-mooc.projects.epam.com
 gcp-palm-qa.epm-mooc.projects.epam.com
+gcp-tunnel-drp.epm-aloa.projects.epam.com
 gcp.epm-gpt.projects.epam.com
 gcp.epmd-weai.projects.epam.com
 gcp.time.epam.com
@@ -5335,6 +5344,7 @@ nadezda-external.epm-tmc.projects.epam.com
 nadezda-learn.epm-tmc.projects.epam.com
 nadezda-mentoring.epm-tmc.projects.epam.com
 nafs.lab.epam.com
+namecheck.stage.epam.com
 nanosets-api.llm.lab.epam.com
 nats-codemie.codemie.epm-cdme-anthos.eu.gcp.cloudapp.epam.com
 nats-codemie.epmd-edp-anthos.eu.gcp.cloudapp.epam.com
@@ -5343,6 +5353,7 @@ navision.epam.com
 nbg.rppl-rpl1.projects.epam.com
 neo.epam.com
 neo4j.llm.lab.epam.com
+neoris-apps.greenhouse.lab.epam.com
 nessus-pro.minsk.epam.com
 net.spb.epam.com
 netbox.epam.com
@@ -5574,6 +5585,7 @@ opensearch-v6-504.aws.radar.stage.epam.com
 opensearch-v6-505.aws.radar.stage.epam.com
 opensearch-v6-506.aws.radar.stage.epam.com
 opensearch-v6-507.aws.radar.stage.epam.com
+opensearch-v6-508.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -5652,7 +5664,9 @@ opensearch.nonprod.infra.radar.epam.com
 openshift.epam-by2.mrcr-anfe.projects.epam.com
 opensource.epam.com
 opportunities.epam.com
+ops-knowledge-v2.greenhouse.lab.epam.com
 ops-knowledge.greenhouse.lab.epam.com
+ops-workbench.greenhouse.lab.epam.com
 opsbot.lab.epam.com
 opswat-cloudflare.epm-ssys.projects.epam.com
 opswat.test.epm-isrd.projects.epam.com
@@ -6396,6 +6410,7 @@ prism.delivery.epam.com
 prism.epm-dce.projects.epam.com
 privacy.epam.com
 private.qa2.info.epam.com
+prm-app.greenhouse.lab.epam.com
 process01.epm-gess.projects.epam.com
 processes-int.epm-hrms.projects.epam.com
 processes.int.epm-hrms.projects.epam.com
@@ -6842,6 +6857,7 @@ rexp.crm.epam.com
 rgs-site.moscow.epam.com
 rgssite-test.epam.com
 rinkeby.adi-coin.projects.epam.com
+rizdvo-dyvo.lab.epam.com
 rm-layout.sche-conv.projects.epam.com
 robotic.epam.com
 rogers-webapp-at.aws.rcom-chtr.projects.epam.com
@@ -7738,6 +7754,7 @@ tst3.epm-ctc.projects.epam.com
 tst5.epm-ctc.projects.epam.com
 ttyd-api-dev.future.lab.epam.com
 ttyd-dev.future.lab.epam.com
+tunnel-drp.epm-aloa.projects.epam.com
 tv-dev.epm-btv.projects.epam.com
 tv-dev.projects.epam.com
 tv.epam.com

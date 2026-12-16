@@ -293,6 +293,8 @@ celestia-testnet-k8s-dev.cbhq.net
 celestia-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 celo-baklava.rosetta-api-v2.us-east-1.development.cbhq.net
 celo-canary.rosetta-api-v2.us-east-1.development.cbhq.net
+celo-external.rosetta-api-v2.us-east-1.development.cbhq.net
+celo-external.rosetta-api-v2.us-east-1.production.cbhq.net
 celo-l2-baklava-k8s-dev.cbhq.net
 celo-l2-canary-k8s-dev.cbhq.net
 celo-l2-mainnet-k8s-dev.cbhq.net
@@ -668,6 +670,7 @@ noble-canary.rosetta-api-v2.us-east-1.development.cbhq.net
 noble-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 noble-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 noble-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
+node-service-controller.us-east-1.development.cbhq.net
 node-servicediscovery.rosetta-e2e.us-east-1.development.cbhq.net
 node-servicediscovery.rosetta.us-east-1.development.cbhq.net
 node-snapshot.rosetta-e2e.us-east-1.development.cbhq.net
@@ -1048,6 +1051,7 @@ ws-feed.prime.coinbase.com
 ws-feed.pro.coinbase.com
 ws-md-retail.coinbase.com
 ws-md.api.drb-test.coinbase.com
+ws-md.api.drb.coinbase.com
 ws-md.coinbase.com
 ws-md.international.coinbase.com
 ws-md.n5e2.coinbase.com

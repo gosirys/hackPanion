@@ -11691,11 +11691,13 @@ adminportal.se1.vpca.visma.com
 adminportal.se2.vpca.visma.com
 admintool.internaltest.vismaonline.com
 admintool.stage.vismaonline.com
+admintool.vismaonline.com
 adminvault.se1.vpca.visma.com
 adminvault.se2.vpca.visma.com
 admsf.visma.com
 admsftest.visma.com
 adot.vfxo.testaws.visma.com
+advisor.devdocs.vismaonline.com
 advisor.internaltest.vismaonline.com
 advisor.stage.vismaonline.com
 advisor.vismaonline.com
@@ -13029,6 +13031,8 @@ osl02.ocp.cloud.visma.com
 otrs-enterprise.visma.com
 otrs-test-enterprise.visma.com
 paminnelse-direkt-se.vfs.visma.com
+partner-staticfiles.vismaonline.com
+partner.vismaonline.com
 partnerinsights.visma.com
 partnerrest.severa.stag.visma.com
 partnerrest.severa.visma.com
@@ -13108,6 +13112,7 @@ profilepicture.connect.int.identity.testaws.visma.com
 profilepicture.connect.visma.com
 profilnet.visma.com
 projektt.vismaonline.com
+prototypes.hubble.stage.visma.com
 prov.stagaws.visma.com
 prov.testaws.visma.com
 prov.visma.com

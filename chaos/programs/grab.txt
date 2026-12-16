@@ -535,6 +535,7 @@
 6351f376428c.pgweb.moveit.qms.grab.com
 6351f376428c.s-dc2-edit.moveit.qms.grab.com
 6351f376428c.sightss.moveit.qms.grab.com
+6351f376428c.sinsr-dax-uiemreap.qms.grab.com
 6351f376428c.testing0.moveit.qms.grab.com
 6351f376428c.testing2.moveit.qms.grab.com
 6351f376428c.testing3.moveit.qms.grab.com
@@ -8701,6 +8702,7 @@ arion-compute-001.olympus.myteksi.net
 arion-compute-002.olympus.myteksi.net
 arion-compute-003.olympus.myteksi.net
 art.grabtaxi.com
+artex-pen-test-ui.grab.com
 artifacts.gitlab.myteksi.net
 asa-poc.it.grab.com
 asi.grab.com
@@ -8764,7 +8766,9 @@ asset.appserver651f7628c.pgweb.moveit.qms.grab.com
 asset.auth651f7628c.pgweb.moveit.qms.grab.com
 asset.backend-651f7628c.pgweb.moveit.qms.grab.com
 asset.www.651f7628c.pgweb.moveit.qms.grab.com
+asset.www.651f7628c.pgwebdata.moveit.qms.grab.com
 asset.www.651f7628c.pgwebint.moveit.qms.grab.com
+asset.www.651f7628c.pgweblocal.moveit.qms.grab.com
 asset.www.651f7628c.server.pgweb.moveit.qms.grab.com
 assets-mobile.grab.com
 assets-staging.grab.careers
@@ -9294,6 +9298,7 @@ auth.o69iay0p.s-dc2-edit.moveit.qms.grab.com
 auth.o69iay0p.sightss.moveit.qms.grab.com
 auth.o69iay0p.testing0.moveit.qms.grab.com
 auth.o69iay0p.ugwcscan9f600a37e7e0477334c444002072987f.moveit.qms.grab.com
+auth.o69iay0p.www.6351f376425c.addressedit.moveit.qms.grab.com
 auth.o69iay0ugwcscan9f80ac768be2e8695472a3e0c80921fb.test.moveit.qms.grab.com
 auth.o69iay2testing2.moveit.qms.grab.com
 auth.pgweb.moveit.qms.grab.com
@@ -10927,6 +10932,7 @@ chem.edu.1f376428c.moveit.qms.grab.com
 chem.nginx1.651f7727c.addressedit.moveit.qms.grab.com
 chimera-compute-001.olympus.myteksi.net
 chimera.tis-data.grab.com
+chroma-ui-be-test-spire-ui.grab.com
 chroma.grab.com
 chronos.myteksi.net
 cimage.stg.cauldron.myteksi.net
@@ -12862,6 +12868,7 @@ dan.grab.com
 danang.csat.qms.grab.com
 danang.qms.grab.com
 dap.myteksi.net
+dart-ui.grab.com
 dashboard-6320f376428c.netdata.moveit.qms.grab.com
 dashboard-6321f376428c.addressedit.moveit.qms.grab.com
 dashboard-6321f376428c.netdata.moveit.qms.grab.com
@@ -16229,6 +16236,7 @@ dns1.grabtaxi.com
 dns2.grabtaxi.com
 dns3.grabtaxi.com
 dns4.grabtaxi.com
+doc-rampart-file-service-ui.grab.com
 doc-updater-frontend.grab.com
 doc.grab.com
 doc.grabtaxi.com
@@ -16873,6 +16881,7 @@ forms-api-internal.grab.com
 forms-api.grab.com
 forms-pre-api.grab.com
 forms-pre.grab.com
+forms-stone-monkey-frontend-ui.grab.com
 forms.grab.com
 forms.grabtaxi.com
 fortnite.grab.com
@@ -17068,6 +17077,7 @@ grab-interview-ui.grab.com
 grab-live-cloudfront.grab.com
 grab-mall-cms.myteksi.net
 grab-money.grabtaxi.com
+grab-serve-ui.grab.com
 grab-x.presto-monitor.data-engineering.myteksi.net
 grab360-v2.grab.com
 grab360-webapp.grab.com
@@ -17164,6 +17174,7 @@ haizhutech.comdit.moveit.qms.grab.com
 hako.myteksi.net
 hal.grabpay.com
 halo-ui.grab.com
+hangar-logbook-ui.grab.com
 haoqiang.grab.com
 hawkeye-v.grab.com
 hawkeye.grab.com
@@ -18201,6 +18212,7 @@ mobilemoveit.moveit.qms.grab.com
 mobilenetdata.moveit.qms.grab.com
 mobileo69iay0p.o69iay0p.moveit.moveit.qms.grab.com
 mobility-cms-ui.grab.com
+mobility-llm.grab.com
 mobot-facility-ui.grab.com
 mobot-go-ui.grab.com
 mobot-hub-ui.grab.com
@@ -19366,6 +19378,7 @@ pgweb.stm.qms.grab.com
 pgweb.uat.qms.grab.com
 pgweb14.uat.qms.grab.com
 pgwebapps.moveit.qms.grab.com
+pgwebauth.moveit.qms.grab.com
 pgwebbackup.moveit.qms.grab.com
 pgwebcorp.moveit.qms.grab.com
 pgwebdashboard.moveit.qms.grab.com
@@ -20434,6 +20447,7 @@ transformer-legacy.myteksi.net
 transformer.myteksi.net
 transit-ui.grab.com
 transit.grab.com
+transport-qa-portal-ui.grab.com
 transport.grab.com
 travel.grabtaxi.com
 traveler-checklist-ui.grab.com
@@ -21451,6 +21465,7 @@ vn.mkt.grab.com
 vn.voice.grabtaxi.com
 vninvoice.ext.grab.com
 vnrnd-ui.grab.com
+vnt-test-platform-ui.grab.com
 vod.grabtaxi.com
 voice.grabtaxi.com
 voiceops-central-ui.grab.com

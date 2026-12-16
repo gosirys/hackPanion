@@ -2277,6 +2277,7 @@ agentnexus-stage.corp.adobe.com
 agentnexus.corp.adobe.com
 agentprovocateur.com.ssl.d2.sc.omtrdc.net
 agents-ux.corp.adobe.com
+agents-ux.mm.adobe.com
 ageplatformeu.adobeconnect.com
 agero.adobeconnect.com
 agexpert.ca.ssl.sc.omtrdc.net
@@ -2392,6 +2393,7 @@ aida-cruises.adobecqms.net
 aida.scene7.com
 aidsalliance.adobeconnect.com
 aif-temporal-stage-va7.corp.adobe.com
+aif-tf-mcp.corp.adobe.com
 aifactory.corp.adobe.com
 aifoundry-dev.corp.adobe.com
 aifoundry-preview.corp.adobe.com
@@ -2541,6 +2543,8 @@ ajeesing-wx-3.corp.adobe.com
 ajg.adobeconnect.com
 ajinomoto.co.jp.ssl.sc.omtrdc.net
 ajli.adobeconnect.com
+ajo-custom-channels-stage.aep-mtls.adobe.com
+ajo-custom-channels.aep-mtls.adobe.com
 ajo-demosystem4.adobedemosystem.com.ssl.sc.omtrdc.net
 ajo-e2e.corp.adobe.com
 ajo-edge.corp.adobe.com
@@ -4426,6 +4430,8 @@ ari.corp.adobe.com
 ariba.com.ssl.sc.omtrdc.net
 ariba.d1.sc.omtrdc.net
 ariba.tt.omtrdc.net
+aries-stage.corp.adobe.com
+aries.corp.adobe.com
 aripaev.adobeconnect.com
 arise.adobeconnect.com
 ariseservices.au1.documents.adobe.com
@@ -13214,6 +13220,7 @@ createpdf.stage.adobe.com
 createpdf.test.dexilab.acrobat.com
 createpdf.wip4.adobe.com
 creationicc.adobeconnect.com
+creative-iq.corp.adobe.com
 creative.adobe.com
 creativeapprovalscouk.dns.proofhq.com
 creativeclass.groups.adobe.com
@@ -17950,6 +17957,7 @@ docs.corp.adobe.com
 docs.dtm.corp.adobe.com
 docs.livedemos.adobe.com
 docs.marketo.com
+docs.mm.adobe.com
 docs.phonegap.com
 docs.styx.adobe.com
 docs.terms.adobe.com
@@ -25436,6 +25444,7 @@ ifttt-stg.corp.adobe.com
 ifttt.corp.adobe.com
 ifttt.sc.omtrdc.net
 ifup-webhook-dev.adobe.com
+ifup-webhook-stage.adobe.com
 ifup-webhook.adobe.com
 ig.com.d2.sc.omtrdc.net
 ig.com.ssl.d2.sc.omtrdc.net
@@ -29189,7 +29198,9 @@ lifeways.adobeconnect.com
 lifewithpulmonaryfibrosis.com.ssl.sc.omtrdc.net
 lifree.com.ssl.sc.omtrdc.net
 lighterblue.com.ssl.sc.omtrdc.net
+lighthouse-stg.corp.adobe.com
 lighthouse.adobe.com
+lighthouse.corp.adobe.com
 lighthouse.d2.sc.omtrdc.net
 lighting.adobecqms.net
 lightingdirect.com.ssl.d1.sc.omtrdc.net
@@ -34691,6 +34702,7 @@ morganstanley-sites1-qa1.adobecqms.net
 morganstanley-sites1-qa2.adobecqms.net
 morganstanley.com.sc.omtrdc.net
 morganstanley.com.ssl.sc.omtrdc.net
+morganstanley.proofhq.com
 morganstanleyae.adobecqms.net
 morganstanleyandco.tt.omtrdc.net
 morganstanleyassets.adobecqms.net
@@ -45516,6 +45528,7 @@ prepaid.corp.adobe.com
 prepaiddev.corp.adobe.com
 prepme.na4.acrobat.com
 preprd.etdiscover.adobecqms.net
+preprd.projectneo.adobe.com
 preprod-65.ey.adobecqms.net
 preprod-advertising.adobe.com
 preprod-author.stage65.telstra.adobecqms.net
@@ -58982,6 +58995,7 @@ sg-gtmstage2026.corp.adobe.com
 sg-powerapps.corp.adobe.com
 sg-sfdev.corp.adobe.com
 sg-sfdev2025.corp.adobe.com
+sg-sfdev2026.corp.adobe.com
 sg-sfdtple.corp.adobe.com
 sg-sffix.corp.adobe.com
 sg-sffix1.corp.adobe.com
@@ -58993,6 +59007,7 @@ sg-sfqa2026.corp.adobe.com
 sg-sfstage.corp.adobe.com
 sg-sfstage2.corp.adobe.com
 sg-sfstage2026.corp.adobe.com
+sg-sfstage2027.corp.adobe.com
 sg-sfstage4.corp.adobe.com
 sg-uatstage2026.corp.adobe.com
 sg.sc.com.cname.campaign.adobe.com
@@ -64305,6 +64320,7 @@ stage.telegraph.adobecqms.net
 stage.televivo.adobecqms.net
 stage.telstrascreens.adobecqms.net
 stage.temp.adobecqms.net
+stage.temporal.dots.corp.adobe.com
 stage.tenncomp-dev-65b.adobecqms.net
 stage.teq.adobecqms.net
 stage.test.adminconsole.adobe.com
@@ -66578,6 +66594,7 @@ temporal-api-va6-int.identity-stage.adobe.com
 temporal-api-va6-int.identity.adobe.com
 temporal-cassandra-client.identity-stage.adobe.com
 temporal-cassandra-client.identity.adobe.com
+temporal-grpc.dots.corp.adobe.com
 temporal.dots.corp.adobe.com
 tempstaff.tt.omtrdc.net
 ten-x.com.ssl.sc.omtrdc.net
@@ -73289,6 +73306,7 @@ yleisradio.hb.omtrdc.net
 ylio.hb.omtrdc.net
 ymca-snoco.na2.documents.adobe.com
 yoddha-stage.adobe.com
+yoddha.adobe.com
 yokomokko.d2.sc.omtrdc.net
 yomonda.scene7.com
 yongo.be.ssl.sc.omtrdc.net

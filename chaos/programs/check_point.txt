@@ -1132,6 +1132,8 @@ cpxczech-virtual.checkpoint.com
 cq8-web.ad.checkpoint.com
 cqweb-il.checkpoint.com
 credentialcheck.checkpoint.com
+crl-prd.spark-management.checkpoint.com
+crl-stg.spark-management.checkpoint.com
 csa.checkpoint.com
 csh-stg.checkpoint.com
 csh.checkpoint.com
@@ -8388,6 +8390,7 @@ rwc-vc1.us.checkpoint.com
 s1c-proxy.kube1.iaas.checkpoint.com
 saas.checkpoint.com
 saig-2f077a2c-hap1.epmgmt.checkpoint.com
+sales-onboard-stg.checkpoint.com
 sales.us.checkpoint.com
 salesloft.checkpoint.com
 sam.checkpoint.com

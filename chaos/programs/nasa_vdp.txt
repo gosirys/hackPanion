@@ -18905,6 +18905,7 @@ demo-2040.genai.mcp.nasa.gov
 demo-pe.jpl.nasa.gov
 demo-sma.grc.nasa.gov
 demo.ngap.sit.earthdata.nasa.gov
+demo.oset.nsc.mcp.nasa.gov
 demo.playbook.nasa.gov
 demo10.nren.nasa.gov
 demo11.nren.nasa.gov
@@ -19139,6 +19140,7 @@ dev.ochco-workbench.mcp.nasa.gov
 dev.ochco-workbench.ochco.nasa.gov
 dev.opensearch.disc.gsfc.nasa.gov
 dev.playbook.nasa.gov
+dev.rapid.roman.sciencecloud.nasa.gov
 dev.satcorps.smce.nasa.gov
 dev.smce.nasa.gov
 dev.twc.oce.mcp.nasa.gov
@@ -38679,6 +38681,7 @@ hstplfsw2_old.hst.nasa.gov
 hstreportsvr1.hst.nasa.gov
 hstreportsvr2.hst.nasa.gov
 hsttest.hst.nasa.gov
+hstvpn.hst.nasa.gov
 hsvworkshop.msfc.nasa.gov
 hswtrp1.ndc.nasa.gov
 hsynvkls.2718to-hsp6-ptp.nas.nasa.gov
@@ -69073,6 +69076,7 @@ nextgen-oco3sams.jpl.nasa.gov
 nextgen-pdrdf.jpl.nasa.gov
 nextgen-rapweb.jpl.nasa.gov
 nextgen-rcmes.jpl.nasa.gov
+nextgen-redirect-emergency.jpl.nasa.gov
 nextgen-redirect-ep.jpl.nasa.gov
 nextgen-redirectbeacon.jpl.nasa.gov
 nextgen-resources.jpl.nasa.gov
@@ -78543,6 +78547,7 @@ registry.luna.nasa.gov
 registry.modaps.eosdis.nasa.gov
 registry.operations.luna.nasa.gov
 registry.premium.sierra.luna.nasa.gov
+registry.sciencecloud.nasa.gov
 registry.shared-services.appdat.jsc.nasa.gov
 registry.sierra.nasa.gov
 registry.smce.nasa.gov
@@ -81044,6 +81049,7 @@ scool.larc.nasa.gov
 scooter4.ndc.nasa.gov
 scooter5.ndc.nasa.gov
 scope.development.luna.nasa.gov
+scope.luna.nasa.gov
 scope.staging.luna.nasa.gov
 scorpion.gsfc.nasa.gov
 scottie.ndc.nasa.gov
@@ -87470,6 +87476,7 @@ terra.gsfc.nasa.gov
 terra.nasa.gov
 terra.sci.gsfc.nasa.gov
 terrafirmavtc.jpl.nasa.gov
+terraform-engine-update-test.svc.earthdatacloud.nasa.gov
 terrahub.astg.smce.nasa.gov
 terrahydro.astg.smce.nasa.gov
 terrellb.jsc.nasa.gov
@@ -126499,6 +126506,7 @@ www.hst-smtp2.hst.nasa.gov
 www.hstinfo.hst.nasa.gov
 www.hstngin-archive.hst.nasa.gov
 www.hstngin.hst.nasa.gov
+www.hstvpn.hst.nasa.gov
 www.ic.arc.nasa.gov
 www.icb.nasa.gov
 www.ice-tool.nasa.gov

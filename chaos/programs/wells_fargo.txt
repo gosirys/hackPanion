@@ -878,6 +878,9 @@ api-enterprise-1.wellsfargo.com
 api-enterprise-2-certification.wellsfargo.com
 api-enterprise-2-perf.wellsfargo.com
 api-enterprise-2.wellsfargo.com
+api-enterprise-3-certification.wellsfargo.com
+api-enterprise-3-sandbox.wellsfargo.com
+api-enterprise-3.wellsfargo.com
 api-enterprise-certification-gl.wellsfargo.com
 api-enterprise-certification-ms.wellsfargo.com
 api-enterprise-certification.wellsfargo.com
@@ -1003,6 +1006,9 @@ apiidp-enterprise-1-perf.wellsfargo.com
 apiidp-enterprise-1-sandbox-np.wellsfargo.com
 apiidp-enterprise-1-sandbox.wellsfargo.com
 apiidp-enterprise-1.wellsfargo.com
+apiidp-enterprise-3-certification.wellsfargo.com
+apiidp-enterprise-3-sandbox.wellsfargo.com
+apiidp-enterprise-3.wellsfargo.com
 apiidp-enterprise-certification-gl.wellsfargo.com
 apiidp-enterprise-certification-ms.wellsfargo.com
 apiidp-enterprise-certification.wellsfargo.com
@@ -4420,6 +4426,7 @@ doccenter.sec.wellsfargo.com
 doccenter.wellsfargo.com
 doccenterfix.sec.wellsfargo.com
 doccenteruat.sec.wellsfargo.com
+dochub-portal-ceo-p-prod.wellsfargo.com
 dochub-portal-p-prod.wellsfargo.com
 dochub-portal-p-qah.wellsfargo.com
 dochub-portal-p-qar.wellsfargo.com
@@ -7142,6 +7149,7 @@ infoaccess-tmpe.wellsfargo.com
 infoaccess-uat.wellsfargo.com
 infoaccess.wellsfargo.com
 infomax-nonprod.wellsfargo.com
+infomax-prod.wellsfargo.com
 infomax.wellsfargo.com
 infra.wellsfargo.com
 ins-temp1-prod.wellsfargo.com
@@ -11554,6 +11562,7 @@ riserewards-ox-uat.wellsfargo.com
 riserewards-ox.wellsfargo.com
 riserewards-sv.wellsfargo.com
 riserewards.wellsfargo.com
+riuat.ceo.wellsfargo.com
 riverbediq-uat.wellsfargo.com
 rmol.ceo.wellsfargo.com
 rmol.g.wellsfargo.com
@@ -11676,6 +11685,7 @@ rrvrw02v5001.wellsfargo.com
 rrvwa00a0083.wellsfargo.com
 rrvwa00a0084.wellsfargo.com
 rrvwa00a2701.wellsfargo.com
+rtpay-mle-nonprod.wellsfargo.com
 rtpaytch-nonprod.wellsfargo.com
 rtpaytch-nonprod2.wellsfargo.com
 rtpaytch-nonprod3.wellsfargo.com

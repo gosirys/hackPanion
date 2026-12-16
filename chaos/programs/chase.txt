@@ -562,6 +562,7 @@ bb-crm-customerprofile-pci-test.chase.com
 bb-crm-documentmanagement-pci-test.chase.com
 bb-crm-financials-pci-test.chase.com
 bb-crm-onestopkafka-svc-pci-test.chase.com
+bb-crm-outlook-sf-syn-pci-test.chase.com
 bb-crm-sbl-gating-svc-pci-test.chase.com
 bb-crm-servicerequest-pci-test.chase.com
 bb15-uat.cmmc.chase.com
@@ -588,6 +589,8 @@ benefitspartnerapi.nonprod.chase.com
 beta-creditcards-stage.chase.com
 beta-creditcards.chase.com
 beta.chase.com
+beta.investstream.chase.com
+beta.investstream01ea.chase.com
 beta.secure.chase.com
 beyondcashback-stage.chase.com
 beyondcashback.chase.com

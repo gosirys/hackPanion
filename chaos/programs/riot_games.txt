@@ -172,6 +172,8 @@ authapi.pre.riotgames.com
 authapi.riotgames.com
 authenticate.riotgames.com
 authenticator.riotgames.com
+authz-dynamo.i.accounts.riotgames.com
+authz.i.accounts.riotgames.com
 autodiscover.riotgames.com
 automator.riotgames.com
 avcon.riotgames.com
@@ -330,6 +332,7 @@ confstage.riotgames.com
 conftest.riotgames.com
 connect-agent-uat.psstool.riotgames.com
 connect-agent.psstool.riotgames.com
+connect2id.int.accounts.riotgames.com
 console.stacklet.riotgames.com
 content-apne.publishing.riotgames.com
 content-apse.publishing.riotgames.com

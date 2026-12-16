@@ -35,6 +35,7 @@ apply-trust-simple-bill-data.beta.clio.com
 assets.accounting.clio.com
 assets.api.clio.com
 assets.app.clio.com
+assets.au.accounting.clio.com
 assets.au.api.clio.com
 assets.au.app.clio.com
 assets.au.grow.clio.com
@@ -50,6 +51,7 @@ assets.grow.clio.com
 assets.spm.api.clio.com
 assets.spm.app.clio.com
 assets.spm.grow.clio.com
+au.accounting.clio.com
 au.admin.clio.com
 au.annotations.draft.clio.com
 au.api.clio.com

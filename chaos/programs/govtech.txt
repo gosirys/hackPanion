@@ -2226,6 +2226,7 @@ atlas.ai.gov.sg
 atlas.caas.gov.sg
 atlas.gov.sg
 atlas.launchpad.tech.gov.sg
+atlas.tech.lta.gov.sg
 atoms.subcourts.gov.sg
 ats-product-team.stg.paas.sandbox.gov.sg
 ats.sps.gov.sg
@@ -2584,6 +2585,7 @@ beta.dashboard.seed.tech.gov.sg
 beta.data.gov.sg
 beta.edb.gov.sg
 beta.editor.ai.tech.gov.sg
+beta.ema.gov.sg
 beta.eplanner.gov.sg
 beta.formbuilder.gobusiness.gov.sg
 beta.gobusiness.gov.sg
@@ -3583,6 +3585,7 @@ cms.ccube.staging.optical.gov.sg
 cms.cepcrm.staging.optical.gov.sg
 cms.ceremonies.pa.gov.sg
 cms.cisosandbox.staging.optical.gov.sg
+cms.claimbuild.staging.optical.gov.sg
 cms.cleanenvirosummit.gov.sg
 cms.cms.malayheritage.gov.sg
 cms.cms.stg.malayheritage.gov.sg
@@ -3844,6 +3847,7 @@ cms.ltasandbox.staging.optical.gov.sg
 cms.ltasysint.staging.optical.gov.sg
 cms.malayheritage.gov.sg
 cms.mandalorian.staging.optical.gov.sg
+cms.marineops.staging.optical.gov.sg
 cms.mavericks.staging.optical.gov.sg
 cms.maverickssb.staging.optical.gov.sg
 cms.mccyadp.staging.optical.gov.sg
@@ -5273,6 +5277,7 @@ dev.transcribe.gov.sg
 dev.v2.developer.tech.gov.sg
 dev.v2.vas.gov.sg
 dev.verify.gov.sg
+dev.vision.ai.tech.gov.sg
 dev.vision.gov.sg
 dev.vscode.crispr.datapractice.gov.sg
 dev.vscode.crispr.intranet.datapractice.gov.sg
@@ -6797,6 +6802,8 @@ flag.armoury.gov.sg
 flag.postman-calls.gov.sg
 flags.pair.gov.sg
 flare-poc.caas.gov.sg
+flare.cioapps.tech.gov.sg
+flare.uat-cioapps.tech.gov.sg
 flex.staging.optical.gov.sg
 flexbycpf.gov.sg
 flexfull.staging.optical.gov.sg
@@ -7540,6 +7547,7 @@ govboard.sandbox.gov.sg
 govbrain.agents.ai.tech.gov.sg
 govbrain.ai.tech.gov.sg
 govcal.sandbox.gov.sg
+govcal.tech.gov.sg
 govdocs.sandbox.gov.sg
 govengage.sandbox.gov.sg
 governor.api.datapipes.dawn-uat.csc.gov.sg
@@ -10538,6 +10546,7 @@ modernisationplaybook.in.tech.gov.sg
 moe-cf.app.optical.gov.sg
 moe-cio-origaimi.stg.paas.sandbox.gov.sg
 moe-dxd-ai-platforms-and-capabilities.prd.paas.sandbox.gov.sg
+moe-dxd-ai-platforms-and-capabilities.stg.paas.sandbox.gov.sg
 moe-dxd-edu-conversation.stg.paas.sandbox.gov.sg
 moe-dxd-tfx.prd.paas.sandbox.gov.sg
 moe-dxd-tfx.stg.paas.sandbox.gov.sg
@@ -11511,6 +11520,7 @@ omp.uat.api.intranet.mlaw.gov.sg
 oms-msf-gov-sg-e6a647.origin.paas.tech.gov.sg
 oms-nonprod-msf-gov-sg-53151f.origin.paas.tech.gov.sg
 oms-nonprod.msf.gov.sg
+oms-uat-msf-gov-sg-5a4433.origin.paas.tech.gov.sg
 oms-uat.msf.gov.sg
 oms.ci.autoworkflow.tech.gov.sg
 oms.ci.opus.gov.sg
@@ -12072,6 +12082,7 @@ passioncard.gov.sg
 passionenews.onepa.gov.sg
 passkey-quest.singpass.gov.sg
 passkey.id.gov.sg
+passport-poc.pa.gov.sg
 passport.pa.gov.sg
 passport.preprd.pa.gov.sg
 passport.uat.pa.gov.sg
@@ -13231,6 +13242,7 @@ pubweb-uat.pub.gov.sg
 pubwebadfs.pub.gov.sg
 pulau-ubin-nparks-gov-sg.hostedon.isomer.gov.sg
 pulau-ubin.nparks.gov.sg
+pulley-lta-gov-sg-2fdac0.origin.paas.tech.gov.sg
 pulse.crowdtask.gov.sg
 pulse.gov.sg
 pulse.tech.lta.gov.sg
@@ -13827,6 +13839,7 @@ rsmsp11.moe.gov.sg
 rsmsp12.moe.gov.sg
 rsn.gov.sg
 rss.ura.gov.sg
+rte-paste.isomer.gov.sg
 rtms-uat.nparks.gov.sg
 rtms.nparks.gov.sg
 ru87dis-uat-auth.ssg-wsg.gov.sg
@@ -15336,6 +15349,7 @@ spms.intranet.prisons.gov.sg
 spn3.ras.gov.sg
 spn5.ras.gov.sg
 spnr.ras.gov.sg
+spo-gdt-gdt-spo.stg.paas.sandbox.gov.sg
 spor-performancereports-gov-sg.hostedon.isomer.gov.sg
 spor.gov.sg
 spor.performancereports.gov.sg
@@ -16989,6 +17003,7 @@ test1-apps-gto-tech-gov-sg-4dd340.origin.paas.tech.gov.sg
 test1-apps-gto-tech-gov-sg-4dd340.workloads.paas.tech.gov.sg
 test1.apps.gto.tech.gov.sg
 test1.esds.gov.sg
+test123456.hpb.gov.sg
 test2-apps-gto-tech-gov-sg-ad3ffe.origin.paas.tech.gov.sg
 test2.apps.gto.tech.gov.sg
 test2.deep.tech.gov.sg
@@ -17023,6 +17038,7 @@ testdigi.hpb.gov.sg
 testepd.judiciary.gov.sg
 testepd2.judiciary.gov.sg
 tester.sit.aiguardian.gov.sg
+testfor200and100.hpb.gov.sg
 testing-digicert.hpb.gov.sg
 testing.bright.gov.sg
 testing.hpb.gov.sg
@@ -17549,6 +17565,7 @@ uat-cro-gcc.intra.mccy.gov.sg
 uat-cs.stb.gov.sg
 uat-csp.myskillsfuture.gov.sg
 uat-custom-domain.diygowhere.sandbox.gov.sg
+uat-cw.ema.gov.sg
 uat-dap.eld.gov.sg
 uat-dashboard.gcc.ifams.gov.sg
 uat-datastats.eld.gov.sg
@@ -18357,6 +18374,7 @@ vc-status.imda.gov.sg
 vc-uat.skillsfuture.gov.sg
 vc.acra.gov.sg
 vc.nlb.gov.sg
+vc.skillsfuture.gov.sg
 vcai.swda.gov.sg
 vcai.wsg.gov.sg
 vcc-uat.bizfile.gov.sg
@@ -20399,6 +20417,7 @@ www.intranet.eps-pp2.lta.gov.sg
 www.intranet.eps-pp3.lta.gov.sg
 www.intranet.eps.lta.gov.sg
 www.intranet.gov.sg
+www.intranet.search.gov.sg
 www.intranet.skillsconnect.gov.sg
 www.intranet.uat.eps.lta.gov.sg
 www.intranet002.mfa.gov.sg

@@ -2650,10 +2650,13 @@ admin.kpicompass-dev.ebi.comcast.com
 admin.kpicompass.ebi.comcast.com
 admin.np.digital.business.comcast.com
 admin.qa.autobahn.comcast.com
+admin.qa.tube.comcast.com
 admin.qa.xfinity.com
 admin.roadshow.ebi.comcast.com
 admin.staging.autobahn.comcast.com
+admin.staging.tube.comcast.com
 admin.stg.xfinity.com
+admin.tube.comcast.com
 admin.xfinity.com
 admintapp-as-1s-con.cable.comcast.com
 admintapp-as-1s.cable.comcast.com
@@ -6874,6 +6877,8 @@ bve-content-poc-stg-va.np.digital.business.comcast.com
 bve-crpui-p.gslb4.comcast.com
 bve-crpui-s.gslb4.comcast.com
 bve-enterprise-ui-dev.np.digital.business.comcast.com
+bve-enterprise-ui-pqa.np.digital.business.comcast.com
+bve-enterprise-ui-qa.np.digital.business.comcast.com
 bve-flex.cable.comcast.com
 bve-flex.comcast.com
 bve-int.cable.comcast.com
@@ -12558,6 +12563,7 @@ cms.int.cable.comcast.com
 cms.int.comcast.com
 cms.int.g.comcast.com
 cms.int.xfinity.com
+cms.m360.staging.comcast.com
 cms.pdc.int.cable.comcast.com
 cms.pdc.int.xfinity.com
 cms.pdc.prd.cable.comcast.com
@@ -14332,6 +14338,8 @@ comhrltec373.cable.comcast.com
 comjms-po-vip.cable.comcast.com
 comjms-wc-vip.cable.comcast.com
 comm-jenkins-pipeline-cloud.compass.comcast.com
+commandiq-aws.comcast.com
+commandiq.comcast.com
 commcapsules.cable.comcast.com
 commerce-api.commerce.xfinity.com
 commerce-api.dev.commerce.xfinity.com
@@ -19001,6 +19009,8 @@ dev-fsbuild-ho-001.mrcry.comcast.com
 dev-fsbuild-ho-002.mrcry.comcast.com
 dev-fsbuild-ho-01.uc-sgw.comcast.com
 dev-fsbuild-ho-02.uc-sgw.comcast.com
+dev-gcp-ch2-01.uc-sgw.comcast.com
+dev-gcp-ho-01.uc-sgw.comcast.com
 dev-gears.gslb2.comcast.com
 dev-github.comcast.com
 dev-grafana-g.xpg.comcast.com
@@ -19119,6 +19129,8 @@ dev-patch.bxt.comcast.com
 dev-pgdb-ch2-01.uc-sgw.comcast.com
 dev-poplb-ho-a-001.555.comcast.com
 dev-pp.ni.comcast.com
+dev-rcp-ch2-01.uc-sgw.comcast.com
+dev-rcp-ho-01.uc-sgw.comcast.com
 dev-receiver.xaide-soc2.comcast.com
 dev-recommendations.ebi.comcast.com
 dev-redis-ch2-001.mrcry.comcast.com
@@ -65736,6 +65748,7 @@ tesautokpi-dev.comcast.com
 tesautokpi-qa.comcast.com
 tesautokpi.comcast.com
 tesconnect-app-dev.comcast.com
+tesdec14.comcast.com
 tesete.comcast.com
 tesetse.comcast.com
 teshub.cable.comcast.com
@@ -66013,10 +66026,14 @@ testdataretentionapi-as-1d.slb.comcast.com
 testdataretentionapi-ch2-1d.slb.comcast.com
 testdataretentionservice.cable.comcast.com
 testdec1.comcast.com
+testdec142026.comcast.com
+testdec15.comcast.com
+testdec152026.comcast.com
 testdecisionengine.cable.comcast.com
 testdemof5.comcast.com
 testdemossh.comcast.com
 testdescartes.comcast.com
+testdev142026.comcast.com
 testdmx06.comcast.com
 testdrrecservice-as-2d.slb.comcast.com
 testdrrecservice-ch2-2d.slb.comcast.com
@@ -71568,6 +71585,7 @@ voice-media-ipv6-as-01p.slb.comcast.com
 voice-media-ipv6-ch2-01p.slb.comcast.com
 voice-prod.gslb4.xfinity.com
 voice-reg-ui-dev.np.digital.business.comcast.com
+voice-reg-ui-pqa.np.digital.business.comcast.com
 voice-reg-ui-qa.np.digital.business.comcast.com
 voice-security-content-dev.np.digital.business.comcast.com
 voice-security-content-int.np.digital.business.comcast.com

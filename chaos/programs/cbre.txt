@@ -1210,6 +1210,7 @@ dev-eregistry.ifmhub.cbre.com
 dev-facilitysource.cbre.com
 dev-files.cbre.com
 dev-gateway.serviceinsight.cbre.com
+dev-graphdb.ifmhub.cbre.com
 dev-graphdb.serviceinsight.cbre.com
 dev-gw.cbreone.cbre.com
 dev-insightreporting.cbre.com
@@ -1304,6 +1305,7 @@ dev.brokerdashboard.cbre.com
 dev.brokerhub.cbre.com
 dev.builder.cbre.com
 dev.capitalflows.cbre.com
+dev.capmkt-om.cbre.com
 dev.cbreone.cbre.com
 dev.cdt.cbre.com
 dev.chatbot.cbre.com
@@ -1350,6 +1352,7 @@ dev.lae.dealiq.cbre.com
 dev.leaseqc.marketiq.cbre.com
 dev.leasingassistantaddin.cbre.com
 dev.locator.cbre.com
+dev.locator2.cbre.com
 dev.management.ifmhub.cbre.com
 dev.marketiq.cbre.com
 dev.media.miq.cbre.com
@@ -1821,7 +1824,12 @@ epcanalyser-qa.cbre.com
 epcanalyser.cbre.com
 epcrisktool-dev.cbre.com
 epcrisktool-qa.cbre.com
+ereg-gw-c-blue.ifmhub.cbre.com
+ereg-gw-c-green.ifmhub.cbre.com
+ereg-gw-e-blue.ifmhub.cbre.com
+ereg-gw-e-green.ifmhub.cbre.com
 ereg.ifmhub.cbre.com
+eregistry.ifmhub.cbre.com
 eri-api-dev.cbre.com
 eri-api-prod.cbre.com
 eri-api-uat.cbre.com
@@ -1907,6 +1915,7 @@ experience-center-room-dc-srv1-local.cbre.com
 experience-center-room-dc-srv1.cbre.com
 experience-center-room-dc-srv2-local.cbre.com
 experience-center-room-dc-srv2.cbre.com
+experience-center-room-dc-srv3-local.cbre.com
 experience-center-room-dc-srv3.cbre.com
 experience.cbre.com
 experienceinsights.cbre.com
@@ -2759,6 +2768,7 @@ localhost.cbre.com
 localhost.ellisai.uniti.cbre.com
 localhost.xero.uniti.cbre.com
 locator.cbre.com
+locator2.cbre.com
 lockbox-backend-us-east-1.gcso.cbre.com
 lockbox-backend-us-west-2.gcso.cbre.com
 lockbox-backend.gcso.cbre.com
@@ -3470,6 +3480,7 @@ perf-cmms.serviceinsight.cbre.com
 perf-gateway-si.cbre.com
 perf-gateway-use2.serviceinsight.cbre.com
 perf-gateway.serviceinsight.cbre.com
+perf-graphdb.ifmhub.cbre.com
 perf-k8s-dashboard.ifmhub.cbre.com
 perf-portal.ifmhub.cbre.com
 perf-serviceinsight.cbre.com
@@ -3863,6 +3874,7 @@ qa-ereg.ifmhub.cbre.com
 qa-eregistry.ifmhub.cbre.com
 qa-facilitysource.cbre.com
 qa-gateway.serviceinsight.cbre.com
+qa-graphdb.ifmhub.cbre.com
 qa-gw.cbreone.cbre.com
 qa-marketingcommunication.cbre.com
 qa-media.cbreone.cbre.com
@@ -4434,6 +4446,7 @@ staging.labportal.cbre.com
 staging.lae.dealiq.cbre.com
 staging.leaseqc.marketiq.cbre.com
 staging.locator.cbre.com
+staging.locator2.cbre.com
 staging.marketiq.cbre.com
 staging.media.miq.cbre.com
 staging.metabase.dealiq.cbre.com
@@ -4614,6 +4627,7 @@ test.horizons.cbre.com
 test.import.capitalflows.cbre.com
 test.intrepid.cbre.com
 test.locator.cbre.com
+test.locator2.cbre.com
 test.myproperty.cbre.com
 test.pm.builder.cbre.com
 test.pm.forecaster.cbre.com
@@ -4675,6 +4689,11 @@ tgm-nonprod.green.cbre.com
 tgm-nonprod2.green.cbre.com
 tgm-op-backend-dev.green.cbre.com
 tgm-op-backend-dev2.green.cbre.com
+tgm-op-backend-private-dev.green.cbre.com
+tgm-op-backend-private-qa.green.cbre.com
+tgm-op-backend-private-qa2.green.cbre.com
+tgm-op-backend-private-uat.green.cbre.com
+tgm-op-backend-private.green.cbre.com
 tgm-op-backend-qa.green.cbre.com
 tgm-op-backend-uat.green.cbre.com
 tgm-op-backend.green.cbre.com
@@ -4682,6 +4701,11 @@ tgm-qa.green.cbre.com
 tgm-qa2.green.cbre.com
 tgm-ts-backend-dev.green.cbre.com
 tgm-ts-backend-dev2.green.cbre.com
+tgm-ts-backend-private-dev.green.cbre.com
+tgm-ts-backend-private-qa.green.cbre.com
+tgm-ts-backend-private-qa2.green.cbre.com
+tgm-ts-backend-private-uat.green.cbre.com
+tgm-ts-backend-private.green.cbre.com
 tgm-ts-backend-qa.green.cbre.com
 tgm-ts-backend-uat.green.cbre.com
 tgm-ts-backend.green.cbre.com
@@ -4817,6 +4841,7 @@ uat-ge.webcore.cbre.com
 uat-glassets.cbre.com
 uat-gllistingreport.cbre.com
 uat-glsearch.cbre.com
+uat-graphdb.ifmhub.cbre.com
 uat-gw.cbreone.cbre.com
 uat-harbour.cbre.com
 uat-indonesia.cbre.com
@@ -5856,6 +5881,7 @@ www.myhcmmauatext.cbre.com
 www.myhcmspgwy.cbre.com
 www.myhremployeefeedback-qa.cbre.com
 www.myid-uat.cbre.com
+www.mymtapjtst.cbre.com
 www.myocs.cbre.com
 www.mypassword-dev.cbre.com
 www.mypassword-dr.cbre.com

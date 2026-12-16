@@ -21,6 +21,7 @@ actuator.zhaw.hacking-lab.com
 adminer.staging.hacking-lab.com
 api.dpl.demo.hacking-lab.com
 api.generator.demo.hacking-lab.com
+app.kotobacms.hacking-lab.com
 assets.ost-dc.hacking-lab.com
 auth.auth.staging.hacking-lab.com
 auth.global.hacking-lab.com
@@ -133,6 +134,7 @@ emergency.hacking-lab.com
 eucsc.hacking-lab.com
 fms-db-adminer.staging.hacking-lab.com
 fms.staging.hacking-lab.com
+forms.kotobacms.hacking-lab.com
 gbssg.hacking-lab.com
 generator.demo.hacking-lab.com
 generator.hacking-lab.com
@@ -153,6 +155,7 @@ hslu.hacking-lab.com
 hsr.hacking-lab.com
 hv19.idocker.hacking-lab.com
 hv23.idocker.hacking-lab.com
+ibuetler.kotobacms.hacking-lab.com
 ict-berufsbildung.hacking-lab.com
 id.staging.hacking-lab.com
 idocker.hacking-lab.com
@@ -166,6 +169,7 @@ junior.round2.greece.hacking-lab.com
 keycloak-adminer.staging.hacking-lab.com
 kookarai.hacking-lab.com
 kookarai.idocker.hacking-lab.com
+kotobacms.hacking-lab.com
 kpmg.hacking-lab.com
 kuma.hacking-lab.com
 leaderboard.acsc2022.hacking-lab.com
@@ -225,6 +229,7 @@ post-quantum-crypto.hacking-lab.com
 postfix.infra.hacking-lab.com
 postfix.jupiter.hacking-lab.com
 practice-2022.sanren.hacking-lab.com
+preview.kotobacms.hacking-lab.com
 ranking.academy.hacking-lab.com
 ranking.acsc.hacking-lab.com
 ranking.acsc2020.acsc.hacking-lab.com
@@ -404,6 +409,7 @@ siw.hacking-lab.com
 socat-testing.hacking-lab.com
 socat.hacking-lab.com
 sonarqube.build.hacking-lab.com
+sqlman.kotobacms.hacking-lab.com
 srdjan.idocker.hacking-lab.com
 srh-berlin.hacking-lab.com
 staging.hacking-lab.com

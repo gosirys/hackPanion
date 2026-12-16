@@ -466,6 +466,7 @@ anomalo-ingest.stage-us1.twilio.com
 anomalo-ingest.us1.twilio.com
 anotherendpoint.twilio.com
 aota-twl-prod-notif-out.twilio.com
+ap1.twilio.com
 apawar-mtls-test-app.data-platform.dev-us1.dev.kafka-v1.twilio.com
 apawar-mtls-test-app.twilio.com
 apex.stage.twilio.com
@@ -2165,6 +2166,8 @@ lazarus7.corp-us1.twilio.com
 lazarus8.corp-us1.twilio.com
 lb.test.ashburn.dev-us1.twilio.com
 ldf0n.twilio.com
+lemur-v193-corp-test.twilio.com
+lemur-v193-stage-test.twilio.com
 library.twilio.com
 librechat-test.ai-services.dev.twilio.com
 links.authy.com
@@ -2248,6 +2251,7 @@ media.twilio.com
 media.us1.twilio.com
 memora-domain-api.internal-pages.twilio.com
 merchandising-preview.twilio.com
+message-state-service.mdp.dev-us1.twilio.com
 messaging-beepsend-rabbitmq.dev.twilio.com
 messaging-beepsend-rabbitmq.stage.twilio.com
 messaging-billing-aggregator.dev-us2.twilio.com

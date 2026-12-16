@@ -10625,6 +10625,7 @@ featurepeek.cloudflareaccess.com
 fed.cloudflare.com
 fed.cloudflareaccess.com
 federationbroker.cloudflareaccess.com
+fedramp.ingest-staging.cloudflare.com
 feedback.cloudflare.com
 feedback.developers.cloudflare.com
 feedback.docs.cloudflare.com
@@ -13677,6 +13678,7 @@ okus.cloudflareaccess.com
 olamisys.cloudflareaccess.com
 old.cloudflareaccess.com
 old.developers.cloudflare.com
+old.www.cloudflare.com
 oldbaldpeg.cloudflareaccess.com
 olga.cloudflareaccess.com
 olga.ns.cloudflare.com
@@ -23003,6 +23005,7 @@ stratechcorp.cloudflareaccess.com
 stratosphereit.cloudflareaccess.com
 stratospheres.cloudflareaccess.com
 stratusclear.cloudflareaccess.com
+stream-agent.live.cloudflare.com
 stream-base.cloudflareaccess.com
 stream.cloudflare.com
 streamer.plugins.realtime.cloudflare.com
@@ -23081,6 +23084,7 @@ swiss.cloudflareaccess.com
 swissre.cloudflareaccess.com
 switchboard-staging.notifications.cloudflare.com
 switchboard-staging.notifications.fed.cloudflare.com
+switchboard.notifications.cloudflare.com
 swnetcasa.cloudflareaccess.com
 swoop-telecom.cloudflareaccess.com
 swopstakes.cloudflareaccess.com

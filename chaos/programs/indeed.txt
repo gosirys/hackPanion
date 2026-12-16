@@ -873,6 +873,9 @@ apirss.dyn.indeed.com
 apis.indeed.com
 apis.qa.indeed.tech
 apis.stage.indeed.tech
+apne1-client-slo-canary1.access.indeed.com
+apne1-client-slo-canary2.access.indeed.com
+apne1-webcheck-test1.access.indeed.com
 apne1-webcheck1.access.indeed.com
 apollo-mcp-qa.awscmhqa4.k8s.indeed.tech
 apollo-mcp-qa.indeed.tech
@@ -3862,6 +3865,9 @@ europe-edge-healthz.indeed.com
 europe-one-graph-cf.apis.indeed.com
 europe-one-graph-cf.cf-test.apis.indeed.com
 europe.dyn.indeed.com
+euw1-client-slo-canary1.access.indeed.com
+euw1-client-slo-canary2.access.indeed.com
+euw1-webcheck-test1.access.indeed.com
 euw1-webcheck1.access.indeed.com
 evaluate.indeed.com
 event-bus-api.aus.k8s.indeed.tech
@@ -3983,6 +3989,9 @@ ext-sourcegraph.code.indeed.tech
 ext-sourcegraph.code.qa.indeed.tech
 ext-sourcegraph.code.stage.indeed.tech
 ext.indeed.com
+external-surface-coverage.awscmh5.k8s.indeed.tech
+external-surface-coverage.indeed.tech
+external-surface-coverage.us-east-2.indeed.tech
 f01475ef1bdcbb699e3d0d231ccce628.loom-inference.awscmhqa5.k8s.indeed.tech
 f0aba78f94b69c11172c88a3408b5811.loom-inference.awscmh5.k8s.indeed.tech
 f0aba78f94b69c11172c88a3408b5811.loom-inference.awscmh6.k8s.indeed.tech
@@ -4372,9 +4381,11 @@ gd-ai-brain-skills.awscmhqa4.k8s.indeed.tech
 gd-ai-brain.awscmhqa4.k8s.indeed.tech
 gd-goc-classifier.access.indeed.com
 gd-indeed-entity-mapper.access.indeed.com
+gd-llm-post-flagging.access.indeed.com
 gd-pdlc-mcp-gateway.ztna.indeed.tech
 gd-ppc-v2.access.indeed.com
 gd-ppc.access.indeed.com
+gd-superset.qa.indeed.tech
 gd-total-comp-estimate-batch.access.indeed.com
 gd-user-account-service.access.indeed.com
 gdc.indeed.com
@@ -12808,6 +12819,8 @@ us.yulprod1.indeed.com
 us1.dns.indeed.com
 us2.dns.indeed.com
 usajobs.indeed.com
+use2-client-slo-canary1.access.indeed.com
+use2-client-slo-canary2.access.indeed.com
 use2-webcheck-test1.access.indeed.com
 use2-webcheck1.access.indeed.com
 user-info-service-canary.aus.k8s.indeed.tech

@@ -38946,6 +38946,7 @@ beta.brc.occentral.legal.amazon.com
 beta.buywithamazon.amazon.in
 beta.cicero.legal.amazon.com
 beta.client.legacy-app.games.a2z.com.cdn.amazon.com
+beta.contentstudio.amazon.com
 beta.creatorstudio.amazon.com
 beta.delight.amazon.com
 beta.delorean.migration-services.amazon.com
@@ -38954,6 +38955,7 @@ beta.ecs.amazon.cn
 beta.emea.ler.amazon.com
 beta.eu-west-1.kids-bordering.amazon.co.uk
 beta.eu-west-1.kids-bordering.amazon.de
+beta.events.buywithamazon.amazon.in
 beta.family.games.amazon.com
 beta.fan.amazon.com
 beta.games.amazon.com
@@ -43225,6 +43227,7 @@ comms-telemetry-service.amazon.com
 comms.cals.ca-external-cert.amazon.com
 commsgwsbc.strange.us-east-1.gamma.sbc.amcs-tachyon.amazon.com
 commsgwsbc.strange.us-east-1.prod.sbc.amcs-tachyon.amazon.com
+communications.amazon.com
 community-reviews-dashboard-cn.amazon.com
 community-reviews-dashboard-eu.amazon.com
 community-reviews-dashboard-fe.amazon.com
@@ -43690,6 +43693,7 @@ contentdelivery.cupid-na.idprism-auth.amazon.com
 contentpartners.amazon.com
 contentrecs-api.docs.aws.amazon.com
 contentsquare.signin.aws.amazon.com
+contentstudio.amazon.com
 contextualgateway-browserapps.amazon.ca
 contextualgateway-browserapps.amazon.com
 contextualgateway.browserapps.amazon.ca
@@ -50487,6 +50491,7 @@ epi-mcmt-jlb-dub.dub.proxy.amazon.com
 epi-mcmt-jlb-iad.iad.proxy.amazon.com
 epi-mcmt-jlb-pdx.pdx.proxy.amazon.com
 epi-mcmt-na.aka.amazon.com
+epi-mcmt-zaz.aka.amazon.com
 epi-myra-adtest-iad.iad.proxy.amazon.com
 epi-myra-cn.aka.amazon.com
 epi-myra-eu.aka.amazon.com
@@ -50509,6 +50514,7 @@ epi-rudra-mapping-pdx.pdx.proxy.amazon.com
 epi-rudra-phase2-dub.dub.proxy.amazon.com
 epi-rudra-phase2-iad.iad.proxy.amazon.com
 epi-rudra-phase2-pdx.pdx.proxy.amazon.com
+epi-zaz.aka.amazon.com
 epi.04f01a85e.jobs.amazon.in
 epi.amazon.com
 epicrawler-appmaker.aka.amazon.com
@@ -51309,6 +51315,7 @@ eventlog-visualsearch.amazon.com
 events-b.us-gov-west-1.amazon.com
 events-dev.aka.corp.amazon.com
 events.amazon.com
+events.buywithamazon.amazon.in
 events.v2.learn-alpha.amazon.com
 events.v2.learn-beta.amazon.com
 events.v2.learn.amazon.com
@@ -54098,11 +54105,13 @@ gamma.buywithamazon.amazon.in
 gamma.cicero.legal.amazon.com
 gamma.client.legacy-app.games.a2z.com.cdn.amazon.com
 gamma.cloudfrontsigner.ninjas.security.amazon.com
+gamma.contentstudio.amazon.com
 gamma.creatorstudio.amazon.com
 gamma.docs.amazon.com
 gamma.emea.ler.amazon.com
 gamma.entities.legal.amazon.com
 gamma.eu-south-2.svs.scarta.sorttech.amazon.com
+gamma.events.buywithamazon.amazon.in
 gamma.ext.accessfrontend.amazon.com
 gamma.family.games.amazon.com
 gamma.galaxi.tech360.aws.amazon.com
@@ -59361,6 +59370,7 @@ instant-device-registration-eu-west-1.amazon.com
 instawave.corp.amazon.com
 int.api.frizzle.v2.learn-alpha.amazon.com
 int.api.frizzle.v2.learn-beta.amazon.com
+int.api.frizzle.v2.learn.amazon.com
 inte-1.0.0.jobs.amazon.in
 inte1.0.0.jobs.amazon.in
 integ-docs-aws.amazon.com
@@ -59987,6 +59997,7 @@ itrss-dash.integ.amazon.com
 itse-appointment-tool.corp.amazon.com
 itse-gamma.corp.amazon.com
 itsrct.cupid-na.idprism-auth.amazon.com
+iuriit-joe-leo.integ.amazon.com
 ivas-portal-dub.dub.proxy.amazon.com
 ivas-portal-iad.iad.proxy.amazon.com
 ivas-portal-nrt.nrt.proxy.amazon.com
@@ -68756,6 +68767,7 @@ ns946.amazon.com
 ns947.amazon.com
 nsabato.federate-dev.corp.amazon.com
 nsb891q1hkzunmqv.07th-songen.jobs.amazon.in
+nsm-abx-external.aka.corp.amazon.com
 nsm-akl.aka.corp.amazon.com
 nsm-ale-external.aka.corp.amazon.com
 nsm-ale.aka.corp.amazon.com
@@ -73539,6 +73551,7 @@ prod.bpc.amazon.com
 prod.bpp.compass.amazon.com
 prod.cn-northwest-1.admin-portal.chat.marketing.aws.amazon.com
 prod.commsmediadelivery.amazon.com
+prod.contentstudio.amazon.com
 prod.creatorstudio.amazon.com
 prod.dap.video-ads.amazon.com
 prod.deepinsight.ap-southeast-2.amazon.com
@@ -76121,6 +76134,7 @@ rms-gamma.corp.amazon.com
 rms-kannadi-eu.aka.amazon.com
 rms-kannadi-na.aka.amazon.com
 rms-na-kannadi-dashboard-iad.iad.proxy.amazon.com
+rms.corp.amazon.com
 rmtkt63rnd6wmwp0.0.jobs.amazon.in
 rmv772oakcl4v29e.pestcontrolservicessydney.0.jobs.amazon.in
 rmvsoli-acs-controlplane-service-devo.aka.corp.amazon.com
@@ -85147,6 +85161,7 @@ tls-prod.extensions.paystation.amazon.com
 tls.citi.accs.eu.prod.amazon.com
 tls.citi.accs.eu.uat.amazon.com
 tls.citi.accs.prod.amazon.com
+tls.citi.accs.sandbox.amazon.com
 tls.citi.accs.uat.amazon.com
 tls.citi.disbursement.amazon.com
 tls.sellerwallet-fx-rate.cat.amazon.com
@@ -86839,7 +86854,23 @@ us-east-1.beta.secure-attach.amazon.com
 us-east-1.beta.signer.console-api.aws-dev.amazon.com
 us-east-1.beta.signer.console-api.aws.amazon.com
 us-east-1.beta.word.ai.legal.amazon.com
+us-east-1.cafs.amazon.ae
+us-east-1.cafs.amazon.ca
+us-east-1.cafs.amazon.co.jp
+us-east-1.cafs.amazon.co.uk
 us-east-1.cafs.amazon.com
+us-east-1.cafs.amazon.com.au
+us-east-1.cafs.amazon.com.br
+us-east-1.cafs.amazon.com.mx
+us-east-1.cafs.amazon.com.tr
+us-east-1.cafs.amazon.de
+us-east-1.cafs.amazon.es
+us-east-1.cafs.amazon.fr
+us-east-1.cafs.amazon.in
+us-east-1.cafs.amazon.it
+us-east-1.cafs.amazon.nl
+us-east-1.cafs.amazon.se
+us-east-1.cafs.amazon.sg
 us-east-1.caglab.console-alpha.aws-dev.amazon.com
 us-east-1.codebuild.aws.amazon.com
 us-east-1.console-gamma.aws-dev.amazon.com
@@ -87081,7 +87112,23 @@ us-west-2.beta.midwayauth-control-plane.midway.aws.amazon.com
 us-west-2.beta.secure-attach.amazon.com
 us-west-2.beta.signer.console-api.aws-dev.amazon.com
 us-west-2.beta.signer.console-api.aws.amazon.com
+us-west-2.cafs.amazon.ae
+us-west-2.cafs.amazon.ca
+us-west-2.cafs.amazon.co.jp
+us-west-2.cafs.amazon.co.uk
 us-west-2.cafs.amazon.com
+us-west-2.cafs.amazon.com.au
+us-west-2.cafs.amazon.com.br
+us-west-2.cafs.amazon.com.mx
+us-west-2.cafs.amazon.com.tr
+us-west-2.cafs.amazon.de
+us-west-2.cafs.amazon.es
+us-west-2.cafs.amazon.fr
+us-west-2.cafs.amazon.in
+us-west-2.cafs.amazon.it
+us-west-2.cafs.amazon.nl
+us-west-2.cafs.amazon.se
+us-west-2.cafs.amazon.sg
 us-west-2.charnaru.beta.api.music.amazon.com
 us-west-2.codebuild.aws.amazon.com
 us-west-2.console-gamma.aws-dev.amazon.com

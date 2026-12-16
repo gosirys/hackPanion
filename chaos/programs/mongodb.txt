@@ -145,14 +145,20 @@ ainavigator.enablement.staging.corp.mongodb.com
 airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
+airflow.sales-analytics.staging.corp.mongodb.com
 airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-krt.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
+airflow3-dev-ng.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-pinaak.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-shivom.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-subhro-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-yg.datawarehouse.staging.corp.mongodb.com
+airflow3.datawarehouse.prod.corp.mongodb.com
 airflow3.datawarehouse.staging.corp.mongodb.com
+airflow3.dw-sensitive.prod.corp.mongodb.com
 airflow3.dw-sensitive.staging.corp.mongodb.com
 aisec-jet.enterprise-security.prod.corp.mongodb.com
 aisup-agent.aix.staging.corp.mongodb.com
@@ -1070,6 +1076,7 @@ cloud.mongodb.com
 cloudbot.ts-apac.staging.corp.mongodb.com
 cloudcdn-dev.mongodb.com
 cloudmanager.mongodb.com
+cloudmod-demo.app-mod-rnd.staging.corp.mongodb.com
 cloudtagdashboard.enterprise-security.prod.corp.mongodb.com
 cloudtagdashboard.enterprise-security.staging.corp.mongodb.com
 clound.mongodb.com
@@ -1230,6 +1237,7 @@ customer-hub-pre-prod.ts-tools.prod.corp.mongodb.com
 customer-hub-task-14155-cleanup-mdbhubauth.ts-tools.staging.corp.mongodb.com
 customer-hub-task-14980-remove-server.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-bug-16678.ts-tools.staging.corp.mongodb.com
+customer-hub-uat-bugfix-18992-atc.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-chore-docker-staged.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-incident-page-prototype.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-main.ts-tools.staging.corp.mongodb.com
@@ -1386,6 +1394,7 @@ demo-name.industrysolutions.staging.corp.mongodb.com
 demo-portal.industrysolutions.prod.corp.mongodb.com
 demo-portal.industrysolutions.staging.corp.mongodb.com
 demo.mongodb.com
+deployment-orchestrator-hello-world.devprod-infra.staging.corp.mongodb.com
 description-generator.industrysolutions.prod.corp.mongodb.com
 description-generator.industrysolutions.staging.corp.mongodb.com
 descubrir.mongodb.com
@@ -1408,6 +1417,7 @@ devops.prod.corp.mongodb.com
 devops.staging.corp.mongodb.com
 devops.test.corp.mongodb.com
 devpi-cloud-ops.corp.mongodb.com
+devpi-staging.cloud-ops.staging.corp.mongodb.com
 devprod-correctness.prod.corp.mongodb.com
 devprod-correctness.staging.corp.mongodb.com
 devprod-evergreen.prod.corp.mongodb.com
@@ -1712,6 +1722,8 @@ enterprise-tools.staging.corp.mongodb.com
 entsec-agentic-ai.enterprise-security.staging.corp.mongodb.com
 entsec-asset-inventory.enterprise-security.staging.corp.mongodb.com
 entsec-grafana.enterprise-security.staging.corp.mongodb.com
+entsec-reporting-portal.enterprise-security.prod.corp.mongodb.com
+entsec-reporting-portal.enterprise-security.staging.corp.mongodb.com
 entsec.corp.mongodb.com
 entsecbot.enterprise-security.prod.corp.mongodb.com
 entsecbot.enterprise-security.staging.corp.mongodb.com
@@ -2385,6 +2397,7 @@ kernal-pv-1.agentic-platform.staging.corp.mongodb.com
 kernal-pv-2.agentic-platform.staging.corp.mongodb.com
 kernal-pv-3.agentic-platform.staging.corp.mongodb.com
 kernal-pv-4.agentic-platform.staging.corp.mongodb.com
+kernal-steal-avoid.agentic-platform.staging.corp.mongodb.com
 keystone.corp.mongodb.com
 keystone.officeit.prod.corp.mongodb.com
 keystone.officeit.staging.corp.mongodb.com
@@ -2399,6 +2412,7 @@ knowledge-prod.mongodb.com
 knowledge.corp.mongodb.com
 knowledge.mongodb.com
 kolide-docs.corp.mongodb.com
+kube-prometheus.staging.corp.mongodb.com
 kubernetes.mongodb.com
 lab.sandbox.infosec.mongodb.com
 landingzone-demo.mongodb.com
@@ -5828,6 +5842,8 @@ mars-e2e-26751.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26753.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26756.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26759.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26761.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26763.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -6414,8 +6430,11 @@ prom-serverless-staging.corp.mongodb.com
 prom-serverless.corp.mongodb.com
 prom-staging.corp.mongodb.com
 prom.corp.mongodb.com
+prometheus-api.staging.corp.mongodb.com
 prometheus-healthcheck.corp.mongodb.com
+prometheus-healthcheck.staging.corp.mongodb.com
 prometheus.devprod-infra.prod.corp.mongodb.com
+prometheus.staging.corp.mongodb.com
 prompt-library.aix.staging.corp.mongodb.com
 promptly.aix.prod.corp.mongodb.com
 promptly.corp.mongodb.com
@@ -6524,6 +6543,7 @@ release-readiness-dashboard.server-release.prod.corp.mongodb.com
 release-readiness-dashboard.server-release.staging.corp.mongodb.com
 release-recap.cloud-build.staging.corp.mongodb.com
 release-recap.devprod-infra.staging.corp.mongodb.com
+release-signoff.server-tig.prod.corp.mongodb.com
 release-signoff.server-tig.staging.corp.mongodb.com
 remote-cache.gateway.staging.corp.mongodb.com
 remote.mongodb.com
@@ -6580,6 +6600,8 @@ restore-backup.usw2-az3.us-west-2.mongodb.com
 restore-backup.usw2-az4.us-west-2.mongodb.com
 retail-agent-shopping-ap2-ucp.industrysolutions.prod.corp.mongodb.com
 retail-agent-shopping-ap2-ucp.industrysolutions.staging.corp.mongodb.com
+retail-ai-catalog.industrysolutions.prod.corp.mongodb.com
+retail-ai-catalog.industrysolutions.staging.corp.mongodb.com
 retail-ap2-assistant-backend.industrysolutions.staging.corp.mongodb.com
 retail-ap2-assistant-prod.industrysolutions.prod.corp.mongodb.com
 retail-ap2-assistant.industrysolutions.staging.corp.mongodb.com
@@ -7001,6 +7023,7 @@ sunset.skunkworks.staging.corp.mongodb.com
 superset.devprod-platform.prod.corp.mongodb.com
 superset.devprod-platform.staging.corp.mongodb.com
 supper-webapp.ts-apac.staging.corp.mongodb.com
+supply-chain-core.industrysolutions.staging.corp.mongodb.com
 support-api-ci.ts-tools.staging.corp.mongodb.com
 support-api-pre-prod.ts-tools.prod.corp.mongodb.com
 support-api.corp.mongodb.com
@@ -7060,10 +7083,12 @@ tableau.corp.mongodb.com
 tabpy-data-architecture.prod.corp.mongodb.com
 tabpy.data-architecture.prod.corp.mongodb.com
 tabpy.data-architecture.staging.corp.mongodb.com
+tak-situational-demo.industrysolutions.prod.corp.mongodb.com
 tak-situational-demo.industrysolutions.staging.corp.mongodb.com
 taka.prod.corp.mongodb.com
 taka.staging.corp.mongodb.com
 talos-poc.cloud-security.staging.corp.mongodb.com
+talos-poc.talos.staging.corp.mongodb.com
 talos.cloud-security.prod.corp.mongodb.com
 talos.cloud-security.staging.corp.mongodb.com
 talos.customer-observability.prod.corp.mongodb.com

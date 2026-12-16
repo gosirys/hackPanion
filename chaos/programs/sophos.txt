@@ -6112,6 +6112,7 @@ change-streams.stn100syd.ctr.sophos.com
 change-streams.stn100yul.ctr.sophos.com
 changeme1.cloudstation.eu-west-1.inf.hydra.sophos.com
 chardham.cyberoam.com
+charlie.aof.taegis.sophos.com
 charlie.fusion-ai.taegis.sophos.com
 chassis-example-a-cloudstation-eu-central-1.qa.hydra.sophos.com
 chassis-example-a-cloudstation-eu-west-1.dev.hydra.sophos.com
@@ -15792,6 +15793,7 @@ macep.feedback.sophos.com
 macfeedback.sophos.com
 macherclub.cyberoam.com
 machine-id-api.dev.labs.sophos.com
+machine-id-api.hub.labs.sophos.com
 machine-id-api.staging.labs.sophos.com
 macr.ddns.cyberoam.com
 madiun.cyberoam.com
@@ -23151,6 +23153,8 @@ phi2pxdv.cloudhub.eu-west-1.dev3.hydra.sophos.com
 phicomm-releaseportal.cyberoam.com
 phish-campaign-shim-cloudstation-eu-west-1.dev.hydra.sophos.com
 phish-campaign-shim.cloudstation.eu-west-1.dev.hydra.sophos.com
+phish-cms.dev.central.sophos.com
+phish-cms.qa.central.sophos.com
 phish-inbox-alt.stn000cmh.ctr.sophos.com
 phish-inbox-alt.stn010pdx.ctr.sophos.com
 phish-inbox-alt.stn010yul.ctr.sophos.com
@@ -23318,6 +23322,7 @@ pi1.ddns.cyberoam.com
 picl2fux.stn010yul.ctr.sophos.com
 pictures.astaro.com
 pifcif70.stn100syd.ctr.sophos.com
+pilot.aof.taegis.sophos.com
 pilot.fusion-ai.taegis.sophos.com
 ping-global-alt.hub010pdx.ctr.sophos.com
 ping-global-alt.stn010yul.ctr.sophos.com
@@ -27030,6 +27035,7 @@ snx9a4ug.stn010pdx.ctr.sophos.com
 so0n6ajt.stn030hnd.ctr.sophos.com
 soa-gw.hub030dub.ctr.sophos.com
 soa-gw.stn000cmh.ctr.sophos.com
+soa-gw.stn010dub.ctr.sophos.com
 soa-gw.stn030bom.ctr.sophos.com
 soa-gw.stn030iad.ctr.sophos.com
 soa-gw.stn030pdx.ctr.sophos.com

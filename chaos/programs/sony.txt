@@ -114,6 +114,7 @@ ace-dev.spe.sony.com
 ace-nonprod.spe.sony.com
 ace-qa.spe.sony.com
 ace-stg.spe.sony.com
+ace-uat.spe.sony.com
 ace.spe.sony.com
 ack.me.sony.com
 acm.account.sony.com
@@ -405,6 +406,7 @@ api-test.bravia.electronics.sony.com
 api-uat.rewards.sony.com
 api.ace-dev.spe.sony.com
 api.ace-qa.spe.sony.com
+api.ace-uat.spe.sony.com
 api.airpeak.sony.com
 api.alma.vcs.electronics.sony.com
 api.app.payments.account.sony.com
@@ -711,6 +713,7 @@ auth.p1.d.account.sony.com
 auth.p2.cim.account.sony.com
 auth.p2.d.account.sony.com
 auth.snp.ps.smss.sony.com
+auth.sssdp.eu.sony.com
 auth.station.sony.com
 auth.stg.account.sony.com
 auth2.d99.uat.account.sony.com
@@ -2386,6 +2389,7 @@ exsmlo01.spe.sony.com
 exsprd01.spe.sony.com
 exsprd02.spe.sony.com
 exsprd03.spe.sony.com
+ext.msrtf-api-dev.sie.sony.com
 ext1.sdt-bcsg1.station.sony.com
 ext1.sdt-bcsg2.station.sony.com
 ext1.sdt-bcsg3.station.sony.com
@@ -2690,6 +2694,8 @@ gfms.spe.sony.com
 ghe-scim-prod.aws.sie.sony.com
 ghe-scim-test.aws.sie.sony.com
 ghet-scim.aws.sie.sony.com
+gidm-api-stage.sie.sony.com
+gidm-api-test.sie.sony.com
 gidm-stage.sie.sony.com
 gidm-test.sie.sony.com
 gigspare.station.sony.com
@@ -3128,6 +3134,7 @@ host2.esb.infra.sie.sony.com
 hostmaster.sony.com
 hpc.id.acm.account.sony.com
 hpgpesm01.am.sony.com
+hr-platform-staging.sie.sony.com
 hrconnect-test.sony.com
 hrconnect.sony.com
 html.teos.spe.sony.com
@@ -3373,6 +3380,7 @@ install.eng.eu.sony.com
 install.lx.sony.com
 int-ngi.dev.picsy.sie.sony.com
 int-ngi.stg.picsy.sie.sony.com
+int.msrtf-api-dev.sie.sony.com
 int.sony.com
 int.upload.spe.sony.com
 int1.sdt-bcsg1.station.sony.com

@@ -1128,6 +1128,9 @@ job.roblox.com
 jobs.roblox.com
 js.roblox.com
 jsak.roblox.com
+jumpstart-staff-portal.rbx.com
+jumpstart-staff-portal.st1.rbx.com
+jumpstart-staff-portal.st3.rbx.com
 jwks-dev.lca.rbx.com
 jwks-prod.lca.rbx.com
 kargo.ai-management-prod.prod.ml.rbx.com
@@ -1385,6 +1388,7 @@ moderation.rbx.com
 moments-config.rbx.com
 moments-config.st1.rbx.com
 moments-config.st3.rbx.com
+moments-inspector.rbx.com
 moments-inspector.st1.rbx.com
 moments-inspector.st3.rbx.com
 mosaic-coordination-grpc.rbx.com
@@ -1851,6 +1855,8 @@ sourcegraph-stage-poc2.rbx.com
 sourcegraph-stage.rbx.com
 sourcegraph-temp.rbx.com
 sourcegraph.rbx.com
+spare-parts.st1.rbx.com
+spare-parts.st3.rbx.com
 spark-k8s.di.rbx.com
 spark-k8s.dic.rbx.com
 spark.dev-core.dic.rbx.com
