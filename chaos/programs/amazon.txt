@@ -49743,6 +49743,7 @@ edgeflow.aero.c95e7e602-frontier.amazon.in
 edgeflow.aero.c9a5976c7-frontier.amazon.ae
 edgeflow.aero.f0c2e5164-frontier.amazon.fr
 edgeonly-mcm16345026.amazon.ca
+edgepulse.amazon.com
 edgex.beta.edgeflow.amazon.com
 edhou.aka.corp.amazon.com
 edi.corp.amazon.com
@@ -56225,6 +56226,10 @@ hsa1cwjj27g9ljzk.06fydor374mh76.jobs.amazon.in
 hsa1cwjj27g9ljzk.0ba89b65d7fdee12ddf6-cc81e2d61ea762e4abfca46439d9f064.jobs.amazon.in
 hsdev.integ.amazon.com
 hsg1-portal.amazon.com
+hsts.us-east-2.dev.aoc.infra.amazon.com
+hsts.us-east-2.prod.aoc.infra.amazon.com
+hsts.us-west-1.dev.aoc.infra.amazon.com
+hsts.us-west-1.prod.aoc.infra.amazon.com
 ht.lpujknj2yuef42lypqt64ay6z5hdwgwd._domainkey.business.amazon.in
 htgsolutions.signin.aws.amazon.com
 https-basic-sedi-devo.amazon.com
@@ -77889,6 +77894,7 @@ scc-beta.corp.amazon.com
 scc-gamma-eu.aka.amazon.com
 scc-gamma-jp.aka.amazon.com
 scc-gamma.aka.amazon.com
+scc-na.amazon.com
 scc-web-dub-gamma-jlb-dub.dub.proxy.amazon.com
 scc-web-dub.dub.proxy.amazon.com
 scc-web-iad.iad.proxy.amazon.com
@@ -82436,6 +82442,7 @@ srgs-na-pdx-jlb.integ.amazon.com
 sridh-3.desktop.amazon.com
 srikansh-topazo.aka.corp.amazon.com
 sriracha.aws.amazon.com
+srirmah-als.dev.creatorstudio.amazon.com
 sritho1-dexter-pdx.pdx.proxy.amazon.com
 srizoro-tye.dev.creatorstudio.amazon.com
 srm.integ.amazon.com

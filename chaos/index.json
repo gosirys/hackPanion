@@ -192,7 +192,7 @@
   },
   {
    "bounty": true,
-   "count": 25225,
+   "count": 25226,
    "file": "programs/algolia.txt",
    "last_updated": "2026-12-17T00:09:19.263148026Z",
    "name": "Algolia",
@@ -262,7 +262,7 @@
   },
   {
    "bounty": true,
-   "count": 91386,
+   "count": 91393,
    "file": "programs/amazon.txt",
    "last_updated": "2026-12-17T00:09:20.516260326Z",
    "name": "Amazon",
@@ -332,7 +332,7 @@
   },
   {
    "bounty": true,
-   "count": 74076,
+   "count": 74253,
    "file": "programs/apple.txt",
    "last_updated": "2026-12-17T00:09:20.951041311Z",
    "name": "Apple",
@@ -412,7 +412,7 @@
   },
   {
    "bounty": true,
-   "count": 325741,
+   "count": 325781,
    "file": "programs/at_t-6762033f.txt",
    "last_updated": "2026-12-17T00:09:21.902938886Z",
    "name": "AT&T",
@@ -522,7 +522,7 @@
   },
   {
    "bounty": true,
-   "count": 7780,
+   "count": 7781,
    "file": "programs/backblaze.txt",
    "last_updated": "2026-12-17T00:09:23.177929467Z",
    "name": "Backblaze",
@@ -562,7 +562,7 @@
   },
   {
    "bounty": true,
-   "count": 9326,
+   "count": 9337,
    "file": "programs/bentley.txt",
    "last_updated": "2026-12-17T00:09:23.893901006Z",
    "name": "Bentley",
@@ -662,7 +662,7 @@
   },
   {
    "bounty": true,
-   "count": 2394,
+   "count": 2395,
    "file": "programs/bitdefender.txt",
    "last_updated": "2026-12-17T00:09:25.577424271Z",
    "name": "BitDefender",
@@ -1292,7 +1292,7 @@
   },
   {
    "bounty": true,
-   "count": 392,
+   "count": 393,
    "file": "programs/clio.txt",
    "last_updated": "2026-12-17T00:09:30.434411523Z",
    "name": "Clio",
@@ -1312,7 +1312,7 @@
   },
   {
    "bounty": true,
-   "count": 3966,
+   "count": 3977,
    "file": "programs/cloudinary.txt",
    "last_updated": "2026-12-17T00:09:30.674121006Z",
    "name": "Cloudinary",
@@ -4982,7 +4982,7 @@
   },
   {
    "bounty": true,
-   "count": 76629,
+   "count": 76631,
    "file": "programs/ovh.txt",
    "last_updated": "2026-12-17T00:10:00.852274697Z",
    "name": "OVH",
