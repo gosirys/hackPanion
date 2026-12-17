@@ -10985,6 +10985,7 @@ dc1h10504.hosts.cloud.ford.com
 dc1h10505.hosts.cloud.ford.com
 dc1h10506.hosts.cloud.ford.com
 dc1h105mgmt.hosts.cloud.ford.com
+dc1h1adcoh-cl1.prod.f01.dc1.ford.com
 dc1h1dpcoh-cl2.prod.f01.dc1.ford.com
 dc1h1ecsp101.hosts.cloud.ford.com
 dc1h1ecsp102.hosts.cloud.ford.com
@@ -11196,6 +11197,7 @@ dc2h105.hosts.cloud.ford.com
 dc2h10501.hosts.cloud.ford.com
 dc2h10502.hosts.cloud.ford.com
 dc2h105mgmt.hosts.cloud.ford.com
+dc2h1adcoh-cl1.prod.f02.dc2.ford.com
 dc2h1dpcoh-cl2.prod.f02.dc2.ford.com
 dc2h1ecsp101.hosts.cloud.ford.com
 dc2h1ecsp102.hosts.cloud.ford.com
@@ -45156,6 +45158,7 @@ www-syncplicityrms.app.ford.com
 www-tcsvspd1pe1.app.gcp.ford.com
 www-tcwebsyncfna.app.ford.com
 www-teamcenter2pdcloc1.app.ford.com
+www-teamcenterfoa1pe1.app.ford.com
 www-techharbor.app.gcp.ford.com
 www-terhome.prod.cf.app.ford.com
 www-testmdp.prod.cf.app.ford.com
@@ -50370,6 +50373,7 @@ www.qa-gcp-ects.ford.com
 www.qa-kmauthoring.ford.com
 www.qa-lambdatest.ford.com
 www.qa-rim.ford.com
+www.qa-swfactory.ford.com
 www.qa-utilities.dcds.ford.com
 www.qa-xddi.ford.com
 www.qa.asiapac.myford.ford.com
@@ -55529,6 +55533,7 @@ wwwdev.ptbr.globalowner.ford.com
 wwwdev.ptcaldashboard.ford.com
 wwwdev.ptcaldatatools.ford.com
 wwwdev.ptconnecteddata.ford.com
+wwwdev.ptcr.ford.com
 wwwdev.ptdm-itr.ford.com
 wwwdev.ptdm-wideip.ford.com
 wwwdev.ptdmapp.ford.com
@@ -66129,6 +66134,7 @@ wwwqa.prp.ford.com
 wwwqa.prpa.ford.com
 wwwqa.prpaportal.ford.com
 wwwqa.pshr.ford.com
+wwwqa.psmexcheck.app.ford.com
 wwwqa.psrtcore.fafc.ford.com
 wwwqa.ptbench.ford.com
 wwwqa.ptbo-egmt.ford.com

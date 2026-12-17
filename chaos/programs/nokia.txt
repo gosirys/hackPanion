@@ -5474,6 +5474,7 @@ atpps002.ext.nokia.com
 ats-serverless.atg.nokia.com
 ats-serverless.nswatg.nokia.com
 att-e911.ext.net.nokia.com
+att-pdn-doc-mgmt.prod.ext.net.nokia.com
 attach-test.csfp.dev.software.nokia.com
 attachtest.csfp.int.dev.software.nokia.com
 attdevsummit.nokia.com
@@ -7781,6 +7782,7 @@ demo-smp19.hc-vlab.saas.nokia.com
 demo-split-marvels.norc.labs.cns.nokia.com
 demo.altiplano3.saas.nokia.com
 demo.api.places.lbs.maps.nokia.com
+demo.broadbandeasy.nokia.com
 demo.cmd.idc.nokia.com
 demo.deb.dev-intg.software.nokia.com
 demo.deb.dev.software.nokia.com
@@ -14391,9 +14393,13 @@ lists.qt.nokia.com
 live.nuage.nokia.com
 lk0417a-22tjr.aut.saas.nokia.com
 lk0423-sghkc.aut.saas.nokia.com
+llmgateway-api.ext.net.nokia.com
 llmgateway-api.nokia.com
+llmgateway-qa-api.ext.net.nokia.com
 llmgateway-qa-api.nokia.com
+llmgateway-qa.ext.net.nokia.com
 llmgateway-qa.nokia.com
+llmgateway.ext.net.nokia.com
 llmgateway.nokia.com
 llnw.img.euro1.music.nokia.com
 lmdc.nokia.com
@@ -18983,6 +18989,7 @@ r.qa.nokia.com
 r1qe3265.isim.saas.nokia.com
 r2.nokia.com
 r21.impact.idc.nokia.com
+r3-devc.ext.net.nokia.com
 r3cdb.ncd.nokia.com
 ra.contenthub.nokia.com
 rabbitmq.psgcplab.corteca.nokia.com
@@ -21347,6 +21354,7 @@ sef-portal.cnfs-gp0804aw-vzxdw.aut.saas.nokia.com
 sef-portal.cnfs-gp0804bw-bff4c.aut.saas.nokia.com
 sef-portal.cnfs-gp0804bw-v6vhr.aut.saas.nokia.com
 sef-portal.cnfs-lofasz1103.aut.saas.nokia.com
+sef-portal.cnfs-lt-dec-wkla-78zns.aut.saas.nokia.com
 sef-portal.cnfs-lt0204workla-2qmt9.aut.saas.nokia.com
 sef-portal.cnfs-lt0204workla-c4hz5.aut.saas.nokia.com
 sef-portal.cnfs-lt0204workla-cmkr9.aut.saas.nokia.com

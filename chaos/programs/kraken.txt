@@ -338,6 +338,7 @@ experiments.kraken.com
 f30435c7180bd7b5.lobster.kraken.com
 facado-mcp.kraken.com
 fdt.kraken.com
+fe-origin.cfbenchmarks.com
 ferret-project-atlas-dev.dev.chains.kraken.com
 fix-api.kraken.com
 fix-gateway.kraken.com
@@ -1112,6 +1113,7 @@ vip-futures.vip.uat.kraken.com
 vip-futures.vip.uat.lobster.kraken.com
 vip-sbe.kraken.com
 vip-sbe.uat.kraken.com
+vip-uws.kraken.com
 vip-uws.uat.kraken.com
 vip-ws-auth-forge.vip.uat.lobster.kraken.com
 vip-ws-auth.kraken.com

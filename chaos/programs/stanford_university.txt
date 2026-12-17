@@ -6493,6 +6493,7 @@ aivian-testlab.stanford.edu
 aivrtr.stanford.edu
 aiwg.stanford.edu
 aiworkshop.stanford.edu
+aiworkshops.stanford.edu
 aiworkspace-dev.stanford.edu
 aiworkspace.stanford.edu
 aix-ccs.stanford.edu
@@ -39280,6 +39281,7 @@ cnivmhost.stanford.edu
 cnivpn.stanford.edu
 cniweb.stanford.edu
 cniwebhost.stanford.edu
+cniwww.stanford.edu
 cnjrouter.stanford.edu
 cnlezhai.co17.stanford.edu
 cnmonitor.stanford.edu
@@ -51576,6 +51578,7 @@ dev.scpddevops.stanford.edu
 dev.sol.stanford.edu
 dev.stanford.edu
 dev.suac.stanford.edu
+dev.trove.stanford.edu
 dev.tyl.hoover.stanford.edu
 dev.urbanstudies.stanford.edu
 dev.west.stanford.edu
@@ -96442,6 +96445,7 @@ edgar.law.stanford.edu
 edge-nat-nets.stanford.edu
 edge-nat-test-net.stanford.edu
 edge-uat.stanford.edu
+edge.gsbseed.stanford.edu
 edge.slac.stanford.edu
 edge.stanford.edu
 edguerrapc.slac.stanford.edu
@@ -160932,6 +160936,7 @@ mcp-xerox-mx4348825.stanford.edu
 mcp.stanford.edu
 mcpcolorprinter.stanford.edu
 mcpgateway.stanford.edu
+mcphub.stanford.edu
 mcpjb4.netxk2.stanford.edu
 mcpr.stanford.edu
 mcqmc2016.stanford.edu
@@ -296677,6 +296682,7 @@ sul-lockss-clockssoffsite.stanford.edu
 sul-lockss-clockssreports.stanford.edu
 sul-lockss-clockssstanford.stanford.edu
 sul-lockss-clocksswiki.stanford.edu
+sul-lockss-clocksswiki3.stanford.edu
 sul-lockss-content-storage1.stanford.edu
 sul-lockss-content1.stanford.edu
 sul-lockss-content10.stanford.edu
@@ -297273,7 +297279,18 @@ sul-wallaby03.stanford.edu
 sul-wayback-dev.stanford.edu
 sul-wayback-stage.stanford.edu
 sul-webprox-prod.stanford.edu
+sul-weka-2301.stanford.edu
+sul-weka-2302.stanford.edu
 sul-weka-2303.stanford.edu
+sul-weka-2304.stanford.edu
+sul-weka-2305.stanford.edu
+sul-weka-2306.stanford.edu
+sul-weka-2307.stanford.edu
+sul-weka-2308.stanford.edu
+sul-weka-2309.stanford.edu
+sul-weka-2310.stanford.edu
+sul-weka-2311.stanford.edu
+sul-weka-2312.stanford.edu
 sul-weka-s3.stanford.edu
 sul-wikibase-dev.stanford.edu
 sul-wikibase-dev2.stanford.edu

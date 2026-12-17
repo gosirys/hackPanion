@@ -758,6 +758,7 @@ docker-artifactory-cache-poc.rbx.com
 docker-artifactory-cache.rbx.com
 docs-cdn.roblox.com
 docs-infra-cdn.rbx.com
+docs-static.st3.rbx.com
 docsite.roblox.com
 docsiteassets.roblox.com
 dosarrest.rp-web4.corp.roblox.com
@@ -1722,6 +1723,8 @@ rozilla.stx.rbx.com
 rp.roblox.com
 rstudio-test.di.rbx.com
 rstudio.di.rbx.com
+safety-data-studio.st1.rbx.com
+safety-data-studio.st3.rbx.com
 safety.roblox.com
 sales.roblox.com
 sandbox.blog.roblox.com
@@ -2268,6 +2271,7 @@ www-react.rbx.com
 www-react.st1.rbx.com
 www-react.st3.rbx.com
 www..roblox.com
+www.about.roblox.com
 www.argus.rbx.com
 www.azdo.rbx.com
 www.bpo-ao-vpn.rbx.com

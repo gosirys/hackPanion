@@ -8478,6 +8478,8 @@ slack-mcp-server-staging.k8s.dm.gg
 smetrics.dailymotion.com
 social-ad-api-staging.dailymotion.com
 social-ad-api.dailymotion.com
+social-ad-assets-staging.dailymotion.com
+social-ad-assets.dailymotion.com
 social-ad-staging.dailymotion.com
 social-ad.dailymotion.com
 sonar-dev.dm.gg
@@ -10265,6 +10267,7 @@ westeros-user-report-666.ci.dailymotion.com
 westeros-user-report-667.ci.dailymotion.com
 westeros-user-report-668.ci.dailymotion.com
 westeros-user-report-670.ci.dailymotion.com
+westeros-user-report-671.ci.dailymotion.com
 westeros-user-report-672.ci.dailymotion.com
 westeros-varys-264.ci.dailymotion.com
 westeros-varys-285.ci.dailymotion.com

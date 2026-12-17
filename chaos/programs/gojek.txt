@@ -350,7 +350,10 @@ collect.gopayapi.com
 communicate-stag.findaya.co.id
 communicate.findaya.co.id
 consumer-app-firehose-http-sink.gopayapi.com
+consumer-app.infra-and-safety.team.app.gwk.gopayapi.com
+consumer-app.infra-and-safety.team.gwk.gopayapi.com
 consumer-app.infra-and-safety.team.integration-gwk.gopayapi.com
+consumer-app.infra-and-safety.team.merchant.gwk.gopayapi.com
 consumer-app.infra-and-safety.team.sandbox-gwk.gopayapi.com
 consumer-app.mobile-platform.team.aura-games-stg.gopayapi.com
 consumer-app.mobile-platform.team.gopay-quiz-stg.gopayapi.com
@@ -1312,6 +1315,8 @@ money-management.bills-and-pulsa.team.di-partner.gojekapi.com
 money-management.bills-and-pulsa.team.web-staging.di-partner.gojekapi.com
 money-management.insurance.team.insurance-dev.gopayapi.com
 money-management.insurance.team.insurance-sandbox.gopayapi.com
+money-management.insurance.team.insurance-staging.gopayapi.com
+money-management.insurance.team.insurance.gopayapi.com
 mosaic-boss-staging.findaya.co.id
 mosaic-boss-staging.mab.co.id
 mqtt-clickstream-int.gojekapi.com
@@ -1711,6 +1716,7 @@ test-cert-01.findaya.com
 test-cert-01.mab.co.id
 test-cert.gopayapi.com
 test-clusters.gopayapi.com
+test-didi-29-juli.gopayapi.com
 test-diff-old-oneclick-pd.gopayapi.com
 test-dika-other.gopayapi.com
 test-domain-public.gopayapi.com
@@ -1747,6 +1753,8 @@ test-public-1.gopayapi.com
 test-public-domain.gopayapi.com
 test-public.gopayapi.com
 test-rahmat-1.gopayapi.com
+test-rahmat-alidns-02.gopayapi.com
+test-rahmat-alidns-03.gopayapi.com
 test-rahmat-alidns-04.gopayapi.com
 test-rahmat-alidns.gopayapi.com
 test-reg-pub-domain.gopayapi.com
@@ -1818,6 +1826,7 @@ ubs-staging.gopayapi.com
 umar.findaya.co.id
 umt.gopayapi.com
 user-profile-store.gopayapi.com
+user-spend.bills-and-pulsa.team.tokped.di.gopayapi.com
 user-spend.mini-app.team.gopayapi.com
 user-spend.transfers.team.mweb.alpha.gopayapi.com
 user-spend.transfers.team.mweb.gopayapi.com

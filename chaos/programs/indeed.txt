@@ -4385,6 +4385,7 @@ gd-llm-post-flagging.access.indeed.com
 gd-pdlc-mcp-gateway.ztna.indeed.tech
 gd-ppc-v2.access.indeed.com
 gd-ppc.access.indeed.com
+gd-superset.indeed.tech
 gd-superset.qa.indeed.tech
 gd-total-comp-estimate-batch.access.indeed.com
 gd-user-account-service.access.indeed.com
@@ -10576,6 +10577,7 @@ resumejp.indeed.com
 resumes.indeed.com
 resumestats.indeed.com
 retailjobs.indeed.com
+retool-p2.qa.indeed.tech
 retool.indeed.tech
 retool.qa.indeed.tech
 retro-board.data.awscmh5.k8s.indeed.tech

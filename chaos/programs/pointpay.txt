@@ -2,6 +2,7 @@ account-notification.dev.pointpay.io
 admin.pointpay.io
 admin.stage.auth.pointpay.io
 admin.stage.pointpay.io
+adtr-tech.pointpay.io
 alertmanager.monitoring.pointpay.io
 api-tech.pointpay.io
 api.admin.pointpay.io
@@ -95,7 +96,14 @@ market-data.dev.pointpay.io
 master.stage.p2p.pointpay.io
 master.stage.pointpay.io
 matching-service.dev.pointpay.io
+mm-1-tech.pointpay.io
+mm-2-tech.pointpay.io
 mm-adm-1-tech.pointpay.io
+mm-adm-2-tech.pointpay.io
+mm-cc-1-tech.pointpay.io
+mm-cc-2-tech.pointpay.io
+mm-notif-1-tech.pointpay.io
+mm-notif-2-tech.pointpay.io
 mobile-vpn.stage.pointpay.io
 monitor.pointpay.io
 nexus.internal.pointpay.io
@@ -153,6 +161,7 @@ stage.wallet.pointpay.io
 staging.pointpay.io
 sumsub-to-master.stage.auth.pointpay.io
 superset.admin.dev.pointpay.io
+t-tech.pointpay.io
 talent.pointpay.io
 test-alb.dev-test.pointpay.io
 test-alb.dev.pointpay.io
@@ -168,5 +177,6 @@ wazuh.monitoring.pointpay.io
 wazuh.stage.monitoring.pointpay.io
 ws-backend.pointpay.io
 ws-futures.pointpay.io
+ws.pointpay.io
 wvl5w42v.pointpay.io
 www.pointpay.io

@@ -43998,6 +43998,7 @@ atriciamanso.spaces.live.com
 atriopisos-my.sharepoint.com
 atriopisos.sharepoint.com
 atrium.sharepoint.com
+atrium.sico.microsoft.com
 atriumgroepbv-my.sharepoint.com
 atriumgroepbv.sharepoint.com
 atriumlandscape-my.sharepoint.com
@@ -184885,8 +184886,16 @@ cmgmaindf.microsoft.com
 cmgmecmdogfood.configmgr.microsoft.com
 cmgmecmmaindf.configmgr.microsoft.com
 cmgreenwald.live.com
+cmgs-dk8s-aue-1015-2.manage.microsoft.com
+cmgs-dk8s-aue-1015.manage.microsoft.com
+cmgs-dk8s-cin-1017-2.manage.microsoft.com
+cmgs-dk8s-cin-1017.manage.microsoft.com
 cmgs-dk8s-cus-1002-2.manage-dogfood.microsoft.com
 cmgs-dk8s-cus-1002.manage-dogfood.microsoft.com
+cmgs-dk8s-cus-1009-2.manage.microsoft.com
+cmgs-dk8s-cus-1009.manage.microsoft.com
+cmgs-dk8s-jpw-1013-2.manage.microsoft.com
+cmgs-dk8s-jpw-1013.manage.microsoft.com
 cmgs-dk8s-wus3-1003-2.manage-selfhost.microsoft.com
 cmgw.manage-test.microsoft.com
 cmhan.sharepoint.com
@@ -192765,6 +192774,7 @@ cscp.blockchainppe.microsoft.com
 cscp.microsoft.com
 cscp.prometheus.microsoft.com
 cscp.prometheusppe.microsoft.com
+cscpdataquality-sit-eus.aks-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01-ppe.ame-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01-uat.ame-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01.ame-supplychain.microsoft.com
@@ -200741,6 +200751,7 @@ dealers1st.sharepoint.com
 dealershipadv-my.sharepoint.com
 dealershipadv.sharepoint.com
 dealessandro.gaymania.live.com
+dealmakerdev.microsoft.com
 dealnova.sharepoint.com
 dealreg-ppe.geneva.keyvault.pi.microsoft.com
 dealreg.geneva.keyvault.pi.microsoft.com
@@ -208252,6 +208263,8 @@ dr2d4.live.com
 dr83.spaces.live.com
 dr_joshi.live.com
 dr_minamthabet.live.com
+dra-ppe.microsoft.com
+dra-prodsup.microsoft.com
 dra.microsoft.com
 draason.live.com
 drac.sharepoint.com
@@ -219749,6 +219762,7 @@ euadelegationportaldev.microsoft.com
 euadelegationprod.microsoft.com
 euadelegationservicedev.microsoft.com
 euadelegationserviceprod.microsoft.com
+euae-ppe.api.finops.security.microsoft.com
 euamcloud.sharepoint.com
 euamigration.microsoft.com
 euamigrationdev.microsoft.com
@@ -290953,6 +290967,7 @@ mcp.commerce.microsoft.com
 mcp.crest.microsoft.com
 mcp.cybertrack.microsoft.com
 mcp.dev.library.engops.microsoft.com
+mcp.dev.pcp.engagecenter.microsoft.com
 mcp.dev.trim.microsoft.com
 mcp.es.microsoft.com
 mcp.events.microsoft.com
@@ -290965,7 +290980,9 @@ mcp.microsoft.com
 mcp.p01.eus.titles.sdf.mos.microsoft.com
 mcp.p01.wus2.titles.testtse.mos.microsoft.com
 mcp.partners.extranet.microsoft.com
+mcp.pcp.engagecenter.microsoft.com
 mcp.ppe.cybertrack.microsoft.com
+mcp.ppe.pcp.engagecenter.microsoft.com
 mcp.ppe.trim.microsoft.com
 mcp.privacymanager.microsoft.com
 mcp.privacymanagerdev.microsoft.com
@@ -295762,6 +295779,8 @@ minhydhy3an1ci.network.microsoft.com
 minhydhy3an1cj.network.microsoft.com
 minhydhy3an1ck.network.microsoft.com
 minhydhy3an1cl.network.microsoft.com
+minhydhy3an1cm.network.microsoft.com
+minhydhy3an1cn.network.microsoft.com
 minhydhy3an1da.network.microsoft.com
 minhydhy3an1db.network.microsoft.com
 minhydhy3an1dc.network.microsoft.com
@@ -303262,6 +303281,10 @@ musred088an178.network.microsoft.com
 musred088an179.network.microsoft.com
 musred088an180.network.microsoft.com
 musred088an181.network.microsoft.com
+musred088an182.network.microsoft.com
+musred088an183.network.microsoft.com
+musred088an184.network.microsoft.com
+musred088an185.network.microsoft.com
 musred088an1aa.network.microsoft.com
 musred088an1ba.network.microsoft.com
 musred088an1bb.network.microsoft.com
@@ -303400,6 +303423,10 @@ musred088an7ef.network.microsoft.com
 musred088an7eg.network.microsoft.com
 musred088an7eh.network.microsoft.com
 musred088an7ei.network.microsoft.com
+musred088anr00.network.microsoft.com
+musred088anr01.network.microsoft.com
+musred088anr02.network.microsoft.com
+musred088anr03.network.microsoft.com
 musred088anrb1.network.microsoft.com
 musred088anrb2.network.microsoft.com
 musred088anrbg.network.microsoft.com
@@ -309639,6 +309666,7 @@ neo4jgraph.dev.wds.ame.microsoft.com
 neo4jgraph.ppe.wds.ame.microsoft.com
 neo4jgraph.prod.wds.ame.microsoft.com
 neo4jgraph.stg.wds.ame.microsoft.com
+neo4jmcp.stg.wds.ame.microsoft.com
 neo4jprod.partners.extranet.microsoft.com
 neo4juat.partners.extranet.microsoft.com
 neoakira.spaces.live.com
@@ -312125,6 +312153,7 @@ nexuscapital.sharepoint.com
 nexuscp.sharepoint.com
 nexusdev.microsoft.com
 nexushub.microsoft.com
+nexusone.microsoft.com
 nexuspayload.officeapps.live.com
 nexuspayload2.officeapps.live.com
 nexuspayload3.officeapps.live.com
@@ -317761,6 +317790,8 @@ offerservice.imagine.microsoft.com
 offerstore-aircapi-int.commerce.microsoft.com
 offerstore-aircapi.commerce.microsoft.com
 offerstore-dev.cayman.microsoft.com
+offerstore-direct-int.commerce.microsoft.com
+offerstore-direct.commerce.microsoft.com
 offerstore-global-ppe.mp.microsoft.com
 offerstore-global.mp.microsoft.com
 offerstore-int.commerce.microsoft.com
@@ -353503,6 +353534,7 @@ sandboxcontrolplane-westus.msit.copilotlumina.microsoft.com
 sandboxcontrolplane-westus.prod.copilotlumina.microsoft.com
 sandboxcontrolplane-westus.sdf.copilotlumina.microsoft.com
 sandboxcontrolplane-westus.test.copilotlumina.microsoft.com
+sandboxcontrolplane-westus2.npe.copilotlumina.microsoft.com
 sandboxcontrolplane-westus2.sdf.copilotlumina.microsoft.com
 sandboxcontrolplane-westus2.test.copilotlumina.microsoft.com
 sandboxcontrolplane-westus3.sdf.copilotlumina.microsoft.com
@@ -359163,6 +359195,10 @@ sensata2com-my.sharepoint.com
 sensata2com.sharepoint.com
 senscapeventures.sharepoint.com
 sensconfig.can.cane.cwp.opt.securitycenter.microsoft.com
+sensconfig.prd.cus.cwp.opt.securitycenter.microsoft.com
+sensconfig.prd.eus2.cwp.opt.securitycenter.microsoft.com
+sensconfig.prd.neu.cwp.opt.securitycenter.microsoft.com
+sensconfig.prd.weu.cwp.opt.securitycenter.microsoft.com
 senscot.sharepoint.com
 sense-it.spaces.live.com
 sense27.spaces.live.com
@@ -377549,6 +377585,7 @@ support.passport.net.glbdns.microsoft.com
 support.pinpoint.microsoft.com
 support.pinpoint.microsoft.glbdns.microsoft.com
 support.pme.microsoft.com
+support.ppe.engagecenter.microsoft.com
 support.rewards.microsoft.com
 support.search.live.com
 support.search.live.glbdns.microsoft.com
@@ -393616,6 +393653,7 @@ tusredrwef5b1a.rotortest.microsoft.com
 tusredrwef5b1b.network.microsoft.com
 tusredrwef5b2c.network.microsoft.com
 tusredrwef5b2d.network.microsoft.com
+tusredrwep14s1.network.microsoft.com
 tusredrwep52e1.network.microsoft.com
 tusredrwep52e1.rotortest.microsoft.com
 tusredrwep52e2.network.microsoft.com
@@ -404563,6 +404601,7 @@ vrlocal.sharepoint.com
 vrna.sharepoint.com
 vro9btzvo6ntz7yesn.spaces.live.com
 vromerov.live.com
+vroom-atlas.motehub.microsoft.com
 vroom-university.motehub.microsoft.com
 vrouwenpolder.spaces.live.com
 vrprint-my.sharepoint.com

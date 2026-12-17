@@ -1949,6 +1949,7 @@ applications.airquality.nea.gov.sg
 applications.decada.gov.sg
 applications.dev.life.gov.sg
 applications.gale.gov.sg
+applications.stg.life.gov.sg
 applications.tst.life.gov.sg
 apply.gov.sg
 apply.poweringlives.gov.sg
@@ -3948,6 +3949,7 @@ cms.pasandbox.staging.optical.gov.sg
 cms.pdpc.gov.sg
 cms.pdpc.staging.optical.gov.sg
 cms.pdpcbounty.staging.optical.gov.sg
+cms.peoplegov.staging.optical.gov.sg
 cms.poc-msf-fa.staging.optical.gov.sg
 cms.polyglot.staging.optical.gov.sg
 cms.portal.weather.gov.sg
@@ -4007,6 +4009,7 @@ cms.sfb.gobusiness.prd.optical.gov.sg
 cms.sgcp.staging.optical.gov.sg
 cms.sgds.staging.optical.gov.sg
 cms.sgn-events.staging.optical.gov.sg
+cms.sgttpoc.staging.optical.gov.sg
 cms.sgw.staging.optical.gov.sg
 cms.shared.staging.optical.gov.sg
 cms.simsys.staging.optical.gov.sg
@@ -5512,6 +5515,7 @@ docs.developer.one.gov.sg
 docs.developer.singpass.gov.sg
 docs.developer.tech.gov.sg
 docs.digiwork.lta.gov.sg
+docs.edupass.moe.gov.sg
 docs.factory.native.gov.sg
 docs.file.gov.sg
 docs.foundry.pair.gov.sg
@@ -5524,6 +5528,7 @@ docs.onemap.gov.sg
 docs.optical.gov.sg
 docs.paas.tech.gov.sg
 docs.pair.gov.sg
+docs.preprod.edupass.moe.gov.sg
 docs.refer.health.gov.sg
 docs.rewards.gov.sg
 docs.sign.singpass.gov.sg
@@ -6502,6 +6507,7 @@ etools.mom.gov.sg
 etrs.iras.gov.sg
 eve.nparks.gov.sg
 event-bff-pa-gov-sg-ab3c1e.origin.paas.tech.gov.sg
+event-bff.pa.gov.sg
 event.edb.gov.sg
 event.wise.gov.sg
 events-engine.dev.ccube.gov.sg
@@ -7071,6 +7077,7 @@ gcc-stg-etms.sfa.gov.sg
 gcc-stg-ifast.sfa.gov.sg
 gcc-stg.odp.gov.sg
 gcc-temp.sims.gov.sg
+gcc-uat-etms.sfa.gov.sg
 gcc-uat.cdas.gov.sg
 gcc-uat.edma.gov.sg
 gcc-uat.eservices.nac.gov.sg
@@ -7882,6 +7889,7 @@ gvt-runtime-stg1.d.e01.app.gov.sg
 gvt-scg-cda-platform.stg.paas.sandbox.gov.sg
 gvt-scg-ia.prd.paas.sandbox.gov.sg
 gvt-scg-ia.stg.paas.sandbox.gov.sg
+gvt-scg-industryportal.stg.paas.sandbox.gov.sg
 gvt-tis-govm.prd.paas.sandbox.gov.sg
 gvt-tis-govm.stg.paas.sandbox.gov.sg
 gvt-tis-gpe-dwe.stg.paas.sandbox.gov.sg
@@ -8270,6 +8278,7 @@ httpbin.console.dev.developer.tech.gov.sg
 httpbin.play.techpass.suite.gov.sg
 htv.gov.sg
 htvn.mha.gov.sg
+htx-gdt-dspmc-weaver.stg.paas.sandbox.gov.sg
 htx.gov.sg
 htxdif-intranet.genexis.gov.sg
 htxdif.genexis.gov.sg
@@ -8442,6 +8451,7 @@ identity-quantum-realm.cloud.sandbox.gov.sg
 identity-quay-oss.cloud.sandbox.gov.sg
 identity-stark-lab.cloud.sandbox.gov.sg
 identity-tesseract-vault.cloud.sandbox.gov.sg
+identity.apps.gvc3.stg.cloud.sandbox.gov.sg
 identity.apps.ocp-hub-liyang-test.cloud.sandbox.gov.sg
 identity.cfdev.seed.gov.sg
 identity.cloud.sandbox.gov.sg
@@ -8985,6 +8995,7 @@ intranet-e-lite.vital.gov.sg
 intranet-gcc.toteintra.gov.sg
 intranet-haj.muis.gov.sg
 intranet-halp-uat3.moh.gov.sg
+intranet-healix-apifrontend-u.moh.gov.sg
 intranet-healix-fileprtl-u.moh.gov.sg
 intranet-healix-fileprtl.moh.gov.sg
 intranet-healix-tableau-u.moh.gov.sg
@@ -14274,6 +14285,7 @@ sct.subcourts.gov.sg
 sdc-gov-sg.hostedon.isomer.gov.sg
 sdc.gov.sg
 sdconn.defence.gov.sg
+sdh-uat.api.intranet.bca.gov.sg
 sdl.ssg.gov.sg
 sdl.wda.gov.sg
 sdl2.intranet.ssg.gov.sg
@@ -17097,6 +17109,7 @@ testws-uat-20261020.diygowhere.sandbox.gov.sg
 testws-uat-20261125.diygowhere.sandbox.gov.sg
 testws-uat-20261204.diygowhere.sandbox.gov.sg
 testws-uat-20261208.diygowhere.sandbox.gov.sg
+testws-uat-20261216.diygowhere.sandbox.gov.sg
 testws-uat-22060825.diygowhere.sandbox.gov.sg
 testws-uat.diygowhere.sandbox.gov.sg
 testws.uat.diygowhere.sandbox.gov.sg
@@ -17241,6 +17254,7 @@ tp-dev-login.dev.seed.gov.sg
 tp-dsa.moe.gov.sg
 tp-launchpad.staging.optical.gov.sg
 tp.oa.gov.sg
+tp.uat.sfc.myskillsfuture.gov.sg
 tpa2-uat.lta.gov.sg
 tpc.moe.gov.sg
 tpctamil.moe.gov.sg
@@ -19225,6 +19239,7 @@ www.appian-bgp.gov.sg
 www.application.sgip.gov.sg
 www.applications.decada.gov.sg
 www.applications.dev.life.gov.sg
+www.applications.stg.life.gov.sg
 www.applications.tst.life.gov.sg
 www.apply.gov.sg
 www.appointment-uat.mom.gov.sg
@@ -20039,6 +20054,7 @@ www.eveuat.nparks.gov.sg
 www.exitpass.mom.gov.sg
 www.exp-signing.pay.gov.sg
 www.exp.pay.gov.sg
+www.experience.tech.gov.sg
 www.exploresg.lta.gov.sg
 www.ext-auth.cpf.gov.sg
 www.ext-authuat.cpf.gov.sg

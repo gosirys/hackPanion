@@ -1083,6 +1083,7 @@ oj-internal-admin-frontend.k8s-stg-asne1.s.gcp.oanda.com
 oj-mypage.k8s-prod-asne1.p.gcp.oanda.com
 oj-mypage.k8s-stg-asne1.s.gcp.oanda.com
 oj-mypage.k8s-uat-asne1.u.gcp.oanda.com
+oj-onboarding-api.k8s-stg-asne1.s.gcp.oanda.com
 oj-oz-marketdata.k8s-prod-asne1.p.gcp.oanda.com
 oj-oz-marketdata.k8s-stg-asne1.s.gcp.oanda.com
 oj-oz-mkdata.k8s-stg-asne1.s.gcp.oanda.com
@@ -1865,6 +1866,7 @@ tms-mobywatel-back-system.uat-euw3.gcp.oanda.com
 tms-mobywatel-institution-tools-mcz.k8s-uat-euw3.u.gcp.oanda.com
 tms-mobywatel-institution-tools-tst.k8s-uat-euw3.u.gcp.oanda.com
 tms-mobywatel-institution-tools.k8s-prod-euw3.p.gcp.oanda.com
+tms-mobywatel-institution-tools.k8s-stg-euw3.s.gcp.oanda.com
 tms-mobywatel-institution-tools.k8s-uat-euw3.u.gcp.oanda.com
 tms-mobywatel-institution-tools.uat-euw3.gcp.oanda.com
 tms-mobywatelproxy.k8s-uat-euw3.u.gcp.oanda.com

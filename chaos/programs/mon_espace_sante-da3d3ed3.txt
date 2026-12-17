@@ -107,6 +107,7 @@ ens-front-front.monespacesante.fr
 ens-registry-prd.factory-dev.cnam-mesdmp.monespacesante.fr
 ens-usage-knowage.intnext.monespacesante.fr
 ens-usage-knowage.recbb.monespacesante.fr
+ens-versions-products.factory-dev.cnam-mesdmp.monespacesante.fr
 ens-websockets-support.intnext.monespacesante.fr
 ens-websockets-support.recbb.monespacesante.fr
 fhir.developer.monespacesante.fr
@@ -155,6 +156,7 @@ mes-rum.preprod1.monespacesante.fr
 mes-rum.preprod2.monespacesante.fr
 mes-rum.rec.monespacesante.fr
 mes-rum.recbb.monespacesante.fr
+minio-api.factory-dev.cnam-mesdmp.monespacesante.fr
 minio-api.factory-prod.cnam-mesdmp.monespacesante.fr
 minio-console.factory-prod.cnam-mesdmp.monespacesante.fr
 minio.factory-dev.cnam-mesdmp.monespacesante.fr

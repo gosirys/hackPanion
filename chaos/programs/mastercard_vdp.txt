@@ -3108,6 +3108,7 @@ huu.lac-cce.ips-mq-ccemq2.mastercard.com
 huu.lac-cce.ips-mq1.mastercard.com
 huu.lac-cce.ips-outbound-settlement.mastercard.com
 huu.lac-cce.ips-settlement-rtpservices.mastercard.com
+huu.lac-cce.ips-settlement-zf.mastercard.com
 hwallet1.mastercard.com
 hwallet10.mastercard.com
 hwallet11.mastercard.com
@@ -3356,6 +3357,7 @@ jau.lac-cce.ips-mq-ccemq2.mastercard.com
 jau.lac-cce.ips-mq1.mastercard.com
 jau.lac-cce.ips-outbound-settlement.mastercard.com
 jau.lac-cce.ips-settlement-rtpservices.mastercard.com
+jau.lac-cce.ips-settlement-zf.mastercard.com
 jc.miserver.mastercard.com
 jcip.mptse.mastercard.com
 jcooper.dev.openbanking.mastercard.com.au
@@ -3506,6 +3508,7 @@ lab.gob-ais-service.openbanking.mastercard.com
 lab.gob-smartflows.openbanking.mastercard.com
 lab.gob-sync-worker.openbanking.mastercard.com
 labs.mastercard.com
+lac-cce.ips-settlement-zf.mastercard.com
 lacinnovation.mastercard.com
 lacities.priceless.com
 lambda.as.priceless.com

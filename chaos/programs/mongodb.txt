@@ -146,6 +146,7 @@ airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
 airflow.sales-analytics.staging.corp.mongodb.com
+airflow3-dev-akankshim-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-krt.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
@@ -617,6 +618,7 @@ atlas-cluster-ws.us-east-2.aws.cloud.mongodb.com
 atlas-data-lake.prod.corp.mongodb.com
 atlas-data-lake.staging.corp.mongodb.com
 atlas-demo-wl.sa-demo.staging.corp.mongodb.com
+atlas-fleet-optimizer.sa-demo.staging.corp.mongodb.com
 atlas-gateway.cloud-dev.mongodb.com
 atlas-gateway.cloud-internal.mongodb.com
 atlas-gateway.cloud-qa.mongodb.com
@@ -668,6 +670,7 @@ atlas-traces.cloud-stage.mongodb.com
 atlas-traces.cloud.mongodb.com
 atlas.mongodb.com
 att-site-launcher-modernized.app-mod-rnd.staging.corp.mongodb.com
+attp.industrysolutions.staging.corp.mongodb.com
 augmeta-monitor.data-governance.prod.corp.mongodb.com
 augmeta-monitor.data-governance.staging.corp.mongodb.com
 augmeta.data-governance.prod.corp.mongodb.com
@@ -1287,6 +1290,7 @@ customer-hub-uat-task-17972.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-18053.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-18083.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-18119.ts-tools.staging.corp.mongodb.com
+customer-hub-uat-task-19032.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-dedupe-lock.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-upgrade-next-15.ts-tools.staging.corp.mongodb.com
 customer-hub-uat-task-utils7-env-cleanup.ts-tools.staging.corp.mongodb.com
@@ -2058,6 +2062,7 @@ hacktrucks.sa.staging.corp.mongodb.com
 hand-of-the-coe-diagrams-testing.cloud-ops.staging.corp.mongodb.com
 hapley.corp.mongodb.com
 harrier.infosec.staging.corp.mongodb.com
+harry3-staging.dsplatform.staging.corp.mongodb.com
 health-check-app.ts-emea.staging.corp.mongodb.com
 health-insurance-backend.industrysolutions.prod.corp.mongodb.com
 health-insurance-backend.industrysolutions.staging.corp.mongodb.com
@@ -2306,6 +2311,7 @@ ist-ops-dashboard.industrysolutions.prod.corp.mongodb.com
 ist-ops-dashboard.industrysolutions.staging.corp.mongodb.com
 ist-reporting-portal.industrysolutions.prod.corp.mongodb.com
 ist-reporting-portal.industrysolutions.staging.corp.mongodb.com
+istiosmoke-staging.dsplatform.staging.corp.mongodb.com
 istreporting.industrysolutions.prod.corp.mongodb.com
 istreporting.industrysolutions.staging.corp.mongodb.com
 isvhub.sa-demo.staging.corp.mongodb.com
@@ -2389,6 +2395,7 @@ kernal-dev.agentic-platform.staging.corp.mongodb.com
 kernal-fde-dash-bundler.agentic-platform.staging.corp.mongodb.com
 kernal-fde-dash.agentic-platform.staging.corp.mongodb.com
 kernal-hello.agentic-platform.staging.corp.mongodb.com
+kernal-ide.agentic-platform.staging.corp.mongodb.com
 kernal-litellm.agentic-platform.staging.corp.mongodb.com
 kernal-load-dashboard.agentic-platform.staging.corp.mongodb.com
 kernal-one.agentic-platform.staging.corp.mongodb.com
@@ -5844,6 +5851,10 @@ mars-e2e-26756.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26759.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26761.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26763.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26768.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26769.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26770.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26771.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -6243,6 +6254,7 @@ org-roster.enterprise-security.staging.corp.mongodb.com
 orthanc-api.corps.staging.corp.mongodb.com
 orthanc.corps.prod.corp.mongodb.com
 orthanc.corps.staging.corp.mongodb.com
+oscar.prod.corp.mongodb.com
 otel-collector-dev.corp.mongodb.com
 otel-collector.cloud-dev.mongodb.com
 otel-collector.cloud-qa.mongodb.com
@@ -6255,6 +6267,7 @@ otel-collector.staging.corp.mongodb.com
 outlook.mongodb.com
 outreach.mongodb.com
 owa.mongodb.com
+p2ptracker.ps.staging.corp.mongodb.com
 pac.pna.prod.corp.mongodb.com
 pac.pna.staging.corp.mongodb.com
 pacman.pna.prod.corp.mongodb.com
@@ -6399,6 +6412,7 @@ processor.ts-sharding-analyzer.staging.corp.mongodb.com
 prod.corp.mongodb.com
 prodsec-ai-gateway.cloud-security.prod.corp.mongodb.com
 prodsec-ai-gateway.cloud-security.staging.corp.mongodb.com
+prodsec-cas.cloud-security.prod.corp.mongodb.com
 prodsec-cas.cloud-security.staging.corp.mongodb.com
 product-atlas.prod.corp.mongodb.com
 product-atlas.staging.corp.mongodb.com
@@ -6481,6 +6495,10 @@ pyroscope-atlas.cloud-qa.mongodb.com
 pyroscope-atlas.cloud-stage.mongodb.com
 pyroscope-atlas.cloud.mongodb.com
 pyroscope-dev.mongodb.com
+pyroscope-disagg.cloud-dev.mongodb.com
+pyroscope-disagg.cloud-qa.mongodb.com
+pyroscope-disagg.cloud-staging.mongodb.com
+pyroscope-disagg.cloud.mongodb.com
 pyroscope.cloud-dev.mongodb.com
 pyroscope.cloud-qa.mongodb.com
 pyroscope.cloud-staging.mongodb.com

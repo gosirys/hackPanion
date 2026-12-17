@@ -38161,6 +38161,7 @@ agentqb.nfa.qq.com
 agents-gateway-test.hunyuan.tencent.com
 agents.qq.com
 agents.tencent.com
+agentworld.qq.com
 agf.qq.com
 agg.qq.com
 aggre.map.qq.com
@@ -45924,6 +45925,7 @@ cn.tegsea.tc.qq.com
 cn.tencent.com
 cn.user.qzone.qq.com
 cn.v6.cloud.tc.qq.com
+cn2ov.hy.qcloudcdn.qq.com
 cn9599.ke.qq.com
 cn9x7r.9341.91o3wb.qq.com
 cn9y7a.9396.74wcpx.qq.com
@@ -46403,8 +46405,10 @@ consolecgi.qidian.qq.com
 consolegray.ivh.qq.com
 consulting.tencent.com
 contac.act.qq.com
+content-zhdev.wf.qq.com
 content-zhpt.wf.cloud.tc.qq.com
 content-zhpt.wf.qq.com
+content-zhtest.wf.qq.com
 content.qq.com
 content.rconfig.qq.com
 content.vip.qq.com
@@ -46837,6 +46841,7 @@ crossfire.qq.com
 crossgate.qq.com
 crosstips.tgp.qq.com
 crown.qq.com
+crownstone.qq.com
 crq.qq.com
 crs.qq.com
 crsignv1.qq.com
@@ -63497,6 +63502,8 @@ l6v6m.qq.com
 l6wk8q.qq.com
 l6wrp.qq.com
 l7a5d.qq.com
+l7flow.cache.qcloudcdn.qq.com
+l7flow.hy.qcloudcdn.qq.com
 l7ij3.qq.com
 l84ys.qq.com
 l87rei.2048.an9zmb.qq.com
@@ -71285,6 +71292,8 @@ nva.qq.com
 nvb.qq.com
 nvc.qq.com
 nvd.qq.com
+nvdb.security.tencent.com
+nvdb.vulnerability.tencent.com
 nvdeja69.qq.com
 nvf.qq.com
 nvg.qq.com
@@ -71589,6 +71598,7 @@ oauth2.rz-account.tencent.com
 oauth2.rz-workspace.tencent.com
 oauth2.workspace.tencent.com
 oav.qq.com
+oavideo.qidian.qq.com
 oaw.qq.com
 oawp.qiye.qq.com
 oax.qq.com
@@ -83150,6 +83160,7 @@ ssdv3.tcdn.qq.com
 ssdv3boce.qq.com
 ssdv6.tcdn.qq.com
 ssdv6mid.tcdn.qq.com
+sse.qidian.qq.com
 sse.qq.com
 sseo.ke.qq.com
 ssetest.test.ias.qq.com
@@ -83409,6 +83420,7 @@ stage.secboard.qq.com
 stage.txc.qq.com
 stage.wj.qq.com
 stageblink.qq.com
+stagetest22.copilot-staging.qq.com
 staging-codebuddy.tencent.com
 staging-copilot.tencent.com
 staging-svn.tencent.com
@@ -87097,6 +87109,7 @@ testsmokeonlivepei.qq.com
 testsmop.m.qq.com
 testsocial.minigame.qq.com
 testsogou.browser.qq.com
+testsse.qidian.qq.com
 testsso.wuji.tencent.com
 teststack.ke.qq.com
 teststar.ke.qq.com
@@ -88426,6 +88439,7 @@ trshuhui.ke.qq.com
 trssj.cloud.tc.qq.com
 trssj.qq.com
 trt.qq.com
+trtc.qidian.qq.com
 trtc.tencent.com
 trtcpriv3.trtc.qq.com
 tru.qq.com
@@ -90927,6 +90941,7 @@ vip5.qq.com
 vip520m.qzone.qq.com
 vip6.video.qq.com
 vipbsy.qq.com
+vipcar.tencent.com
 vipcard.qq.com
 vipcdn.video.cloud.tc.qq.com
 vipcode.ke.qq.com
@@ -95612,6 +95627,7 @@ x52.gamebbs.qq.com
 x52.qq.com
 x52.tc.qq.com
 x52.tcdn.qq.com
+x52act.qq.com
 x52rks.4166.mnzdxg.qq.com
 x52rks.4173.mnzdxg.qq.com
 x5act.qq.com

@@ -11,6 +11,11 @@
 1.gitspoke.dev.databricks.com
 1.gitspoke.staging.cloud.databricks.com
 1.staging.gcp.databricks.com
+11.gitspoke.cloud.databricks.com
+12.gitspoke.cloud.databricks.com
+13.gitspoke.cloud.databricks.com
+14.gitspoke.cloud.databricks.com
+15.gitspoke.cloud.databricks.com
 2.dev.gcp.databricks.com
 2.gcp.databricks.com
 2.gitspoke-fifth.dev.databricks.com
@@ -452,6 +457,7 @@ engie-academy.databricks.com
 epsilon-academy.databricks.com
 essentialenergy-academy.databricks.com
 esure-academy.databricks.com
+etihad-academy.databricks.com
 events.databricks.com
 feature-store.az-ukwest.shards.managed.prod.ns.databricks.com
 feature-store.az-westeurope.shards.managed.prod.ns.databricks.com

@@ -223,6 +223,8 @@ airflow.ofp.gcp.gnrg-osdu.projects.epam.com
 airflow.ref.gcp.gnrg-osdu.projects.epam.com
 airflow.reference.gcp.gnrg-osdu.projects.epam.com
 airflow.slbdemo.gcp.gnrg-osdu.projects.epam.com
+airun4sales-dev.epm-aisa.projects.epam.com
+airun4sales-stg.epm-aisa.projects.epam.com
 airun4sales.epam.com
 airun4sales.lab.epam.com
 airuntime.epm-aldo.projects.epam.com
@@ -1541,6 +1543,11 @@ calendar-sync.petersburg.epam.com
 calendar.time.epam.com
 calorieburning.epam.com
 campus.epam.com
+canary-aws-eu-prod.epm-aloa.projects.epam.com
+canary-aws-us-prod.epm-aloa.projects.epam.com
+canary-gcp-prod.epm-aloa.projects.epam.com
+canary-gke-eu-prod.epm-aloa.projects.epam.com
+canary-gke-us-prod.epm-aloa.projects.epam.com
 capmap.lab.epam.com
 carbon.epam.com
 carbon.lab.epam.com
@@ -1954,6 +1961,7 @@ deal-design-dev.greenhouse.lab.epam.com
 deal-design-oidc.greenhouse.lab.epam.com
 deal-design.greenhouse.lab.epam.com
 deal.stage.pipeline.epam.com
+dealwise.ai-accelerators-uk.epma-aiml.projects.epam.com
 deck.stage.epm-gcp.projects.epam.com
 deepseek-api.llm.lab.epam.com
 deepseek-ocr-api.llm.lab.epam.com
@@ -3165,6 +3173,7 @@ energy.lab.epam.com
 engxhi-form-prod.greenhouse.lab.epam.com
 engxhi-form.greenhouse.lab.epam.com
 engxhi-linkbuilder.greenhouse.lab.epam.com
+engxhi-links-prod.greenhouse.lab.epam.com
 engxhi-links.greenhouse.lab.epam.com
 engxhi-panel.greenhouse.lab.epam.com
 engxhi-probe.greenhouse.lab.epam.com
@@ -5654,6 +5663,7 @@ opensearch-v6-628.aws.radar.epam.com
 opensearch-v6-629.aws.radar.epam.com
 opensearch-v6-630.aws.radar.epam.com
 opensearch-v6-631.aws.radar.epam.com
+opensearch-v6-632.aws.radar.epam.com
 opensearch-vtest.aws.radar.stage.epam.com
 opensearch.dev.epm-scld.projects.epam.com
 opensearch.etl-latest-test.aws.radar.stage.epam.com

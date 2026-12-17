@@ -20,6 +20,7 @@ ai-chatbot.dev.cloud.datastax.com
 ai-chatbot.ingress.us-east-2.dev.apps.paas.datastax.com
 alertmanager.aws-apsouth1.streaming.datastax.com
 alertmanager.aws-apsoutheast1.streaming.datastax.com
+alertmanager.aws-apsoutheast2.streaming.datastax.com
 alertmanager.aws-eucentral1.streaming.datastax.com
 alertmanager.aws-euwest1.streaming.datastax.com
 alertmanager.aws-useast1.staging.streaming.datastax.com
@@ -562,11 +563,13 @@ grafana-external.quera-prod-awsue1.quera.streaming.datastax.com
 grafana-prod.metrics.infra.datastax.com
 grafana-test.metrics.infra.datastax.com
 grafana-traefik.bellburnell.dev.streaming.datastax.com
+grafana-traefik.bellburnell.staging.streaming.datastax.com
 grafana-vma.dev.cloud-tools.datastax.com
 grafana-vma.prod.cloud-tools.datastax.com
 grafana-vma.test.cloud-tools.datastax.com
 grafana.aws-apsouth1.streaming.datastax.com
 grafana.aws-apsoutheast1.streaming.datastax.com
+grafana.aws-apsoutheast2.streaming.datastax.com
 grafana.aws-eucentral1.streaming.datastax.com
 grafana.aws-euwest1.streaming.datastax.com
 grafana.aws-useast1.d.splunk.streaming.datastax.com
@@ -726,6 +729,8 @@ kafka-aws-apsouth1.private.streaming.datastax.com
 kafka-aws-apsouth1.streaming.datastax.com
 kafka-aws-apsoutheast1.private.streaming.datastax.com
 kafka-aws-apsoutheast1.streaming.datastax.com
+kafka-aws-apsoutheast2.private.streaming.datastax.com
+kafka-aws-apsoutheast2.streaming.datastax.com
 kafka-aws-eucentral1.private.streaming.datastax.com
 kafka-aws-eucentral1.streaming.datastax.com
 kafka-aws-euwest1.private.streaming.datastax.com
@@ -871,6 +876,8 @@ kafka.aws-apsouth1.private.streaming.datastax.com
 kafka.aws-apsouth1.streaming.datastax.com
 kafka.aws-apsoutheast1.private.streaming.datastax.com
 kafka.aws-apsoutheast1.streaming.datastax.com
+kafka.aws-apsoutheast2.private.streaming.datastax.com
+kafka.aws-apsoutheast2.streaming.datastax.com
 kafka.aws-euwest1.private.streaming.datastax.com
 kafka.aws-euwest1.streaming.datastax.com
 kafka.aws-useast1.private.streaming.datastax.com
@@ -1096,6 +1103,8 @@ prometheus-aws-apsouth1.private.streaming.datastax.com
 prometheus-aws-apsouth1.streaming.datastax.com
 prometheus-aws-apsoutheast1.private.streaming.datastax.com
 prometheus-aws-apsoutheast1.streaming.datastax.com
+prometheus-aws-apsoutheast2.private.streaming.datastax.com
+prometheus-aws-apsoutheast2.streaming.datastax.com
 prometheus-aws-eucentral1.private.streaming.datastax.com
 prometheus-aws-eucentral1.streaming.datastax.com
 prometheus-aws-euwest1.private.streaming.datastax.com
@@ -1252,6 +1261,8 @@ prometheus.aws-apsouth1.private.streaming.datastax.com
 prometheus.aws-apsouth1.streaming.datastax.com
 prometheus.aws-apsoutheast1.private.streaming.datastax.com
 prometheus.aws-apsoutheast1.streaming.datastax.com
+prometheus.aws-apsoutheast2.private.streaming.datastax.com
+prometheus.aws-apsoutheast2.streaming.datastax.com
 prometheus.aws-eucentral1.streaming.datastax.com
 prometheus.aws-euwest1.private.streaming.datastax.com
 prometheus.aws-euwest1.streaming.datastax.com
@@ -1389,6 +1400,8 @@ pulsar-aws-apsouth1.private.streaming.datastax.com
 pulsar-aws-apsouth1.streaming.datastax.com
 pulsar-aws-apsoutheast1.private.streaming.datastax.com
 pulsar-aws-apsoutheast1.streaming.datastax.com
+pulsar-aws-apsoutheast2.private.streaming.datastax.com
+pulsar-aws-apsoutheast2.streaming.datastax.com
 pulsar-aws-eucentral1.private.streaming.datastax.com
 pulsar-aws-eucentral1.streaming.datastax.com
 pulsar-aws-euwest1.private.streaming.datastax.com
@@ -1627,6 +1640,7 @@ pulsar-quera-prod-awsue1.quera.streaming.datastax.com
 pulsar.aws-ap-southeast-2.streaming.datastax.com
 pulsar.aws-apsouth1.streaming.datastax.com
 pulsar.aws-apsoutheast1.streaming.datastax.com
+pulsar.aws-apsoutheast2.streaming.datastax.com
 pulsar.aws-euwest1.streaming.datastax.com
 pulsar.aws-southeast-2.streaming.datastax.com
 pulsar.aws-useast1.streaming.datastax.com
@@ -1671,6 +1685,8 @@ pvt-pulsar-aws-apsouth1.private.streaming.datastax.com
 pvt-pulsar-aws-apsouth1.streaming.datastax.com
 pvt-pulsar-aws-apsoutheast1.private.streaming.datastax.com
 pvt-pulsar-aws-apsoutheast1.streaming.datastax.com
+pvt-pulsar-aws-apsoutheast2.private.streaming.datastax.com
+pvt-pulsar-aws-apsoutheast2.streaming.datastax.com
 pvt-pulsar-aws-eucentral1.private.streaming.datastax.com
 pvt-pulsar-aws-eucentral1.streaming.datastax.com
 pvt-pulsar-aws-euwest1.private.streaming.datastax.com
@@ -1829,6 +1845,7 @@ pvt-pulsar-quera-prod-awsue1.quera.streaming.datastax.com
 pvt-pulsar.aws-ap-southeast-2.streaming.datastax.com
 pvt-pulsar.aws-apsouth1.streaming.datastax.com
 pvt-pulsar.aws-apsoutheast1.streaming.datastax.com
+pvt-pulsar.aws-apsoutheast2.streaming.datastax.com
 pvt-pulsar.aws-euwest1.streaming.datastax.com
 pvt-pulsar.aws-southeast-2.streaming.datastax.com
 pvt-pulsar.aws-useast1.streaming.datastax.com
@@ -1876,6 +1893,8 @@ rabbitmq-aws-apsouth1.private.streaming.datastax.com
 rabbitmq-aws-apsouth1.streaming.datastax.com
 rabbitmq-aws-apsoutheast1.private.streaming.datastax.com
 rabbitmq-aws-apsoutheast1.streaming.datastax.com
+rabbitmq-aws-apsoutheast2.private.streaming.datastax.com
+rabbitmq-aws-apsoutheast2.streaming.datastax.com
 rabbitmq-aws-eucentral1.private.streaming.datastax.com
 rabbitmq-aws-eucentral1.streaming.datastax.com
 rabbitmq-aws-euwest1.private.streaming.datastax.com
@@ -1992,6 +2011,8 @@ rabbitmq.aws-apsouth1.private.streaming.datastax.com
 rabbitmq.aws-apsouth1.streaming.datastax.com
 rabbitmq.aws-apsoutheast1.private.streaming.datastax.com
 rabbitmq.aws-apsoutheast1.streaming.datastax.com
+rabbitmq.aws-apsoutheast2.private.streaming.datastax.com
+rabbitmq.aws-apsoutheast2.streaming.datastax.com
 rabbitmq.aws-euwest1.private.streaming.datastax.com
 rabbitmq.aws-euwest1.streaming.datastax.com
 rabbitmq.aws-useast1.private.streaming.datastax.com

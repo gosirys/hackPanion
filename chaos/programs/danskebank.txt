@@ -53,6 +53,7 @@ api-ny-kunde.danskebank.dk
 api-qa-district.danskebank.com
 api-qa-district.danskebank.dk
 api.common.kkde.test.aws.pci.danskebank.com
+api.common.kkpi.syst.aws.pci.danskebank.com
 api.common.kkpi.test.aws.pci.danskebank.com
 api.danskebank.com
 api.dev.june.dk
@@ -599,6 +600,7 @@ mqs4shr.danskebank.dk
 mqsei0prod.danskebank.dk
 mqsyshr.danskebank.dk
 ms-omb.danskebank.dk
+msteams-moyobi.danskebank.com
 mstunnel.danskebank.com
 mstunnel2.danskebank.com
 mtls-edge.danskebank.com
@@ -1338,6 +1340,7 @@ y48500.danskebank.com
 y48501.danskebank.com
 y75389.syst.danskebank.com
 y75522.syst.danskebank.com
+yf1478.danskebank.com
 z0-sf.danskebank.com
 z2-sf.danskebank.com
 z3-sf.danskebank.com

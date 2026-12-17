@@ -1140,6 +1140,8 @@ azcr.docker.qa.walmart.com
 azure-production.wpay.mobilepay.walmart.com
 azure-teflon.wpay.mobilepay.walmart.com
 azure-test.ca.walmart.com
+b.advertising.staging.walmart.com
+b.advertising.walmart.com
 b.affil.walmart.com
 b.affiliates.buynow.stg.walmart.com
 b.affiliates.walmart.com
@@ -4220,6 +4222,7 @@ eclosing.walmart.com
 eclosingcloud-stage.walmart.com
 eclosingcloud.walmart.com
 ecm-bot.stage.walmart.com
+ecm-web-app-cert.walmart.com
 ecm-web-cert.walmart.com
 ecm-web-prod.walmart.com
 ecom-online-grocery.gdp.walmart.com
@@ -4722,6 +4725,7 @@ epi-miscqa-vip01-creator-sams-qa.walmart.com
 epi-miscqa-vip01-cyborg-voice-glass-qa.walmart.com
 epi-miscqa-vip01-dm.stg.vz-orchestrator.walmart.com
 epi-miscqa-vip01-eccnewcaoldchain.walmart.com
+epi-miscqa-vip01-ecm-web-app-cert.walmart.com
 epi-miscqa-vip01-egiftcards.qa.centroamerica.walmart.com
 epi-miscqa-vip01-enforcer.defenderx.qa.walmart.com
 epi-miscqa-vip01-et.stg.walmart.com
@@ -7528,6 +7532,7 @@ nginx.artifacts.azwest2.stg.walmart.com
 nginx.artifacts.azwest2.walmart.com
 nginx.artifacts.nonprod.stg.walmart.com
 nicesave.walmart.com
+nickecc384cws1.walmart.com
 nightnotes.qa.walmart.com
 nightnotes.walmart.com
 nithyasw.qa.walmart.com
