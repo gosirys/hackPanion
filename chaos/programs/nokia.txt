@@ -11994,6 +11994,7 @@ gp1020evo-cw525.aut.saas.nokia.com
 gp1027ac-5t75x-zlvgv.079879762765.aut.saas.nokia.com
 gpon-infinitum.nokia.com
 gpt-qa.nokia.com
+gpt.ext.net.nokia.com
 gpt.nokia.com
 gr.dev2.shop.nokia.com
 gr.dev3.shop.nokia.com
@@ -12703,9 +12704,11 @@ harmattan-bugs.nokia.com
 harmattan-dev.nokia.com
 harsha-eks.csfp.int.dev.software.nokia.com
 hazelcastmc.psgcplab.corteca.nokia.com
+hc-mcp-vanguard-dev.dcore-hc-2gzch.g002.saas.nokia.com
 hc-perf.hc-qa.saas.nokia.com
 hc-preprod.saas.nokia.com
 hc-qa.saas.nokia.com
+hc-vanguard-dev.dcore-hc-2gzch.g002.saas.nokia.com
 hc.saas.nokia.com
 hccdh734.isim.saas.nokia.com
 hdm.hmdjumphost.eu.dev.software.nokia.com
@@ -13599,6 +13602,7 @@ jasper.ccieks.csfp.dev.software.nokia.com
 jasper.jtws-eks.csfp.dev.software.nokia.com
 jasper.jtws-nat.csfp.dev.software.nokia.com
 jcb.int.net.nokia.com
+jcbqa.ext.net.nokia.com
 jd0223a-smgjz.aut.saas.nokia.com
 jd0223a-zmk97.aut.saas.nokia.com
 jd0226a-4vgrz.aut.saas.nokia.com
@@ -14801,6 +14805,7 @@ marketplace.nokia.com
 marketplace.support.dac.nokia.com
 marketplacepreprod.aut.saas.nokia.com
 marketstage.nokia.com
+markoktest.nokia.com
 markotest.nokia.com
 markotestignore.nokia.com
 markotestignore2.nokia.com

@@ -229,6 +229,7 @@ careers-dev.resmed.com
 careers-test.resmed.com
 careers-uat.resmed.com
 careers.resmed.com
+catalog.gdp.resmed.com
 ccoe.devx.resmed.com
 ccoe.resmed.com
 cdn-uat-onlinestore.resmed.com
@@ -371,12 +372,14 @@ dev.ai.resmed.com
 dev.api.resmed.com
 dev.architecture.gdp.resmed.com
 dev.byod.resmed.com
+dev.catalog.gdp.resmed.com
 dev.ccoe.resmed.com
 dev.devx.resmed.com
 dev.gdp.resmed.com
 dev.ida.resmed.com
 dev.intelligence.gdp.resmed.com
 dev.launchpad.resmed.com
+dev.lens.gdp.resmed.com
 dev.notifications.resmed.com
 dev.resmed.ch
 dev.resmed.co.uk
@@ -390,6 +393,7 @@ dev.rsc.resmed.com
 dev.sales.gdp.resmed.com
 dev.sleep-assessment.resmed.com
 dev.spot.resmed.de
+dev.supplychain.gdp.resmed.com
 dev.trust.resmed.com
 dev.uat1.resmed.com
 dev.uat2.resmed.com
@@ -446,6 +450,7 @@ e2e-osaloaderservice.resmed.com
 e2e-osascreener.resmed.com
 e2e-perf-amr-osaloaderservice.resmed.com
 e2e-perf-amr-osascreener.resmed.com
+e2e-perf-amr-osascreeneradmin.resmed.com
 e2e.notifications.resmed.com
 edi-dev.resmed.com
 edi-uat.resmed.com
@@ -616,6 +621,7 @@ learningspace.resmed.com
 legacy.mail.resmed.com
 legacy.mail.resmed.com.au
 legacy.resmed.com
+lens.gdp.resmed.com
 link.resmed.com
 llmchat.resmed.com
 lm.resmed.com
@@ -1116,13 +1122,16 @@ stg.ccoe.resmed.com
 stg.gdp.resmed.com
 stg.ida.resmed.com
 stg.intelligence.gdp.resmed.com
+stg.lens.gdp.resmed.com
 stg.sales.gdp.resmed.com
+stg.supplychain.gdp.resmed.com
 store.apim.resmed.com
 store.resmed.com
 supplier-connect-uat.resmed.com
 supplier-connect.resmed.com
 supplier-uat.resmed.com
 supplier.resmed.com
+supplychain.gdp.resmed.com
 support-api.resmed.com
 support-dev.resmed.com
 support-devapi.resmed.com

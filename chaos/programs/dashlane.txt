@@ -223,6 +223,7 @@ employees.lab.dashlane.com
 employees.prod.dashlane.com
 ephemeral-vault-0.aks1restricted.dashlane.com
 ephemeral-vault-internal.aks1restricted.dashlane.com
+events.dashlane.com
 events.server.staging.dashlane.com
 fallback.dashlane.com
 files.dashlane.com

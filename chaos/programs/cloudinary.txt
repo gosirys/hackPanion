@@ -1518,8 +1518,11 @@ gw.console-eod4cldbamba.cloudinary.com
 gw.console-eod4cldbengal.cloudinary.com
 gw.console-eod4cldbison.cloudinary.com
 gw.console-eod4cldboa.cloudinary.com
+gw.console-eod4cldbuck.cloudinary.com
 gw.console-eod4cldcamel.cloudinary.com
+gw.console-eod4cldcod.cloudinary.com
 gw.console-eod4cldcoral.cloudinary.com
+gw.console-eod4cldcrab.cloudinary.com
 gw.console-eod4cldcub.cloudinary.com
 gw.console-eod4clddassie.cloudinary.com
 gw.console-eod4clddoe.cloudinary.com
@@ -1533,10 +1536,13 @@ gw.console-eod4cldfilly.cloudinary.com
 gw.console-eod4cldfinch.cloudinary.com
 gw.console-eod4cldfish.cloudinary.com
 gw.console-eod4cldfoal.cloudinary.com
+gw.console-eod4cldgator.cloudinary.com
 gw.console-eod4cldghoul.cloudinary.com
+gw.console-eod4cldgoose.cloudinary.com
 gw.console-eod4cldgopher.cloudinary.com
 gw.console-eod4cldguinea.cloudinary.com
 gw.console-eod4cldhawk.cloudinary.com
+gw.console-eod4cldheron.cloudinary.com
 gw.console-eod4cldhyena.cloudinary.com
 gw.console-eod4cldjaguar.cloudinary.com
 gw.console-eod4cldkite.cloudinary.com
@@ -1545,6 +1551,7 @@ gw.console-eod4cldkoala.cloudinary.com
 gw.console-eod4cldlark.cloudinary.com
 gw.console-eod4cldlion.cloudinary.com
 gw.console-eod4cldlizard.cloudinary.com
+gw.console-eod4cldmacaw.cloudinary.com
 gw.console-eod4cldmaggot.cloudinary.com
 gw.console-eod4cldmammal.cloudinary.com
 gw.console-eod4cldman.cloudinary.com
@@ -1563,7 +1570,9 @@ gw.console-eod4cldoryx.cloudinary.com
 gw.console-eod4cldox.cloudinary.com
 gw.console-eod4cldpanda.cloudinary.com
 gw.console-eod4cldpig.cloudinary.com
+gw.console-eod4cldpiglet.cloudinary.com
 gw.console-eod4cldpony.cloudinary.com
+gw.console-eod4cldpuma.cloudinary.com
 gw.console-eod4cldrat.cloudinary.com
 gw.console-eod4cldrelease.cloudinary.com
 gw.console-eod4cldrhino.cloudinary.com
@@ -1572,6 +1581,7 @@ gw.console-eod4cldsalmon.cloudinary.com
 gw.console-eod4cldsawfly.cloudinary.com
 gw.console-eod4cldsheep.cloudinary.com
 gw.console-eod4cldshrew.cloudinary.com
+gw.console-eod4cldsponge.cloudinary.com
 gw.console-eod4cldsquid.cloudinary.com
 gw.console-eod4cldstag.cloudinary.com
 gw.console-eod4cldstud.cloudinary.com
@@ -3379,6 +3389,7 @@ staging-hydra-public-v2-us.cloudinary.com
 staging-hydra-public-v2.cloudinary.com
 staging-hydra-public.cloudinary.com
 staging-konga-com-res.cloudinary.com
+staging-mcp.cloudinary.com
 staging-media-generation-bff.cloudinary.com
 staging-media-generation-bff.console-staging.cloudinary.com
 staging-media-generation-landing.cloudinary.com

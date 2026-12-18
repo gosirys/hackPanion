@@ -4884,6 +4884,7 @@ esfs-3068.foundations.aw185.c.fidelity.com
 esfs-3099.foundations.aw185.c.fidelity.com
 esfs-3101.foundations.aw185.c.fidelity.com
 esfs-3104.foundations.aw185.c.fidelity.com
+esfs-3105.foundations.aw185.c.fidelity.com
 esfs-3117.foundations.aw185.c.fidelity.com
 esfs-3120.foundations.aw185.c.fidelity.com
 esfs-3125.foundations.aw185.c.fidelity.com
@@ -4893,6 +4894,7 @@ esfs-3157.foundations.aw185.c.fidelity.com
 esfs-3164.foundations.aw185.c.fidelity.com
 esfs-3177.foundations.aw185.c.fidelity.com
 esfs-3178.foundations.aw185.c.fidelity.com
+esfs-3191.foundations.aw185.c.fidelity.com
 esfs-3202.foundations.aw185.c.fidelity.com
 esfs-3238.foundations.aw185.c.fidelity.com
 esfs-3260.foundations.aw185.c.fidelity.com
@@ -4906,6 +4908,8 @@ esfs-3306.foundations.aw185.c.fidelity.com
 esfs-3307.foundations.aw185.c.fidelity.com
 esfs-3313.foundations.aw185.c.fidelity.com
 esfs-3327.foundations.aw185.c.fidelity.com
+esfs-3336.foundations.aw185.c.fidelity.com
+esfs-3421.foundations.aw185.c.fidelity.com
 esfs-348.foundations.aw185.c.fidelity.com
 esfs-3557.foundations.aw185.c.fidelity.com
 esfs-521.foundations.aw185.c.fidelity.com
@@ -11567,12 +11571,14 @@ pr136.internal.api.marketplace.aw143.c.fidelity.com
 pr136.referrals.aw143.c.fidelity.com
 pr137.api.lookalike-service.aw143.c.fidelity.com
 pr137.api.marketplace.aw143.c.fidelity.com
+pr137.api.scruffy-service.aw144.c.fidelity.com
 pr137.internal.api.lookalike-service.aw143.c.fidelity.com
 pr137.internal.api.marketplace.aw143.c.fidelity.com
 pr137.referrals.aw143.c.fidelity.com
 pr138-partner.aw143.c.fidelity.com
 pr138.api.lookalike-service.aw143.c.fidelity.com
 pr138.api.marketplace.aw143.c.fidelity.com
+pr138.api.scruffy-service.aw144.c.fidelity.com
 pr138.internal.api.lookalike-service.aw143.c.fidelity.com
 pr138.internal.api.marketplace.aw143.c.fidelity.com
 pr138.referrals.aw143.c.fidelity.com
@@ -11773,6 +11779,7 @@ pr188.internal.api.marketplace.aw143.c.fidelity.com
 pr189-partner.aw143.c.fidelity.com
 pr189.api.marketplace.aw143.c.fidelity.com
 pr189.internal.api.marketplace.aw143.c.fidelity.com
+pr19.admin.dev.aw177.c.fidelity.com
 pr19.api.marketplace.aw143.c.fidelity.com
 pr19.ingestion.dev.aw177.c.fidelity.com
 pr19.internal.api.marketplace.aw143.c.fidelity.com
@@ -12303,6 +12310,7 @@ pr303-partner.aw143.c.fidelity.com
 pr304-partner.aw143.c.fidelity.com
 pr305-partner.aw143.c.fidelity.com
 pr306-partner.aw143.c.fidelity.com
+pr307-partner.aw143.c.fidelity.com
 pr31.api.marketplace.aw143.c.fidelity.com
 pr31.api.referrals.aw143.c.fidelity.com
 pr31.internal.api.referrals.aw143.c.fidelity.com
@@ -14276,6 +14284,9 @@ shunra-poc.fidelity.com
 si-am-us-east-1-apsdmz-nonprod-aws.aw175.c.fidelity.com
 si-otp-apsdmz-nonprod-aws.aw175.c.fidelity.com
 si-otp-apsdmz-prod-aws.aw180.c.fidelity.com
+si-otp-ue1-apsdmz-nonprod-aws.aw175.c.fidelity.com
+si-otp-ue1-nonprod.aw175.c.fidelity.com
+si-otp-ue1-nonprod.aws.aw175.c.fidelity.com
 si-otp-us-east-1-apsdmz-nonprod-aws.aw175.c.fidelity.com
 sigdaf.cgfgcxq1.fidelity.com
 sigdaf.givingcentral.fidelity.com

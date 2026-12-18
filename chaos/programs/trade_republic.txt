@@ -185,6 +185,7 @@ infrastructure.pages.traderepublic.com
 instrument-recommendations.internal.production.traderepublic.com
 internal.corp.traderepublic.com
 internal.production.traderepublic.com
+k8s-fleet-api.internal.corp.traderepublic.com
 kafka-ui-privileged.internal.production.traderepublic.com
 kafka-ui.internal.corp.traderepublic.com
 kafka-ui.internal.production.traderepublic.com

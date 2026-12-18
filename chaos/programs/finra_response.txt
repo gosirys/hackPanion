@@ -122,6 +122,7 @@ aep1.uat.finra.org
 aep2-nat.qc.finra.org
 aep2.qa.finra.org
 aep2.qc.finra.org
+agentcore.gateway.qa.finra.org
 ai-guidebook.dev.finra.org
 ai-guidebook.finra.org
 ai-guidebook.qa.finra.org
@@ -3178,6 +3179,10 @@ mycrd.finra.org
 mycrd.qa.finra.org
 myfico.nga.finra.org
 myfico.nga.qa.finra.org
+myficoadmin.internal.nga.ct.finra.org
+myficoadmin.internal.nga.dev.finra.org
+myficoadmin.internal.nga.finra.org
+myficoadmin.internal.nga.qa.finra.org
 myfiles.ddwa.finra.org
 myfiles.finra.org
 myfiles.qa.finra.org

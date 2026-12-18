@@ -1900,6 +1900,7 @@ daimler-victoria-learn.epm-tmc.projects.epam.com
 daimler-vladik-learn.epm-tmc.projects.epam.com
 daimler.learn.epam.com
 damam.amdd-azd.projects.epam.com
+dano-migr.customers.epam.com
 dash.greenhouse.lab.epam.com
 dashboard-anywhere-connect.connect.epm-plx.projects.epam.com
 dashboard-api-anywhere-connect.connect.epm-plx.projects.epam.com
@@ -3415,6 +3416,7 @@ euc-stage-web.epm-uspp.projects.epam.com
 eureka-tst.alib-ces.projects.epam.com
 eureka.alib-ces.projects.epam.com
 europa.epm-dce.projects.epam.com
+eus-budget-calc.greenhouse.lab.epam.com
 eva-bo.epm-tmc.projects.epam.com
 eva-external.epm-tmc.projects.epam.com
 eva-learn.epm-tmc.projects.epam.com
@@ -3935,6 +3937,7 @@ finance.delivery.epam.com
 finance.simplepay.epam.com
 fitness.epam.com
 flds.epam.com
+fmcc-napm-status.greenhouse.lab.epam.com
 fmcg.epm-deps.projects.epam.com
 foodbankukraine.lab.epam.com
 forbidden.connect.epm-plx.projects.epam.com
@@ -5490,6 +5493,7 @@ officehours-ubs.budapest.epam.com
 officehours.budapest.epam.com
 officespace.epam.com
 oid.infongen.com
+oilgas-swarm.greenhouse.lab.epam.com
 okd-sandbox.aws.main.edp.projects.epam.com
 okd-test-sandbox.aws.main.edp.projects.epam.com
 okr.epam.com
@@ -5519,6 +5523,7 @@ onehub.epam.com
 onetalent-claude-analytics.adg-psn.projects.epam.com
 online-stage.esign.epam.com
 online2-stage.esign.epam.com
+ontology-builder.greenhouse.lab.epam.com
 opensearch-logs.nonprod.infra.radar.epam.com
 opensearch-v6-433.aws.radar.stage.epam.com
 opensearch-v6-434.aws.radar.stage.epam.com
@@ -7071,6 +7076,7 @@ slopcraft.greenhouse.lab.epam.com
 slope-factory.greenhouse.lab.epam.com
 smart-jira.atv.atv-jpd-anthos.us.gcp.cloudapp.epam.com
 smartlocker.epam.com
+smo-planner.greenhouse.lab.epam.com
 smoldocling-256m-api.llm.lab.epam.com
 smoothop-dev-bot.asm2-smop.projects.epam.com
 smpv-dev-deps.future.lab.epam.com

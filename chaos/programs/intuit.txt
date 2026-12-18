@@ -13840,6 +13840,7 @@ cluster-5cc5ea85-d179-4.idps.intuit.com
 cluster-5cc82854-56f6-4.idps.intuit.com
 cluster-5ccfc937-0053-4.idps.intuit.com
 cluster-5cd1f71b-d2f1-4.idps.intuit.com
+cluster-5ce61ece-97dc-4.idps.intuit.com
 cluster-5cf426a4-6756-4.idps.intuit.com
 cluster-5cfa794c-9cb2-4.idps.intuit.com
 cluster-5d20cfe4-158a-4.idps.intuit.com
@@ -15366,6 +15367,7 @@ cluster-d8748dc4-8ce1-4.idps.intuit.com
 cluster-d88b7224-a14f-4.idps.intuit.com
 cluster-d8921f22-0f7f-4.idps.intuit.com
 cluster-d8a2dd82-132b-4.idps.intuit.com
+cluster-d8a5773c-8cf0-4.idps.intuit.com
 cluster-d8aa114f-256b-4.idps.intuit.com
 cluster-d8aecc8f-5f63-4.idps.intuit.com
 cluster-d8b9ef40-fbab-4.idps.intuit.com
@@ -19367,6 +19369,7 @@ data-persistplat-prd-ips-cache.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-prd-ips-druid-service.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-prd-ips-graph-read-proxy.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-prd-ips-sbg-srch.dataengprdusw2.iks2.a.intuit.com
+data-persistplat-prd-ips-search-write-7216.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-prd-ipscgsrch.dataengprduse2.iks2.a.intuit.com
 data-persistplat-prd-ipscgsrch.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-prd-ipsgesrchanltx.dataengprdusw2.iks2.a.intuit.com
@@ -46699,6 +46702,7 @@ ips-mgd-relational-svc-spmp.dataengprdusw2.iks2.a.intuit.com
 ips-mgd-relational-svc-vprp.dataengprdusw2.iks2.a.intuit.com
 ips-olap-query-service-3789622.dataengprdusw2.iks2.a.intuit.com
 ips-sbg-srch-data.dataengprdusw2.iks2.a.intuit.com
+ips-search-write-7216--1554664.dataengprdusw2.iks2.a.intuit.com
 ips-srch-cg-prd.a.intuit.com
 ips-srch-cppd.a.intuit.com
 ips-srch-ge-prd.a.intuit.com
@@ -55071,6 +55075,7 @@ olympusssh-production-zv09i0.pd.idps.a.intuit.com
 omdev-playground-1ogh2p.pd.idps.a.intuit.com
 omerpg-dev-6kikv4.pd.idps.a.intuit.com
 omni-sandbox-code-exec-3235912.techaiprdusw2.iks2.a.intuit.com
+omni-sandbox-taxaifoun.sbgqbseprodusw2.iks2.a.intuit.com
 omni-sandbox-taxaifoun.techaiprduse2.iks2.a.intuit.com
 omni-sandbox-taxaifoun.techaiprdusw2.iks2.a.intuit.com
 omniamericanbank.flb.intuit.com
@@ -71792,6 +71797,7 @@ sales-core-prd-sfsiebelintegration.growthprdusw2.iks2.a.intuit.com
 sales-core-sales-txn.payment-sgmnt-prod-usw2.iks.a.intuit.com
 sales-core-sbx-b2b-bill-pay-service.paymentprdusw2.iks2.a.intuit.com
 sales-core-sbx-b2b-network-service.paymentprdusw2.iks2.a.intuit.com
+sales-core-sbx-payee-management-service.paymentprdusw2.iks2.a.intuit.com
 sales-core-sbx-qbo-sales-service.paymentprdusw2.iks2.a.intuit.com
 sales-core-stg-account-manager-graphql.growthprdusw2.iks2.a.intuit.com
 sales-core-stg-account-manager-service.growthprduse2.iks2.a.intuit.com
@@ -72875,10 +72881,12 @@ sbg-ade-prod.a.intuit.com
 sbg-ai-prd-omni-sandbox-code-exec-desired.techaiprdusw2.iks2.a.intuit.com
 sbg-ai-prd-omni-sandbox-code-exec-stable.techaiprdusw2.iks2.a.intuit.com
 sbg-ai-prd-omni-sandbox-code-exec.techaiprdusw2.iks2.a.intuit.com
+sbg-ai-prd-omni-sandbox.sbgqbseprodusw2.iks2.a.intuit.com
 sbg-ai-prd-omni-sandbox.techaiprduse2.iks2.a.intuit.com
 sbg-ai-prd-omni-sandbox.techaiprdusw2.iks2.a.intuit.com
 sbg-ai-prd-product-graph-service.sbgqbseprodusw2.iks2.a.intuit.com
 sbg-ai-prd-product-usage-graph-svc.sbgqbseprodusw2.iks2.a.intuit.com
+sbg-ai-stg-omni-sandbox.sbgqbseprodusw2.iks2.a.intuit.com
 sbg-ccpa-dl-dm.platform-sgmnt-prod-usw2.iks.a.intuit.com
 sbg-convo-ppd-use2.iks.a.intuit.com
 sbg-data-mart-prd-ai-oncall-assistant.dataengprdusw2.iks2.a.intuit.com

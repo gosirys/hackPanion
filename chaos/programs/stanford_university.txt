@@ -43777,6 +43777,7 @@ crux.stanford.edu
 cryo-assetmgr01.slac.stanford.edu
 cryo-recipes.slac.stanford.edu
 cryoboss1.stanford.edu
+cryocmos.slac.stanford.edu
 cryoem-consortium.slac.stanford.edu
 cryoem-ctc40.slac.stanford.edu
 cryoem-daq.slac.stanford.edu
@@ -51556,6 +51557,7 @@ dev.genie.stanford.edu
 dev.give.stanford.edu
 dev.giving.stanford.edu
 dev.globalops.stanford.edu
+dev.heartwood.stanford.edu
 dev.history.stanford.edu
 dev.hopkins.anchorage.stanford.edu
 dev.hopkinsmarinestation.stanford.edu
@@ -99263,6 +99265,7 @@ ent.stanford.edu
 entcomms.stanford.edu
 entdev-durand162.stanford.edu
 enterprise.stanford.edu
+enterpriseai.stanford.edu
 enterpriseeducation.stanford.edu
 enterpriseeducationdev.stanford.edu
 enterpriselearning.stanford.edu
@@ -113020,6 +113023,7 @@ galprop-cluster.stanford.edu
 galprop-cluster2.stanford.edu
 galprop-hv2.stanford.edu
 galprop-mirror.stanford.edu
+galprop-test.stanford.edu
 galprop-vhost-hv1.stanford.edu
 galprop-vhost.stanford.edu
 galprop.stanford.edu
@@ -132581,6 +132585,7 @@ id-winxd-lmr.stanford.edu
 id-winxd-meg.stanford.edu
 id-winxl-ay.stanford.edu
 id-woz-net.stanford.edu
+id.dev.heartwood.stanford.edu
 id.stanford.edu
 ida-c02nf3csfy11.stanford.edu
 ida-d25sg0mlgg7v.stanford.edu
@@ -258945,6 +258950,7 @@ sequoia-login-prod.iam.stanford.edu
 sequoia.purpleair.stanford.edu
 sequoia.stanford.edu
 sequoiaapps-dev.cl.stanford.edu
+sequoiaapps.cl.stanford.edu
 sequoiaint-dev.cl.stanford.edu
 sequoiaint-sit.cl.stanford.edu
 sequoiaint-uat.cl.stanford.edu
@@ -268294,6 +268300,7 @@ snake-eyes.stanford.edu
 snake.stanford.edu
 snanmac.stanford.edu
 snap-blacktower.stanford.edu
+snap-decision-models.stanford.edu
 snap-new.stanford.edu
 snap-sentiment.stanford.edu
 snap.sites.stanford.edu

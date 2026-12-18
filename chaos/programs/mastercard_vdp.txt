@@ -792,6 +792,7 @@ api.openbanking.mastercard.com.au
 api.openbanking.mastercard.com.br
 api.openfinance.mastercard.com
 api.perf.xbspins.xbs.mastercard.com
+api.pqc.jpmc.mptse.mastercard.com
 api.priceless.com
 api.pricelessspecials.nl
 api.processing.mastercard.com
@@ -2631,6 +2632,7 @@ easysavings.mastercard.com
 easysavingssb.mtf.pclo.mastercard.com
 easysavingssb.pclo.mastercard.com
 eazypay.gateway.mastercard.com
+ec.test.mastercard.com
 ecms.client.mastercard.com
 ecms.mastercard.com
 ecobank.gateway.mastercard.com

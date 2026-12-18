@@ -649,6 +649,7 @@ api-dev.odp.gov.sg
 api-digitalhub-uat.ipos.gov.sg
 api-digitalhub.ipos.gov.sg
 api-digitalport.mpa.gov.sg
+api-docs.cioapps.tech.gov.sg
 api-docs.postman.gov.sg
 api-docs.safeentry.gov.sg
 api-eks.techpass.gov.sg
@@ -1231,6 +1232,7 @@ api.prod2.idsem.seab.gov.sg
 api.prod3.idsem.seab.gov.sg
 api.prodlite.curator.gov.sg
 api.profamilyleave.msf.gov.sg
+api.prototype.stg.gobusiness.gov.sg
 api.qa.custom.web.gov.sg
 api.queue.singpass.gov.sg
 api.rabbitdeploy-uat.sandbox.gov.sg
@@ -3257,6 +3259,7 @@ cft2-stg.stg-v2.cft.stack.gov.sg
 cft2-stg.stg-v3.cft.stack.gov.sg
 cft2-stg.stg.cft.stack.gov.sg
 cft2-stg.v2.cft.stack.gov.sg
+cft2.dev.cft.stack.gov.sg
 cfti.plumber.gov.sg
 cgs.gov.sg
 chaichee.hdb.gov.sg
@@ -3388,6 +3391,7 @@ classify-api.classify.singpass.gov.sg
 classify-api.dev.classify.singpass.gov.sg
 classify-api.stg.classify.singpass.gov.sg
 claude-bridge-uat.teals.gov.sg
+clauselens.native.gov.sg
 clawfest.techfest.csc.gov.sg
 clc-edm.mnd.gov.sg
 clc-gov-sg.hostedon.isomer.gov.sg
@@ -3916,6 +3920,7 @@ cms.nea.staging.optical.gov.sg
 cms.neaorde.staging.optical.gov.sg
 cms.nhb-nlc.staging.optical.gov.sg
 cms.nhb.gov.sg
+cms.nhbc2.staging.optical.gov.sg
 cms.nhbcorp.staging.optical.gov.sg
 cms.nhbgames.app.optical.gov.sg
 cms.nhbgames.staging.optical.gov.sg
@@ -4289,6 +4294,7 @@ consent2.hpb.gov.sg
 console-openshift-console.apps.hub.aws.sbx.infra.singpass.tech.gov.sg
 console-sam-test.console.developer.tech.gov.sg
 console-uat.emergencyvideo.gov.sg
+console.adlc.gto.tech.gov.sg
 console.airbase.tech.gov.sg
 console.csg.tech.gov.sg
 console.deep.tech.gov.sg
@@ -6365,6 +6371,7 @@ eservices.gra.gov.sg
 eservices.iac.gov.sg
 eservices.ica.gov.sg
 eservices.imda.gov.sg
+eservices.intranet.sps.gov.sg
 eservices.ipos.gov.sg
 eservices.lc.mas.gov.sg
 eservices.life.gov.sg
@@ -11120,6 +11127,7 @@ newnrdo-uat.hpb.gov.sg
 news.gov.sg
 news.mda.gov.sg
 newsbank.com.libproxy.nlb.gov.sg
+newsletter.hack2027.gov.sg
 newsletter.nlb.gov.sg
 newstg-aceonline.mom.gov.sg
 newyork-consulate.mfa.gov.sg
@@ -11526,6 +11534,7 @@ omentraid.onemap.gov.sg
 omf.moh.gov.sg
 omni.gov.sg
 omnifin.payflow.gov.sg
+omnigent.adlc.gto.tech.gov.sg
 omp.api.intranet.mlaw.gov.sg
 omp.uat.api.intranet.mlaw.gov.sg
 oms-msf-gov-sg-e6a647.origin.paas.tech.gov.sg
@@ -14285,6 +14294,7 @@ sct.subcourts.gov.sg
 sdc-gov-sg.hostedon.isomer.gov.sg
 sdc.gov.sg
 sdconn.defence.gov.sg
+sdh-stg.api.intranet.bca.gov.sg
 sdh-uat.api.intranet.bca.gov.sg
 sdl.ssg.gov.sg
 sdl.wda.gov.sg
@@ -22212,6 +22222,7 @@ yapp.hack2025.gov.sg
 ycm.nyc.gov.sg
 yeet.ai.tech.gov.sg
 yellowribbon.gov.sg
+yessir.dx.gov.sg
 yhcms-sit.hpb.gov.sg
 yhcms-stg.hpb.gov.sg
 yhcms-trg.hpb.gov.sg

@@ -4385,6 +4385,8 @@ gd-llm-post-flagging.access.indeed.com
 gd-pdlc-mcp-gateway.ztna.indeed.tech
 gd-ppc-v2.access.indeed.com
 gd-ppc.access.indeed.com
+gd-retool.qa.indeed.tech
+gd-reviews-bulk.access.indeed.com
 gd-superset.indeed.tech
 gd-superset.qa.indeed.tech
 gd-total-comp-estimate-batch.access.indeed.com
@@ -4581,6 +4583,7 @@ gregor.cmhprod1.k8s.indeed.tech
 gregor.cmhprod3.k8s.indeed.tech
 gregor.cmhstage.k8s.indeed.tech
 gregor.stage.k8s.indeed.tech
+gro-beta-portal.mcp.access.indeed.com
 gro-portal.mcp.access.indeed.com
 groupster.cmhprod3.k8s.indeed.tech
 groupster2.cmhprod3.k8s.indeed.tech

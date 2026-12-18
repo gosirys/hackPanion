@@ -33447,6 +33447,7 @@ api.beta.us-west-2.panel.amazon.com
 api.betacentral.compass.amazon.com
 api.bps.compass.amazon.com
 api.business.amazon.com
+api.buywithamazon.amazon.in
 api.buywithprime.amazon.com
 api.ca-central-1.quicksight.aws.amazon.com
 api.cell1.beta.us-east-1.opsconsole.rds.amazon.com
@@ -38771,6 +38772,9 @@ benefits-integ.amazon.com
 benefits-nexus.amazon.com
 benefits.amazon.com
 benefits.prod.amazon.com
+bengaljb.beta.apps.mcp.music.amazon.com
+bengaljb.beta.mcp.music.amazon.com
+bengaljb.beta.portkey.mcp.music.amazon.com
 bentobox-beta.integ.amazon.com
 bentobox.corp.amazon.com
 ber3-portal.amazon.com
@@ -61853,6 +61857,7 @@ ktr-utilities.amazon.com
 ktvngmonaxah5fq9.07th-songen.jobs.amazon.in
 ktw.amazon.com
 ktw1-portal.amazon.com
+kuato-za.amazon.co.uk
 kuato.amazon.cn
 kuato.amazon.co.jp
 kuato.amazon.co.uk
@@ -70007,6 +70012,7 @@ origin-jp-pre-prod.amazon.com
 origin-jwo.amazon.com
 origin-kindle-guru.amazon.com
 origin-kindlescribe.amazon.com
+origin-kuato-za.amazon.co.uk
 origin-kyc-eu.amazon.com
 origin-layla.amazon.com
 origin-leer.amazon.com.mx
@@ -77177,6 +77183,7 @@ s3grafana-prod-pdt.aka.amazon.com
 s3grafana-prod.bjs.amazon.com
 s3grafana-prod.corp.amazon.com
 s3grafana-prod.pdt.amazon.com
+s3greeni.corp.amazon.com
 s3master-api-iad.amazon.com
 s3master-cell-1-cramps.iad.proxy.amazon.com
 s3master-cramps.iad.proxy.amazon.com
@@ -78449,6 +78456,7 @@ sedt-cn.amazon.com
 sedt-cn.integ.amazon.com
 sedt-eu.amazon.com
 sedt-eu.integ.amazon.com
+sedt-fe.amazon.com
 sedt-fe.integ.amazon.com
 sedt.amazon.com
 sedt.integ.amazon.com
@@ -82527,7 +82535,9 @@ ssh.prod-yul.amazon.com
 sshaps-alpha-internal.pdx.amazon.com
 sshaps-alpha.pdx.amazon.com
 sshaps-gamma-internal-pdx.pdx.proxy.amazon.com
+sshaps-gamma-internal.iad.amazon.com
 sshaps-gamma-internal.pdx.amazon.com
+sshaps-gamma.iad.amazon.com
 sshaps-gamma.pdx.amazon.com
 ssl-config-cert.amazon.com
 ssl-images.amazon.cn

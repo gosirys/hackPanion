@@ -534,6 +534,7 @@ bm.dev.edf.bentley.com
 bmapi.dev.edf.bentley.com
 bmb-pw-tmp-ws.bentley.com
 bmb-pw-tmp.bentley.com
+bmb-pw-ws.bentley.com
 bmb-pw.bentley.com
 bmrc-pw-ws.bentley.com
 bmrc-pw.bentley.com
@@ -1954,6 +1955,7 @@ dev-bemlops-grafana-eus.bentley.com
 dev-bentleyapim-mapi.bentley.com
 dev-bentleyblueprintportal.bentley.com
 dev-bic-architecture.bentley.com
+dev-bicpoc.bentley.com
 dev-bimreviewshare-staging.bentley.com
 dev-bimreviewshare.bentley.com
 dev-bitp-staging.bentley.com
@@ -5842,6 +5844,8 @@ pr-1073-dev-api-eus.bentley.com
 pr-1075-dev-api-eus.bentley.com
 pr-1078-dev-api-eus.bentley.com
 pr-1081-dev-api-eus.bentley.com
+pr-1084-dev-api-eus.bentley.com
+pr-1086-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
