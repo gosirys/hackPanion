@@ -161,10 +161,12 @@ airflow.sales-analytics.staging.corp.mongodb.com
 airflow3-dev-akankshim-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-krt.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-lynne-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-ng.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-pinaak.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-samyak.datawarehouse.staging.corp.mongodb.com
+airflow3-dev-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-shivom.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-subhrak-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-subhro-airflow3.analytics.staging.corp.mongodb.com
@@ -184,6 +186,7 @@ albert.rsc.staging.corp.mongodb.com
 alberttest.skunkworks.staging.corp.mongodb.com
 alertmanager-dev.corp.mongodb.com
 alertmanager-healthcheck.corp.mongodb.com
+alertmanager-healthcheck.staging.corp.mongodb.com
 alertmanager-internal.corp.mongodb.com
 alertmanager-meta.corp.mongodb.com
 alertmanager-mgmt.corp.mongodb.com
@@ -210,6 +213,7 @@ alertmanager-notifier.cloud.mongodb.com
 alertmanager-qa.corp.mongodb.com
 alertmanager.corp.mongodb.com
 alertmanager.devprod-infra.prod.corp.mongodb.com
+alertmanager.staging.corp.mongodb.com
 alexandria.ts-amer.prod.corp.mongodb.com
 alexandria.ts-amer.staging.corp.mongodb.com
 alfred.competitive.staging.corp.mongodb.com
@@ -1888,6 +1892,7 @@ factory-simulator-mes.industrysolutions.prod.corp.mongodb.com
 factory-simulator-mes.industrysolutions.staging.corp.mongodb.com
 factory-simulator.industrysolutions.prod.corp.mongodb.com
 factory-simulator.industrysolutions.staging.corp.mongodb.com
+factory.reproducer-factory.prod.corp.mongodb.com
 falcon-mcp.gso-detection-engineering.staging.corp.mongodb.com
 faxian.mongodb.com
 fcs.cloud-security.staging.corp.mongodb.com
@@ -1897,6 +1902,10 @@ feedback-testing.mongodb.com
 feedback.mongodb.com
 ferry.dataplatform.prod.corp.mongodb.com
 ferry.dataplatform.staging.corp.mongodb.com
+field-notes-pr-25.abx.staging.corp.mongodb.com
+field-notes-pr-28.abx.staging.corp.mongodb.com
+field-notes-pr-60.abx.staging.corp.mongodb.com
+field-notes-pr-61.abx.staging.corp.mongodb.com
 field-notes.abx.prod.corp.mongodb.com
 field-notes.abx.staging.corp.mongodb.com
 fieldaihelp.sa.staging.corp.mongodb.com
@@ -2035,13 +2044,16 @@ godoc.corp.mongodb.com
 gpt.rsc.prod.corp.mongodb.com
 gpt.rsc.staging.corp.mongodb.com
 grafana-api.helix.corp.mongodb.com
+grafana-api.staging.corp.mongodb.com
 grafana-healthcheck.corp.mongodb.com
+grafana-healthcheck.staging.corp.mongodb.com
 grafana-staging-api.helix.corp.mongodb.com
 grafana-staging.helix.corp.mongodb.com
 grafana.corp.mongodb.com
 grafana.devprod-infra.prod.corp.mongodb.com
 grafana.helix.corp.mongodb.com
 grafana.prod.corp.mongodb.com
+grafana.staging.corp.mongodb.com
 grc.prod.corp.mongodb.com
 grc.staging.corp.mongodb.com
 greenhouse-anonymizer.corps.prod.corp.mongodb.com
@@ -2353,6 +2365,7 @@ iteng-officeips.officeit.prod.corp.mongodb.com
 iteng-officeips.officeit.staging.corp.mongodb.com
 jaeger-collector.corp.mongodb.com
 jaeger.corp.mongodb.com
+jaeger.staging.corp.mongodb.com
 jarvis-preprod.dsplatform.prod.corp.mongodb.com
 jarvis.dsplatform.prod.corp.mongodb.com
 jarvis.dsplatform.staging.corp.mongodb.com
@@ -5883,6 +5896,7 @@ mars-e2e-26768.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26769.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26770.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26771.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26773.dataplatform-dev.staging.corp.mongodb.com
 mars.dataplatform.prod.corp.mongodb.com
 mars.dataplatform.staging.corp.mongodb.com
 mars.prod.corp.mongodb.com
@@ -6524,6 +6538,7 @@ pulse-it.corps.staging.corp.mongodb.com
 pulse.corps.prod.corp.mongodb.com
 pulse.corps.staging.corp.mongodb.com
 purple.mongodb.com
+pushgateway.prod.corp.mongodb.com
 pushgateway.staging.corp.mongodb.com
 pv-156257-20260324-155637.dispatch.staging.corp.mongodb.com
 pv-156257-20260324-163500.dispatch.staging.corp.mongodb.com
@@ -6733,6 +6748,7 @@ sa-blueprint-continuous-authorization.sa-demo.staging.corp.mongodb.com
 sa-blueprint-marketing-personalization.sa-demo.staging.corp.mongodb.com
 sa-blueprint-mdm-backend.sa-demo.staging.corp.mongodb.com
 sa-blueprint-mdm.sa-demo.staging.corp.mongodb.com
+sa-blueprint-notification-service.sa-demo.staging.corp.mongodb.com
 sa-blueprint-rule-configurator.sa-demo.staging.corp.mongodb.com
 sa-consumption.sa.staging.corp.mongodb.com
 sa-demo.prod.corp.mongodb.com
@@ -6882,6 +6898,7 @@ senseipython.sa-demo.staging.corp.mongodb.com
 server-dsi.prod.corp.mongodb.com
 server-dsi.staging.corp.mongodb.com
 server-release.prod.corp.mongodb.com
+server-release.server-release.staging.corp.mongodb.com
 server-tig.prod.corp.mongodb.com
 server-tig.staging.corp.mongodb.com
 server-triage-bf-test-dashboard.server-triage.prod.corp.mongodb.com
@@ -8070,6 +8087,7 @@ wonka.corp.mongodb.com
 wordpress.mongodb.com
 workflow-scanner.infosec.prod.corp.mongodb.com
 workflow-scanner.infosec.staging.corp.mongodb.com
+workflows.staging.corp.mongodb.com
 workload-health.corp.mongodb.com
 workshops.deet.prod.corp.mongodb.com
 workshops.deet.staging.corp.mongodb.com
@@ -8262,4 +8280,5 @@ zeus-app-qed.cloud-ops.staging.corp.mongodb.com
 zeus-app-workflows-testing.cloud-ops.staging.corp.mongodb.com
 zeus.corp.mongodb.com
 zeus.staging.corp.mongodb.com
+zoom-drive-archive.enterprise-arch.prod.corp.mongodb.com
 zoom-drive-archive.enterprise-arch.staging.corp.mongodb.com

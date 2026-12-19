@@ -23039,6 +23039,12 @@ gsp8-ls-nk11.apple.com
 gsp8-ls-nwk.apple.com
 gsp8-ls-st1.apple.com
 gsp8-ssl.apple.com
+gsp80-2-ms11.ls.apple.com
+gsp80-2-pb-ms11.ls.apple.com
+gsp80-2-pb-pv50.ls.apple.com
+gsp80-2-pd-st14.ls.apple.com
+gsp80-2-pv50.ls.apple.com
+gsp80-2-st14.ls.apple.com
 gsp80-d-ms11-mkcn.ls.apple.com
 gsp80-d-ms11.ls.apple.com
 gsp80-d-pv50-mkcn.ls.apple.com
@@ -65545,6 +65551,8 @@ sdg-gateway-stibo-prod.apple.com
 sdg-gateway-stibo-stage.awusw2.sbz.apple.com
 sdg-gateway-stibo-test.apple.com
 sdg-vendor-stg.awusw2.spbz.apple.com
+sdk-x-prod.awusw2.spbz.apple.com
+sdk-x-prod.serin.ops.apple.com
 sdkintg-iad.apple.com
 sdkintgiad.apple.com
 sds-mobile.apple.com

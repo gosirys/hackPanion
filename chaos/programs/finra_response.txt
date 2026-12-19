@@ -265,6 +265,8 @@ api.cam.qa.finra.org
 api.ct.finra.org
 api.dev.finra.org
 api.dr.finra.org
+api.elections.dev.finra.org
+api.elections.qa.finra.org
 api.ffp.cam.dev.finra.org
 api.ffp.cam.finra.org
 api.ffp.cam.qa.finra.org

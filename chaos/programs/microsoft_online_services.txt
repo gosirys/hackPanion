@@ -38380,6 +38380,7 @@ api.cfx.microsoft.com
 api.challenge.cfp.microsoft.com
 api.choice.live.com
 api.choice.microsoft.com
+api.chronos.research.microsoft.com
 api.ci-corp.ads.microsoft.com
 api.ci.ads.microsoft.com
 api.cisograph.microsoft.com
@@ -39351,6 +39352,7 @@ apis-admin.nam.titles.prod.mos.microsoft.com
 apis-admin.nam.titles.sdf.mos.microsoft.com
 apis-admin.nam.titles.test.mos.microsoft.com
 apis-admin.nam.titles.testtse.mos.microsoft.com
+apis-authoring.nam.titles.sdf.mos.microsoft.com
 apis-authoring.nam.titles.testtse.mos.microsoft.com
 apis-catalog.apac.titles.prod.mos.microsoft.com
 apis-catalog.eur.titles.prod.mos.microsoft.com
@@ -40357,6 +40359,7 @@ aps-pbirs.corp.microsoft.com
 aps-portal.corp.microsoft.com
 aps-sec.windowsautopilot.microsoft.com
 aps-stg.globalsecureaccess.microsoft.com
+aps-test.itx.microsoft.com
 aps.globalsecureaccess-dev.entra.microsoft.com
 aps.globalsecureaccess.entra.microsoft.com
 aps.globalsecureaccess.microsoft.com
@@ -120091,6 +120094,7 @@ backups.sharepoint.com
 backupserver.flighting.cp.microsoft.com
 backupserver.sharepoint.com
 backupshieldsa.sharepoint.com
+backupvalidationservices.microsoft.com
 backyard.sharepoint.com
 backyardoasis.spaces.live.com
 bacsew.sharepoint.com
@@ -143597,6 +143601,7 @@ chroniclehighered.sharepoint.com
 chronicleuat.ws.microsoft.com
 chroniques-de-rhumraisin.spaces.live.com
 chroniques-mexicaines.spaces.live.com
+chronos.research.microsoft.com
 chronos.sharepoint.com
 chronoscribe.sharepoint.com
 chronossupport.microsoft.com
@@ -186254,6 +186259,7 @@ cockermouthmrt.sharepoint.com
 cockpitbridge.glbdns2.microsoft.com
 cockpitbridgech1.glbdns2.microsoft.com
 cockpitbridgehk2.glbdns2.microsoft.com
+cockpitmcp.microsoft.com
 cockydaponte.spaces.live.com
 coco.coffee.live.com
 cocoa.sharepoint.com
@@ -200509,6 +200515,9 @@ dcureports.redmond.corp.microsoft.com
 dcv2policysecretsencryption.manage-dogfood.microsoft.com
 dcv2policysecretsencryption.manage-selfhost.microsoft.com
 dcvitals-test.microsoft.com
+dcvitals.microsoft.com
+dcw-dev.microsoft.com
+dcw-staging.microsoft.com
 dcw.microsoft.com
 dcwa.cosmos.lync.com
 dcwagenevamonitoring.prod.lync.com
@@ -228338,6 +228347,10 @@ foundgates.sharepoint.com
 foundplacescom-my.sharepoint.com
 foundplacescom.sharepoint.com
 foundry-agent.sfrp-test.microsoft.com
+foundry-cache-plc.scanner-stg.microsoft.com
+foundry-cache-sec.scanner-stg.microsoft.com
+foundry-cache-wcus.scanner-stg.microsoft.com
+foundry-cache-wus2.scanner-stg.microsoft.com
 foundry.int.yammer.com
 foundry99.microsoft.com
 foundrylaunchpad-sdf.microsoft.com
@@ -271754,6 +271767,7 @@ leetalakaan109.network.microsoft.com
 leetalakaan110.network.microsoft.com
 leetalakaan111.network.microsoft.com
 leetalakaan112.network.microsoft.com
+leetalakaan113.network.microsoft.com
 leetalakaan501.network.microsoft.com
 leetalakaan502.network.microsoft.com
 leetalakaan5l1.network.microsoft.com
@@ -275637,6 +275651,7 @@ lobster-galley.motehub.microsoft.com
 lobster-issue-sonar.motehub.microsoft.com
 lobster-living-architecture.motehub.microsoft.com
 lobster-newsroom.motehub.microsoft.com
+lobster-onboarding-funnel.motehub.microsoft.com
 lobster-passplay.motehub.microsoft.com
 lobster-pipeline-compass.motehub.microsoft.com
 lobster-product-pulse.motehub.microsoft.com
@@ -275644,6 +275659,7 @@ lobster-promise-tracker.motehub.microsoft.com
 lobster-review-radar.motehub.microsoft.com
 lobster-software-factory.motehub.microsoft.com
 lobster-splice.motehub.microsoft.com
+lobster-tenants.motehub.microsoft.com
 lobster-triage.motehub.microsoft.com
 lobster.motehub.microsoft.com
 loc.cmspreview.wpswebx.glbdns2.microsoft.com
@@ -303215,6 +303231,7 @@ musred042an209.network.microsoft.com
 musred042an210.network.microsoft.com
 musred042an211.network.microsoft.com
 musred042an212.network.microsoft.com
+musred042an213.network.microsoft.com
 musred042an5aa.network.microsoft.com
 musred042an5ab.network.microsoft.com
 musred042an7aa.network.microsoft.com
@@ -333489,6 +333506,7 @@ prd.bmc.teams.microsoft.com
 prd.cascadeauth.microsoft.com
 prd.cisograph.microsoft.com
 prd.enablon.ehs.microsoft.com
+prd.fam.microsoft.com
 prd.geneva.keyvault.cashmanagement.microsoft.com
 prd.ivr.cos.mediapaas.infra.teams.microsoft.com
 prd.ivr.mediapaas.infra.teams.microsoft.com
@@ -348254,6 +348272,7 @@ rmanpomrf-my.sharepoint.com
 rmappcert.smltenant.microsoft.com
 rmarkeyny.sharepoint.com
 rmarmstrong.sharepoint.com
+rmb.a4opacketcore.microsoft.com
 rmb.corp.microsoft.com
 rmbb116-ddi-hpv-02.rmb.corp.microsoft.com
 rmbb36-ddi-hpv-01.rmb.corp.microsoft.com
@@ -373020,6 +373039,7 @@ staging.tts-frontend.speech.microsoft.com
 staging.uksouth.api.medeina-stg.defender.microsoft.com
 staging.usp.microsoft.com
 staging.usw3.api.medeina-stg.defender.microsoft.com
+staging.validationservices.microsoft.com
 staging.viewer.messaging.microsoft.com
 staging.westus.api.medeina-stg.defender.microsoft.com
 staging.westus3.api.medeina-stg.defender.microsoft.com
@@ -375015,6 +375035,7 @@ store.skydrive.live.com
 store.token.cp.microsoft.com
 store2.sharepoint.com
 store41-134-6-35-36.microsoft.com
+storeapi-int.microsoft.com
 storeapi.microsoft.com
 storecapital.sharepoint.com
 storecart-int.microsoft.com
@@ -411862,6 +411883,7 @@ wismabahasabipa-my.sharepoint.com
 wismabahasabipa.sharepoint.com
 wismerwoodworks.sharepoint.com
 wisp-client.npe.leapi.lens.microsoft.com
+wisp.sandbox.npe.leapi.lens.microsoft.com
 wisps-public.sharepoint.com
 wisps.sharepoint.com
 wispug-web.sharepoint.com

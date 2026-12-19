@@ -731,6 +731,7 @@ admin.dt-three-tier-12140004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.dt-three-tier-12150004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.dt-three-tier-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.dt-three-tier-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+admin.dt-three-tier-12180004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 admin.europol.europa.eu
 admin.event-works.europa.eu
 admin.ew.scic.tech.ec.europa.eu
@@ -1115,6 +1116,7 @@ api.dt-backend-only-12120005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-backend-only-12130004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-backend-only-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-backend-only-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+api.dt-backend-only-12180004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-09241548.mds.tech.ec.europa.eu
 api.dt-three-tier-09250916.mds.tech.ec.europa.eu
 api.dt-three-tier-09260104.mds.tech.ec.europa.eu
@@ -1150,6 +1152,7 @@ api.dt-three-tier-12140004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-12150004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.dt-three-tier-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+api.dt-three-tier-12180004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 api.eba.europa.eu
 api.ecb.europa.eu
 api.een.ec.europa.eu
@@ -1202,6 +1205,8 @@ api.lt-12161614-alb.mds.tech.ec.europa.eu
 api.lt-12161614.mds.tech.ec.europa.eu
 api.lt-12171046-alb.mds.tech.ec.europa.eu
 api.lt-12171046.mds.tech.ec.europa.eu
+api.lt-12180005-alb.mds.tech.ec.europa.eu
+api.lt-12180005.mds.tech.ec.europa.eu
 api.mediaingest.europarl.europa.eu
 api.mediaingestpp.europarl.europa.eu
 api.mfa-reset.test.azure.landing-zone.webcloud.ec.europa.eu
@@ -1586,6 +1591,7 @@ asuid.union-registry-data.ec.europa.eu
 asy.echa.europa.eu
 async.publications.europa.eu
 at.api.preprod.cra-srp-pp.enisa.europa.eu
+at.api.uat-2.cra-srp-pp.enisa.europa.eu
 at.ec.europa.eu
 at.osha.europa.eu
 at.preprod.cra-srp-pp.enisa.europa.eu
@@ -2061,6 +2067,7 @@ be-fiu-demo.europol.europa.eu
 be-fiu-training.europol.europa.eu
 be-tct.biodiversity.europa.eu
 be.api.preprod.cra-srp-pp.enisa.europa.eu
+be.api.uat-2.cra-srp-pp.enisa.europa.eu
 be.fiu-demo.europol.europa.eu
 be.fiu-training.europol.europa.eu
 be.preprod.cra-srp-pp.enisa.europa.eu
@@ -2125,6 +2132,7 @@ better-training-for-safer-food.ec.europa.eu
 betz.sysdig.tech.ec.europa.eu
 bg-fiu-training.europol.europa.eu
 bg.api.preprod.cra-srp-pp.enisa.europa.eu
+bg.api.uat-2.cra-srp-pp.enisa.europa.eu
 bg.audio.europarl.europa.eu
 bg.fiu-training.europol.europa.eu
 bg.preprod.cra-srp-pp.enisa.europa.eu
@@ -2267,6 +2275,7 @@ c-1b1c94361783.mds.tech.ec.europa.eu
 c-1bf474105b6e.mds.tech.ec.europa.eu
 c-2023ef1729d0.mds.tech.ec.europa.eu
 c-20a8432454dc.mds.tech.ec.europa.eu
+c-27b7dbdda8bf.mds.tech.ec.europa.eu
 c-291b8cb449b8.mds.tech.ec.europa.eu
 c-2a1ca5be03df.mds.tech.ec.europa.eu
 c-2df093d0f73e.mds.tech.ec.europa.eu
@@ -2274,7 +2283,9 @@ c-34e84fcab963.mds.tech.ec.europa.eu
 c-35fc94dda443.mds.tech.ec.europa.eu
 c-387767833a80.mds.tech.ec.europa.eu
 c-393a49e0547c.mds.tech.ec.europa.eu
+c-3cecb2b9e714.mds.tech.ec.europa.eu
 c-3fa16ac2fa12.mds.tech.ec.europa.eu
+c-409169d7a2e2.mds.tech.ec.europa.eu
 c-421783a82fe2.mds.tech.ec.europa.eu
 c-4550e4a34326.mds.tech.ec.europa.eu
 c-45e57bd7d155.mds.tech.ec.europa.eu
@@ -2289,24 +2300,31 @@ c-5389de60cd95.mds.tech.ec.europa.eu
 c-5802d3a72821.mds.tech.ec.europa.eu
 c-5803ce2ec881.mds.tech.ec.europa.eu
 c-5c7f5ec1d392.mds.tech.ec.europa.eu
+c-5e1aa922fd23.mds.tech.ec.europa.eu
+c-5ec1061e753f.mds.tech.ec.europa.eu
+c-5f8154564fc6.mds.tech.ec.europa.eu
 c-62aa0eadd5df.mds.tech.ec.europa.eu
 c-68361280e254.mds.tech.ec.europa.eu
 c-6969e24f7a69.mds.tech.ec.europa.eu
 c-6bc2d42bbd8d.mds.tech.ec.europa.eu
+c-6d952d48e190.mds.tech.ec.europa.eu
 c-6f80e14636ca.mds.tech.ec.europa.eu
 c-733eaee12232.mds.tech.ec.europa.eu
 c-737e70ebb483.mds.tech.ec.europa.eu
 c-74980edd7862.mds.tech.ec.europa.eu
 c-794f2a2f536e.mds.tech.ec.europa.eu
+c-7e40d725d2f4.mds.tech.ec.europa.eu
 c-80450c0e92a7.mds.tech.ec.europa.eu
 c-80ef2dc9ee2c.mds.tech.ec.europa.eu
 c-81205df17dac.mds.tech.ec.europa.eu
 c-8202bffa6829.mds.tech.ec.europa.eu
 c-821b8609140c.mds.tech.ec.europa.eu
 c-833406ed3940.mds.tech.ec.europa.eu
+c-857638a5ca6c.mds.tech.ec.europa.eu
 c-8958d037f431.mds.tech.ec.europa.eu
 c-8e420a2e004b.mds.tech.ec.europa.eu
 c-8fc57e94deca.mds.tech.ec.europa.eu
+c-91ec34a3f1d0.mds.tech.ec.europa.eu
 c-961aedbf50ea.mds.tech.ec.europa.eu
 c-964737ee4d20.mds.tech.ec.europa.eu
 c-9766ccd28a8a.mds.tech.ec.europa.eu
@@ -2356,6 +2374,7 @@ c-ece787963db4.mds.tech.ec.europa.eu
 c-ef64daf47bfc.mds.tech.ec.europa.eu
 c-f5548785c9b4.mds.tech.ec.europa.eu
 c-f7de660d96aa.mds.tech.ec.europa.eu
+c-fb07f47fc2ca.mds.tech.ec.europa.eu
 c3m.jrc.ec.europa.eu
 c4.pages.sdlc.webcloud.ec.europa.eu
 c4hou.dke.tech.ec.europa.eu
@@ -2503,6 +2522,7 @@ cdn.dt-lb-base-12140734.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 cdn.dt-lb-base-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 cdn.dt-lb-base-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 cdn.dt-lb-base-12171317.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+cdn.dt-lb-base-12180005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 cdn.ecdc.europa.eu
 cdn.euipo.europa.eu
 cdn.irish-presidency.consilium.europa.eu
@@ -3690,6 +3710,7 @@ cws.eea.europa.eu
 cwsgateway.eea.europa.eu
 cy-fiu-training.europol.europa.eu
 cy.api.preprod.cra-srp-pp.enisa.europa.eu
+cy.api.uat-2.cra-srp-pp.enisa.europa.eu
 cy.fiu-training.europol.europa.eu
 cy.preprod.cra-srp-pp.enisa.europa.eu
 cybersecurity-atlas.ec.europa.eu
@@ -3699,6 +3720,7 @@ cyclone.enisa.europa.eu
 cyclonepp.enisa.europa.eu
 cyprus.representation.ec.europa.eu
 cz.api.preprod.cra-srp-pp.enisa.europa.eu
+cz.api.uat-2.cra-srp-pp.enisa.europa.eu
 cz.osha.europa.eu
 cz.preprod.cra-srp-pp.enisa.europa.eu
 czech-presidency.dev.consilium.europa.eu
@@ -3877,6 +3899,7 @@ ddsdq.mds.tech.ec.europa.eu
 de-fiu-training.europol.europa.eu
 de-mw-eulogin.tech.ec.europa.eu
 de.api.preprod.cra-srp-pp.enisa.europa.eu
+de.api.uat-2.cra-srp-pp.enisa.europa.eu
 de.audio.europarl.europa.eu
 de.fiu-training.europol.europa.eu
 de.osha.europa.eu
@@ -4605,6 +4628,7 @@ dgdigitmds-integratio-ew1-614534.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-630d73.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-639ff3.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-63a4f0.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-65c982.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-69b58b.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-6adb26.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-6f4c7f.mds.tech.ec.europa.eu
@@ -4612,6 +4636,7 @@ dgdigitmds-integratio-ew1-721cf2.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-73a38e.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-758d69.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-760175.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-7767af.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-77789f.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-778a60.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-7aac4c.mds.tech.ec.europa.eu
@@ -4623,6 +4648,7 @@ dgdigitmds-integratio-ew1-869f41.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-876fe7.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-8a0770.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-8e581b.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-91a02c.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-925a87.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-9312f2.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-93dd67.mds.tech.ec.europa.eu
@@ -4641,6 +4667,7 @@ dgdigitmds-integratio-ew1-afc7bf.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b0fad4.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b22800.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b4d661.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-b5fd5d.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b88b96.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-b8fbf5.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-bb196e.mds.tech.ec.europa.eu
@@ -4664,6 +4691,7 @@ dgdigitmds-integratio-ew1-de67b3.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-e76e25.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-e9ea93.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-ea0748.mds.tech.ec.europa.eu
+dgdigitmds-integratio-ew1-eaeeb2.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-ed1348.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-efa2e0.mds.tech.ec.europa.eu
 dgdigitmds-integratio-ew1-f15a78.mds.tech.ec.europa.eu
@@ -4704,6 +4732,8 @@ dgdigitmds-labroni2-ew1-de-e33c5.mds.tech.ec.europa.eu
 dgdigitmds-labroni2-ew1-or-77a3d.mds.tech.ec.europa.eu
 dgdigitmds-labroni2-ew1-or-83998.mds.tech.ec.europa.eu
 dgdigitmds-labroni2-ew1-qa-86998.mds.tech.ec.europa.eu
+dgdigitmds-labroni4-ew1-de-629b1.mds.tech.ec.europa.eu
+dgdigitmds-labroni4-ew1-de-676e2.mds.tech.ec.europa.eu
 dgdigitmds-labroni4-ew1-de-7b68a.mds.tech.ec.europa.eu
 dgdigitmds-labroni4-ew1-or-c1b0f.mds.tech.ec.europa.eu
 dgdigitmds-labronifat-ew1-0be487.mds.tech.ec.europa.eu
@@ -5149,6 +5179,7 @@ dissemination-apis.echa.europa.eu
 dissemination.echa.europa.eu
 distro.berec.europa.eu
 dk.api.preprod.cra-srp-pp.enisa.europa.eu
+dk.api.uat-2.cra-srp-pp.enisa.europa.eu
 dk.preprod.cra-srp-pp.enisa.europa.eu
 dke.ela.europa.eu
 dkeacc.slb.ec.europa.eu
@@ -5410,6 +5441,7 @@ dt-access-12142235.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-access-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-access-12180005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-09051006.mds.tech.ec.europa.eu
 dt-backend-only-09070104.mds.tech.ec.europa.eu
 dt-backend-only-09071010.mds.tech.ec.europa.eu
@@ -5484,6 +5516,7 @@ dt-backend-only-12130004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-12140004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-backend-only-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-backend-only-12180004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12020723.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12061819.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12070005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
@@ -5495,9 +5528,11 @@ dt-lb-base-12140734.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-lb-base-12171317.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-lb-base-12180005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-node-12151546.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-node-12170005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-node-12171317.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-node-12180005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-09051006.mds.tech.ec.europa.eu
 dt-static-only-09051146.mds.tech.ec.europa.eu
 dt-static-only-09051553.mds.tech.ec.europa.eu
@@ -5586,6 +5621,7 @@ dt-static-only-12141615.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-12150004.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-12170004.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-static-only-12171316.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-static-only-12180004.qa.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-09051006.mds.tech.ec.europa.eu
 dt-three-tier-09070104.mds.tech.ec.europa.eu
 dt-three-tier-09070727.mds.tech.ec.europa.eu
@@ -5665,6 +5701,7 @@ dt-three-tier-12140004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-12150004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-12170004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dt-three-tier-12171316.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+dt-three-tier-12180004.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 dtc.jrc.ec.europa.eu
 dteb.eda.europa.eu
 dtraining.easo.europa.eu
@@ -6049,6 +6086,7 @@ ee-devops-pr-296.dev.oots.tech.ec.europa.eu
 ee-devops-pr-297.dev.oots.tech.ec.europa.eu
 ee-devops-pr-298.dev.oots.tech.ec.europa.eu
 ee.api.preprod.cra-srp-pp.enisa.europa.eu
+ee.api.uat-2.cra-srp-pp.enisa.europa.eu
 ee.cs.acc.oots.tech.ec.europa.eu
 ee.cs.audit-azr-de.audit.oots.tech.ec.europa.eu
 ee.cs.audit.oots.tech.ec.europa.eu
@@ -6677,6 +6715,7 @@ es-fiu-training.europol.europa.eu
 es-w08-stwv1.f4e.europa.eu
 es-xce-unav1.f4e.europa.eu
 es.api.preprod.cra-srp-pp.enisa.europa.eu
+es.api.uat-2.cra-srp-pp.enisa.europa.eu
 es.audio.europarl.europa.eu
 es.cordis.europa.eu
 es.devel2cph.eea.europa.eu
@@ -7672,6 +7711,7 @@ fgas-licensing.ec.europa.eu
 fi-fiu-demo.europol.europa.eu
 fi-fiu-training.europol.europa.eu
 fi.api.preprod.cra-srp-pp.enisa.europa.eu
+fi.api.uat-2.cra-srp-pp.enisa.europa.eu
 fi.audio.europarl.europa.eu
 fi.fiu-demo.europol.europa.eu
 fi.fiu-training.europol.europa.eu
@@ -7798,6 +7838,7 @@ fpi.ec.europa.eu
 fr-fiu-demo.europol.europa.eu
 fr-fiu-training.europol.europa.eu
 fr.api.preprod.cra-srp-pp.enisa.europa.eu
+fr.api.uat-2.cra-srp-pp.enisa.europa.eu
 fr.audio.europarl.europa.eu
 fr.butiloopol.europa.eu
 fr.fiu-demo.europol.europa.eu
@@ -8091,6 +8132,7 @@ gptlab-test3.devel4cph.eea.europa.eu
 gptlab-test4.devel4cph.eea.europa.eu
 gptlab.devel4cph.eea.europa.eu
 gr.api.preprod.cra-srp-pp.enisa.europa.eu
+gr.api.uat-2.cra-srp-pp.enisa.europa.eu
 gr.osha.europa.eu
 gr.preprod.cra-srp-pp.enisa.europa.eu
 gr.test-cra-srp.enisa.europa.eu
@@ -8590,6 +8632,7 @@ housing.ec.europa.eu
 hpb.talk.edpb.europa.eu
 hq.frontex.europa.eu
 hr.api.preprod.cra-srp-pp.enisa.europa.eu
+hr.api.uat-2.cra-srp-pp.enisa.europa.eu
 hr.audio.europarl.europa.eu
 hr.preprod.cra-srp-pp.enisa.europa.eu
 hrds-dev.test.azure.landing-zone.webcloud.ec.europa.eu
@@ -8601,6 +8644,7 @@ hsm.f4e.europa.eu
 httpbin.dke.tech.ec.europa.eu
 httpbin.eudr.webcloud.ec.europa.eu
 hu.api.preprod.cra-srp-pp.enisa.europa.eu
+hu.api.uat-2.cra-srp-pp.enisa.europa.eu
 hu.audio.europarl.europa.eu
 hu.osha.europa.eu
 hu.preprod.cra-srp-pp.enisa.europa.eu
@@ -8721,6 +8765,7 @@ ids.euasa.euaa.europa.eu
 ids.satcen.europa.eu
 idstore.myworkplace.services.ec.europa.eu
 ie.api.preprod.cra-srp-pp.enisa.europa.eu
+ie.api.uat-2.cra-srp-pp.enisa.europa.eu
 ie.europol.europa.eu
 ie.jrc.ec.europa.eu
 ie.preprod.cra-srp-pp.enisa.europa.eu
@@ -9091,6 +9136,7 @@ it-fiu-training.europol.europa.eu
 it-msn.eoe.eea.europa.eu
 it.acceptance.eeas.europa.eu
 it.api.preprod.cra-srp-pp.enisa.europa.eu
+it.api.uat-2.cra-srp-pp.enisa.europa.eu
 it.appf.europa.eu
 it.audio.europarl.europa.eu
 it.cbe.europa.eu
@@ -9416,6 +9462,8 @@ lab.eusc.europa.eu
 lab.oami.europa.eu
 lab.oots.tech.ec.europa.eu
 labcapsandbox.ecdc.europa.eu
+labroni-idp1654-3t.mds.tech.ec.europa.eu
+labroni-idp1654-nb.mds.tech.ec.europa.eu
 labtest.ema.europa.eu
 lakekeeper.b1.dev.ecdp.tech.ec.europa.eu
 lakekeeper.pil.sov.ecdp.tech.ec.europa.eu
@@ -9449,6 +9497,7 @@ lb.dt-access-12140734.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb.dt-access-12140738.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb.dt-access-12142235.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb.dt-access-12150005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
+lb.dt-access-12180005.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lb11162231.dev.labroni1.digitmdsc.mds.tech.ec.europa.eu
 lbswitch-poc.dev.labroni1.dgdigitmdsc.mds.tech.ec.europa.eu
 lbweb-winproxy.eea.europa.eu
@@ -9759,7 +9808,11 @@ lt-12161614.mds.tech.ec.europa.eu
 lt-12171046-alb.mds.tech.ec.europa.eu
 lt-12171046-qa.mds.tech.ec.europa.eu
 lt-12171046.mds.tech.ec.europa.eu
+lt-12180005-alb.mds.tech.ec.europa.eu
+lt-12180005-qa.mds.tech.ec.europa.eu
+lt-12180005.mds.tech.ec.europa.eu
 lt.api.preprod.cra-srp-pp.enisa.europa.eu
+lt.api.uat-2.cra-srp-pp.enisa.europa.eu
 lt.audio.europarl.europa.eu
 lt.eige.europa.eu
 lt.preprod.cra-srp-pp.enisa.europa.eu
@@ -9811,8 +9864,11 @@ ltn-12161614-qa.mds.tech.ec.europa.eu
 ltn-12161614.mds.tech.ec.europa.eu
 ltn-12171046-qa.mds.tech.ec.europa.eu
 ltn-12171046.mds.tech.ec.europa.eu
+ltn-12180005-qa.mds.tech.ec.europa.eu
+ltn-12180005.mds.tech.ec.europa.eu
 lu-fiu-demo.europol.europa.eu
 lu.api.preprod.cra-srp-pp.enisa.europa.eu
+lu.api.uat-2.cra-srp-pp.enisa.europa.eu
 lu.fiu-demo.europol.europa.eu
 lu.preprod.cra-srp-pp.enisa.europa.eu
 luciad.eoproc-pp.emsa.europa.eu
@@ -9833,6 +9889,7 @@ luxembourg.booking.europarl.europa.eu
 luxembourg.europarl.europa.eu
 luxembourg.representation.ec.europa.eu
 lv.api.preprod.cra-srp-pp.enisa.europa.eu
+lv.api.uat-2.cra-srp-pp.enisa.europa.eu
 lv.audio.europarl.europa.eu
 lv.osha.europa.eu
 lv.preprod.cra-srp-pp.enisa.europa.eu
@@ -10603,6 +10660,7 @@ msync.curia.europa.eu
 msyncpoc.curia.europa.eu
 msyncpp.curia.europa.eu
 mt.api.preprod.cra-srp-pp.enisa.europa.eu
+mt.api.uat-2.cra-srp-pp.enisa.europa.eu
 mt.audio.europarl.europa.eu
 mt.preprod.cra-srp-pp.enisa.europa.eu
 mta-1.mailing.euipo.europa.eu
@@ -10941,6 +10999,7 @@ nis-summer-school.enisa.europa.eu
 nl-fiu-demo.europol.europa.eu
 nl-fiu-training.europol.europa.eu
 nl.api.preprod.cra-srp-pp.enisa.europa.eu
+nl.api.uat-2.cra-srp-pp.enisa.europa.eu
 nl.audio.europarl.europa.eu
 nl.fiu-demo.europol.europa.eu
 nl.fiu-training.europol.europa.eu
@@ -11678,6 +11737,7 @@ pki.ec.europa.eu
 pki.ecb.europa.eu
 pki.euspa.europa.eu
 pl.api.preprod.cra-srp-pp.enisa.europa.eu
+pl.api.uat-2.cra-srp-pp.enisa.europa.eu
 pl.audio.europarl.europa.eu
 pl.osha.europa.eu
 pl.preprod.cra-srp-pp.enisa.europa.eu
@@ -12045,6 +12105,7 @@ project.era.europa.eu
 project.test-era.europa.eu
 projectathon.oots.tech.ec.europa.eu
 projects.cor.europa.eu
+projects.dev.data-oriented-services.ec.europa.eu
 projects.eionet.europa.eu
 projects.emcdda.europa.eu
 projects.euda.europa.eu
@@ -12230,6 +12291,7 @@ psur-repo-xcomp.ema.europa.eu
 psur-repo.ema.europa.eu
 psv.ema.europa.eu
 pt.api.preprod.cra-srp-pp.enisa.europa.eu
+pt.api.uat-2.cra-srp-pp.enisa.europa.eu
 pt.audio.europarl.europa.eu
 pt.preprod.cra-srp-pp.enisa.europa.eu
 pub-efsa.echa.europa.eu
@@ -13022,6 +13084,7 @@ rn3-api.01dev.eea.europa.eu
 rn3-auth.01dev.eea.europa.eu
 rn3-frontend.01dev.eea.europa.eu
 ro.api.preprod.cra-srp-pp.enisa.europa.eu
+ro.api.uat-2.cra-srp-pp.enisa.europa.eu
 ro.audio.europarl.europa.eu
 ro.osha.europa.eu
 ro.preprod.cra-srp-pp.enisa.europa.eu
@@ -13328,6 +13391,7 @@ sdw-ws.ecb.europa.eu
 sdw-wsrest.ecb.europa.eu
 sdw.ecb.europa.eu
 se.api.preprod.cra-srp-pp.enisa.europa.eu
+se.api.uat-2.cra-srp-pp.enisa.europa.eu
 se.preprod.cra-srp-pp.enisa.europa.eu
 seahorse-eea.eea.europa.eu
 seahorse.eea.europa.eu
@@ -13554,6 +13618,7 @@ shs.tech.ec.europa.eu
 shulications.europa.eu
 shuttle01.eionet.europa.eu
 si.api.preprod.cra-srp-pp.enisa.europa.eu
+si.api.uat-2.cra-srp-pp.enisa.europa.eu
 si.osha.europa.eu
 si.preprod.cra-srp-pp.enisa.europa.eu
 sia.eionet.europa.eu
@@ -13718,6 +13783,7 @@ site.test-era.europa.eu
 sitepres.europarl.europa.eu
 siteweb.iss.europa.eu
 sk.api.preprod.cra-srp-pp.enisa.europa.eu
+sk.api.uat-2.cra-srp-pp.enisa.europa.eu
 sk.audio.europarl.europa.eu
 sk.preprod.cra-srp-pp.enisa.europa.eu
 skills4future.etf.europa.eu
@@ -14568,6 +14634,7 @@ stats.ecb.europa.eu
 stats.euipo.europa.eu
 stats.imi.europa.eu
 stats.jrc.ec.europa.eu
+stats.stream.acceptance.ec.europa.eu
 stats.test.eba.europa.eu
 stats04.emcdda.europa.eu
 stats04.euda.europa.eu
@@ -14612,6 +14679,7 @@ strategic-technologies.europa.eu
 stream-va.esm.europa.eu
 stream.360-experience.digital-journey.europarl.europa.eu
 stream.360-experience.qua.digital-journey.europarl.europa.eu
+stream.acceptance.ec.europa.eu
 stream.cedefop.europa.eu
 stream.europarltv.europa.eu
 stream.scic.ec.europa.eu
@@ -15327,6 +15395,7 @@ training.euacademy.fpfis.tech.ec.europa.eu
 training.eulisa.europa.eu
 training.europa.eu
 training.oots.tech.ec.europa.eu
+transcript.stream.acceptance.ec.europa.eu
 transfer.acer.europa.eu
 transfer.eea.europa.eu
 transfer.eionet.europa.eu

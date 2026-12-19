@@ -6472,6 +6472,8 @@ akarolit-test-libdap-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-libdap-v26-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-package-de-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-package-gh-dap-gateway-nprd-pls.azprv.3pc.att.com
+akarolit-test-sbi-auth-2-dap-gateway-nprd-pls.azprv.3pc.att.com
+akarolit-test-sbi-auth-3-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-sbi-auth-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-tcs-api-2-dap-gateway-nprd-pls.azprv.3pc.att.com
 akarolit-test-tcs-api-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -41153,6 +41155,8 @@ cp-lgw.test.att.com
 cp-mat.web.att.com
 cp-mrs.stage.att.com
 cp-nonprod.web.att.com
+cp-nprd.dev.att.com
+cp-nprd.test.att.com
 cp-p1-admin.dev.att.com
 cp-p1-admin.test.att.com
 cp-p1-in.dev.att.com
@@ -41169,6 +41173,7 @@ cp-p3-admin.dev.att.com
 cp-p3-in.dev.att.com
 cp-p3.dev.att.com
 cp-qa.pre-prod.mx.att.com
+cp-stage.test.att.com
 cp-staging-admin.test.att.com
 cp-staging-in.test.att.com
 cp-staging.test.att.com
@@ -46593,6 +46598,7 @@ datagarage.stage.att.com
 datagarage.web.att.com
 datagate-azure-lgw.test.att.com
 datagate-nprod-azure-lgw.test.att.com
+datahawk-prod.vci.att.com
 datahub.dev.att.com
 datahub.prod.att.com
 datainsights.web.att.com
@@ -98106,6 +98112,7 @@ install.blackbird.3pc.att.com
 instana-sre-poc.az.3pc.att.com
 instantlyavailable.it.att.com
 instanton.att.com
+instar-useast1-kmdc-test-app-vm-08.2624989e.o-02.kmdc.op.att.com
 instarbat01.idns.cci.att.com
 instarbat01.noc.att.com
 instarbat02.idns.cci.att.com
@@ -166865,6 +166872,8 @@ keycloak-spaiassist-test.cso.att.com
 keycloak-srp.web.att.com
 keycloak-tuplix-tupl-netadv.test.att.com
 keycloak.famli.dev.att.com
+keycloak.qusecure.nprd.tnet.att.com
+keycloak.qusecure.tnet.att.com
 keycloak.research.att.com
 keycloak.spendai.dev.att.com
 keymaster-lgw.dev.att.com
@@ -174485,6 +174494,8 @@ maltego-itds.cso.att.com
 mam.att.com
 manage-collect.eco.cloud.att.com
 manage-collect.ecolabs.cloud.att.com
+manage.qusecure.nprd.tnet.att.com
+manage.qusecure.tnet.att.com
 manageadmin.it.att.com
 managealmcircuitoperations-ist.test.att.com
 managealmcircuitoperations-uat.test.att.com
@@ -176944,6 +176955,7 @@ mibt.az.3pc.att.com
 mic-dr.it.att.com
 mic-eastus2-poc-db-vm-jump-02.az.3pc.att.com
 mic-lgw-prod.it.att.com
+mic-lgw-test.test.att.com
 mic-lgw-train.test.att.com
 mic-lgw-uat.test.att.com
 mic-lgw.att.com
@@ -186529,6 +186541,7 @@ ncd-02-prod.ncdprod.app.ecp.att.com
 ncdmgrcom.tguard.att.com
 ncdmgrnet.tguard.att.com
 ncdtool.web.att.com
+ncdtools.dev.att.com
 ncdtools.test.att.com
 ncdupanoigems01a.pst.cso.att.com
 ncdupanoigems02a.pst.cso.att.com
@@ -193684,12 +193697,18 @@ oce-eastus2-test-db-vm-jump-01.az.3pc.att.com
 oce-eastus2-test1-gfcass-vm-01.az.3pc.att.com
 oce-eastus2-test1-gfcass-vm-02.az.3pc.att.com
 oce-eastus2-test1-gfcass-vm-03.az.3pc.att.com
+oce-eastus2-test1-solr-vm-01.az.3pc.att.com
 oce-eastus2-test1-solr-vm-01.vci.att.com
+oce-eastus2-test1-solr-vm-02.az.3pc.att.com
 oce-eastus2-test1-solr-vm-02.vci.att.com
+oce-eastus2-test1-solr-vm-03.az.3pc.att.com
 oce-eastus2-test1-solr-vm-03.vci.att.com
 oce-eastus2-test1-solr.az.3pc.att.com
+oce-eastus2-test1-solrzk-vm-01.az.3pc.att.com
 oce-eastus2-test1-solrzk-vm-01.vci.att.com
+oce-eastus2-test1-solrzk-vm-02.az.3pc.att.com
 oce-eastus2-test1-solrzk-vm-02.vci.att.com
+oce-eastus2-test1-solrzk-vm-03.az.3pc.att.com
 oce-eastus2-test1-solrzk-vm-03.vci.att.com
 oce-eastus2-tst1-db-vm-jump-01.az.3pc.att.com
 oce-ffpt-auditkafka.web.att.com
@@ -206211,10 +206230,14 @@ pprod6ufwestcs.az.3pc.att.com
 pprs-3papi.itn.att.com
 ppstsql.test.att.com
 pqa.isaic.att.com
+pqc-nprd.cso.att.com
 pqc-poc.att.com
+pqc.cso.att.com
 pqc.dev.att.com
 pqc.nprd-gw.cloud.att.com
+pqc.nprd.tnet.att.com
 pqc.stage.att.com
+pqc.tnet.att.com
 pqc2048.att.com
 pqc4096.att.com
 pqrapplication-dev.cdo.att.com
@@ -212079,6 +212102,7 @@ ra4nc04bht07mssw0v1.ncs.att.com
 ra4nc04bht08mssw0v1.ncs.att.com
 ra4nc04bht09mssw0v1.ncs.att.com
 ra4nc04bht10mssw0v1.ncs.att.com
+ra816qdn-wit-presit-dap-gateway-nprd-pls.azprv.3pc.att.com
 raaft.it.att.com
 raaft.test.att.com
 raats-useast1-kmdc-dev-app-vm-01.aecaf803.o-02.kmdc.op.att.com
@@ -216452,6 +216476,8 @@ registro.web.mx.att.com
 registry.blackbird-dev.az.3pc.att.com
 registry.blackbird.3pc.att.com
 registry.proto.research.att.com
+registry.qusecure.nprd.tnet.att.com
+registry.qusecure.tnet.att.com
 registry.research.att.com
 registry.tudc.test.ecp.att.com
 registryaz.dev.att.com
@@ -225294,8 +225320,11 @@ servicenow.vci.att.com
 servicerequesttaskcxf-prod.it.att.com
 services-allaboard-aznp1.it.att.com
 services-allaboard-aznp3.it.att.com
+services-biometricos-dev.pre-prod.mx.att.com
+services-biometricos-qa.pre-prod.mx.att.com
 services-biometricos.aws.att.com
 services-biometricos.aws.mx.att.com
+services-biometricos.pre-prod.mx.att.com
 services-dev01.stage.att.com
 services-finalstage.att.com
 services-internal-aks-test-w2.az.3pc.att.com
@@ -225327,6 +225356,8 @@ services.eco.cloud.att.com
 services.global.att.com
 services.it.att.com
 services.oms-poc.az.3pc.att.com
+services.qusecure.nprd.tnet.att.com
+services.qusecure.tnet.att.com
 services.test.att.com
 services.west.eco.cloud.att.com
 services.z.att.com
@@ -236981,6 +237012,8 @@ thdlslbsub2.it.att.com
 the-source.intl.att.com
 theachievery--sso.sandbox.att.com
 theachievery.att.com
+thebusinesstool.dev.att.com
+thebusinesstool.stage.att.com
 thechad-eastus2-nprd-db-vm-01.az.3pc.att.com
 thechad-eastus2-nprd-db-vm-07.az.3pc.att.com
 thechad-eastus2-prod-db-vm-01.az.3pc.att.com
@@ -238608,6 +238641,8 @@ tsbc0010vm001ssc001p1n003v002.itn.att.com
 tsbdb-az.dev.att.com
 tsbdb-az.web.att.com
 tsbgui.labs.att.com
+tsc-ai-eval-az.web.att.com
+tsc-ai-mcp-az.web.att.com
 tsc-eastus-prod-nessus-vm-01.az.3pc.att.com
 tsc-eastus2-prod-nessus-vm-01.az.3pc.att.com
 tsc-eastus2-prod-tenablesc-vm-01.vci.att.com
@@ -290627,7 +290662,10 @@ webfocus.web.att.com
 webgov.dev.att.com
 webgov.web.att.com
 webgw.ic.att.com
+webhook-dev.pre-prod.mx.att.com
+webhook-qa.pre-prod.mx.att.com
 webhook.aws.mx.att.com
+webhook.pre-prod.mx.att.com
 webhookgw-nprd.az.cloud.att.com
 webhookgw-nprdaks.az.cloud.att.com
 webhookgw.az.cloud.att.com
@@ -294152,6 +294190,7 @@ zapbridge.test.att.com
 zapbridge.web.att.com
 zark2bngos01.ark2b.cci.att.com
 zark2bngos02.ark2b.cci.att.com
+zarlva35eudr01-cnom.arlva35.prod.m-aon.tci.att.com
 zatl1d15vudrems001.test.labops.att.com
 zatl1d15vudrems002.test.labops.att.com
 zatl2d15vudrems001.test.labops.att.com
@@ -295505,6 +295544,8 @@ zjcv2ecudm01adm001.wnsnet.jcv2e.tci.att.com
 zjcv2ecudm01adm002.wnsnet.jcv2e.tci.att.com
 zk.search-dev01.att.com
 zk.search-nprd.att.com
+zkc9mo55eudr01-cnom.kc9mo55.prod.m-aon.tci.att.com
+zkc9mo55fudr01-cnom.kc9mo55.prod.m-aon.tci.att.com
 zkc9mo75fnef01-admin.prod.m-aon.tci.att.com
 zkc9mo75fudr01-cnom.kc9mo75.prod.m-aon.tci.att.com
 zkgm1bfuel01.kgm1b.cci.att.com
@@ -315675,6 +315716,7 @@ zlpy90003.vci.att.com
 zlpy90004.vci.att.com
 zlqhevd.pdk1.tci.att.com
 zlrvvd.vci.att.com
+zls3ca15eudr01-cnom.ls3ca15.prod.m-aon.tci.att.com
 zls3ca25cnef01-admin.prod.m-aon.tci.att.com
 zlsa1afuel01.lsa1a.cci.att.com
 zlsa1alceg01adm001.lsa1a.cci.att.com

@@ -3514,6 +3514,7 @@ dashboard.us-east-1.aw177.c.fidelity.com
 dashboard.us-east-1.aw178.c.fidelity.com
 dashboard.us-east-1.aw179.c.fidelity.com
 dashboard.us-east-1.aw190.c.fidelity.com
+data-compliance-drop-varsha.aw143.c.fidelity.com
 data-compliance-int.aw143.c.fidelity.com
 data-compliance-pr10.aw143.c.fidelity.com
 data-compliance-pr15.aw143.c.fidelity.com
@@ -4843,6 +4844,7 @@ esfs-2626.foundations.aw185.c.fidelity.com
 esfs-2628.foundations.aw185.c.fidelity.com
 esfs-2640.foundations.aw185.c.fidelity.com
 esfs-2661.foundations.aw185.c.fidelity.com
+esfs-2697.foundations.aw185.c.fidelity.com
 esfs-2721.foundations.aw185.c.fidelity.com
 esfs-2727.foundations.aw185.c.fidelity.com
 esfs-2745.foundations.aw185.c.fidelity.com
@@ -4895,6 +4897,7 @@ esfs-3164.foundations.aw185.c.fidelity.com
 esfs-3177.foundations.aw185.c.fidelity.com
 esfs-3178.foundations.aw185.c.fidelity.com
 esfs-3191.foundations.aw185.c.fidelity.com
+esfs-3196.foundations.aw185.c.fidelity.com
 esfs-3202.foundations.aw185.c.fidelity.com
 esfs-3238.foundations.aw185.c.fidelity.com
 esfs-3260.foundations.aw185.c.fidelity.com
@@ -4902,6 +4905,7 @@ esfs-3266.foundations.aw185.c.fidelity.com
 esfs-3268.foundations.aw185.c.fidelity.com
 esfs-3273.foundations.aw185.c.fidelity.com
 esfs-3287.foundations.aw185.c.fidelity.com
+esfs-3288.foundations.aw185.c.fidelity.com
 esfs-3303.foundations.aw185.c.fidelity.com
 esfs-3304.foundations.aw185.c.fidelity.com
 esfs-3306.foundations.aw185.c.fidelity.com
@@ -10590,6 +10594,7 @@ ossmko.fidelity.com
 ossmkoproxy.fidelity.com
 ossmro.fidelity.com
 ossmroproxy.fidelity.com
+otp-ue1-nonprod.aw175.c.fidelity.com
 owx-external-proxy-ap169387-arc-prod.aw165.c.fidelity.com
 owx-external-proxy-ap169387-arc.prod.aw165.c.fidelity.com
 owx-external-proxy-ap169387-arc.xqa1.aw164.c.fidelity.com
@@ -11585,6 +11590,7 @@ pr138.referrals.aw143.c.fidelity.com
 pr139-partner.aw143.c.fidelity.com
 pr139.api.integrations-service.aw143.c.fidelity.com
 pr139.api.marketplace.aw143.c.fidelity.com
+pr139.api.scruffy-service.aw144.c.fidelity.com
 pr139.internal.api.marketplace.aw143.c.fidelity.com
 pr139.referrals.aw143.c.fidelity.com
 pr14.api.integrations-service.aw143.c.fidelity.com

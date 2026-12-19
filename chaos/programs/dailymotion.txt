@@ -1368,6 +1368,7 @@ consoleui.dmxleo.com
 content-media-staging.k8s.dm.gg
 content-media.k8s.dm.gg
 content-player-staging.k8s.dm.gg
+content-player.k8s.dm.gg
 content-protection-staging.k8s.dm.gg
 content-protection.k8s.dm.gg
 content-tool--internaltools-staging.k8s.dm.gg
@@ -8421,6 +8422,7 @@ rtb-staging-europewest1.dmxleo.com
 rtb-staging-useast1.dmxleo.com
 rtb-staging.dmxleo.com
 rtb.dmxleo.com
+runtime.stg.data.dailymotion.com
 s-origin.dmcdn.net
 s.update.dailymotion.com
 s1-ssl.dmcdn.net

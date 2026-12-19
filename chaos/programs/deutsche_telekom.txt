@@ -148,6 +148,7 @@ aap-cit2-v3-0-1.caas-t527.telekom.de
 aap-dispatching-fap-08796-dynworkflow-ma.caas-t527.telekom.de
 aap-dispatching-fap-10087-frankietask-dk.caas-t527.telekom.de
 aap-dispatching-fap-8009-oncallduty-di.caas-t527.telekom.de
+aap-dispatching-fap-9955-workflowname-dk.caas-t527.telekom.de
 aap-fap-08017-auftklas-ma.caas-t527.telekom.de
 aap-fap-08796-dynworkflow-ma.caas-t527.telekom.de
 aap-fap-8724-logoff-ev.caas-t527.telekom.de
@@ -942,6 +943,8 @@ ai-archetype-quiz.trap.prod.tap.telekom.de
 ai-barcamp.telekom.de
 ai-calling-poc.pix.telekom.net
 ai-community.telekom.de
+ai-consumption-dev.magenta-mind-dev.telekom.de
+ai-consumption-partner-dev.magenta-mind-dev.telekom.de
 ai-content-generator-dev.caas-t13.telekom.de
 ai-content-generator-magbus-131789-dev.caas-t13.telekom.de
 ai-content-safety-service.magenta-mind-dev.telekom.de
@@ -3753,6 +3756,8 @@ b2b-ta-secproxy-rest.telekom.de
 b2b-ta-secproxy.dmz.telekom.de
 b2b-ta-secproxy.telekom.de
 b2b-ta.telekom.de
+b2b-tesa.tesa-dev.gc.telekom.de
+b2b-tesa.test-env.tesa-dev.gc.telekom.de
 b2b-thop-kft-thop.caas-t41.telekom.de
 b2b-thop-kft.caas-t41.telekom.de
 b2b-thop-prod-thop.caas-p41.telekom.de
@@ -4020,6 +4025,7 @@ bca-preintd-configvalidationservice.caas-t41.telekom.de
 bca-preintd-customerapi.caas-t41.telekom.de
 bca-preintd-filebrowser.caas-t41.telekom.de
 bca-preintd-konkal.caas-t41.telekom.de
+bca-preintd-konkalordersupportservice.caas-t41.telekom.de
 bca-preintd-mdi-api.caas-t41.telekom.de
 bca-preintd-rabbitmq.caas-t41.telekom.de
 bca-preintd-resourceinventory.caas-t41.telekom.de
@@ -5475,6 +5481,7 @@ caprf.tcaas-mgmt-mitte-1.prd.f.t-caas.telekom.de
 caprf.tcaas-mgmt-nord-1.prd.b.t-caas.telekom.de
 caprf.tcaas-mgmt-sued-1.prd.f.t-caas.telekom.de
 caprf.tcaas-mgmt-west-1.prd.b.t-caas.telekom.de
+caprf.tind-host.dev.bn461.schiff.telekom.de
 capri-api-gw-capri-acceptance.caas-t313.telekom.de
 capri-api-gw-capri-bilateral.caas-t313.telekom.de
 capri-api-gw-capri-cit2.caas-t313.telekom.de
@@ -6028,6 +6035,7 @@ cct-2-backend-cct-dev.caas-t13.telekom.de
 cct-2-backend-cct-dev.telekom.de
 cct-2-backend-cct-loadtest-backup.caas-t13.telekom.de
 cct-2-backend-cct-loadtest.caas-t13.telekom.de
+cct-2-backend-cct-lookup-test.caas-t13.telekom.de
 cct-2-backend-cct-mastercopy.caas-t13.telekom.de
 cct-2-backend-cct-prod.caas-p13.telekom.de
 cct-2-backend-cct-prod.telekom.de
@@ -6452,6 +6460,7 @@ chatbot.test.gkv-som.telekom.de
 chatgpt.telekom.de
 chathrdata-dev.telekom.de
 chauffeur-mobilitysolutions.telekom.de
+chd.ew4.euw3.t-caas.csa.dev.ztn.gcpdtt.telekom.de
 check-mk.devops.telekom.de
 check.telekom.de
 check24-dsl-test.b2b.telekom.de
@@ -7381,6 +7390,7 @@ coding-standards-dev.trap.prod.tap.telekom.de
 cofini-9262aaaf-de-cwycb.shared.dih.telekom.com
 coflex-dev.magenta-mind-dev.telekom.de
 coflex-engine-callback.magenta-mind-dev.telekom.de
+coflex-engine-callback.magenta-mind-uat.telekom.de
 coflex-review-ai-engine-refactor.magenta-mind-dev.telekom.de
 coflex-review-coflex-dynamic-ui-poc.magenta-mind-dev.telekom.de
 coflex-review-coflex-q3-form-dev.magenta-mind-dev.telekom.de
@@ -8620,6 +8630,7 @@ cost-dashboard.ssp-t427.telekom.de
 cost-object-https-basicauth-costobjectservice-test.apps.ocp501.tc-npr.aws.telekom.de
 cost-object-https-basicauth-costobjectservice.apps.ocp001.aws-tc.telekom.de
 costagent.dev.gsus.telekom.net
+costagent.qa.gsus.telekom.net
 costobjectservice-test.apps.ocp501.tc-npr.aws.telekom.de
 costobjectservice-test.ocp501.tc-npr.aws.telekom.de
 costobjectservice.apps.ocp001.aws-tc.telekom.de
@@ -8831,6 +8842,7 @@ crmfnapi-backend-spring-boot-admin-cit4.caas-t13.telekom.de
 crmfnapi-backend-spring-boot-admin-cit4.telekom.de
 crmfnapi-backend-spring-boot-admin-dev.caas-t13.telekom.de
 crmfnapi-backend-spring-boot-admin-dev.telekom.de
+crmfnapi-backend-spring-boot-admin-lookup-test.caas-t13.telekom.de
 crmfnapi-backend-spring-boot-admin-prod.caas-p13.telekom.de
 crmfnapi-backend-spring-boot-admin-prod.telekom.de
 crmfnapi-backend-spring-boot-admin-sit.caas-t13.telekom.de
@@ -20571,16 +20583,19 @@ erp-cds-em1.bsofiori.telekom.de
 erp-cds-em1.telekom.de
 erp-cds-em3.telekom.de
 erp-cds-i01.telekom.de
+erp-cds-p01.bsofiori.telekom.de
 erp-cds-p01.telekom.de
 erp-cds-q01.telekom.de
 erp-cds-q04.telekom.de
 erp-cds-qas.telekom.de
+erp-cds-qm1.bsofiori.telekom.de
 erp-cds-qm1.telekom.de
 erp-cds-qm3.telekom.de
 erp-cds-rm1.telekom.de
 erp-cds-sm3.telekom.de
 erp-cds-t01.telekom.de
 erp-cds-t03.telekom.de
+erp-cds-tm1.bsofiori.telekom.de
 erp-cds-tm1.telekom.de
 erp-cds-tm3.telekom.de
 erp-cds-um1.telekom.de
@@ -20708,6 +20723,7 @@ event-oreo-oreotest51967-event.caas-t41.telekom.de
 event-oreo-oreotest52038-event.caas-t41.telekom.de
 event-oreo-oreotest52039-event.caas-t41.telekom.de
 event-oreo-oreotest52046-event.caas-t41.telekom.de
+event-oreo-oreotest52170-event.caas-t41.telekom.de
 event-oreo-oreotest52211-event.caas-t41.telekom.de
 event-oreo-oreotest52224-event.caas-t41.telekom.de
 event-oreo-oreotest52228-event.caas-t41.telekom.de
@@ -20747,6 +20763,7 @@ event-oreo-oreotest52673-event.caas-t41.telekom.de
 event-oreo-oreotest52702-event.caas-t41.telekom.de
 event-oreo-oreotest52703-event.caas-t41.telekom.de
 event-oreo-oreotest52708-event.caas-t41.telekom.de
+event-oreo-oreotest52727-event.caas-t41.telekom.de
 event-oreo-oreotestdevelop-event.caas-t41.telekom.de
 event-oreo-oreotestoreodevelop-event.caas-t41.telekom.de
 event-oreo-shared-prod.caas-p41.telekom.de
@@ -20871,7 +20888,9 @@ exceptionhandling-blw-msa-vaservice-dev.caas-t14.telekom.de
 exceptionhandling-blw-msa-vaservice-prod.caas-t14.telekom.de
 exceptionhandling-blw-msa-vaservice-test.caas-t14.telekom.de
 executive-cockpit-mcp.telekom.de
+executive-suite.telekom.com
 executor-dev.caas-t13.telekom.de
+executor-int.caas-t13.telekom.de
 exercise.telekom.com
 experience.telekom.com
 experiments.mshop.res.telekom.de
@@ -21755,11 +21774,14 @@ finexpro-os.telekom.de
 finexpro-test.telekom.de
 finexpro.telekom.de
 finvance-poc.aws.telekom.de
+fiori-bso-prod.bsofiori.telekom.de
 fiori-bso-prod.telekom.de
 fiori-bso.telekom.de
 fiori-dev.bsofiori.telekom.de
 fiori-dev.telekom.de
+fiori-qas.bsofiori.telekom.de
 fiori-qas.telekom.de
+fiori-test.bsofiori.telekom.de
 fiori-tfi.telekom.de
 fioriwd-d.telekom.de
 fioriwd-t.telekom.de
@@ -21990,6 +22012,7 @@ fn-ca-rpm.telekom.de
 fn-rpm.telekom.de
 fn-ru-ca-rpm.telekom.de
 fn-ru-rpm.telekom.de
+fnapi-backend-spring-boot-admin-lookup-test.caas-t13.telekom.de
 fnp-manager-admin-frontend-test.caas-p41.telekom.de
 fnp-mocking-api-dev.caas-p41.telekom.de
 fnp-mocking-api-test.caas-p41.telekom.de
@@ -22753,6 +22776,7 @@ generic-catalog-magbus-132459-phoenix-dev.caas-t13.telekom.de
 generic-catalog-magbus-132459-phoenix-preprod.caas-t13.telekom.de
 generic-catalog-magbus-132704-phoenix-dev.caas-t13.telekom.de
 generic-catalog-magbus-134108-phoenix-dev.caas-t13.telekom.de
+generic-catalog-magbus-134141-phoenix-dev.caas-t13.telekom.de
 generic-catalog-phoenix-dev.caas-t13.telekom.de
 generic-catalog-phoenix-preprod.caas-t13.telekom.de
 generic-catalog-phoenix-prod.caas-p13.telekom.de
@@ -22924,6 +22948,7 @@ gitea-play.caas-t2913.telekom.de
 gitea-pp-26-3.caas-t2913.telekom.de
 gitea-pp.caas-t2913.telekom.de
 gitea-sit-26-3.caas-t2913.telekom.de
+gitea-sit.caas-t2913.telekom.de
 gitea.q4de3csy065.gdc-chnz01.t-systems.com
 gitguardian.devops.telekom.de
 gitguardian.test.devops.telekom.de
@@ -24085,6 +24110,7 @@ grisum-5e2449e3-de-lrols.shared.dih.telekom.com
 grlg-preview.sdp.telekom.net
 grlg-uat.sdp.telekom.net
 grlg.sdp.aws.telekom.de
+groot.se.dev.a4.telekom.de
 groot.telekom.de
 groundcontrol.caas-t14.telekom.de
 groupdataprivacyaudit.telekom.com
@@ -24502,6 +24528,7 @@ grpc-488ba8e4-fc9c-4ef4-a6ab-0c940d386088.caas-p3413.telekom.de
 grpc-489f900f-7e7c-4bd3-b748-f9dceddb5bcb.caas-p3413.telekom.de
 grpc-48a2ebbc-c9ca-46a3-a8eb-f4a24b9dfdb5.caas-t3413.telekom.de
 grpc-48d5e1d7-1ffa-49c6-939e-3b2ca0d740c4.caas-t3413.telekom.de
+grpc-4924cf13-c94a-403f-bb76-a76566943a58.caas-t3413.telekom.de
 grpc-4934d335-45ce-4fc8-87a5-03d7c089c2f6.caas-p3413.telekom.de
 grpc-495b18f5-99c5-4113-ac03-ac0431b41e5e.caas-t3413.telekom.de
 grpc-49e6f034-e2c0-40ea-927e-00c210d7796c.caas-p3413.telekom.de
@@ -24812,6 +24839,7 @@ grpc-7b0771ec-7722-4b47-883a-aff02d2bfc9e.caas-t3413.telekom.de
 grpc-7b09e92b-91c7-4ba9-92b0-21cb09a15091.caas-t3413.telekom.de
 grpc-7b43e115-8925-47c2-a030-d53d703d311d.caas-p3413.telekom.de
 grpc-7b7ef143-7872-48c7-87e5-e588a2b321fb.caas-t3413.telekom.de
+grpc-7bb6cf86-cb82-4c9d-9007-752dff43eb5a.caas-p3413.telekom.de
 grpc-7bdbdc51-eee5-4f92-bbf8-b9afb135f9c5.caas-t3413.telekom.de
 grpc-7c0cfaa0-72d5-4b8a-afc5-8d205e38dfb5.caas-p3413.telekom.de
 grpc-7c458df8-4fb0-45b5-9d89-ea0a8c459509.caas-p3413.telekom.de
@@ -24940,6 +24968,7 @@ grpc-8f1f4a13-8de0-49ec-9e8e-8a8f29e9ab05.caas-t3413.telekom.de
 grpc-8f8c8dbb-724b-4714-965a-ff0749937053.caas-p3413.telekom.de
 grpc-8f900505-f92e-4e6f-9b83-68067a2bfb7c.caas-t3413.telekom.de
 grpc-8f99db13-77ed-4f2d-9f8d-ebc10e60f4ac.caas-p3413.telekom.de
+grpc-8fb7a698-a1c4-4046-86b9-22cacffb37c2.caas-p3413.telekom.de
 grpc-8fc911bd-a770-4755-82bb-eaca71ae5dd0.caas-t3413.telekom.de
 grpc-90032498-9dd7-45dd-b1b8-6069e565a5b1.caas-t3413.telekom.de
 grpc-900823ba-be1c-43b5-823d-29c8c6e4b2d1.caas-p3413.telekom.de
@@ -25067,6 +25096,7 @@ grpc-a2c2fe4f-7eba-466c-8f69-786bba101049.caas-t3413.telekom.de
 grpc-a2def7b9-2809-48e6-8869-88ff1e9bd2c0.caas-p3413.telekom.de
 grpc-a347231b-b2e9-4118-b321-970b15677f50.caas-p3413.telekom.de
 grpc-a36f496c-eeed-4cb8-a331-a586dd2f3d25.caas-p3413.telekom.de
+grpc-a38000bf-b83c-4175-8b74-3575d2d48df9.caas-p3413.telekom.de
 grpc-a3c20965-f9a2-4208-834f-b4a21561cf5e.caas-t3413.telekom.de
 grpc-a3e6991a-83ed-4f6c-945b-19d8dbc7924c.caas-p3413.telekom.de
 grpc-a43efc2f-2c0e-4c6e-a07a-a50c828ed493.caas-t3413.telekom.de
@@ -25755,6 +25785,7 @@ gwscript-oreo-oreotest51967-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52038-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52039-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52046-event.caas-t41.telekom.de
+gwscript-oreo-oreotest52170-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52211-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52224-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52228-event.caas-t41.telekom.de
@@ -25794,6 +25825,7 @@ gwscript-oreo-oreotest52673-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52702-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52703-event.caas-t41.telekom.de
 gwscript-oreo-oreotest52708-event.caas-t41.telekom.de
+gwscript-oreo-oreotest52727-event.caas-t41.telekom.de
 gwscript-oreo-oreotestdevelop-event.caas-t41.telekom.de
 gwscript-oreo-oreotestoreodevelop-event.caas-t41.telekom.de
 gwscript-oreo-shared-prod.caas-p41.telekom.de
@@ -27064,6 +27096,7 @@ http-488ba8e4-fc9c-4ef4-a6ab-0c940d386088.caas-p3413.telekom.de
 http-489f900f-7e7c-4bd3-b748-f9dceddb5bcb.caas-p3413.telekom.de
 http-48a2ebbc-c9ca-46a3-a8eb-f4a24b9dfdb5.caas-t3413.telekom.de
 http-48d5e1d7-1ffa-49c6-939e-3b2ca0d740c4.caas-t3413.telekom.de
+http-4924cf13-c94a-403f-bb76-a76566943a58.caas-t3413.telekom.de
 http-4934d335-45ce-4fc8-87a5-03d7c089c2f6.caas-p3413.telekom.de
 http-495b18f5-99c5-4113-ac03-ac0431b41e5e.caas-t3413.telekom.de
 http-49e6f034-e2c0-40ea-927e-00c210d7796c.caas-p3413.telekom.de
@@ -27374,6 +27407,7 @@ http-7b0771ec-7722-4b47-883a-aff02d2bfc9e.caas-t3413.telekom.de
 http-7b09e92b-91c7-4ba9-92b0-21cb09a15091.caas-t3413.telekom.de
 http-7b43e115-8925-47c2-a030-d53d703d311d.caas-p3413.telekom.de
 http-7b7ef143-7872-48c7-87e5-e588a2b321fb.caas-t3413.telekom.de
+http-7bb6cf86-cb82-4c9d-9007-752dff43eb5a.caas-p3413.telekom.de
 http-7bdbdc51-eee5-4f92-bbf8-b9afb135f9c5.caas-t3413.telekom.de
 http-7c0cfaa0-72d5-4b8a-afc5-8d205e38dfb5.caas-p3413.telekom.de
 http-7c458df8-4fb0-45b5-9d89-ea0a8c459509.caas-p3413.telekom.de
@@ -27501,6 +27535,7 @@ http-8f1f4a13-8de0-49ec-9e8e-8a8f29e9ab05.caas-t3413.telekom.de
 http-8f8c8dbb-724b-4714-965a-ff0749937053.caas-p3413.telekom.de
 http-8f900505-f92e-4e6f-9b83-68067a2bfb7c.caas-t3413.telekom.de
 http-8f99db13-77ed-4f2d-9f8d-ebc10e60f4ac.caas-p3413.telekom.de
+http-8fb7a698-a1c4-4046-86b9-22cacffb37c2.caas-p3413.telekom.de
 http-8fc911bd-a770-4755-82bb-eaca71ae5dd0.caas-t3413.telekom.de
 http-90032498-9dd7-45dd-b1b8-6069e565a5b1.caas-t3413.telekom.de
 http-900823ba-be1c-43b5-823d-29c8c6e4b2d1.caas-p3413.telekom.de
@@ -27627,6 +27662,7 @@ http-a2c2fe4f-7eba-466c-8f69-786bba101049.caas-t3413.telekom.de
 http-a2def7b9-2809-48e6-8869-88ff1e9bd2c0.caas-p3413.telekom.de
 http-a347231b-b2e9-4118-b321-970b15677f50.caas-p3413.telekom.de
 http-a36f496c-eeed-4cb8-a331-a586dd2f3d25.caas-p3413.telekom.de
+http-a38000bf-b83c-4175-8b74-3575d2d48df9.caas-p3413.telekom.de
 http-a3c20965-f9a2-4208-834f-b4a21561cf5e.caas-t3413.telekom.de
 http-a3e6991a-83ed-4f6c-945b-19d8dbc7924c.caas-p3413.telekom.de
 http-a43efc2f-2c0e-4c6e-a07a-a50c828ed493.caas-t3413.telekom.de
@@ -29444,6 +29480,7 @@ iot-backend-jobs-tua1.caas-t27.telekom.de
 iot-backend-jobs-tua2.caas-t27.telekom.de
 iot-batch-jobs-ref.caas-t27.telekom.de
 iot-batch-jobs-tua1.caas-t27.telekom.de
+iot-batch-jobs-tua2.caas-t27.telekom.de
 iot-billing-jobs-prod-sonic.caas-p27.telekom.de
 iot-billing-jobs-ref.caas-t27.telekom.de
 iot-billing-jobs-tua1.caas-t27.telekom.de
@@ -29484,6 +29521,8 @@ iot-iris-notification-webservice-tua2.caas-t27.telekom.de
 iot-m2m-workflow-service-tua1.caas-t27.telekom.de
 iot-m2m-workflow-service-tua2.caas-t27.telekom.de
 iot-mail-jobs-tua1.caas-t27.telekom.de
+iot-minio-api.caas-t27.telekom.de
+iot-minio-console.caas-t27.telekom.de
 iot-offer-generator-restservice-prod-sonic.caas-p27.telekom.de
 iot-offer-generator-restservice-ref.caas-t27.telekom.de
 iot-offer-generator-restservice-tua1.caas-t27.telekom.de
@@ -29867,6 +29906,7 @@ issnbi-adapter-test.caas-t41.telekom.de
 issp.telekom.de
 issue-test.dev.asf.telekom.de
 issuer.digital-id.dih.telekom.com
+ist.wl9.np.aws.dot.telekom.de
 istio-demo.svhproducts.telekom.net
 istio-system.oc.telekom.net
 istio-system.staging.oc.telekom.net
@@ -30105,6 +30145,7 @@ jenkins-play.caas-t2913.telekom.de
 jenkins-pp-26-3.caas-t2913.telekom.de
 jenkins-pp.caas-t2913.telekom.de
 jenkins-sit-26-3.caas-t2913.telekom.de
+jenkins-sit.caas-t2913.telekom.de
 jenkins.bkh.t-systems.com
 jenkins.fasas-ta.telekom.de
 jenkins.fasas.telekom.de
@@ -31582,6 +31623,7 @@ lb-rewolf-ref.cndtag-c2m.oasis.telekom.de
 lb-rewolf.cndtag-c2m.oasis.telekom.de
 lb-seaeedfs-play.caas-t2913.telekom.de
 lb-seaeedfs-pp.caas-t2913.telekom.de
+lb-seaweedfs-sit.caas-t2913.telekom.de
 lb-seaweedfs-test.caas-t2913.telekom.de
 lb-test.setools.telekom.de
 lb-tls-mg-out.aws.telekom.de
@@ -35699,6 +35741,7 @@ notruf-dashboard.telekom.de
 notrufinfo-test.telekom.de
 notrufinfo.telekom.de
 nova-ref.telekom.de
+nova.caas-t2913.telekom.de
 nova.telekom.de
 now.telekom.de
 nowa-interface-simulator.du.telekom.de
@@ -37872,6 +37915,7 @@ orderbuffer-oreo-oreotest51967-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52038-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52039-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52046-event.caas-t41.telekom.de
+orderbuffer-oreo-oreotest52170-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52211-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52224-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52228-event.caas-t41.telekom.de
@@ -37911,6 +37955,7 @@ orderbuffer-oreo-oreotest52673-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52702-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52703-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotest52708-event.caas-t41.telekom.de
+orderbuffer-oreo-oreotest52727-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotestdevelop-event.caas-t41.telekom.de
 orderbuffer-oreo-oreotestoreodevelop-event.caas-t41.telekom.de
 orderbuffer-oreo-shared-prod.caas-p41.telekom.de
@@ -38489,7 +38534,9 @@ party-user-service-v2-modultest-atk.caas-t41.telekom.de
 party-user-service-v2-preinttest-atk.caas-t41.telekom.de
 pasm-bw4-pwf.telekom.de
 pasm-bw4-twf.telekom.de
+pasm-cc-qsc.telekom.de
 pasm-celonis-dev.telekom.de
+pasm-eic-qas.telekom.de
 pasm-partner.ffm.t-systems.com
 pasm-pi-eip.telekom.de
 pasm-pi-pip.telekom.de
@@ -44592,6 +44639,7 @@ reti-ref.telekom.de
 reti-test.telekom.de
 reti.telekom.de
 retoureservice-v2-prod.caas-p541.telekom.de
+retro.magenta-mind-dev.telekom.de
 retrotool.ng.telekom.net
 retrotooluat.ng.telekom.net
 reuttergroupgmb-e7ac42fb.shared.dih.telekom.com
@@ -46268,6 +46316,7 @@ rf-approval-renovate-pip-compile-refresh-lteevkfx.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lwxywlbt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lzmeynjq.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mdevnayp.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-mfkejknw.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mluoxnuo.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mmfevvbg.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mnqmeuru.aws.telekom.de
@@ -46525,6 +46574,7 @@ robobrain-de3.telekom.de
 robobrain-dev-2.telekom.de
 robobrain-dev.telekom.de
 robobrain-playground.telekom.de
+robobrain-preprod.telekom.de
 robobrain-sit.telekom.de
 robobrain-staging.telekom.de
 robobrain.telekom.de
@@ -46545,6 +46595,7 @@ roc-keycloak-test.aws.telekom.de
 roc.telekom.de
 rocket-poc.aws.telekom.de
 rocket-shell.caas-t13.telekom.de
+rocket.se.dev.a4.telekom.de
 rocme-dev.telekom.de
 rocme-staging.telekom.de
 rocme.telekom.de
@@ -47087,11 +47138,14 @@ salsa-dev.bsofiori.telekom.de
 salsa-dev.telekom.de
 salsa-hotfix-test.telekom.de
 salsa-hotfix.telekom.de
+salsa-qas.bsofiori.telekom.de
 salsa-qas.telekom.de
 salsa-sandbox-aor.telekom.de
 salsa-sandbox-oze.telekom.de
 salsa-sandbox.telekom.de
+salsa-test.bsofiori.telekom.de
 salsa-test.telekom.de
+salsa.bsofiori.telekom.de
 salsa.telekom.de
 salt.dev.padi.ng.telekom.net
 salt.padi.ng.telekom.net
@@ -47572,6 +47626,8 @@ scr-dev.svhproducts.telekom.net
 scr-prod.svhproducts.telekom.net
 scr-web-prod.ipls.telekom.de
 scr-web-test.ipls.telekom.de
+screenshots.revelio-prod.aws.telekom.de
+screenshots.revelio-ref.aws.telekom.de
 screenshots.titan-dev.aws.telekom.de
 script-downloader-dev1.aws.telekom.de
 script-oreo-c8-ops-pg.caas-t41.telekom.de
@@ -50470,6 +50526,12 @@ suppgui.caas-p641.telekom.de
 suppgui.telekom.de
 supplier.sbp-test.geschaeftskunden.telekom.de
 supplier.sbp.geschaeftskunden.telekom.de
+supplier1-tesa.tesa-dev.gc.telekom.de
+supplier1-tesa.test-env.tesa-dev.gc.telekom.de
+supplier2-tesa.tesa-dev.gc.telekom.de
+supplier2-tesa.test-env.tesa-dev.gc.telekom.de
+supplier3-tesa.tesa-dev.gc.telekom.de
+supplier3-tesa.test-env.tesa-dev.gc.telekom.de
 suppliers-qas.telekom.de
 suppliers.telekom.com
 suppliers.telekom.de
@@ -51471,6 +51533,7 @@ tcs-was-at2.telekom.de
 tcs-was-ce2.bsofiori.telekom.de
 tcs-was-ce2.telekom.de
 tcs-was-ce9.telekom.de
+tcs-was-ct2.bsofiori.telekom.de
 tcs-was-ct2.telekom.de
 tcs-was-ct9.telekom.de
 tcs-was-de2.telekom.de
@@ -51485,6 +51548,7 @@ tcs-was-ha5.telekom.de
 tcs-was-hf2.telekom.de
 tcs-was-hg2.telekom.de
 tcs-was-hi2.telekom.de
+tcs-was-p02.bsofiori.telekom.de
 tcs-was-p02.telekom.de
 tcs-was-ph9.telekom.de
 tcs-was-qas.telekom.de
@@ -51495,6 +51559,7 @@ tcs-was-sh9.telekom.de
 tcs-was-t02.telekom.de
 tcs-was-th2.telekom.de
 tcs-was-th9.telekom.de
+tcs-was-tt2.bsofiori.telekom.de
 tcs-was-tt2.telekom.de
 tcs-was-zh9.telekom.de
 tct.telekom.de
@@ -52806,6 +52871,7 @@ test.doitnow.t-systems.com
 test.employee.telekom.com
 test.energy.telekom.net
 test.epcm.dev.a4.telekom.de
+test.executive-suite.telekom.com
 test.fixed.telekom.net
 test.fund2cash.telekom.com
 test.futurefeed.telekom.com
@@ -56578,6 +56644,7 @@ tseshop-int.t-systems.com
 tseshop-poc.t-systems.com
 tseye-docker.sbs.t-systems.com
 tsf-sb-dev.caas-t14.telekom.de
+tsf-sb-preview.caas-t14.telekom.de
 tsg.telekom.de
 tship-preprod.telekom.de
 tship-service-dev-60964.caas-t313.telekom.de
@@ -61037,8 +61104,10 @@ was-tno-dum.telekom.de
 was-tno-eum.bsofiori.telekom.de
 was-tno-eum.telekom.de
 was-tno-mum.telekom.de
+was-tno-pum.bsofiori.telekom.de
 was-tno-pum.telekom.de
 was-tno-qas.telekom.de
+was-tno-tum.bsofiori.telekom.de
 was-tno-tum.telekom.de
 wats.telekom.net
 wb2-bw-bits.one-reporting.telekom.de
@@ -61146,6 +61215,7 @@ webex-bot-controller.test.cello.ng.telekom.net
 webex.telekom.de
 webexvario.geschaeftskunden.telekom.de
 webhook.dev.woma.aws.telekom.de
+webhook.du.telekom.de
 webhook.hermes.aws.telekom.de
 webhosting.telekom.de
 webinar.telekom.de
@@ -63257,6 +63327,7 @@ zeugnisbeantragung-test.telekom.de
 zeugnisbeantragung.telekom.de
 zeugniserstellung-test.telekom.de
 zeugniserstellung.telekom.de
+zeus.se.dev.a4.telekom.de
 zhejia-01bbd1bf-cn.otc-shared.dih.telekom.com
 zhejia-2f2064cf-cn.otc-shared.dih.telekom.com
 zhejiangevtechcolt-01bbd1bf.otc-shared.dih.telekom.com

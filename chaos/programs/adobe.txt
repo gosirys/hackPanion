@@ -10127,6 +10127,7 @@ cdn.default-all.test.ajo.adobe.com
 cdn.default-allprod.test.ajo.adobe.com
 cdn.demo.falco.test.ajo.adobe.com
 cdn.demo.prime.dev.ajo.adobe.com
+cdn.dep-emea.test.ajo.adobe.com
 cdn.dev8.int.proofhq.com
 cdn.devdocs-prod-1.workfront.com
 cdn.devdocs-prod-2.workfront.com
@@ -10260,6 +10261,7 @@ cdn.staging.azure.proofhq.com
 cdn.starbucks.test.ajo.adobe.com
 cdn.summit-l336.adobe.com
 cdn.tabcorp.test.ajo.adobe.com
+cdn.tep.test.ajo.adobe.com
 cdn.tesco.test.ajo.adobe.com
 cdn.test2.test.ajo.adobe.com
 cdn.test3.test.ajo.adobe.com
@@ -14627,6 +14629,7 @@ data.decisioning-e2e-aus5.test.ajo.adobe.com
 data.decisioning-e2e-nld2.test.ajo.adobe.com
 data.decisioning-e2e-va7.test.ajo.adobe.com
 data.default-allprod.test.ajo.adobe.com
+data.dep-emea.test.ajo.adobe.com
 data.dg.test.ajo.adobe.com
 data.digital.adobe.com
 data.digitalmedia.adobe.com
@@ -34519,6 +34522,7 @@ mobilitymaterials.scene7.com
 mobilityresearch.adobeconnect.com
 mod-stage.social.omniture.com
 modagram.com.ssl.ldc.d3.sc.omtrdc.net
+modelgateway.adobe.com
 modelgroup.tt.omtrdc.net
 modelrouter.adobe.com
 moderation-beta.social.omniture.com
@@ -45615,6 +45619,7 @@ preprod.democae.adobecqms.net
 preprod.desjardins.adobecqms.net
 preprod.dev65a.severntrentwater.adobecqms.net
 preprod.devajomsc.adobecqms.net
+preprod.dfait.adobecqms.net
 preprod.dfbfd.adobecqms.net
 preprod.dfs-assets.adobecqms.net
 preprod.dpsslacounty.adobecqms.net
@@ -56301,6 +56306,7 @@ robeco.nl.ssl.sc.omtrdc.net
 robertboschgmbh.sc.omtrdc.net
 roberthalf.my.workfront.com
 robertwoodjohnsonfou.tt.omtrdc.net
+robi-ap.adobe.com
 robi.adobe.com
 robingood.emea.acrobat.com
 robohelp-tcs.adobe.com

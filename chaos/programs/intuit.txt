@@ -12699,6 +12699,7 @@ cluster-03cd2f43-4325-4.idps.intuit.com
 cluster-0426028d-ef2a-4.idps.intuit.com
 cluster-0433650c-d1d5-4.idps.intuit.com
 cluster-0436af51-a5f9-4.idps.intuit.com
+cluster-044441f2-4605-4.idps.intuit.com
 cluster-0444cdd6-ebbd-4.idps.intuit.com
 cluster-0495dc81-2d0d-4.idps.intuit.com
 cluster-049822c0-1777-4.idps.intuit.com
@@ -14148,6 +14149,7 @@ cluster-735840d2-42b2-4.idps.intuit.com
 cluster-7362a331-1509-4.idps.intuit.com
 cluster-738f780f-4753-4.idps.intuit.com
 cluster-73978289-baf2-4.idps.intuit.com
+cluster-73af286e-b8bd-4.idps.intuit.com
 cluster-73c0aa82-63cf-4.idps.intuit.com
 cluster-741e3348-c667-4.idps.intuit.com
 cluster-74322ee5-0c05-4.idps.intuit.com
@@ -14840,6 +14842,7 @@ cluster-adfe6cb6-c3e0-4.idps.intuit.com
 cluster-ae47fc66-77f9-4.idps.intuit.com
 cluster-ae54372c-4d77-4.idps.intuit.com
 cluster-ae5cfd6d-58f1-4.idps.intuit.com
+cluster-ae67a142-bb5b-4.idps.intuit.com
 cluster-ae7680e3-82bb-4.idps.intuit.com
 cluster-aebe5eab-7739-4.idps.intuit.com
 cluster-aececa8b-2664-4.idps.intuit.com
@@ -19338,6 +19341,7 @@ data-persistplat-id2z-ipsmanagedsrch.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-idaz-ips-managed-search-7216.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-idaz-ipsmanagedsrch.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-idnz-ips-managed-search-7216.dataengprdusw2.iks2.a.intuit.com
+data-persistplat-idnz-ipsmanagedsrch.dataengprduse2.iks2.a.intuit.com
 data-persistplat-idnz-ipsmanagedsrch.dataengprdusw2.iks2.a.intuit.com
 data-persistplat-idxz-ips-cache.dataengprduse2.iks2.a.intuit.com
 data-persistplat-idxz-ips-cache.dataengprdusw2.iks2.a.intuit.com
@@ -74030,6 +74034,7 @@ seguramdps.a.intuit.com
 seitzcpas.intuit.com
 selectbankandtrustib.flb.intuit.com
 self-service.artifactory-preprod.a.intuit.com
+self-service.artifactory.a.intuit.com
 selfemployed-canary.intuit.com
 selfemployed-canaryaws.intuit.com
 selfemployed-dev.intuit.com

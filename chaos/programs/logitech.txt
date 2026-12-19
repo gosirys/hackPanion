@@ -597,6 +597,8 @@ auth-fr.sync.logitech.com
 auth.mlops-platform.mlops.a-sec.cto.logi.com
 auth.platform.mlops.a-sec.cto.logi.com
 auth.sync.logitech.com
+author-aemdev-65.logitech.com
+author-aemqa-65.logitech.com
 author-p179103-e1884383.adobeaemcloud.com.a-sec.cto.logi.com
 author-p179103-e1884383.adobeaemcloud.com.v1782951250.a-sec.cto.logi.com
 autochess.challonge.com
@@ -2444,8 +2446,10 @@ gameworks.challonge.com
 gameworksseattle.challonge.com
 gamezaion.challonge.com
 gamfed.challonge.com
+gaming-dev-65.logitech.com
 gaming-dev.logitech.com
 gaming-prd.logitech.com
+gaming-qa-65.logitech.com
 gaming-qa.logitech.com
 gaming-stg.logitech.com
 gaming.logitech.com
@@ -2576,6 +2580,7 @@ global-aws11.logitech.com
 global-aws25.logitech.com
 global-bic-all.logitech.com
 global-bic.logitech.com
+global-cnsco-in.logitech.com
 global-ex-all.logitech.com
 global-external.logitech.com
 global-ieork.logitech.com
@@ -3489,9 +3494,11 @@ lodtour.challonge.com
 logforward.challonge.com
 logging.dhg.myharmony.com
 logi-analytics.vc.logitech.com
+logi-dev-65.logitech.com
 logi-dev.logitech.com
 logi-prd.logitech.com
 logi-prestage-65.logitech.com
+logi-qa-65.logitech.com
 logi-qa.logitech.com
 logi-stage-64.logitech.com
 logi-stg.logitech.com
@@ -4453,6 +4460,7 @@ pandorasmash.challonge.com
 paragon-city.challonge.com
 paragon.challonge.com
 paramanyaozelturnuva.challonge.com
+parkhsinchu.logitech.com
 partner.logitech.com
 partner.logitechmusic.com
 partnernews.logitech.com
@@ -5981,6 +5989,7 @@ svcs.vc.logitech.com
 svg.challonge.com
 svn.slimdevices.com
 svvamp.challonge.com
+sw-hub-sandbox.np.logitech.io
 sw-hub.np.logitech.io
 swagtour.challonge.com
 swanstonstsmash.challonge.com
@@ -6491,8 +6500,10 @@ ucm.challonge.com
 uconnmelee.challonge.com
 ucsmashbros.challonge.com
 udargdansk.challonge.com
+ue-dev-65.logitech.com
 ue-dev.logitech.com
 ue-prd.logitech.com
+ue-qa-65.logitech.com
 ue-qa.logitech.com
 ue-stg.logitech.com
 ue-support.logitech.com

@@ -1842,6 +1842,7 @@ app.supplyally.gov.sg
 app.supremecourt.gov.sg
 app.syariahcourt.gov.sg
 app.sync.gov.sg
+app.tally.native.gov.sg
 app.tech.gov.sg
 app.telepost.gov.sg
 app.toteboard.gov.sg
@@ -3005,6 +3006,7 @@ campaigns.nlb.gov.sg
 campaigns.personalise.gov.sg
 campaigns.staging.personalise.gov.sg
 campaigns.test.personalise.gov.sg
+campuat.ccs.gov.sg
 cams-auth-nprd.giantrobots.tech.gov.sg
 cams-auth.giantrobots.tech.gov.sg
 cams.ehs-uat.muis.gov.sg
@@ -3185,6 +3187,7 @@ cdn.gov.sg
 cdn.gowhere.gov.sg
 cdn.scholarshipsgateway.gov.sg
 cdn.spa.cft.stack.gov.sg
+cdn1.cft2.dev.cft.stack.gov.sg
 cdpalpha.nlb.gov.sg
 cdpalpha.stg.nlb.gov.sg
 cdwebportal-uat.gov.sg
@@ -3980,6 +3983,7 @@ cms.ptnclaim.staging.optical.gov.sg
 cms.pub.staging.optical.gov.sg
 cms.pwptrl.staging.optical.gov.sg
 cms.ravishankar.staging.optical.gov.sg
+cms.rbmwcda.staging.optical.gov.sg
 cms.rgp.app.optical.gov.sg
 cms.rgp.gov.sg
 cms.rgp.staging.optical.gov.sg
@@ -8294,6 +8298,7 @@ hub-api.idsem.seab.gov.sg
 hub-api.idsem.uat.seab.gov.sg
 hub-uat.edb.gov.sg
 hub.edb.gov.sg
+hub.nebula-cc-dev.lta.gov.sg
 hub.security.internal-dev.ndi.gov.sg
 hydra.gov.sg
 hyperdx.gto.tech.gov.sg
@@ -8894,6 +8899,8 @@ internet-cprmsauth-uat.hpb.gov.sg
 internet-cprmsdisc-uat.hpb.gov.sg
 internet-cprmsint-uat.hpb.gov.sg
 internet-dev-api.enterprisesg.gov.sg
+internet-egress.awscs.lta.gov.sg
+internet-egress.awscsu.lta.gov.sg
 internet-exchange.gwsx.gov.sg
 internet-halpapi-uat2.moh.gov.sg
 internet-prd-api.enterprisesg.gov.sg
@@ -10576,6 +10583,7 @@ moe-gdt-core.stg.paas.sandbox.gov.sg
 moe-gdt-discover-sls.stg.paas.sandbox.gov.sg
 moe-gdt-mythos.stg.paas.sandbox.gov.sg
 moe-gdt-plot-twist.stg.paas.sandbox.gov.sg
+moe-gdt-student-learning-space.prd.paas.sandbox.gov.sg
 moe-hrdo.prd.paas.sandbox.gov.sg
 moe-hrdo.stg.paas.sandbox.gov.sg
 moe-seab.stg.paas.sandbox.gov.sg
@@ -15225,6 +15233,7 @@ spa-stg.in.stg.cft.stack.gov.sg
 spa.coach.sit.launchpad.tech.gov.sg
 spa.dev.cft.stack.gov.sg
 spa.in.cft.stack.gov.sg
+spa.in.cft2.dev.cft.stack.gov.sg
 spa.in.stg-v2.cft.stack.gov.sg
 spa.in.stg.cft.stack.gov.sg
 space-gov-sg.hostedon.isomer.gov.sg
@@ -16568,6 +16577,7 @@ swda.gov.sg
 swe-swe.fcms-stg.judiciary.gov.sg
 sweekiat.native.gov.sg
 sweeyan.sao.gov.sg
+swf.cioapps.tech.gov.sg
 swim-api1.caas.gov.sg
 swim-api2.caas.gov.sg
 swim-iep.caas.gov.sg

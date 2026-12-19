@@ -2162,6 +2162,7 @@ activecore-gateway.api-business.comcast.com
 activecore-gateway.np.api-business.comcast.com
 activecore-pqa.np.digital.business.comcast.com
 activecore-qa.np.digital.business.comcast.com
+activecore-stg.np.digital.business.comcast.com
 activecore-ui-assets-dev.np.digital.business.comcast.com
 activecore-ui-assets-pqa.np.digital.business.comcast.com
 activecore-ui-assets-prod-va.digital.business.comcast.com
@@ -6879,8 +6880,10 @@ bve-content-poc-stg-va.np.digital.business.comcast.com
 bve-crpui-p.gslb4.comcast.com
 bve-crpui-s.gslb4.comcast.com
 bve-enterprise-ui-dev.np.digital.business.comcast.com
+bve-enterprise-ui-int.np.digital.business.comcast.com
 bve-enterprise-ui-pqa.np.digital.business.comcast.com
 bve-enterprise-ui-qa.np.digital.business.comcast.com
+bve-enterprise-ui-stg.np.digital.business.comcast.com
 bve-flex.cable.comcast.com
 bve-flex.comcast.com
 bve-int.cable.comcast.com
@@ -18694,6 +18697,7 @@ ddmet-cmc-1p.cable.comcast.com
 ddos-arbor-as-1p.slb.comcast.com
 ddos-dev.np.digital.business.comcast.com
 ddos-pqa.np.digital.business.comcast.com
+ddos-stg.np.digital.business.comcast.com
 ddpjms-po-vip.cable.comcast.com
 ddpjms-wc-vip.cable.comcast.com
 ddpx.cable.comcast.com
@@ -22681,6 +22685,7 @@ epcvis-int.cable.comcast.com
 epic.cable.comcast.com
 epicapi-ue1.sel.comcast.com
 epicapi.sel.comcast.com
+epicdb-p1ag1.cable.comcast.com
 epicui-ue1.sel.comcast.com
 epicui.sel.comcast.com
 epmfrapp-wc-1p.cable.comcast.com

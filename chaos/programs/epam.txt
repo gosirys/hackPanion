@@ -1417,6 +1417,7 @@ aws.startup.stage.epam.com
 aws.tri-clx.projects.epam.com
 aws.tri-grap.projects.epam.com
 aws.wkl-ilab.projects.epam.com
+awsfdekycassistant.greenhouse.lab.epam.com
 awstest.examinator.lab.epam.com
 axp-hhc1.projects.epam.com
 axp-sfai.projects.epam.com
@@ -1590,6 +1591,7 @@ cdn.temp-1235-platform.azure.epm-scld.projects.epam.com
 cdn.videoportaldev.epam.com
 cdn.videoportalqa.epam.com
 ce8c76b0.stage-jamstack.canvas.jaj-can.projects.epam.com
+cee-factory.lab.epam.com
 central-dev.epm-edec.projects.epam.com
 central-edx.epm-mooc.projects.epam.com
 central-edx.epm-tmc.projects.epam.com
@@ -4071,6 +4073,7 @@ globalmenu-stage.epm-ppa.projects.epam.com
 globalmenu.epm-ppa.projects.epam.com
 gmc-web.aws.tri-clx.projects.epam.com
 goog-ist.epam.com
+google-web-dev.aemcloud.epam.com
 governance.epam.com
 gpt-capilot.epm-tmc.projects.epam.com
 gpt-copilot.epm-tmc.projects.epam.com
@@ -4176,6 +4179,7 @@ healthcare.settlement.epam.com
 healthcare.settlement.lab.epam.com
 heavy.epm-deps.projects.epam.com
 hello-outreach.epam.com
+hello-user-app.greenhouse.lab.epam.com
 hello.intappap.t1251scld.azure.epm-scld.projects.epam.com
 hello.internal-azuredep-prd.dscld.azure.epm-scld.projects.epam.com
 helpdesk.clgx-sprt.projects.epam.com
@@ -4582,6 +4586,7 @@ join.aws.epm-plx.projects.epam.com
 join.epam.com
 journey.epam.com
 js.lab.epam.com
+junior-app.llm.lab.epam.com
 juniors-plan.lab.epam.com
 jupiter.epm-dce.projects.epam.com
 jupyter.sdmx.epm-rtc.projects.epam.com
@@ -5124,6 +5129,7 @@ mcp.stage.onecrm.epam.com
 mcp.stage.pipeline.epam.com
 mcp.stg-epam.epm-dce.projects.epam.com
 mcp.time.epam.com
+mcp.zabbix-dev.epm-ems.projects.epam.com
 mdr.epam.com
 mdtu-ddm.projects.epam.com
 mdtu-epi.projects.epam.com
@@ -5600,6 +5606,7 @@ opensearch-v6-505.aws.radar.stage.epam.com
 opensearch-v6-506.aws.radar.stage.epam.com
 opensearch-v6-507.aws.radar.stage.epam.com
 opensearch-v6-508.aws.radar.stage.epam.com
+opensearch-v6-509.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -5669,6 +5676,7 @@ opensearch-v6-629.aws.radar.epam.com
 opensearch-v6-630.aws.radar.epam.com
 opensearch-v6-631.aws.radar.epam.com
 opensearch-v6-632.aws.radar.epam.com
+opensearch-v6-633.aws.radar.epam.com
 opensearch-vtest.aws.radar.stage.epam.com
 opensearch.dev.epm-scld.projects.epam.com
 opensearch.etl-latest-test.aws.radar.stage.epam.com
@@ -7768,6 +7776,7 @@ tsgus.epam.com
 tst.mri-viewer.opensource.epam.com
 tst3.epm-ctc.projects.epam.com
 tst5.epm-ctc.projects.epam.com
+tt-budapest-smash-league.greenhouse.lab.epam.com
 ttyd-api-dev.future.lab.epam.com
 ttyd-dev.future.lab.epam.com
 tunnel-drp.epm-aloa.projects.epam.com
@@ -8624,6 +8633,7 @@ xm.lab.epam.com
 xml-careers.epm-isdp.projects.epam.com
 xpmc.epam.com
 yk-test.epm-insr.projects.epam.com
+zabbix-mcp.epm-ems.projects.epam.com
 zabbix.epam.com
 zabbix.infongen.com
 zabbix.pol-dev.projects.epam.com
