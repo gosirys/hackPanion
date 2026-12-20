@@ -6185,6 +6185,7 @@ csb.roma-beta.huawei.com
 csc-ssh.huaweicloud.com
 csc.huaweicloud.com
 cscloud.threecloud.huawei.com
+cscloud.threecloud.mirror.huawei.com
 csm-ssh.huaweicloud.com
 csm.huaweicloud.com
 csp.crm.huawei.com
@@ -9505,6 +9506,8 @@ ucems.huawei.com
 uchelp.huawei.com
 ucs1.hispace.hicloud.com
 udc.rnd.huawei.com
+ugtm-uat.huawei.com
+ugtm.huawei.com
 ugw.huawei.com
 ui.vmall.com
 uiplus.huawei.com

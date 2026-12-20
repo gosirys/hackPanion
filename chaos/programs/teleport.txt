@@ -2621,6 +2621,8 @@ matt-dns-check-2.cloud.gravitational.io
 matt-dns-check.cloud.gravitational.io
 matt-dns.cloud.gravitational.io
 matt-graph.cloud.gravitational.io
+matt-incident-2.trial.cloud.gravitational.io
+matt-incident.trial.cloud.gravitational.io
 matt-latency.cloud.gravitational.io
 matt-new-regions.cloud.gravitational.io
 matt-quic.cloud.gravitational.io
@@ -3763,6 +3765,7 @@ test-child-umqvif.cloud.gravitational.io
 test-child-unqvkh.cloud.gravitational.io
 test-child-utiswh.cloud.gravitational.io
 test-child-uuimgm.cloud.gravitational.io
+test-child-uywgju.cloud.gravitational.io
 test-child-vazbyy.cloud.gravitational.io
 test-child-vbomtg.cloud.gravitational.io
 test-child-vejhiy.cloud.gravitational.io
@@ -3881,6 +3884,7 @@ testackcontrollers-btmewr.cloud.gravitational.io
 testackcontrollers-bwbvwh.cloud.gravitational.io
 testackcontrollers-bxajza.cloud.gravitational.io
 testackcontrollers-byvyeu.cloud.gravitational.io
+testackcontrollers-cfghks.cloud.gravitational.io
 testackcontrollers-cgqqaq.cloud.gravitational.io
 testackcontrollers-cnebyx.cloud.gravitational.io
 testackcontrollers-coixau.cloud.gravitational.io
@@ -4120,6 +4124,7 @@ testagentconnectivit-wblwp.cloud.gravitational.io
 testagentconnectivit-wceqo.cloud.gravitational.io
 testagentconnectivit-wppie.cloud.gravitational.io
 testagentconnectivit-wvujk.cloud.gravitational.io
+testagentconnectivit-xyllk.cloud.gravitational.io
 testagentconnectivit-yaghu.cloud.gravitational.io
 testagentconnectivit-yhfee.cloud.gravitational.io
 testagentconnectivit-yjoge.cloud.gravitational.io
@@ -4247,6 +4252,7 @@ testonboard-lctlwg.cloud.gravitational.io
 testonboard-lhwbmm.cloud.gravitational.io
 testonboard-lpccap.cloud.gravitational.io
 testonboard-lpgfsj.cloud.gravitational.io
+testonboard-ltkgmk.cloud.gravitational.io
 testonboard-lyxtph.cloud.gravitational.io
 testonboard-mbiaez.cloud.gravitational.io
 testonboard-mdhmus.cloud.gravitational.io
@@ -4474,6 +4480,7 @@ testworkloadcluster-umrkud.cloud.gravitational.io
 testworkloadcluster-unqvkh.cloud.gravitational.io
 testworkloadcluster-utiswh.cloud.gravitational.io
 testworkloadcluster-uuimgm.cloud.gravitational.io
+testworkloadcluster-uywgju.cloud.gravitational.io
 testworkloadcluster-vatdio.cloud.gravitational.io
 testworkloadcluster-vazbyy.cloud.gravitational.io
 testworkloadcluster-vbomtg.cloud.gravitational.io

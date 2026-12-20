@@ -15741,6 +15741,8 @@ fn37bb-westeurope-alert.ngs-dev.tomtomgroup.com
 fn37bb-westeurope-grafana.ngs-dev.tomtomgroup.com
 fn37bb-westeurope-prom.ngs-dev.tomtomgroup.com
 fn37bb-westeurope.ngs-dev.tomtomgroup.com
+fn37d5-koreacentral.ngs-dev.tomtomgroup.com
+fn37d5-westeurope.ngs-dev.tomtomgroup.com
 fn3801-westeurope-grafana.ngs-dev.tomtomgroup.com
 fn380d-westeurope-alert.ngs-dev.tomtomgroup.com
 fn380d-westeurope-grafana.ngs-dev.tomtomgroup.com
@@ -16719,6 +16721,7 @@ fn76e3-westeurope-grafana.ngs-dev.tomtomgroup.com
 fn76e3-westeurope-prom.ngs-dev.tomtomgroup.com
 fn7722-westeurope-alert.ngs-dev.tomtomgroup.com
 fn7722-westeurope-grafana.ngs-dev.tomtomgroup.com
+fn7722-westeurope-prom.ngs-dev.tomtomgroup.com
 fn7749-westeurope-alert.ngs-dev.tomtomgroup.com
 fn7749-westeurope-grafana.ngs-dev.tomtomgroup.com
 fn7749-westeurope-prom.ngs-dev.tomtomgroup.com
@@ -41865,6 +41868,7 @@ transliteration-service.pr-101.dev.ens.tomtom.com
 transliteration-service.pr-102.dev.ens.tomtom.com
 transliteration-service.pr-104.dev.ens.tomtom.com
 transliteration-service.pr-105.dev.ens.tomtom.com
+transliteration-service.pr-106.dev.ens.tomtom.com
 transliteration-service.pr-107.dev.ens.tomtom.com
 transliteration-service.pr-108.dev.ens.tomtom.com
 transliteration-service.pr-72.dev.ens.tomtom.com

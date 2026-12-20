@@ -62,6 +62,7 @@ aecom-as-pw-tmp-ws.bentley.com
 aecom-as-pw-tmp.bentley.com
 aecom-as-pw-ws.bentley.com
 aecom-as-pw.bentley.com
+aecom-au-pw-cs.bentley.com
 aecom-au-pw-ws.bentley.com
 aecom-au-pw.bentley.com
 aecom-eu-pw-ws.bentley.com
@@ -3600,6 +3601,7 @@ edms-nsrp-qa-aw.bentley.com
 edms-nsrp-uat-aw.bentley.com
 edp-pw-tmp-ws.bentley.com
 edp-pw-tmp.bentley.com
+edp-pw-ws.bentley.com
 edp-pw.bentley.com
 edpr-apac-pw-ws.bentley.com
 edpr-apac-pw.bentley.com
@@ -4631,6 +4633,7 @@ jaipur-pw-ws.bentley.com
 jaipur-pw.bentley.com
 jasonslo10-pw-ws.bentley.com
 jasonslo10-pw.bentley.com
+jbbp-pw-ws.bentley.com
 jbbp-pw.bentley.com
 jc-pw-ws.bentley.com
 jc-pw.bentley.com
@@ -8297,6 +8300,7 @@ seh-pw-ws.bentley.com
 seh-pw.bentley.com
 sei01-eu-pw-tmp-ws.bentley.com
 sei01-eu-pw-tmp.bentley.com
+sei01-eu-pw-ws.bentley.com
 sei01-eu-pw.bentley.com
 sei01-us-pw-tmp-ws.bentley.com
 sei01-us-pw-tmp.bentley.com
@@ -8466,6 +8470,7 @@ snbi-it.bentley.com
 sncl-ca-pw-ws.bentley.com
 sncl-ca-pw.bentley.com
 sncl-eu-pw-ws.bentley.com
+sncl-eu-pw.bentley.com
 sncl-in-pw-ws.bentley.com
 sncl-in-pw.bentley.com
 sncl-me-pw-ws.bentley.com
@@ -8744,6 +8749,7 @@ synchrotranscriptportal-staging.bentley.com
 synchrotranscriptportal.bentley.com
 systra-eu-pw-ws.bentley.com
 systra-eu-pw.bentley.com
+systra-ie-ltd-pw-ws.bentley.com
 systra-ie-ltd-pw.bentley.com
 systra-in-pw-ws.bentley.com
 systra-in-pw.bentley.com
@@ -9107,6 +9113,7 @@ vwgroup-eu-dev2-pw.bentley.com
 vwgroup-eu-development-pw-ws.bentley.com
 vwgroup-eu-development-pw.bentley.com
 vwgroup-eu-pw-ws.bentley.com
+vwgroup-eu-pw.bentley.com
 wac-dublin.bentley.com
 wac.bentley.com
 wacker-eu-pw-tmp-ws.bentley.com

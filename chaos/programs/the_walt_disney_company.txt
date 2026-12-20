@@ -78585,8 +78585,10 @@ dinetime-res-sync-dlr.aws.latest.wdprapps.disney.com
 dinetime-res-sync-dlr.aws.load.wdprapps.disney.com
 dinetime-res-sync-dlr.aws.stage.wdprapps.disney.com
 dinetime-res-sync-dlr.latest.wdprapps.disney.com
+dinetime-res-sync-dlr.load.wdprapps.disney.com
 dinetime-res-sync-dlr.stage.wdprapps.disney.com
 dinetime-res-sync-wdw.aws.latest.wdprapps.disney.com
+dinetime-res-sync-wdw.aws.load.wdprapps.disney.com
 dinetime-res-sync-wdw.aws.stage.wdprapps.disney.com
 dinetime-res-sync-wdw.latest.wdprapps.disney.com
 dinetime-res-sync-wdw.load.wdprapps.disney.com
@@ -94771,6 +94773,8 @@ latest.latest.eventmanager-dlr.wdprapps.disney.com
 latest.latest.salessyncsvc.wdprapps.disney.com
 latest.latest.sp-rmq.wdprapps.wdprapps.disney.com
 latest.latest.spidey.wdprapps.disney.com
+latest.latest.tomcat-slave1.wdprapps.disney.com
+latest.latest.tomcat-slave2.wdprapps.disney.com
 latest.latest.usw2.gam-ats-rmq-a.wdprapps.disney.com
 latest.latest.usw2.gam-ats-rmq-b.wdprapps.disney.com
 latest.latest.usw2.gam-ats-rmq.wdprapps.disney.com
@@ -128019,6 +128023,7 @@ wdpr-splunk.wdpro.disney.com
 wdpr-sps-activities.aws.latest.wdprapps.disney.com
 wdpr-sps-activities.latest.wdprapps.disney.com
 wdpr-sps-demo-ui.aws.latest.wdprapps.disney.com
+wdpr-sps-demo-ui.latest.wdprapps.disney.com
 wdpr-sps-demo-webapi.aws.latest.wdprapps.disney.com
 wdpr-sps-demo-webapi.latest.wdprapps.disney.com
 wdpr-sps-infrastructure-kafka-0.aws.latest.wdprapps.disney.com

@@ -3596,6 +3596,7 @@ api.datacare-uat.corp.adobe.com
 api.datacare.corp.adobe.com
 api.dev.cloud-automation.corp.adobe.com
 api.dev.dxenablementhub.adobe.com
+api.dev.int.cerebrum.adobe.com
 api.dev.short-url.postoffice.adobe.com
 api.dme-customer-insights.corp.adobe.com
 api.documents.adobe.com
@@ -13468,6 +13469,7 @@ css-dev.corp.adobe.com
 css-portal.adobe.com
 css-prod.corp.adobe.com
 css-stage.corp.adobe.com
+css-ursa.corp.adobe.com
 css.adobe.io
 css.adobeconnect.com
 css.ch.ssl.sc.omtrdc.net
@@ -29368,6 +29370,9 @@ lixil.scene7.com
 lkqcorporation.d1.sc.omtrdc.net
 llandow.eu1.documents.adobe.com
 llicensing3-sjc0.adobe.com
+llmgw-g.corp.adobe.com
+llmgw-tst.corp.adobe.com
+llmgw.corp.adobe.com
 llmo.adobe.com
 lloyds-assets.adobecqms.net
 lloyds.adobecqms.net

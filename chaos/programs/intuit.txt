@@ -13886,6 +13886,7 @@ cluster-6020b14b-c924-4.idps.intuit.com
 cluster-60223003-45eb-4.idps.intuit.com
 cluster-602d423b-cc28-4.idps.intuit.com
 cluster-60577d32-dda0-4.idps.intuit.com
+cluster-605a0617-ab1c-4.idps.intuit.com
 cluster-6076808f-d6d5-4.idps.intuit.com
 cluster-60810269-8727-4.idps.intuit.com
 cluster-60908a75-b96b-4.idps.intuit.com
@@ -15818,6 +15819,7 @@ cluster-fc5f6702-c4cd-4.idps.intuit.com
 cluster-fc713053-0a7c-4.idps.intuit.com
 cluster-fc7b2c0d-d419-4.idps.intuit.com
 cluster-fc7ebbfa-9c17-4.idps.intuit.com
+cluster-fc8a7b0c-6ed1-4.idps.intuit.com
 cluster-fcaca15a-552c-4.idps.intuit.com
 cluster-fcae719e-e87b-4.idps.intuit.com
 cluster-fcaf91d8-7026-4.idps.intuit.com
@@ -42951,6 +42953,7 @@ inbound.artifactory-us-west.a.intuit.com
 inbound.artifactory.a.intuit.com
 inbox-proxy.mailchimpprdusw2.iks2.a.intuit.com
 inc-data-collector-observabil.techpiprdusw2.iks2.a.intuit.com
+inc-data-sync-observabil.techpiprdusw2.iks2.a.intuit.com
 inc-recovery-api-observabil.techpiprdusw2.iks2.a.intuit.com
 incdynstage.intuit.com
 incdynstg1.intuit.com
@@ -54451,6 +54454,7 @@ observability-stg-service.curationprdusw2.iks2.a.intuit.com
 observe-metrics-prd-alert-management-service.techpiprduse2.iks2.a.intuit.com
 observe-metrics-prd-alert-management-service.techpiprdusw2.iks2.a.intuit.com
 observe-metrics-prd-inc-data-collector.techpiprdusw2.iks2.a.intuit.com
+observe-metrics-prd-inc-data-sync.techpiprdusw2.iks2.a.intuit.com
 observe-metrics-prd-inc-recovery-api.techpiprdusw2.iks2.a.intuit.com
 observe-metrics-prd-metrics-analytics-store.techpiprduse2.iks2.a.intuit.com
 observe-metrics-prd-metrics-analytics-store.techpiprdusw2.iks2.a.intuit.com

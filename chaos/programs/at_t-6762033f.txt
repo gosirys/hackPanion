@@ -54475,6 +54475,7 @@ dstroiki-drafts-temporal-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-rpc-inst-tasks-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgm-kafka-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgmkafka-26316-dap-gateway-nprd-pls.azprv.3pc.att.com
+dstroiki-tgmkafka-dev-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgmkafka-e-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-tgmkafka-int-dap-gateway-nprd-pls.azprv.3pc.att.com
 dstroiki-wl-execpol-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -89106,6 +89107,7 @@ hybrid.stage.att.com
 hybridcloud-ccm.att.com
 hyd-syslog02.bhdc.att.com
 hydcds05.intl.att.com
+hydcfavdf01.intl.att.com
 hydcfavdfpoc01.intl.att.com
 hydhvd01.intl.att.com
 hydhvd02.intl.att.com
@@ -93939,6 +93941,7 @@ idse4.dev.att.com
 idse4.dev.digicert.att.com
 idumitre-sit-dap-gateway-nprd-pls.azprv.3pc.att.com
 idumitre-test-dap-gateway-nprd-pls.azprv.3pc.att.com
+idumitre-test2-dap-gateway-nprd-pls.azprv.3pc.att.com
 idvs.az.3pc.att.com
 idvsnprd.az.3pc.att.com
 idvsnprdddurearch.az.3pc.att.com

@@ -564,6 +564,7 @@ assets.data.sie.sony.com
 assets.github.nextgen-test.ss.sie.sony.com
 assets.moriusa.onchain-entertainment.sony.com
 assets.nonprod.data.sie.sony.com
+assets.stg.mer.onchain-entertainment.sony.com
 assets.stg.moriusa.onchain-entertainment.sony.com
 assets.stg.vivant.onchain-entertainment.sony.com
 assistiq-dev.gis.sony.com
@@ -858,6 +859,7 @@ bach.me.sony.com
 bach.register.me.sony.com
 backbone.spe.sony.com
 backend.moriusa.onchain-entertainment.sony.com
+backend.stg.mer.onchain-entertainment.sony.com
 backend.stg.moriusa.onchain-entertainment.sony.com
 backend.stg.vivant.onchain-entertainment.sony.com
 backend.vivant.onchain-entertainment.sony.com
@@ -1459,11 +1461,13 @@ confluence.stg.snei.sony.com
 confluence.techsoft.eu.sony.com
 console-api.dl.sony.com
 console-bff.moriusa.onchain-entertainment.sony.com
+console-bff.stg.mer.onchain-entertainment.sony.com
 console-bff.stg.moriusa.onchain-entertainment.sony.com
 console-bff.stg.vivant.onchain-entertainment.sony.com
 console-bff.vivant.onchain-entertainment.sony.com
 console-dev.techhub.developer.sony.com
 console.moriusa.onchain-entertainment.sony.com
+console.stg.mer.onchain-entertainment.sony.com
 console.stg.moriusa.onchain-entertainment.sony.com
 console.stg.vivant.onchain-entertainment.sony.com
 console.techhub.developer.sony.com
@@ -2143,6 +2147,7 @@ em-scs.sel.sony.com
 em-sel.sel.sony.com
 email.account.sony.com
 email.news.moriusa.onchain-entertainment.sony.com
+email.news.stg.mer.onchain-entertainment.sony.com
 email.news.stg.moriusa.onchain-entertainment.sony.com
 email.news.stg.vivant.onchain-entertainment.sony.com
 email.news.vivant.onchain-entertainment.sony.com
@@ -13372,6 +13377,7 @@ wws.sony.com
 wwsqaservicesportal.wws.sony.com
 wwsqatestrail.wws.sony.com
 wwsqatranslations.wws.sony.com
+www-acceptance.stg.mer.onchain-entertainment.sony.com
 www-east.fw-bc.sony.com
 www-out.fw-bc.sony.com
 www-out.fw-sj.sony.com
@@ -13555,6 +13561,7 @@ www.sqe-apps.eu.sony.com
 www.ssi.sony.com
 www.stage.electronics.sony.com
 www.station.sony.com
+www.stg.mer.onchain-entertainment.sony.com
 www.stg.moriusa.onchain-entertainment.sony.com
 www.stg.vivant.onchain-entertainment.sony.com
 www.store.pmsq.sony.com

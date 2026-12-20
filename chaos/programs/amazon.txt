@@ -39026,6 +39026,7 @@ beta1.amazon.com
 beta2.amazon.com
 beta3.amazon.com
 beta4.amazon.com
+betaalexaagent.amazon.com
 betaasintaxwrapper.aka.amazon.com
 betacentral.compass.amazon.com
 betafrontend-eu.amazon.com
@@ -54175,6 +54176,7 @@ gamma.us-west-2.kids-bordering.amazon.co.jp
 gamma.us-west-2.redirection.macie.aws.amazon.com
 gamma.usa.amazon.com
 gamma.vantage.amazon.com
+gammaalexaagent.amazon.com
 gamtools-eu.aka.amazon.com
 gamtools-eu.corp.amazon.com
 gamtools-eu.integ.amazon.com
@@ -69889,6 +69891,7 @@ origin-av-eu-south-2.amazon.com
 origin-avs-proxy-pre-release-1.amazon.com
 origin-avs.amazon.com
 origin-be-logistics.amazon.fr
+origin-betaalexaagent.amazon.com
 origin-betafrontend-eu.amazon.com
 origin-betafrontend-fe.amazon.com
 origin-betafrontend-na.amazon.com
@@ -69991,6 +69994,7 @@ origin-freight.amazon.de
 origin-frontier-aero-tsting.amazon.ca
 origin-frontier-dev.amazon.com
 origin-gamma-translate-acx.amazon.com
+origin-gammaalexaagent.amazon.com
 origin-gc-in-preprod.amazon.com
 origin-global-beta.adsqtungsten.a9.amazon.com
 origin-gql.beta.api.imdb.amazon.com
