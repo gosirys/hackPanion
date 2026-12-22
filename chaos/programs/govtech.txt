@@ -177,6 +177,7 @@ adfsdigisign.cpf.gov.sg
 adfsdigisign.silversupport.gov.sg
 adfsencryption.cpf.gov.sg
 adfsencryption.silversupport.gov.sg
+adlc-gto-tech-gov-sg-36df45.origin.paas.tech.gov.sg
 adlc.gto.tech.gov.sg
 adm.budget2003.gov.sg
 adm.enable.gov.sg
@@ -234,6 +235,7 @@ admin.apex.gov.sg
 admin.api.developer.tech.gov.sg
 admin.auth.api.datapipes.dawn-uat.csc.gov.sg
 admin.auth.api.datapipes.dawn.csc.gov.sg
+admin.auth.wise.gov.sg
 admin.baseconnect-stag.raid.gov.sg
 admin.beta.data.gov.sg
 admin.biometrics-stg.singpass.gov.sg
@@ -260,6 +262,7 @@ admin.gbbp.distribute.gov.sg
 admin.gov.sg
 admin.hlb.gov.sg
 admin.ideas.gov.sg
+admin.internal.auth.wise.gov.sg
 admin.learn.gov.sg
 admin.masprd.bmms2.lta.gov.sg
 admin.masuat.bmms2-uat.lta.gov.sg
@@ -2148,6 +2151,7 @@ asm.prod3.idsem.seab.gov.sg
 asm.uat2.idsem.seab.gov.sg
 asp.gcsoc.tech.gov.sg
 assai-staging.open.gov.sg
+assai.open.gov.sg
 assb.gov.sg
 asset.gov.sg
 assets-egazette-gov-sg.hostedon.isomer.gov.sg
@@ -2353,6 +2357,7 @@ auth.trefx.dev.entrust.gov.sg
 auth.trefx.stg.entrust.gov.sg
 auth.uat.diy.gowhere.gov.sg
 auth.uat.glisten.gov.sg
+auth.wise.gov.sg
 authentication.gobusiness.gov.sg
 authgateway.gov.sg
 authiz.mims.moe.gov.sg
@@ -5128,6 +5133,7 @@ dev.butler.tech.gov.sg
 dev.calculator.singaporebudget.gov.sg
 dev.cam-api.supportgowhere.life.gov.sg
 dev.careercompass.gov.sg
+dev.carewatch.ecda.gov.sg
 dev.cas-mgmt-api.common.soc.sandbox.gov.sg
 dev.cas-mgmt-api.internal.common.soc.sandbox.gov.sg
 dev.cas-mgmt-api.soc.sandbox.gov.sg
@@ -5257,6 +5263,7 @@ dev.search.gov.sg
 dev.seed.gov.sg
 dev.self-service.gcsoc.tech.gov.sg
 dev.services.suite.gov.sg
+dev.sfc.myskillsfuture.gov.sg
 dev.sgtranslatetogether.gov.sg
 dev.sign.gov.sg
 dev.sign.singpass.gov.sg
@@ -7344,6 +7351,7 @@ gccverify.syariahcourt.gov.sg
 gccxconnect.syariahcourt.gov.sg
 gcloud-uat.ica.gov.sg
 gcloud.ciris-uat.extranet.ica.gov.sg
+gcp-agents.techu.lta.gov.sg
 gcp-cert-test.techu.lta.gov.sg
 gcs-app.eld.gov.sg
 gcs.eld.gov.sg
@@ -7574,6 +7582,7 @@ govinternal.sandbox.gov.sg
 govlens.sandbox.gov.sg
 govlens.tech.gov.sg
 govmirrorv3.uat-cioapps.tech.gov.sg
+govpaas-devconsole.stg.paas.sandbox.gov.sg
 govpaas-starter.staging.optical.gov.sg
 govpaas-startercf-staging-optical-gov-sg-4efcbb.origin.paas.tech.gov.sg
 govpaas-startercf.staging.optical.gov.sg
@@ -8871,6 +8880,7 @@ internal-ui.jumpstart.gov.sg
 internal-vapt.security.internal-dev.ndi.gov.sg
 internal.api.businessgrants.gov.sg
 internal.api.dev.aisay.ai.tech.gov.sg
+internal.auth.wise.gov.sg
 internal.book-staging.health.gov.sg
 internal.businessgrants.gov.sg
 internal.ci.ogre.gov.sg
@@ -9476,6 +9486,7 @@ keycloak.intranet-sec.sao.gov.sg
 keycloak.rossoctl.tech.lta.gov.sg
 keycloak.sandbox-dev.raid.gov.sg
 keycloak.security.internal-dev.ndi.gov.sg
+keycloak.test.agc.gov.sg
 keycloak.tools.mof.gov.sg
 keycloak.uat.agc.gov.sg
 keypress.hack.gov.sg
@@ -9680,6 +9691,7 @@ letter.gov.sg
 letters-prototype.gov.sg
 letters-stg.beta.gov.sg
 letters.gov.sg
+letters.status.gov.sg
 level8-staging.stb.gov.sg
 level8.stb.gov.sg
 lex.cscollege.gov.sg
@@ -9973,6 +9985,9 @@ magicassist.in.imda.gov.sg
 magiclabs.in.imda.gov.sg
 magit.mas.gov.sg
 maha.seed.hive.gov.sg
+maia-public-test-e2e-net-2.apps-internet.gdc3-stg-internet.gvc3.stg.cloud.sandbox.gov.sg
+maia-public-test-e2e-net-vm.apps-internet.gdc3-stg-internet.gvc3.stg.cloud.sandbox.gov.sg
+maia-public-test-e2e-net.apps-internet.gdc3-stg-internet.gvc3.stg.cloud.sandbox.gov.sg
 maia.tech.gov.sg
 mail.boxer.dsta.gov.sg
 mail.buildingplanchecker.pub.gov.sg
@@ -10412,8 +10427,10 @@ mfe.personalise.gov.sg
 mfims.pub.gov.sg
 mft-c.moh.gov.sg
 mft-uat-c.moh.gov.sg
+mgmt-api.auth.wise.gov.sg
 mgmt-api.dev.auth.wise.gov.sg
 mgmt-api.dev.internal.auth.wise.gov.sg
+mgmt-api.internal.auth.wise.gov.sg
 mgmt-api.stg.auth.wise.gov.sg
 mgmt-api.stg.internal.auth.wise.gov.sg
 mgmt-qa.gcc.gov.sg
@@ -10568,6 +10585,7 @@ models-stg.ai.tech.gov.sg
 models.ai.tech.gov.sg
 modernisation.sao.gov.sg
 modernisationplaybook.in.tech.gov.sg
+moe-bcas2.stg.paas.sandbox.gov.sg
 moe-cf.app.optical.gov.sg
 moe-cio-origaimi.stg.paas.sandbox.gov.sg
 moe-dxd-ai-platforms-and-capabilities.prd.paas.sandbox.gov.sg
@@ -10631,6 +10649,7 @@ moh-art-hq-prod.sally-open.stack.gov.sg
 moh-art-hq-stg.sally-dev.stack.gov.sg
 moh-ela.gov.sg
 moh-gov-sg.hostedon.isomer.gov.sg
+moh-had-ai.prd.paas.sandbox.gov.sg
 moh-had-ai.stg.paas.sandbox.gov.sg
 moh-rh.moh.gov.sg
 moh-stg.moh.gov.sg
@@ -10816,6 +10835,7 @@ msfbbai.staging.optical.gov.sg
 msfcorp.staging.optical.gov.sg
 msfessoapv01.mcdsnet.gov.sg
 msflfs.staging.optical.gov.sg
+msfmyinfo-prd.marriage.gov.sg
 msfmyinfo-uat.marriage.gov.sg
 msgbroker-cmp.gcc.gov.sg
 msgbroker-ucd.gcc.gov.sg
@@ -11333,8 +11353,10 @@ npmrdp2.12.tntx.gov.sg
 npp.env.gov.sg
 nprd-evals.desk.ai.tech.gov.sg
 nprd.agents.ai.tech.gov.sg
+nprd.auth.langfuse-confi.ai.tech.gov.sg
 nprd.desk.ai.tech.gov.sg
 nprd.harness.ai.tech.gov.sg
+nprd.langfuse-confi.ai.tech.gov.sg
 nprd.langfuse.ai.tech.gov.sg
 nprd.proxy.mcp.ai.tech.gov.sg
 nprd.rhizomatic.ai.tech.gov.sg
@@ -11983,6 +12005,7 @@ pa-gdt-playtime.stg.paas.sandbox.gov.sg
 pa-gov-sg.hostedon.isomer.gov.sg
 pa-online.pa.gov.sg
 pa-others-eventbff.prd.paas.sandbox.gov.sg
+pa-others-eventbff.stg.paas.sandbox.gov.sg
 pa.gov.sg
 pa.intranet.gcc.pa.gov.sg
 pa.uat.intranet.gcc.pa.gov.sg
@@ -12276,6 +12299,7 @@ phong15sep.diygowhere.sandbox.gov.sg
 phong15sep6.diygowhere.sandbox.gov.sg
 phong15sep7.diygowhere.sandbox.gov.sg
 phong16sep.diygowhere.sandbox.gov.sg
+phong18nov.diygowhere.sandbox.gov.sg
 phong2610.diygowhere.sandbox.gov.sg
 phong26nov.diygowhere.sandbox.gov.sg
 phong30nov.diygowhere.sandbox.gov.sg
@@ -13541,6 +13565,7 @@ redcapsupport-gri-nhg-com-sg.hostedon.isomer.gov.sg
 redeem-sk-stg.beta.gov.sg
 redeem.gov.sg
 redeem.guides.gov.sg
+redirect.auth.wise.gov.sg
 redirect.cscollege.gov.sg
 redirect.internal-vapt.security.internal-dev.ndi.gov.sg
 redirect.soc.sandbox.gov.sg
@@ -13941,6 +13966,7 @@ s2ns2.tianjinecocity.gov.sg
 s2s.dev.internal.auth.wise.gov.sg
 s2s.dev.internal.iectest.soc.sandbox.gov.sg
 s2s.dev.internal.platform.wise.gov.sg
+s2s.internal.auth.wise.gov.sg
 s2s.internal.platform.wise.gov.sg
 s2s.stg.internal.auth.wise.gov.sg
 s2s.stg.internal.iectest.soc.sandbox.gov.sg
@@ -16632,6 +16658,7 @@ t-u-psea.moe.gov.sg
 t-uat.eservices.mlaw.gov.sg
 t-vy.moe.gov.sg
 t.aisay.tech.gov.sg
+t.confetti.gov.sg
 t.dev.notify.gov.sg
 t.enews.stb.gov.sg
 t.notify.gov.sg
@@ -17126,6 +17153,7 @@ testws-uat-20261003.diygowhere.sandbox.gov.sg
 testws-uat-20261005.diygowhere.sandbox.gov.sg
 testws-uat-20261006.diygowhere.sandbox.gov.sg
 testws-uat-20261020.diygowhere.sandbox.gov.sg
+testws-uat-20261118.diygowhere.sandbox.gov.sg
 testws-uat-20261125.diygowhere.sandbox.gov.sg
 testws-uat-20261204.diygowhere.sandbox.gov.sg
 testws-uat-20261208.diygowhere.sandbox.gov.sg
@@ -17273,6 +17301,7 @@ tp-api.moe.gov.sg
 tp-dev-login.dev.seed.gov.sg
 tp-dsa.moe.gov.sg
 tp-launchpad.staging.optical.gov.sg
+tp.dev.sfc.myskillsfuture.gov.sg
 tp.oa.gov.sg
 tp.uat.sfc.myskillsfuture.gov.sg
 tpa2-uat.lta.gov.sg
@@ -17316,6 +17345,7 @@ training.tradexchange.gov.sg
 traisi.moe.gov.sg
 transact.mpa.gov.sg
 transcribe-x-dev.ai.tech.gov.sg
+transcribe-x-uat.ai.tech.gov.sg
 transcribe-x.ai.tech.gov.sg
 transcribe.ai.tech.gov.sg
 transcribe.gov.sg
@@ -17409,6 +17439,7 @@ tu-dsa.moe.gov.sg
 tu-ibens.moe.gov.sg
 tuodemoapp.monitoring.myinfo.gov.sg
 tuodemoapp.staging.monitoring.myinfo.gov.sg
+tvca-uat.hsa.gov.sg
 twistlock-dev.api.developer.tech.gov.sg
 twistlock-stg.api.developer.tech.gov.sg
 twistlock.apex.gov.sg
@@ -18919,6 +18950,7 @@ wise-preview.pair.gov.sg
 wise-pub-gov-sg-6ed112.origin.paas.tech.gov.sg
 wise.gowhere.gov.sg
 wise.pair.gov.sg
+wise.pub.gov.sg
 wise.web.gov.sg
 wisereadiness.web.gov.sg
 wiwa.transcribe.gov.sg
@@ -22223,6 +22255,7 @@ xn--yfro4ixshfmhcqa.gov.sg
 xn--yfro4ixshovbr8lkz4b.gov.sg
 xn--yfry0ar7fusuda4749cgqggub9zw.gov.sg
 xperience.moe.gov.sg
+xqueue-test.eld.gov.sg
 xtremax.staging.optical.gov.sg
 xut1.myskillsfuture.gov.sg
 xut1adb.myskillsfuture.gov.sg

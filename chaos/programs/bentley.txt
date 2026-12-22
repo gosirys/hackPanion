@@ -689,6 +689,8 @@ cdrmaguire-pw.bentley.com
 ce-pw-tmp-ws.bentley.com
 ce-pw-ws.bentley.com
 ce-pw.bentley.com
+cel-na-pw-ws.bentley.com
+cel-na-pw.bentley.com
 cementation-pw-tmp-ws.bentley.com
 cementation-pw-tmp.bentley.com
 cementation-pw-ws.bentley.com
@@ -3327,6 +3329,8 @@ dev-synchrotranscriptportal-staging.bentley.com
 dev-synchrotranscriptportal.bentley.com
 dev-taskscheduler-staging.bentley.com
 dev-taskscheduler.bentley.com
+dev-telemetry-grpc.bentley.com
+dev-telemetry.bentley.com
 dev-timexampleapp01-eus.bentley.com
 dev-timexampleapp01-staging.bentley.com
 dev-timexampleapp01.bentley.com
@@ -5849,6 +5853,12 @@ pr-1078-dev-api-eus.bentley.com
 pr-1081-dev-api-eus.bentley.com
 pr-1084-dev-api-eus.bentley.com
 pr-1086-dev-api-eus.bentley.com
+pr-1088-dev-api-eus.bentley.com
+pr-1091-dev-api-eus.bentley.com
+pr-1093-dev-api-eus.bentley.com
+pr-1095-dev-api-eus.bentley.com
+pr-1097-dev-api-eus.bentley.com
+pr-1098-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -6005,7 +6015,10 @@ pr-948-dev-api-eus.bentley.com
 pr-950-dev-api-eus.bentley.com
 pr-952-dev-api-eus.bentley.com
 pr-957-dev-api-eus.bentley.com
+pr-958-dev-api-eus.bentley.com
 pr-961-dev-api-eus.bentley.com
+pr-962-dev-api-eus.bentley.com
+pr-966-dev-api-eus.bentley.com
 pr-981-dev-api-eus.bentley.com
 pr-982-dev-api-eus.bentley.com
 pr-985-dev-api-eus.bentley.com
@@ -8829,6 +8842,8 @@ thungela-pw-tmp-ws.bentley.com
 thungela-pw-tmp.bentley.com
 thungela-pw-ws.bentley.com
 thungela-pw.bentley.com
+tic-pw-ws.bentley.com
+tic-pw.bentley.com
 tii-uat-aw.bentley.com
 tiientcde-pw-ws.bentley.com
 tiientcde-pw.bentley.com

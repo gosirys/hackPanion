@@ -114,9 +114,13 @@ access-proxy-staff.prod-use1-0.greenhouse.io
 access-proxy-staff.prod-usw2-0.greenhouse.io
 access-proxy-staff.protoman.dev.usw2.greenhouse.io
 access-proxy-staff.redwood.greenhouse.io
+accounts.interview.ap.greenhouse.io
+accounts.interview.eu.greenhouse.io
 ada.greenhouse.io
 adaptivebiotech.greenhouse.io
 adaptiveinsights.greenhouse.io
+admin.interview.ap.greenhouse.io
+admin.interview.eu.greenhouse.io
 adnovum.greenhouse.io
 advocate.greenhouse.io
 aegworldwide.greenhouse.io
@@ -146,6 +150,8 @@ api-geocode-earth-proxy.prod.use1.greenhouse.io
 api.dev.greenhouse.io
 api.eu.greenhouse.io
 api.greenhouse.io
+api.interview.ap.greenhouse.io
+api.interview.eu.greenhouse.io
 api.us.greenhouse.io
 api0.dev.greenhouse.io
 api1.dev.greenhouse.io
@@ -235,6 +241,8 @@ chewy.greenhouse.io
 chronicle.greenhouse.io
 circle.greenhouse.io
 civis.greenhouse.io
+clerk.interview.ap.greenhouse.io
+clerk.interview.eu.greenhouse.io
 clerk.staging-ezra-admin.greenhouse.io
 clerk.staging-ezra.greenhouse.io
 clio.greenhouse.io
@@ -370,6 +378,7 @@ inside.greenhouse.io
 int.greenhouse.io
 interseller-tracker.greenhouse.io
 interseller.greenhouse.io
+interview.ap.greenhouse.io
 is.greenhouse.io
 iw.boards.greenhouse.io
 jben-boards-api.greenhouse.io

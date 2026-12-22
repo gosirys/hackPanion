@@ -3163,6 +3163,7 @@ portal-dti-stage.fireeye.com
 portal-dti.fireeye.com
 portal-stage.fenet.trellix.com
 portal.fenet.trellix.com
+portal.labs-k8s.eng.fireeye.com
 portal.ork.training.fireeye.com
 portal.sfo.training.fireeye.com
 pov0.fireeye.com
@@ -4345,6 +4346,7 @@ www.access.ork.training.fireeye.com
 www.access.sfo.selabs.fireeye.com
 www.access.sfo.training.fireeye.com
 www.agentm-dr.trellix.com
+www.agile.trellix.com
 www.ahatest.fireeye.com
 www.aiws-dev1.fireeye.com
 www.aiws-dev2.fireeye.com
@@ -4634,6 +4636,7 @@ www.login.auth.ui.trellix.com
 www.login.preprod.auth.ui.trellix.com
 www.login.staging.auth.ui.trellix.com
 www.login.trellix.com
+www.loki.labs-k8s.eng.fireeye.com
 www.lvs-infr-git-prod-5.fireeye.com
 www.lvs-infr-jenkins-master-prod-1.fireeye.com
 www.lvs-infr-splunk-srch-prod-1.fireeye.com
@@ -4709,6 +4712,7 @@ www.penguin.fireeye.com
 www.pkg.selabs.fireeye.com
 www.politemail.fireeye.com
 www.portal-dti.fireeye.com
+www.portal.labs-k8s.eng.fireeye.com
 www.portal.ork.training.fireeye.com
 www.portal.sfo.training.fireeye.com
 www.preprod.arc-ai1.trellix.com

@@ -421,6 +421,7 @@ api.dev.payments.account.sony.com
 api.dev.test.payments.account.sony.com
 api.dev.www.account.sony.com
 api.dx-ai.sony.com
+api.eap.sie.sony.com
 api.easy-predictive-analytics.sony.com
 api.electronics.sony.com
 api.eng.eu.sony.com
@@ -820,6 +821,7 @@ awsusql0037.aws.spe.sony.com
 awsusql0038.aws.spe.sony.com
 awsusrl0008.aws.spe.sony.com
 awsusrl0011.aws.spe.sony.com
+awsusvizis4d.aws.spe.sony.com
 awsusvizis4q.aws.spe.sony.com
 awsusvizis4v.aws.spe.sony.com
 awsworkspaces-subca.spe.sony.com
@@ -1027,6 +1029,7 @@ bos.spe.sony.com
 bosbx.spe.sony.com
 bossso.spe.sony.com
 bosw.spe.sony.com
+box-reporting.sie.sony.com
 bp-jnkmst19-1.am.sony.com
 bp-jnkmst19-2.am.sony.com
 bp-jnkmst19.am.sony.com
@@ -7491,6 +7494,7 @@ neo4j-stg.sec.sony.com
 neo4j.sec.sony.com
 net.anz.sie.sony.com
 net.eu.sie.sony.com
+netapigw-poc.infra.sie.sony.com
 netasthra.am.sony.com
 netbox.infra.sie.sony.com
 netbox.wws.sony.com
@@ -9866,6 +9870,7 @@ sap-global-npd-fw.sie.sony.com
 sap-global-prd-dr.sie.sony.com
 sap-global-prd-fw1.sie.sony.com
 sap-global-prd-fw2.sie.sony.com
+sapabmcpnp.sie.sony.com
 sat-prod.starsphere.sony.com
 sat.eis.spe.sony.com
 satellite-dev.eis.spe.sony.com

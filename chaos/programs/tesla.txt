@@ -7353,6 +7353,7 @@ garage.vn.teslamotors.com
 garhbaff.tesla.services
 gate.tesla.services
 gateway-public-ap-hermes-eng5x-hermes.eng.vn.cloud.tesla.com
+gateway-public-ap-hermes-prd5x-hermes.prd.cn.vn.cloud.tesla.cn
 gateway-public-ap-hermes-prd5x-hermes.prd.vn.cloud.tesla.com
 gateway-public-eng5a-fleet.eng.vn.cloud.tesla.com
 gateway-public-eng5b-fleet.eng.vn.cloud.tesla.com
@@ -7360,7 +7361,9 @@ gateway-public-eng5c-fleet.eng.vn.cloud.tesla.com
 gateway-public-eng5d-fleet.eng.vn.cloud.tesla.com
 gateway-public-eng5x-media.eng.vn.cloud.tesla.com
 gateway-public-hermes-eng5x-hermes.eng.vn.cloud.tesla.com
+gateway-public-hermes-prd5x-hermes.prd.cn.vn.cloud.tesla.cn
 gateway-public-hermes-prd5x-hermes.prd.vn.cloud.tesla.com
+gateway-public-navigation-eng5x-nav.eng.vn.cloud.tesla.com
 gateway-public-ops5x-sentry.ops.vn.cloud.tesla.com
 gateway-public-prd5a-fleet.prd.vn.cloud.tesla.com
 gateway-public-prd5b-fleet.prd.vn.cloud.tesla.com

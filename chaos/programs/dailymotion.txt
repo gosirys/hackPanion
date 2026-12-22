@@ -1155,6 +1155,7 @@ bff-api-549.ci.dailymotion.com
 bff-api-55.ci.dailymotion.com
 bff-api-550.ci.dailymotion.com
 bff-api-551.ci.dailymotion.com
+bff-api-552.ci.dailymotion.com
 bff-api-554.ci.dailymotion.com
 bff-api-556.ci.dailymotion.com
 bff-api-557.ci.dailymotion.com
@@ -1207,6 +1208,8 @@ bff-api-pr-439.k8s.dm.gg
 bff-api-pr-513.k8s.dm.gg
 bff-api-pr-545.k8s.dm.gg
 bff-api-pr-557.k8s.dm.gg
+bff-api-pr-558.k8s.dm.gg
+bff-api-pr-562.k8s.dm.gg
 bff-api-staging.k8s.dm.gg
 bff-api.k8s.dm.gg
 bfm.dailymotion.com
@@ -3336,6 +3339,7 @@ exchange-apsoutheast1.dmxleo.com
 exchange-docs-staging-eu-west-1.k8s.dm.gg
 exchange-docs.k8s.dm.gg
 exchange-europewest1.dmxleo.com
+exchange-gcp-europe-west4.stg.data.dailymotion.com
 exchange-off-player-prod-aws-ap-south-1.k8s.dm.gg
 exchange-off-player-prod-aws-eu-west-1.k8s.dm.gg
 exchange-off-player-prod-aws-us-east-2.k8s.dm.gg
@@ -8268,6 +8272,7 @@ qdrant-rest-staging.k8s.dm.gg
 qdrant-rest.data.dailymotion.com
 qdrant-rest.k8s.dm.gg
 qdrant-rest.stg.data.dailymotion.com
+qdrant-search-rest.data.dailymotion.com
 qdrant-search-rest.stg.data.dailymotion.com
 qdrant-search.data.dailymotion.com
 qdrant-search.stg.data.dailymotion.com
@@ -10100,6 +10105,7 @@ westeros-gbased-5261.ci.dailymotion.com
 westeros-gbased-5262.ci.dailymotion.com
 westeros-gbased-5264.ci.dailymotion.com
 westeros-gbased-5265.ci.dailymotion.com
+westeros-gbased-5266.ci.dailymotion.com
 westeros-gbased-5270.ci.dailymotion.com
 westeros-hermes-473.ci.dailymotion.com
 westeros-hermes-475.ci.dailymotion.com

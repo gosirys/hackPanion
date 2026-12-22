@@ -147,7 +147,9 @@ carrier.ecobee.com
 cdn01.ecobee.com
 chelsea.ts-dev.ecobee.com
 click.eml.ecobee.com
+click.mail.ecobee.com
 cloud.eml.ecobee.com
+cloud.mail.ecobee.com
 cm-api.ecobee.com
 cm-api.stage.ecobee.com
 cm-dev.ecobee.com
@@ -676,6 +678,7 @@ verify.ecostat.ecobee.com
 verify.stage.ecostat.ecobee.com
 vibee.ecobee.com
 view.eml.ecobee.com
+view.mail.ecobee.com
 voice.pl-dev.ecobee.com
 voice.pl-prod.ecobee.com
 voice.pl-stage.ecobee.com

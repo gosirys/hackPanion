@@ -1007,6 +1007,7 @@ bastion.staging.palantir.tech
 bastion.substrate.corp.palantir.tech
 batista.palantirfoundry.com
 battlebottle.palantirfoundry.com
+battlebottletech.palantirfoundry.co.uk
 baudigier.palantirfoundry.com
 baz.palantircloud.com
 bazaar.palantirgov.com
@@ -1021,6 +1022,7 @@ bcg.palantirfoundry.co.uk
 bcnzrt.palantirfoundry.com
 bcnzrt.palantirfoundry.com.au
 bd-mobile-03.palantir.com
+bd-tool-code-repo.greendot.palantirgov.com
 bda.palantirfoundry.com
 bdr-sandbox.palantirfoundry.com
 be-sandbox.palantirfoundry.com
@@ -1888,6 +1890,7 @@ clearchanneloutdoor.palantirfoundry.com
 clearskyconnect.palantirfoundry.com
 cleohpatra-sandbox.palantirfoundry.com
 clevelandcliffs.palantirfoundry.com
+client-cert-test.landmark-dev.palantirgov.com
 clientserv.palantirfoundry.com
 clinsight.palantirfoundry.com
 cloche-compute.palantirgov.com
@@ -1934,6 +1937,7 @@ cohortpilot.bolm.palantirfoundry.com
 coil-admin.palantirgov.com
 coil.palantirfoundry.com
 cokeconsolidated.palantirfoundry.com
+colcap.palantirfoundry.com
 coldbrew.palantirfoundry.com
 colgate.palantirfoundry.com
 collab.palantir.com
@@ -5183,6 +5187,7 @@ mastodon.trout.palantirfoundry.com
 matheson.palantirfoundry.com
 matrixenergia.palantirfoundry.com
 matsuo.palantirfoundry.com
+mattel.palantirfoundry.com
 maulen.palantirfoundry.com
 mauler-compute.washington.palantircloud.com
 mauler-container-registry.palantirfoundry.com
@@ -5769,6 +5774,7 @@ ngc2-integration-farsight-api.palantirgov.com
 ngc2-integration-farsight-auth.palantirgov.com
 ngc2-integration-farsight.palantirgov.com
 ngc2-integration-fms.palantirgov.com
+ngc2-integration-hound.palantirgov.com
 ngc2-integration-iceptt.palantirgov.com
 ngc2-integration-immersive-wisdom.palantirgov.com
 ngc2-integration-immersivewisdom.palantirgov.com
@@ -5830,6 +5836,8 @@ ngc2-integration-sandtable-titiler.palantirgov.com
 ngc2-integration-sandtable-wigwag.palantirgov.com
 ngc2-integration-sheprd.palantirgov.com
 ngc2-integration-shift5.palantirgov.com
+ngc2-integration-spectr-iot.palantirgov.com
+ngc2-integration-spectr.palantirgov.com
 ngc2-integration-startguides.palantirgov.com
 ngc2-integration-stilman.palantirgov.com
 ngc2-integration-til.palantirgov.com
@@ -5978,6 +5986,7 @@ nypa.palantirfoundry.com
 nyse.palantirfoundry.com
 nztc.palantirfoundry.com
 oak.palantirfoundry.com
+oas.palantirfoundry.com
 oathmanager.palantir.tech
 objectedge.palantirfoundry.com
 ocean.palantirfoundry.fr

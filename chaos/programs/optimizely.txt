@@ -1594,6 +1594,7 @@ app.europe.inte.reporting.optimizely.com
 app.europe1.inte.reporting.optimizely.com
 app.europe2.inte.reporting.optimizely.com
 app.features.provisioning.optimizely.com
+app.forms-app.campaign.optimizely.com
 app.inte.conductor.provisioning.optimizely.com
 app.inte.features.provisioning.optimizely.com
 app.inte.mon-template.provisioning.optimizely.com
@@ -12883,6 +12884,8 @@ pr4139.assets.flags.optimizely.com
 pr4140.assets.flags.optimizely.com
 pr4143.assets.flags.optimizely.com
 pr4144.assets.flags.optimizely.com
+pr4148.assets.flags.optimizely.com
+pr4150.assets.flags.optimizely.com
 pr4153.assets.flags.optimizely.com
 pr4154.assets.flags.optimizely.com
 pr4155.assets.flags.optimizely.com

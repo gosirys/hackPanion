@@ -4700,6 +4700,7 @@ api.locate.nokia.com
 api.maps.nlp.nokia.com
 api.maps.nokia.com
 api.maps.st.nlp.nokia.com
+api.marketplacedev.aut.saas.nokia.com
 api.marketplacepreprod.aut.saas.nokia.com
 api.nadp.nokia.com
 api.namp.int.net.nokia.com
@@ -7603,6 +7604,7 @@ dashboard.health.nokia.com
 dashboard.icdev02.eu.dev.software.nokia.com
 dashboard.ideas.ext.net.nokia.com
 dashboard.ideas.int.net.nokia.com
+dashboard.marketplacedev.aut.saas.nokia.com
 dashboard.mop-test.altiplano3.saas.nokia.com
 dashboard.motally.nokia.com
 dashboard.opensearch.mgmt.int.west.eu.dac.nokia.com
@@ -10977,6 +10979,7 @@ fni.sunrise-ch.g002.saas.nokia.com
 fni.tpgaus.g002.saas.nokia.com
 fni.vodafonegc.g002.saas.nokia.com
 fnjira.int.net.nokia.com
+fnokia-gerrit-monitoring.int.net.nokia.com
 fnps.nokia.com
 fnps1.nokia.com
 fo-2011-sp1-aws-1.norc.dev.software.nokia.com
@@ -14452,6 +14455,7 @@ lpgcareui.online.nokia.com
 lpgcommon-stg-music.europe.nokia.com
 lputeaux-656-.nokia.com
 lrs-printing006.ext.net.nokia.com
+lrs-printing007.ext.net.nokia.com
 lsa01.ext.nokia.com
 lt.dev2.shop.nokia.com
 lt.dev3.shop.nokia.com
@@ -14804,6 +14808,7 @@ marketplace.dac.nokia.com
 marketplace.networks.nokia.com
 marketplace.nokia.com
 marketplace.support.dac.nokia.com
+marketplacedev.aut.saas.nokia.com
 marketplacepreprod.aut.saas.nokia.com
 marketstage.nokia.com
 markoktest.nokia.com
@@ -17241,6 +17246,7 @@ nokia-npas-vnpt.ext.net.nokia.com
 nokia-npas-xlcom.ext.net.nokia.com
 nokia-npas2-digicel-fiji.ext.net.nokia.com
 nokia-npas2-digicel-png.ext.net.nokia.com
+nokia-npas2-tnn.ext.net.nokia.com
 nokia-npas2-tpg.ext.net.nokia.com
 nokia-scoping-costing-uat.ext.net.nokia.com
 nokia-scoping-costing.ext.net.nokia.com
@@ -17309,6 +17315,8 @@ nokiaosdp-cmf-dev.ext.net.nokia.com
 nokiaosdp-cmf.ext.net.nokia.com
 nokiaosdp-cndp.ext.net.nokia.com
 nokiaosdp-cpd.ext.net.nokia.com
+nokiaosdp-cron-gsd-nam-prod.ext.net.nokia.com
+nokiaosdp-cron-gsd-nam-stag.ext.net.nokia.com
 nokiaosdp-design-studio.ext.net.nokia.com
 nokiaosdp-execute-ppr.ext.net.nokia.com
 nokiaosdp-fpr-tss-prod.ext.net.nokia.com
@@ -17316,6 +17324,7 @@ nokiaosdp-genbi-poc.ext.net.nokia.com
 nokiaosdp-gsd-commonrbc-prod.ext.net.nokia.com
 nokiaosdp-gsd-eur-res-prod.ext.net.nokia.com
 nokiaosdp-gsd-nam-prod.ext.net.nokia.com
+nokiaosdp-gsd-nam-stag.ext.net.nokia.com
 nokiaosdp-mdm.ext.net.nokia.com
 nokiaosdp-mntpf.ext.net.nokia.com
 nokiaosdp-mobilycrq.ext.net.nokia.com
@@ -23697,6 +23706,7 @@ terrawatch.int.net.nokia.com
 terrawatch.int.nokia.com
 test-1.deliveryplatform.nokia.com
 test-2.deliveryplatform.nokia.com
+test-3.deliveryplatform.nokia.com
 test-4ls.norc.dev.software.nokia.com
 test-api.deliveryplatform.int.net.nokia.com
 test-cluster-2.atg.nokia.com

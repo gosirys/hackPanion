@@ -33472,6 +33472,7 @@ api.compass.amazon.com
 api.consensus.amazon.com
 api.contracts.amazon.com
 api.corp.amazon.com
+api.council.ai.legal.amazon.com
 api.data-exchange.amazon.com
 api.dds.ler.amazon.com
 api.demo.signage.amazon.com
@@ -38936,6 +38937,7 @@ beta.amazon.co.uk
 beta.amazon.com
 beta.amazon.de
 beta.api.argus.legal.amazon.com
+beta.api.council.ai.legal.amazon.com
 beta.api.live.amazon.com
 beta.api.music.amazon.com
 beta.api.podcasters.amazon.com
@@ -38952,6 +38954,7 @@ beta.buywithamazon.amazon.in
 beta.cicero.legal.amazon.com
 beta.client.legacy-app.games.a2z.com.cdn.amazon.com
 beta.contentstudio.amazon.com
+beta.council.ai.legal.amazon.com
 beta.creatorstudio.amazon.com
 beta.delight.amazon.com
 beta.delorean.migration-services.amazon.com
@@ -44003,6 +44006,7 @@ cost.vipinteg.amazon.com
 costflow-gamma.corp.amazon.com
 costoptimizer-console.aws.amazon.com
 cotap.signin.aws.amazon.com
+council.ai.legal.amazon.com
 counterpunch-alpha-jlb.corp.amazon.com
 counterpunch-alpha.corp.amazon.com
 counterpunch-beta-jlb.corp.amazon.com
@@ -51282,6 +51286,7 @@ eu.prod.vm-promotions.india-consumer-tech.amazon.dev.amazon.com
 eu.r.ads.amazon.com
 eu.returncap.corp.amazon.com
 eu.tasas.amazon.com
+eu.track.amazon.com
 eu.up-portal-qa.scot.amazon.dev.amazon.com
 eu.up-portal.scot.amazon.dev.amazon.com
 eu.web-projectkuiper.amazon.com
@@ -54104,6 +54109,7 @@ gamma.agreementaccelerator.amazon.com
 gamma.aicompanion.legal.amazon.com
 gamma.amazon.com
 gamma.api.argus.legal.amazon.com
+gamma.api.council.ai.legal.amazon.com
 gamma.api.live.amazon.com
 gamma.api.slate.amazon.com
 gamma.api.video-recommender.intech.amazon.com
@@ -54117,6 +54123,7 @@ gamma.cicero.legal.amazon.com
 gamma.client.legacy-app.games.a2z.com.cdn.amazon.com
 gamma.cloudfrontsigner.ninjas.security.amazon.com
 gamma.contentstudio.amazon.com
+gamma.council.ai.legal.amazon.com
 gamma.creatorstudio.amazon.com
 gamma.docs.amazon.com
 gamma.emea.ler.amazon.com
@@ -70100,6 +70107,8 @@ origin-opf-onboardingz-test-v3.amazon.com
 origin-opf-onboardingz-test-v6.amazon.com
 origin-opf-skpars-sanity-validation.amazon.com
 origin-p11ocs-prod-eu-south-2.amazon.com
+origin-p11vcs-eu.amazon.com
+origin-p11vcs-fe.amazon.com
 origin-p11vcs-na.amazon.com
 origin-p13n-abebooks-na-v2.amazon.com
 origin-p13n-abebooks-na-v3.amazon.com
@@ -70607,6 +70616,8 @@ p11-stage.aka.amazon.com
 p11-stage2.aka.amazon.com
 p11.aka.amazon.com
 p11ocs-prod-eu-south-2.amazon.com
+p11vcs-eu.amazon.com
+p11vcs-fe.amazon.com
 p11vcs-na.amazon.com
 p11vslzr-gamma-na-iad.iad.proxy.amazon.com
 p11vslzr-prod-eu-dub.dub.proxy.amazon.com
@@ -75259,6 +75270,7 @@ redfort.0f5199dd6.jobs.amazon.in
 redfort.aea.amazon.com
 redfort.amazon.com
 redfort.certbundle.testing.jlbrelay.amazon.com
+redfort.certbundle.testing.odin-integ-test.amazon.com
 redfortkgdservice-itar-gamma.us-gov-west-1.amazon.com
 redfortkgdservice-itar-prod.us-gov-west-1.amazon.com
 redfortpdtlaunchnonpdttest.test.amazon.com
@@ -82468,6 +82480,7 @@ srng-gamma.corp.amazon.com
 srng-prod.amazon.com
 srng.amazon.com
 srng.corp.amazon.com
+srumba-orc-assets.dev.connect.stage-business.amazon.com
 srv1.03beheer.jobs.amazon.in
 srv54.amazon.com
 ss.0dnvsgqfek4cpqwf.jobs.amazon.in
@@ -83288,6 +83301,7 @@ survey-manager.corp.amazon.com
 survey-tool.amazon.co.uk
 survey-tool.amazon.com
 surveys.beta.panel.amazon.com
+surveys.panel.amazon.com
 surwww.amazon.com
 sushi-control-gamma.amazon.com
 sushi-control-iad.amazon.com
@@ -90180,6 +90194,7 @@ www.sothebys.amazon.com
 www.sp.amazon.de
 www.sp.amazon.es
 www.sp.amazon.it
+www.srumba-orc-assets.dev.connect.stage-business.amazon.com
 www.stage-business.amazon.com
 www.stonybrook.amazon.com
 www.stonybrookuniversity.amazon.com

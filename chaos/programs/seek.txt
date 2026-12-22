@@ -1479,6 +1479,7 @@ builds.skinfra.xyz
 buildstatus.sd.dev.outfra.xyz
 buqx.ssod.skinfra.xyz
 bx-branding-gateway.cloud.seek.com.au
+bx-opensearch.branding.dev.outfra.xyz
 byod.myseek.xyz
 c.ns.ex.seek.com.au
 c.onlineauth.prod.outfra.xyz
@@ -1785,6 +1786,7 @@ connect.seek.com.au
 connected.staging.talentsearch.seek.com.au
 connected.talentsearch.seek.com
 connected.talentsearch.seek.com.au
+console.aips-ai-platforms.dev.outfra.xyz
 consul.onlineauth.prod.outfra.xyz
 continousdeploytest.pavedroad.dev.outfra.xyz
 continuousdeploy.pavedroad.dev.outfra.xyz
@@ -1818,6 +1820,7 @@ dash-api.ap-southeast-1.centralised-hiring.prod.outfra.xyz
 data.hirer-analytics.dev.outfra.xyz
 data.seek-analytics.prod.outfra.xyz
 datahub-infra-dev-gms.dataplatform.dev.outfra.xyz
+datahub-infra-dev-mcp-vpce.dataplatform.dev.outfra.xyz
 datahub-infra-dev-mcp.dataplatform.dev.outfra.xyz
 datahub-prod-gms.dataplatform.prod.outfra.xyz
 datahub-prod-mcp.dataplatform.prod.outfra.xyz
@@ -2643,6 +2646,8 @@ f1.sg.seek.com
 fafthd.instance.centralised-hiring.prod.outfra.xyz
 fallback.jobapi.net
 fargate.connect.dev.outfra.xyz
+feast-ui.dice.aips-ai-platforms.dev.outfra.xyz
+feast-ui.dice.aips-ai-platforms.prod.outfra.xyz
 festival.public.showcase.dev.outfra.xyz
 fgao.ap-southeast-2.practices.prod.outfra.xyz
 files.skinfra.xyz

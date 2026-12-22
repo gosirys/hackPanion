@@ -14583,6 +14583,7 @@ api.pr-485.preview.publish.nike.com
 api.pr-507.preview.publish.nike.com
 api.pr-509.preview.publish.nike.com
 api.pr-516.preview.publish.nike.com
+api.pr-534.preview.publish.nike.com
 api.pr-559.preview.publish.nike.com
 api.pr-562.preview.publish.nike.com
 api.pr-599.preview.publish.nike.com
@@ -65225,7 +65226,9 @@ member-rewards-test.services.nike.com
 member-rewards.services.nike.com
 memberhub.registry.us-west-2.nifi.nike.com
 merch-api.nike.com
+merch-line-plan.flow-dev.nike.com
 merch-preprod.nike.com
+merchant-workspace.flow-dev.nike.com
 merchu.nike.com
 metricingest.nike.com
 metrics.converse.com
@@ -65669,6 +65672,7 @@ nameserverb.nike.com
 namfs.nike.com
 namyschedule.nike.com
 nan.nike.com
+naops.nike.com
 napi.nike.com
 naquality.dashboard.nike.com
 naquality.intake.nike.com
@@ -68024,6 +68028,10 @@ pr-516.preview.publish.nike.com
 pr-525.preview.new.about.nike.com
 pr-527.preview.new.about.nike.com
 pr-530.preview.new.about.nike.com
+pr-534-archives.preview.media-assets.nike.com
+pr-534.preview.media-assets.nike.com
+pr-534.preview.new.about.nike.com
+pr-534.preview.publish.nike.com
 pr-553.preview.new.about.nike.com
 pr-554.preview.new.about.nike.com
 pr-559-archives.preview.media-assets.nike.com
@@ -85203,6 +85211,7 @@ securidprod.nike.com
 seg.nike.com
 selfsigned.pes-preprod.nike.com
 selfsigned.ptc-preprod.nike.com
+sellready.flow-dev.nike.com
 sentinel.nike.com
 serenawilliamsbuilding.nike.com
 serviceadapte-wms.nike.com

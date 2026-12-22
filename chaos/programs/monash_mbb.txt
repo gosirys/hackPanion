@@ -3656,6 +3656,7 @@ eng-web-nt11.mpc.monash.edu
 eng-web-pn03.mpc.monash.edu
 eng-web-pn07.mpc.monash.edu
 eng-web-pn12.mpc.monash.edu
+eng-web-pn14.mpc.monash.edu
 eng-web-pt01.mpc.monash.edu
 eng-web-pt02.mpc.monash.edu
 eng-web-pt06.mpc.monash.edu
@@ -4468,6 +4469,7 @@ gss-dev.monash.edu
 gss.monash.edu
 guava-dev.monash.edu
 guava-qa.monash.edu
+guava.monash.edu
 guestcheckin.monash.edu
 guestlogin.monash.edu
 guestlogindev.monash.edu
@@ -4616,6 +4618,7 @@ identity.monash.edu
 identity2.idmdev.monash.edu
 identity2.idmqat.monash.edu
 identity2.monash.edu
+identity3.idmdev.monash.edu
 idm-admin.monash.edu
 idm-api-d1.monash.edu
 idm-api-d2.monash.edu
@@ -5396,6 +5399,7 @@ mcmovevc-01.mpc.monash.edu
 mcmovevc-02.mpc.monash.edu
 mcn-acls-sandbox.monash.edu
 mcn8n-01.mpc.monash.edu
+mcndcpr-01.mpc.monash.edu
 mcndcsrm-01.mpc.monash.edu
 mcndcvc-01.mpc.monash.edu
 mcnpcsrm-01.mpc.monash.edu
@@ -6326,6 +6330,8 @@ multimedia.monash.edu
 mum-ext-gw.gp.monash.edu
 mum-hpc-argocd.mys.monash.edu
 mum-hpc-grafana.mys.monash.edu
+mum-hpc-loki.mys.monash.edu
+mum-hpc-mimir.mys.monash.edu
 mum-hpc-registry.mys.monash.edu
 mum-hpc-rustfs.mys.monash.edu
 mum-itadmin-gw.gp.monash.edu
@@ -9758,6 +9764,7 @@ www.gsa-qa.its.monash.edu
 www.gsa.monash.edu
 www.guava-dev.monash.edu
 www.guava-qa.monash.edu
+www.guava.monash.edu
 www.guestlogin.monash.edu
 www.guestlogindev.monash.edu
 www.guestloginqa.monash.edu
@@ -9785,6 +9792,7 @@ www.identity.monash.edu
 www.identity2.idmdev.monash.edu
 www.identity2.idmqat.monash.edu
 www.identity2.monash.edu
+www.identity3.idmdev.monash.edu
 www.idmqat.monash.edu
 www.idmtest.idmqat.monash.edu
 www.idmwebnn01.idmqat.monash.edu
@@ -9939,6 +9947,7 @@ www.mdsunway.monash.edu
 www.mec-syn1.eng.monash.edu
 www.med-epharmacol.ocio.monash.edu
 www.med-mhtp-clin-trials.ocio.monash.edu
+www.med-web-pn04.mpc.monash.edu
 www.med-web-pt03.mpc.monash.edu
 www.med-web36-v02.mpc.monash.edu
 www.med.monash.edu

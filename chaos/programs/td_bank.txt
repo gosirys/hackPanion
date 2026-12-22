@@ -577,6 +577,7 @@ aempa.sit1.td.com
 aempa.sit2.td.com
 aempa.sit3.td.com
 aempa.td.com
+aepsdk-analytics.dev.registry.td.com
 aeroplan.td.com
 aessv221apic.client.essv.azure.pkfka.pat.td.com
 afccr.dev.td.com
@@ -3793,6 +3794,8 @@ bfaapvscs3smeev.ca.uc.voice.td.com
 bfaapvscs5smeev.ca.uc.voice.td.com
 bfaapvscs7smeev.ca.uc.voice.td.com
 bfaapvsct12cubev.td.com
+bfaapvsct1cubev.td.com
+bfaapvsct2cubev.td.com
 bfaapvsct34cubev.td.com
 bfaapvsct3cubev.td.com
 bfaapvsct4cubev.td.com
@@ -13053,6 +13056,7 @@ pat-r04wn06.c11.hadoop.td.com
 pat-r04wn07.c11.hadoop.td.com
 pat-relaysox.cloud.td.com
 pat-relaysox.td.com
+pat-server.vcsev.video.td.com
 pat-smsg-ca-bpm.td.com
 pat-smsg-us-bpm.td.com
 pat-ttus2.cyb.td.com
@@ -20571,6 +20575,7 @@ wot.sit2.td.com
 wowe-oca-wl.pat.td.com
 wowe-oca-wl.prd.td.com
 wowe-oca-wl.sit.td.com
+wriva.pat.td.com
 ws-javiem5.developer.aws.td.com
 ws.dr.itsm.td.com
 ws.itsm.td.com

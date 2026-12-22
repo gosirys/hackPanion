@@ -844,6 +844,7 @@ dev-salesforce-onboarding.standardbank.com
 dev-salesforce.standardbank.com
 dev-sbgweb.standardbank.co.za
 dev-sf-api-onboarding.standardbank.com
+dev-tprm.standardbank.co.za
 dev-wealthportal.standardbank.co.za
 dev-web-api-admin-controlfirst.standardbank.co.za
 dev-web-api-controlfirst.standardbank.co.za
@@ -2365,12 +2366,14 @@ prod-ao-savingsandinvestments-mfe.standardbank.co.za
 prod-ao-transactionalproducts-mfe.standardbank.co.za
 prod-api-onboarding.standardbank.com
 prod-credit.standardbank.co.za
+prod-dsx-api.standardbank.com
 prod-gbg-api-onboarding.standardbank.com
 prod-gbg-idscan.standardbank.com
 prod-home-services-mfe.standardbank.co.za
 prod-mobile.standardbank.co.za
 prod-onboarding.stanbicbank.co.ke
 prod-rc-api-onboarding.standardbank.com
+prod-rc-api.standardbank.com
 prod-salesforce.standardbank.com
 prod-sf-api-onboarding.standardbank.com
 prod-superacidbot.standardbank.co.za
@@ -2880,6 +2883,7 @@ sit-businessbanking.stanbicbank.co.ke
 sit-consumer.apictest.stanbicbank.co.ke
 sit-credit.standardbank.co.za
 sit-customer-profile-mfe.standardbank.co.za
+sit-dsx-api.standardbank.com
 sit-evo.standardbank.co.za
 sit-flexi-funeral-bot.standardbank.co.za
 sit-gbg-api-onboarding.standardbank.com
@@ -2893,6 +2897,7 @@ sit-nativeweb.standardbank.co.za
 sit-onboarding.stanbicbank.co.ke
 sit-portal.apictest.stanbicbank.co.ke
 sit-rc-api-onboarding.standardbank.com
+sit-rc-api.standardbank.com
 sit-rgw.apictest.stanbicbank.co.ke
 sit-salesforce.standardbank.com
 sit-sbgs-onboarding.stanbicbank.co.ke
@@ -3253,6 +3258,7 @@ uat-digiaud.standardbank.com.na
 uat-digiaud.standardbank.mu
 uat-digiaud.standardlesothobank.co.ls
 uat-digiaudrpa.standardbank.co.za
+uat-dsx-api.standardbank.com
 uat-evo.standardbank.co.za
 uat-gbg-api-onboarding.standardbank.com
 uat-grouprisk-nala.standardbank.co.za
@@ -3266,6 +3272,7 @@ uat-one54.standardbank.com
 uat-onlinebanking.stanbicbank.co.ke
 uat-portal.apictest.stanbicbank.co.ke
 uat-rc-api-onboarding.standardbank.com
+uat-rc-api.standardbank.com
 uat-reach.standardbank.co.za
 uat-rgw.apictest.stanbicbank.co.ke
 uat-riskassuramce.standardbank.co.za

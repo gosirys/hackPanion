@@ -774,6 +774,7 @@ cshsadars.csmc.edu
 cshsairstrip01.csmc.edu
 cshsairstrip02.csmc.edu
 cshsarg.csmc.edu
+cshsbi.csmc.edu
 cshsbyod.csmc.edu
 cshsca.csmc.edu
 cshscirt2.csmc.edu
@@ -886,6 +887,7 @@ csmftcs-oracle.csmc.edu
 csmftgateway.csmc.edu
 csmftgatewaytest.csmc.edu
 csmftgatewaytest2026.csmc.edu
+csmftgatewaytest2027.csmc.edu
 csmns.csmc.edu
 csncl010.csmc.edu
 csncl515.csmc.edu
@@ -1134,6 +1136,7 @@ espe703.csmc.edu
 espe704.csmc.edu
 espl1cal004246.csmc.edu
 espl1callgen01.csmc.edu
+esplaimweb01.csmc.edu
 esplapmeapp01.csmc.edu
 esplcbhr003567.csmc.edu
 esplccucmpub11-ms.csmc.edu
@@ -1903,6 +1906,10 @@ guestwifiportal.csmc.edu
 hcmprtsrv.csmc.edu
 healthagent.cshs.org
 healthinfo.cedars-sinai.edu
+healthxpand-api-dev.cshs.org
+healthxpand-api.cshs.org
+healthxpand-resourcemgmt-dev.cshs.org
+healthxpand-resourcemgmt.cshs.org
 healthxpand-resourcerepo-dev.cshs.org
 healthxpand-resourcerepo.cshs.org
 help.csconnect.cedars-sinai.org

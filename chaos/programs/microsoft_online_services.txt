@@ -963,6 +963,7 @@
 001-uswe.noam.test.ivr.cos.mediapaas.infra.teams.microsoft.com
 001-uswe.test.cos.audience.teams.microsoft.com
 001-uswe.test.ivr.cos.mediapaas.infra.teams.microsoft.com
+001-uswe2.flex.api.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.noam.dog.api.cos.mediapaas.infra.teams.microsoft.com
 001-uswe2.noam.dog.ivr.cos.mediapaas.infra.teams.microsoft.com
@@ -1070,6 +1071,7 @@
 002-uswe.noam.prd.ivr.cos.mediapaas.infra.teams.microsoft.com
 002-uswe.noam.prod.cos.audience.teams.microsoft.com
 002-uswe.noam.test.api.cos.mediapaas.infra.teams.microsoft.com
+002-uswe2.flex.api.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.noam.dog.api.cos.mediapaas.infra.teams.microsoft.com
 002-uswe2.noam.dog.ivr.cos.mediapaas.infra.teams.microsoft.com
@@ -1149,6 +1151,7 @@
 003-uswe.noam.prd.ivr.cos.mediapaas.infra.teams.microsoft.com
 003-uswe.noam.prod.cos.audience.teams.microsoft.com
 003-uswe.noam.test.api.cos.mediapaas.infra.teams.microsoft.com
+003-uswe2.flex.api.cos.mediapaas.infra.teams.microsoft.com
 003-uswe2.flex.ivr.cos.mediapaas.infra.teams.microsoft.com
 0030-sn1ggwy02.003d.dedicated.lync.com
 0030-tk5ggwy01.003d.dedicated.lync.com
@@ -22117,6 +22120,7 @@ abapconsultores.sharepoint.com
 abaperugia001-my.sharepoint.com
 abaperugia001.sharepoint.com
 abaqus.minerva.microsoft.com
+abaqusjobsubmitterdev.microsoft.com
 abaqusseahn01.redmond.corp.microsoft.com
 abarajajam.spaces.live.com
 abarea.live.com
@@ -30761,6 +30765,7 @@ ai4hcovidgrants.microsoft.com
 aia1900-my.sharepoint.com
 aia1900.sharepoint.com
 aiaanalytics.microsoft.com
+aiaccelerator.microsoft.com
 aiacmaroc.sharepoint.com
 aiacom-my.sharepoint.com
 aiacom.sharepoint.com
@@ -37576,6 +37581,7 @@ apac-vaprocessor.teams.internal.office.com
 apac-webhook.teams.live.com
 apac-webhook.teams.microsoft.com
 apac-wlan-aaa.corp.microsoft.com
+apac.aa.api.interfaces.records.teams.microsoft.com
 apac.adminanalytics.powerplatform.microsoft.com
 apac.api.interfaces.records.teams.microsoft.com
 apac.api.tenantuser.records.infra.teams.microsoft.com
@@ -139378,6 +139384,7 @@ cdn.create.ppe.oasis.microsoft.com
 cdn.definitionupdates.microsoft.com
 cdn.dev.aiskillsnavigator.microsoft.com
 cdn.dev.e2.l2o.microsoft.com
+cdn.dev.moderatoragent.microsoft.com
 cdn.dev.skype.com
 cdn.development.swiftkey.microsoft.com
 cdn.dragonagate.office.com
@@ -184918,6 +184925,7 @@ cmgs-dk8s-sec-1011.manage.microsoft.com
 cmgs-dk8s-swn0a-1016-2.manage.microsoft.com
 cmgs-dk8s-swn0a-1016.manage.microsoft.com
 cmgs-dk8s-wus3-1003-2.manage-selfhost.microsoft.com
+cmgs-dk8s-wus3-1003.manage-selfhost.microsoft.com
 cmgs-dk8s-wus3-1010-2.manage.microsoft.com
 cmgs-dk8s-wus3-1010.manage.microsoft.com
 cmgw.manage-test.microsoft.com
@@ -184980,6 +184988,7 @@ cmmsdevsrs01.redmond.corp.microsoft.com
 cmmsdevweb01.redmond.corp.microsoft.com
 cmmsprdsql01.redmond.corp.microsoft.com
 cmmsprdsql02.redmond.corp.microsoft.com
+cmmsprdsql03.redmond.corp.microsoft.com
 cmmsprdsqleus1.redmond.corp.microsoft.com
 cmmsprdsrs01.redmond.corp.microsoft.com
 cmmsprdweb01.redmond.corp.microsoft.com
@@ -186375,6 +186384,7 @@ codeproof-my.sharepoint.com
 codeproof.sharepoint.com
 codepush.teams.microsoft.com
 codeql.microsoft.com
+coder-oidc.devbox.int-dev.msi.microsoft.com
 codere-my.sharepoint.com
 codere.sharepoint.com
 codereflextechnologies-public.sharepoint.com
@@ -192786,6 +192796,7 @@ cscon.sharepoint.com
 cscoreservices.microsoft.com
 cscos-my.sharepoint.com
 cscotedusud.sharepoint.com
+cscp-awards-dev-bkdsvc.aks-supplychain.microsoft.com
 cscp-awards-dev.aks-supplychain.microsoft.com
 cscp-awards.aks-supplychain.microsoft.com
 cscp-deployservices-cus01-ppe.ame-supplychain.microsoft.com
@@ -195387,6 +195398,7 @@ cusqui001rcp03.corp.microsoft.com
 cusqui001rcp04.corp.microsoft.com
 cusqui001rcp05.corp.microsoft.com
 cusqui001rcp06.corp.microsoft.com
+cusqui001sa246.network.microsoft.com
 cusqui001sa251.network.microsoft.com
 cusqui001sbc01.northamerica.corp.microsoft.com
 cusqui151a7550.network.microsoft.com
@@ -198398,6 +198410,7 @@ datacomdesign-my.sharepoint.com
 datacomdesign.sharepoint.com
 datacomunity-my.sharepoint.com
 datacomunity.sharepoint.com
+datacontrol-ppe.microsoft.com
 datacopppesigningcertkey.office.com
 datacopprodsigningcertkey.office.com
 datacoreonline.sharepoint.com
@@ -211431,6 +211444,7 @@ eastus2euap.convai.speech.microsoft.com
 eastus2euap.cts.speech.microsoft.com
 eastus2euap.dcsfe.prod.adu.microsoft.com
 eastus2euap.dev.cognitive.microsoft.com
+eastus2euap.duplex.speech.microsoft.com
 eastus2euap.healthbot.microsoft.com
 eastus2euap.manage-dogfood.microsoft.com
 eastus2euap.mcp.playwright.microsoft.com
@@ -215538,6 +215552,7 @@ emea-webhook.teams.microsoft.com
 emea-weighted.permission.teams.microsoft.com
 emea-wlan-aaa.corp.microsoft.com
 emea.064d.cloudmail.microsoft.com
+emea.aa.api.interfaces.records.teams.microsoft.com
 emea.adminanalytics.powerplatform.microsoft.com
 emea.api.flow.microsoft.com
 emea.api.interfaces.records.teams.microsoft.com
@@ -217434,6 +217449,7 @@ epcapiuat.microsoft.com
 epceng1.sharepoint.com
 epcm.sharepoint.com
 epcmodernadminportaldev.pme-int.microsoft.com
+epcmodernnvjportaldev.pme-int.microsoft.com
 epcmperu-my.sharepoint.com
 epcmperu.sharepoint.com
 epcnvaportaldev.pme-int.microsoft.com
@@ -262826,6 +262842,7 @@ jupiter.ha-autod.office.com
 jupiter.ha.office365.com
 jupiter.ms-acdc-autod.office.com
 jupiter.ms-acdc.office.com
+jupiter.ppe.scim.tpops.microsoft.com
 jupiter2000.sharepoint.com
 jupiter32.groups.live.com
 jupiter4ev9.spaces.live.com
@@ -271441,6 +271458,7 @@ leannenuca15846.spaces.live.com
 leannpofh36477.spaces.live.com
 leannwb.live.com
 leanpartners-my.sharepoint.com
+leans.leapi.lens.microsoft.com
 leanyla12.spaces.live.com
 leap.microsoft.com
 leap0603.live.com
@@ -283743,6 +283761,7 @@ mail.foundation.microsoft.com
 mail.ha-autod.office.com
 mail.haba.3635934700.myworkspace.microsoft.com
 mail.hakshire3984181184.myworkspace.microsoft.com
+mail.harshavarthan.myworkspace.microsoft.com
 mail.hpa.office.com
 mail.ibwbob.myworkspace.microsoft.com
 mail.igserr.2060045345.myworkspace.microsoft.com
@@ -293471,8 +293490,10 @@ metopaepjoe.spaces.live.com
 metricalapi-dev.corp.microsoft.com
 metricalapi.corp.microsoft.com
 metrics-wcus-2.stg.fabric.prisma.microsoft.com
+metrics-wcus.ppe.atlas.prisma.microsoft.com
 metrics-wcus.prod.atlas.prisma.microsoft.com
 metrics-wcus.stg.fabric.prisma.microsoft.com
+metrics-wus2.ppe.atlas.prisma.microsoft.com
 metrics-wus2.prod.atlas.prisma.microsoft.com
 metrics.cortana.msai.microsoft.com
 metrics.geneva.keyvault.cosmic.prod.yammer.com
@@ -297663,6 +297684,7 @@ modelon.sharepoint.com
 modelosmb.spaces.live.com
 modelosnavales.spaces.live.com
 modelrailwaylayout.sharepoint.com
+modelscan.weu.dev.ai.defender.microsoft.com
 modeltrucksroelmast1960.spaces.live.com
 modelxls.sharepoint.com
 modem212-83-210.relay.skype.com
@@ -303982,6 +304004,8 @@ musredrr1an2f2.network.microsoft.com
 musredrr1an2f3.network.microsoft.com
 musredrr1an2f4.network.microsoft.com
 musredrr1an2f5.network.microsoft.com
+musredrr1an2fa.network.microsoft.com
+musredrr1an2fb.network.microsoft.com
 musredrr1an2fi.network.microsoft.com
 musredrr1an2fl.network.microsoft.com
 musredrr1an2fm.network.microsoft.com
@@ -313607,6 +313631,7 @@ noam-sdf.voiceanalytics.teams.microsoft.com
 noam-sms.skype.com
 noam-test.voiceanalytics.teams.microsoft.com
 noam-weighted.permission.teams.microsoft.com
+noam.aa.api.interfaces.records.teams.microsoft.com
 noam.api.interfaces.records.teams.microsoft.com
 noam.api.telcomessaging.test.communication.microsoft.com
 noam.api.tenantuser.records.infra.teams.microsoft.com
@@ -321707,6 +321732,7 @@ osnjegoskoedu-my.sharepoint.com
 osnjegoskoedu.sharepoint.com
 osnonline-my.sharepoint.com
 osoc-ppe.mcpcontrolplane.microsoft.com
+osoc-prod.mcpcontrolplane.microsoft.com
 osofilm.spaces.live.com
 osolovo-my.sharepoint.com
 osonho.spaces.live.com
@@ -333944,6 +333970,11 @@ prevasonline.sharepoint.com
 preventchildabuse-public.sharepoint.com
 preventchildabuse.sharepoint.com
 prevention-tm.copilotstudio.dev.ai.defender.microsoft.com
+prevention-weu.a365.dev.ai.defender.microsoft.com
+prevention-weu.copilotstudio.dev.ai.defender.microsoft.com
+prevention-weu.eu.copilotstudio.dev.ai.defender.microsoft.com
+prevention-weu.foundry.dev.ai.defender.microsoft.com
+prevention-weu.lcnc.dev.ai.defender.microsoft.com
 prevention.a365.ai.defender.microsoft.com
 prevention.a365.dev.ai.defender.microsoft.com
 prevention.aue.a365.ai.defender.microsoft.com
@@ -335563,6 +335594,7 @@ prodscussu5.dedup.microsoft.com
 prodsea1.dedup.microsoft.com
 prodseas0.equivio.office.com
 prodseas1.equivio.office.com
+prodseau1.dedup.microsoft.com
 prodsin1.dedup.microsoft.com
 prodspecsrvint.redmond.corp.microsoft.com
 prodsqlconnection.cosmic.microsoft.com
@@ -345128,6 +345160,7 @@ reganosa.spaces.live.com
 regardingthetoys.spaces.live.com
 regbakercpa.sharepoint.com
 regcdn.event.microsoft.com
+regdocportal-uat.ms.microsoft.com
 regei.spaces.live.com
 regenbogen.sharepoint.com
 regenbooggorinchem.sharepoint.com
@@ -345799,7 +345832,9 @@ rendezservice.skype.com
 rendezservicedev.skype.com
 rendezservicepp.skype.com
 rendezserviceqa.skype.com
+rendezvous.dcg-beta.microsoft.com
 rendezvous.dcg-df.microsoft.com
+rendezvous.dcg.microsoft.com
 rendezvous.skype.com
 rendezvousdev.skype.com
 rendezvouspp.skype.com
@@ -347746,6 +347781,7 @@ rinfddemo.microsoft.com
 ring.sharepoint.com
 ring0-eus.noam.eersapi.teams.microsoft.com
 ring0-wus.noam.eersapi.teams.microsoft.com
+ring0.api.interfaces.records.teams.microsoft.com
 ring0.api.sitesecure.microsoft.com
 ring0.noam.eersapi.teams.microsoft.com
 ring0.sitesecure.microsoft.com
@@ -358184,6 +358220,7 @@ seattley.sharepoint.com
 seau.config.office.com
 seau.consent.config.office.com
 seau.conversationservice.skype.com
+seau.dedup.microsoft.com
 seau.mms.microsoft.com
 seau.webshell.suite.office.com
 seaurchinscollection.spaces.live.com
@@ -358946,7 +358983,9 @@ selfhost.mesh.microsoft.com
 selfhost.microsoft.com
 selfhost.partners.extranet.microsoft.com
 selfhost.rte.microsoft.com
+selfhostdev.microsoft.com
 selfhoststatus.redmond.cloudapp.azurestack.corp.microsoft.com
+selfhoststorage-dev.microsoft.com
 selfidentifydisability.microsoft.com
 selfidentifydisabilityppe.microsoft.com
 selfiestyler-my.sharepoint.com
@@ -359885,6 +359924,7 @@ servicentreguitartsl.sharepoint.com
 serviceops.blackwidow.mediacreation.microsoft.com
 serviceops.hawkeye.mediacreation.microsoft.com
 serviceops.hulk.mediacreation.microsoft.com
+serviceops.ironman.mediacreation.microsoft.com
 serviceops.stable.mediacreation.microsoft.com
 serviceops.thor.mediacreation.microsoft.com
 serviceparity-ppe.commerce.microsoft.com
@@ -388208,6 +388248,7 @@ titanmcp.microsoft.com
 titanmdx.corp.microsoft.com
 titannova-acstor-test.titannova.microsoft.com
 titannova-ch-test.titannova.microsoft.com
+titannova-local-test.titannova.microsoft.com
 titannova-staging.titannova.microsoft.com
 titannovach-test.geneva.keyvault.titannova.microsoft.com
 titanrenewables.sharepoint.com
@@ -389087,6 +389128,7 @@ tnkyk.spaces.live.com
 tnl1-arr.officeapps.live.com
 tnlcommunityfund-my.sharepoint.com
 tnlcommunityfund.sharepoint.com
+tnlocal-test.geneva.keyvault.titannova.microsoft.com
 tnm.teams.microsoft.com
 tnmclient-dev.office.com
 tnmediators.sharepoint.com
@@ -391934,6 +391976,7 @@ trendquest.live.com
 trendsourceinc.sharepoint.com
 trendsquare-my.sharepoint.com
 trendsquare.sharepoint.com
+trendwatch.microsoft.com
 trenholm.sharepoint.com
 trennery.spaces.live.com
 trenomania.spaces.live.com
@@ -393015,6 +393058,8 @@ tss-rtweb-wu2-uat-lb.redmond.corp.microsoft.com
 tss-util-wu2-dev-lb.redmond.corp.microsoft.com
 tss-util-wu2-prod-lb.redmond.corp.microsoft.com
 tss-util-wu2-uat-lb.redmond.corp.microsoft.com
+tss.gcc.gcc.testream.ml.gcc.teams.microsoft.com
+tss.gcc.testream.ml.gcc.teams.microsoft.com
 tss.ipdns.prod.testream.ml.teams.microsoft.com
 tss.prod.testream.ml.teams.microsoft.com
 tss.sdf.prod.testream.ml.teams.microsoft.com

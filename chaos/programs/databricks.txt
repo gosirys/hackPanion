@@ -11,6 +11,7 @@
 1.gitspoke.dev.databricks.com
 1.gitspoke.staging.cloud.databricks.com
 1.staging.gcp.databricks.com
+10.gitspoke.cloud.databricks.com
 11.gitspoke.cloud.databricks.com
 12.gitspoke.cloud.databricks.com
 13.gitspoke.cloud.databricks.com
@@ -53,12 +54,15 @@
 6748744553.dev.databricks.com
 7.dev.gcp.databricks.com
 7.gcp.databricks.com
+7.gitspoke.cloud.databricks.com
 7.staging.gcp.databricks.com
 8.dev.gcp.databricks.com
 8.gcp.databricks.com
+8.gitspoke.cloud.databricks.com
 8.staging.gcp.databricks.com
 9.dev.gcp.databricks.com
 9.gcp.databricks.com
+9.gitspoke.cloud.databricks.com
 9.staging.gcp.databricks.com
 aaron.dev.databricks.com
 aaws-aawsdatabrickspoc.cloud.databricks.com
@@ -144,6 +148,7 @@ brickster.databricks.com
 brickyard.databricks.com
 briefing.databricks.com
 bse-int.corpeng.databricks.com
+candidates.databricks.com
 capita-academy.databricks.com
 cartography-gov.dev-sec.databricks.com
 cartography-gov.sec.databricks.com
@@ -1001,6 +1006,7 @@ storage.eastasia.azure.databricks.com
 storage.eastus.azure.databricks.com
 storage.eastus2.azure.databricks.com
 storage.eastus2.staging.azure.databricks.com
+storage.eastus2euap.azure.databricks.com
 storage.eu-central-1.cloud.databricks.com
 storage.eu-west-1.cloud.databricks.com
 storage.eu-west-1.dev.databricks.com

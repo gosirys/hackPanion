@@ -709,8 +709,10 @@ autobahn-api.us1.twilio.com
 autoconfig.twilio.com
 autodiscover.twilio.com
 autonoma-api.security.corp.twilio.com
+autonoma-api.security.dev.twilio.com
 autonoma-api.security.stage.twilio.com
 autonoma.security.corp.twilio.com
+autonoma.security.dev.twilio.com
 autonoma.security.stage.twilio.com
 autopilot.twilio.com
 avionics-external.outside.twilio.com
@@ -1340,6 +1342,7 @@ dev-us3.prod.frontline.stage.twilio.com
 dev-use2.ad.corp.twilio.com
 dev-web-us1.twilio.com
 dev.authy.com
+dev.ola.twilio.com
 dev.twilio.com
 develop.dev-us1.prod.frontline.stage.twilio.com
 developer.twilio.com
@@ -1350,6 +1353,8 @@ devtools.stage-us1.eak.twilio.com
 devtools.us1.eak.twilio.com
 deweypublicaffairs-com.mail.protection.oeak.twilio.com
 df26.partnerships.twilio.com
+dialog.ramp.staging.twilio.com
+dialog.ramp.twilio.com
 discover.twilio.com
 divvycloud.twilio.com
 dlrs.authy.com
@@ -2023,6 +2028,8 @@ it-hd-01a1c63a.user.ecp-testing.dev.twilio.com
 it-hd-01a1c645.user.ecp-testing.dev.twilio.com
 it-hd-01a1cb0a.user.ecp-testing.dev.twilio.com
 it-hd-01a1cfad.user.ecp-testing.dev.twilio.com
+it-hd-01a1ee42.user.ecp-testing.dev.twilio.com
+it-hd-01a1ee96.user.ecp-testing.dev.twilio.com
 it-hd-01a1eef6.user.ecp-testing.dev.twilio.com
 it-hd-01a1ef13.user.ecp-testing.dev.twilio.com
 it-hd-01a20d76.user.ecp-testing.dev.twilio.com
@@ -2192,6 +2199,7 @@ livechat.twilio.com
 liveupdate.twilio.com
 local.twilio.com
 localhost.twilio.com
+login-proxy.flex.stage-us1.twilio.com
 login.authy.com
 login.dev.twilio.com
 login.flex.dev-us1.twilio.com
@@ -2589,6 +2597,7 @@ ohsip.dev-us1.twilio.com
 ohsip.us1.twilio.com
 oi-dbt-docs.internal-pages.twilio.com
 okta.twilio.com
+ola.twilio.com
 old.twilio.com
 omnichannel-api-specs.internal-pages.twilio.com
 one-admin.dev.twilio.com
@@ -3095,6 +3104,9 @@ qxj0q.twilio.com
 rainbow.corp.twilio.com
 rainbow.stage.twilio.com
 ramp.internal.twilio.com
+ramp.stage.twilio.com
+ramp.staging.twilio.com
+ramp.twilio.com
 rbactest.twilio.com
 realtime-wormhole.stage-us1.twilio.com
 realtime-wormhole.us1.twilio.com
@@ -3162,6 +3174,7 @@ root.twilio.com
 rorschach-internal.corp.twilio.com
 rorschach-internal.dev.twilio.com
 router.security.corp.twilio.com
+router.security.dev.twilio.com
 router.security.stage.twilio.com
 routes.twilio.com
 rtc-cpp.internal-pages.twilio.com
@@ -3517,6 +3530,7 @@ stage-usw2-tagging.ad.corp.twilio.com
 stage-web-us1.twilio.com
 stage.admin.frontline.stage.twilio.com
 stage.authy.com
+stage.ola.twilio.com
 stage.twilio.com
 staging-2.authy.com
 staging-hit.authy.com

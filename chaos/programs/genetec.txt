@@ -133,6 +133,7 @@ api.genetec.cloud
 api.genetec.com
 api.genetec.one
 api.global.ops.center
+api.in.clearid.io
 api.kr-backup.clearid.io
 api.kr.clearid.io
 api.mdev.ops.center
@@ -1512,6 +1513,7 @@ mobile.scc-d0b36896-b91d-4e29-9d7e-c26928bfc487.sc.genetec.cloud
 mobile.scc-d0ef59b0-6c2e-49c7-a6ef-665d99f1880b.sc.genetec.cloud
 mobile.scc-d13f5e64-d577-4641-98a5-8ca78e1dfb1c.sc.genetec.cloud
 mobile.scc-d5e42b25-7b63-403a-850b-879a33f7ffb2.sc.genetec.cloud
+mobile.scc-d7f13184-b7e1-45a3-aa40-095bb475334e.sc.genetec.cloud
 mobile.scc-d90a0044-cf65-4b45-be8c-cc996ba5dd99.sc.genetec.cloud
 mobile.scc-d9a5b4db-9210-4fb1-a696-ec2b68d6e185.sc.genetec.cloud
 mobile.scc-dff2bf23-8750-49dd-b2e3-62ee86b84652.sc.genetec.cloud
@@ -1562,6 +1564,7 @@ mobilests.ca.clearid.io
 mobilests.clearid.io
 mobilests.demo.clearid.io
 mobilests.eu.clearid.io
+mobilests.in.clearid.io
 mobilests.kr.clearid.io
 mobilests.uk.clearid.io
 moerkerke-ticketing.cw.curbsense.com
@@ -1635,7 +1638,9 @@ o1.mail.geneteccloud.com
 o1.ptr27.ops.center
 o2.ptr9877.clearid.io
 occupancy.autovu.com
+oidc-discovery.global.prod.genetec.cloud
 oidc-discovery.prodglobal.genetec.cloud
+oidc-discovery.produsgov.genetec.cloud
 onvif.video.genetec.cloud
 oostende.cw.curbsense.com
 oosterzele.cw.curbsense.com
@@ -1925,6 +1930,7 @@ regionalsts.ca.clearid.io
 regionalsts.clearid.io
 regionalsts.demo.clearid.io
 regionalsts.eu.clearid.io
+regionalsts.in.clearid.io
 regionalsts.kr.clearid.io
 regionalsts.uk.clearid.io
 registration.prod.edge.genetec.cloud
@@ -2101,6 +2107,7 @@ scc-d0b36896-b91d-4e29-9d7e-c26928bfc487.sc.genetec.cloud
 scc-d0ef59b0-6c2e-49c7-a6ef-665d99f1880b.sc.genetec.cloud
 scc-d13f5e64-d577-4641-98a5-8ca78e1dfb1c.sc.genetec.cloud
 scc-d5e42b25-7b63-403a-850b-879a33f7ffb2.sc.genetec.cloud
+scc-d7f13184-b7e1-45a3-aa40-095bb475334e.sc.genetec.cloud
 scc-d90a0044-cf65-4b45-be8c-cc996ba5dd99.sc.genetec.cloud
 scc-d9a5b4db-9210-4fb1-a696-ec2b68d6e185.sc.genetec.cloud
 scc-dff2bf23-8750-49dd-b2e3-62ee86b84652.sc.genetec.cloud
@@ -2315,6 +2322,7 @@ sts.clearid.io
 sts.demo.clearid.io
 sts.eu.clearid.io
 sts.genetec.com
+sts.in.clearid.io
 sts.kr.clearid.io
 sts.uk.clearid.io
 stsinternal.genetec.com
@@ -2654,6 +2662,7 @@ webapp.scc-d0b36896-b91d-4e29-9d7e-c26928bfc487.sc.genetec.cloud
 webapp.scc-d0ef59b0-6c2e-49c7-a6ef-665d99f1880b.sc.genetec.cloud
 webapp.scc-d13f5e64-d577-4641-98a5-8ca78e1dfb1c.sc.genetec.cloud
 webapp.scc-d5e42b25-7b63-403a-850b-879a33f7ffb2.sc.genetec.cloud
+webapp.scc-d7f13184-b7e1-45a3-aa40-095bb475334e.sc.genetec.cloud
 webapp.scc-d90a0044-cf65-4b45-be8c-cc996ba5dd99.sc.genetec.cloud
 webapp.scc-d9a5b4db-9210-4fb1-a696-ec2b68d6e185.sc.genetec.cloud
 webapp.scc-dff2bf23-8750-49dd-b2e3-62ee86b84652.sc.genetec.cloud
@@ -2741,6 +2750,7 @@ webconfig.scc-d0b36896-b91d-4e29-9d7e-c26928bfc487.sc.genetec.cloud
 webconfig.scc-d0ef59b0-6c2e-49c7-a6ef-665d99f1880b.sc.genetec.cloud
 webconfig.scc-d13f5e64-d577-4641-98a5-8ca78e1dfb1c.sc.genetec.cloud
 webconfig.scc-d5e42b25-7b63-403a-850b-879a33f7ffb2.sc.genetec.cloud
+webconfig.scc-d7f13184-b7e1-45a3-aa40-095bb475334e.sc.genetec.cloud
 webconfig.scc-d90a0044-cf65-4b45-be8c-cc996ba5dd99.sc.genetec.cloud
 webconfig.scc-d9a5b4db-9210-4fb1-a696-ec2b68d6e185.sc.genetec.cloud
 webconfig.scc-dff2bf23-8750-49dd-b2e3-62ee86b84652.sc.genetec.cloud
@@ -2862,6 +2872,7 @@ ws-vincennesfr.q2c.eu
 ws-wemmel-be.q2c.eu
 ws-westeurope.prod.tealogic.devx.genetec.cloud
 www-preprod.genetec.com
+www-prod-2.genetec.com
 www-temp.clearance.network
 www.autovu.com
 www.clearance.network

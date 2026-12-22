@@ -19062,6 +19062,7 @@ dev-kibana.jpl.nasa.gov
 dev-l0dup05.larc.nasa.gov
 dev-ldap-sbx.jpl.nasa.gov
 dev-mediaservices.nasa.gov
+dev-mih.clio.nmc.luna.nasa.gov
 dev-miic.larc.nasa.gov
 dev-missionpulse.gsfc.nasa.gov
 dev-mm.jpl.nasa.gov
@@ -38724,6 +38725,7 @@ hub-4-195.gsfc.nasa.gov
 hub-5-8c1.gsfc.nasa.gov
 hub-7-16.gsfc.nasa.gov
 hub-7-55.gsfc.nasa.gov
+hub.dev.nmc.nasa.gov
 hub.nmc.nasa.gov
 hub.staging.nmc.nasa.gov
 hub1.jsc.nasa.gov
@@ -59691,6 +59693,10 @@ msl.nasa.gov
 msl.reportsummary.cld.jpl.nasa.gov
 msl.vortex.cld.jpl.nasa.gov
 msl6020.ivv.nasa.gov
+msl8smsaopgs1.jpl.nasa.gov
+msl8smsaopgs5.jpl.nasa.gov
+msl8smsaopgs7.jpl.nasa.gov
+msl8smsaopgs8.jpl.nasa.gov
 mslatlas-emsa.jpl.nasa.gov
 mslatlas.jpl.nasa.gov
 mslatlolp2.ksc.nasa.gov
@@ -69139,6 +69145,7 @@ ngalogin.sci.gsfc.nasa.gov
 ngalogin01.nccs.nasa.gov
 ngalogin02.nccs.nasa.gov
 ngap-12682-validation.ngap.sit.earthdata.nasa.gov
+ngap-14577-test.svc.earthdatacloud.nasa.gov
 ngap-5893-test.cloud.earthdata.nasa.gov
 ngap-5952-edge-validation.cloud.uat.earthdata.nasa.gov
 ngap-managed-tea-gesdisc.uat.earthdatacloud.nasa.gov

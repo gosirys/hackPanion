@@ -1897,6 +1897,7 @@ opensearch.dev.aod.global.com
 orchestrator.ui-dev.audio.dax.global.com
 order-api-cts.dev.cts.global.com
 order-api-v2.dev.cts.global.com
+order-api-v2.qa.cts.global.com
 order-api.dev.cts.global.com
 order-api.dev.outdoor.gplan.global.com
 order-api.nft.cts.global.com
@@ -1911,6 +1912,7 @@ order-cts.dev.cts.global.com
 order-management-rest-api.dev.outdoor.gplan.global.com
 order-management-rest-api.qa.outdoor.gplan.global.com
 order-management-v2.dev.cts.global.com
+order-management-v2.qa.cts.global.com
 order-management.dev.cts.global.com
 order-management.preprod.cts.global.com
 order-management.prod.cts.global.com
@@ -1927,6 +1929,7 @@ order-planning-trading.prod.cts.global.com
 order-planning-trading.qa.cts.global.com
 order-planning-trading.uat.cts.global.com
 order-v2.dev.cts.global.com
+order-v2.qa.cts.global.com
 order.dev.cts.global.com
 order.dev.outdoor.gplan.global.com
 order.nft.cts.global.com

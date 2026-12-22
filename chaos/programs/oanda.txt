@@ -1954,6 +1954,7 @@ tradingalerts.oanda-stglive-fx-dmz-cluster-1.gcp.oanda.com
 tradingview-proxy-api.oanda-uat-fx-dmz-cluster-1.gcp.oanda.com
 train.k8s-prod-use4.p.gcp.oanda.com
 train.k8s-stg-usc1.s.gcp.oanda.com
+transrep-rocc.k8s-uat-usc1.u.gcp.oanda.com
 tv-backend-api-dark.k8s-prod-euw3.p.gcp.oanda.com
 tv-backend-api-dark.k8s-prod-use4.p.gcp.oanda.com
 tv-backend-api-dark.k8s-stg-euw3.s.gcp.oanda.com

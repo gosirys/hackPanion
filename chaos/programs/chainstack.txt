@@ -570,6 +570,7 @@ vmselect.aws-us-west-2.dev-networks.chainstack.com
 vmselect.aws-us-west-2.prod-networks.chainstack.com
 vmselect.azure-uk-south.dev-networks.chainstack.com
 vmselect.azure-uk-south.prod-networks.chainstack.com
+vmselect.console-bm.prod-networks.chainstack.com
 vmselect.console.chainstack.com
 vmselect.dev.chainstack.com
 vmselect.do-fra-1.prod-networks.chainstack.com

@@ -115,6 +115,7 @@ actions.app.epam.com
 actions.epm-isdp.projects.epam.com
 actualitesdudroit.wkeu-fil.projects.epam.com
 acunetix.itsec.epam.com
+ad-showcase.greenhouse.lab.epam.com
 ad39e38130cd.resources.epm-ddl.projects.epam.com
 ad39e38130cd1.resources.epm-ddl.projects.epam.com
 ada-4538.projects.epam.com
@@ -1555,6 +1556,7 @@ carbon.lab.epam.com
 carcompanion.lab.epam.com
 cards-staging.hungary.epam.com
 cards.hungary.epam.com
+careers-apply-runner.greenhouse.lab.epam.com
 careers.epam.com
 cas.skills-ai.epm-skls.projects.epam.com
 casey-backend-dev.epm-psai.projects.epam.com
@@ -1695,6 +1697,7 @@ clearml-mgmt-vodc.lab.epam.com
 clef-api.llm.lab.epam.com
 clef-flash-api.llm.lab.epam.com
 clickhouse-epm-psai.llm.lab.epam.com
+clickhouse-terraform.epmd-weai.projects.epam.com
 clickhouse.epm-psai.projects.epam.com
 clickhouse.epmd-weai.projects.epam.com
 clickhouse.llm.lab.epam.com
@@ -1939,6 +1942,7 @@ dbbill-dev1.cloud.epam.com
 dbbill-qa1.cloud.epam.com
 dbbill-stage1.cloud.epam.com
 dbbill.cloud.epam.com
+dbfarm.greenhouse.lab.epam.com
 dbmd-dev1.cloud.epam.com
 dbmd-qa1.cloud.epam.com
 dbmd-stage1.cloud.epam.com
@@ -4896,6 +4900,7 @@ logs.dev.supernova.telescope.epam.com
 logs.epm-ppa.projects.epam.com
 logs.prod.supernova.telescope.epam.com
 logs.qa.supernova.telescope.epam.com
+loyalty.epmp-amad.projects.epam.com
 ls-poc.sche-conv.projects.epam.com
 ls01-dev.sche-conv.projects.epam.com
 lsedemo.epam.com
@@ -6571,6 +6576,7 @@ qa-bt-2205-b2c.aws-test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2b-oms.test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2b-spa-oms.test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2b-spa.test-env.pypl-hbfc.projects.epam.com
+qa-bt-2211-b2b.test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2c-oms.test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2c-spa-oms.test-env.pypl-hbfc.projects.epam.com
 qa-bt-2211-b2c-spa.test-env.pypl-hbfc.projects.epam.com
@@ -6608,6 +6614,7 @@ qa-rest-2211-b2b-spa-oms.test-env.pypl-hbfc.projects.epam.com
 qa-rest-2211-b2b-spa.test-env.pypl-hbfc.projects.epam.com
 qa-rest-2211-b2b.test-env.pypl-hbfc.projects.epam.com
 qa-rest-2211-b2c-oms.test-env.pypl-hbfc.projects.epam.com
+qa-rest-2211-b2c-spa-oms.test-env.pypl-hbfc.projects.epam.com
 qa-rest-2211-b2c-spa.test-env.pypl-hbfc.projects.epam.com
 qa-rest-2211-b2c.test-env.pypl-hbfc.projects.epam.com
 qa-rest-demo.test-env.pypl-hbfc.projects.epam.com
@@ -7493,8 +7500,12 @@ system.in.stg-people.epm-dce.projects.epam.com
 system.okr.epam.com
 system.peoplecentral.epam.com
 system.perf-alfa.epm-dce.projects.epam.com
+system.stg-epam.epm-dce.projects.epam.com
+system.stg-estimator.epm-dce.projects.epam.com
+system.stg-okr.epm-dce.projects.epam.com
 system.syngenta.telescopeai.com
 system.venus.epm-dce.projects.epam.com
+ta-offers.greenhouse.lab.epam.com
 ta-watchtower.greenhouse.lab.epam.com
 tableau.sdmx.epm-rtc.projects.epam.com
 tad.lab.epam.com
@@ -7797,6 +7808,7 @@ uat-api.sche-ecat.projects.epam.com
 uat-api.trin-edt2.projects.epam.com
 uat-bo.epm-tmc.projects.epam.com
 uat-dial-kc.lab.epam.com
+uat-dial-proxy.lab.epam.com
 uat-external.epm-tmc.projects.epam.com
 uat-mentoring.epm-tmc.projects.epam.com
 uat-mindmap.common.epm-gpt.projects.epam.com
@@ -8039,6 +8051,7 @@ watchtower-unified.greenhouse.lab.epam.com
 watchtower.epm-thm.projects.epam.com
 wave-eu.test.wm.lab.epam.com
 wca-feedback-check.greenhouse.lab.epam.com
+wca-feedback-integrity.greenhouse.lab.epam.com
 wca-feedback-prod.greenhouse.lab.epam.com
 wca-feedback-test.greenhouse.lab.epam.com
 wca-feedback-worker-test.greenhouse.lab.epam.com

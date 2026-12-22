@@ -195,9 +195,12 @@ bittip.coinbase.com
 blackrock-mq-client-staging.cbhq.net
 blast-mainnet-k8-prod.cbhq.net
 blast-mainnet-k8s-dev.cbhq.net
+blast-mainnet-rosetta-k8s-dev.cbhq.net
+blast-mainnet-rosetta-k8s.cbhq.net
 blast-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 blast-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 blast-sepolia-k8s-dev.cbhq.net
+blast-sepolia-rosetta-k8s-dev.cbhq.net
 blast-sepolia.rosetta-api-v2.us-east-1.development.cbhq.net
 blobs-mainnet.base.org
 blobs-sepolia.base.org
@@ -503,6 +506,7 @@ flare-testnet-k8s-dev.cbhq.net
 flare-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 flashblocks-demo.base.org
 flashblocks.base.org
+flow-access-mainnet-k8s-dev.cbhq.net
 flow-access-mainnet-k8s.cbhq.net
 flow-canary.rosetta-api-v2.us-east-1.development.cbhq.net
 flow-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
@@ -803,6 +807,7 @@ quay.cbhq.net
 quests.base.org
 r3wt.base.org
 ra.cbhq.net
+recall-updates.aws.cbhq.net
 recruiting.coinbase.com
 registry-npm.cbhq.net
 relay-api.coinbase.com
@@ -849,8 +854,10 @@ sei-mainnet-k8s-dev.cbhq.net
 sei-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sei-testnet-k8s-dev.cbhq.net
 sei-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
+seievm-mainnet-k8s-dev.cbhq.net
 seievm-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 seievm-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
+seievm-testnet-k8s-dev.cbhq.net
 seievm-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sepolia-archive-snapshots-dev.base.org
 sepolia-archive-snapshots.base.org
@@ -1057,6 +1064,7 @@ ws-md.api.drb.coinbase.com
 ws-md.coinbase.com
 ws-md.international.coinbase.com
 ws-md.n5e2.coinbase.com
+ws-order.coinbase.com
 ws-retail.coinbase.com
 ws.am.coinbase.com
 ws.coinbase.com

@@ -3169,6 +3169,7 @@ agsstd2-test-ccp-ch2-1p.slb.comcast.com
 ai-a11y.comcast.com
 ai-highlights-dev.comcast.com
 ai-stage.titanxdr.comcast.com
+ai-telemetry.gslb4.comcast.com
 ai.cable.comcast.com
 ai.comcast.com
 ai.kaleidoscopedev.comcast.com
@@ -10342,6 +10343,7 @@ cedpdbpo06-vip.cable.comcast.com
 celestial-aem-dev-preview.xfinity.com
 celestial-aem-dev.cable.comcast.com
 celestial-aem-dev.xfinity.com
+celestial-aem-perf.cable.comcast.com
 celestial-aem-perf.xfinity.com
 celestial-aem-preview.xfinity.com
 celestial-aem-soak.cws.xfinity.com
@@ -11348,6 +11350,8 @@ cfch2g-p1p.gslb4.comcast.com
 cfch2h-d1d.gslb4.comcast.com
 cfch2h-p1p.gslb4.comcast.com
 cfch2h-s1s.gslb4.comcast.com
+cfe-operator-stg.agent-fabric.comcast.com
+cfe-partner-stg.agent-fabric.comcast.com
 cfg5.gslb2.comcast.com
 cfg6.gslb2.comcast.com
 cfho-g1p.gslb2.comcast.com
@@ -16786,6 +16790,7 @@ cpos-preprod.cable.comcast.com
 cpos-prod-as.cable.comcast.com
 cpos-prod-ch.cable.comcast.com
 cpos-prod-ho.cable.comcast.com
+cpos-prod-po.cable.comcast.com
 cpos-qa.cable.comcast.com
 cpos-soak.cable.comcast.com
 cpos-stg.cable.comcast.com
@@ -30097,6 +30102,7 @@ holmeswin-wc-7p.cable.comcast.com
 holmeswin-wc-9p.cable.comcast.com
 holmeswn-wc-uat.cable.comcast.com
 holmeswpr-wc-1.cable.comcast.com
+home.cdash.cable.comcast.com
 home.xfinity.com
 homehub.staging.autobahn.comcast.com
 homevisualizer-dev.rdkops.comcast.com
@@ -36735,6 +36741,10 @@ launcher-staging.devplat.comcast.com
 launcher-tests.devplat.comcast.com
 law-csg_wo_printer.cable.comcast.com
 law_ibm_lemmy.cable.comcast.com
+lb-as-c.cdash.cable.comcast.com
+lb-ch2-h.cdash.cable.comcast.com
+lb-ho-b.cdash.cable.comcast.com
+lb.cdash.cable.comcast.com
 lb.person-eu-int.dh.comcast.com
 lb.person-eu.dh.comcast.com
 lb.person.dh.comcast.com
@@ -44898,6 +44908,7 @@ oauthlink.iot-xh2qa.xfinity.com
 oauthservice-redirect-us-east-1.oauthlink.iot-int.xfinity.com
 oauthservice-redirect.oauthlink.iot-int.xfinity.com
 oauthservice.oauthlink.iot-int.xfinity.com
+oauthtest.comcast.com
 oauthtesting.comcast.com
 oauto-ai.cable.comcast.com
 oauto-aidev.cable.comcast.com
@@ -52268,6 +52279,9 @@ postgres.stg.orion-infocenter.comcast.com
 postgresql.comcast.com
 postman-roat.comcast.com
 postmaster.xfinity.com
+posttesting.comcast.com
+postvalidtest.comcast.com
+postvalidtest2.comcast.com
 posweb-ap.gslb4.comcast.com
 posweb-as-1p.slb.comcast.com
 posweb-as-2p.slb.comcast.com
@@ -55454,6 +55468,7 @@ presto-superset.gslb2.comcast.com
 prevail-dev.developer.comcast.com
 prevail.dev.developer.comcast.com
 prevail.prod.developer.comcast.com
+prevalidtest.comcast.com
 prevea.g.comcast.com
 preview-activecore.ch2.int.comcast.com
 preview-activecore.pdc.int.comcast.com
@@ -63537,6 +63552,7 @@ stage.signup.sjc.v.sv.comcast.com
 stage.signup.sv.comcast.com
 stage.speedtest.ipie.xfinity.com
 stage.tvgo.xfinity.com
+stageashburntesting.comcast.com
 stagecurrent-as-1s.slb.comcast.com
 stagenext-as-1s.slb.comcast.com
 stageoea.cable.comcast.com
@@ -64654,6 +64670,7 @@ stgbuy-ch2-1s.slb.comcast.com
 stgbuy-po-1s.slb.comcast.com
 stgbuy-wc-1s.slb.comcast.com
 stgchat.xfinity.com
+stghillsborotesting.comcast.com
 stgstxfapi.g.comcast.com
 stgwww-ch2-1s.slb.comcast.com
 stgwww-po-1s.slb.comcast.com
@@ -71104,6 +71121,9 @@ vcenter-po-2p.cable.comcast.com
 vcenter-wc-2p.cable.comcast.com
 vcenter6.scl.svic.comcast.com
 vcfdepot.as.ccp.comcast.com
+vcfdepotas30001.as.ccp.comcast.com
+vcfdepotch30001.ch.ccp.comcast.com
+vcfdepotho30001.ho.ccp.comcast.com
 vchat.g.comcast.com
 vcmtsapp.cable.comcast.com
 vcp.comcast.com

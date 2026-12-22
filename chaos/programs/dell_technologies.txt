@@ -12129,6 +12129,7 @@ clpihp1102.isus.emc.com
 clpisus1164.isus.emc.com
 clpiw2k864.isus.emc.com
 clppsus1164.isus.emc.com
+clppwsqlatpr101.amer.dell.com
 clpsparc0832.isus.emc.com
 clpsparc0964.isus.emc.com
 clpsparcspar.isus.emc.com
@@ -12188,6 +12189,7 @@ cms-iop-np.us.dell.com
 cms-iop-test.us.dell.com
 cms-iop.us.dell.com
 cms-np-iop.us.dell.com
+cms-prod-iop.us.dell.com
 cms-sc1-pkg.dell.com
 cms-sc1-pns.dell.com
 cms-sc1.dell.com
@@ -52609,6 +52611,7 @@ rdoc-ge1.pnp8.pcf.dell.com
 rdoc-ge1.us.dell.com
 rdoc-np.us.dell.com
 rdoc-pc1.us.dell.com
+rdoc-pp.us.dell.com
 rdoc-ui-ge1-external.ausvt1z01.pcf.dell.com
 rdoc.ins.dell.com
 rdoc.us.dell.com
@@ -58249,6 +58252,7 @@ sune450.isus.emc.com
 superstar.lss.emc.com
 suport.dell.com
 supplication.us.dell.com
+supplier-ui-dev-spmexternal.us.dell.com
 supplier-ui-dev.spmexternal.us.dell.com
 supplier-ui-sit-spmexternal.us.dell.com
 supplier.federal.dell.com
