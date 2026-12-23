@@ -481,6 +481,7 @@ mas.parity-stg.parity.io
 matrix-admin-bot.parity-prod.parity.io
 matrix-admin-bot.parity-stg.parity.io
 matrix-appservice-discord.parity-lab.parity.io
+matrix-auth.parity-stg.parity.io
 matrix-hookshot.parity-lab.parity.io
 matrix-hookshot.parity-stg.parity.io
 matrix-hookshot.parity.io

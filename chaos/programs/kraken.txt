@@ -572,6 +572,7 @@ nft.lobster.kraken.com
 nft.vip.uat.lobster.kraken.com
 nginx-hc-1.prod1.kraken.com
 nginx-hc.prod1.kraken.com
+nms.market-surveillance.kraken.com
 nms.market-surveillance.uat.kraken.com
 nodes.uat.kraken.com
 nomad.harmony.uat.kraken.com
@@ -842,7 +843,9 @@ pp-www-trade-1.kraken.com
 pp-www-trade-2.kraken.com
 pp-www-trade-3.kraken.com
 pquyahqslsa.lobster.kraken.com
+prediction-market-icons.dev.kraken.com
 prediction-market-icons.kraken.com
+prediction-market-icons.uat.kraken.com
 preview-ws-auth.kraken.com
 preview-ws.kraken.com
 prime.kraken.com
@@ -1107,6 +1110,7 @@ uws.uat.kraken.com
 v2.api-prime-md.kraken.com
 vglnsw4h.rewards.kraken.com
 view.marketing.kraken.com
+vip-beta-ws-l3.uat.kraken.com
 vip-fix.kraken.com
 vip-fix.uat.kraken.com
 vip-fix.vip.uat.lobster.kraken.com

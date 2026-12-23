@@ -529,6 +529,7 @@ argus.unilever.com
 argusdev-gcp.unilever.com
 argusdev.unilever.com
 argusdr.unilever.com
+argusprod-gcp.unilever.com
 argusqa-gcp.unilever.com
 argusqa.unilever.com
 ariba.unilever.com
@@ -1435,6 +1436,8 @@ cloudberry.d1.dz.unilever.com
 cloudprint.unilever.com
 cloudtdwc-qa.s2.ms.unilever.com
 cmcx-dev.unilever.com
+cmcx-ppd.unilever.com
+cmcx-qa.unilever.com
 cmcx.unilever.com
 cmdbviewer-a.unilever.com
 cmdbviewer-ap.unilever.com
@@ -1769,6 +1772,7 @@ dev-ctmp.unilever.com
 dev-data-growthintelligenceengine.unilever.com
 dev-ddp.unilever.com
 dev-edc.unilever.com
+dev-eddgie-gcp.unilever.com
 dev-eddgie.unilever.com
 dev-globalidq.unilever.com
 dev-growthintelligenceengine.unilever.com
@@ -2053,6 +2057,7 @@ ecoa.unilever.com
 ecommclaimsautomation.unilever.com
 ecommrisk.unilever.com
 edc.unilever.com
+eddgie-gcp.unilever.com
 eddgie.unilever.com
 eddie.unilever.com
 eddiea360dev.unilever.com
@@ -2703,6 +2708,7 @@ hht-israel-dev.unilever.com
 hht-israel.unilever.com
 hickory.unilever.com
 hijaz.unilever.com
+hindsight.data-growthintelligenceengine.unilever.com
 hindsight.dev-data-growthintelligenceengine.unilever.com
 hippo.unilever.com
 hiradaiko.d1.dz.unilever.com
@@ -3806,6 +3812,7 @@ nrmpricetracker-dev-gcp.unilever.com
 nrmpricetracker-dev.unilever.com
 nrmpricetracker-dr.unilever.com
 nrmpricetracker-ppd.unilever.com
+nrmpricetracker-prod-gcp.unilever.com
 nrmpricetracker-qa-gcp.unilever.com
 nrmpricetracker-qa.unilever.com
 nrmpricetracker.unilever.com
@@ -3897,6 +3904,7 @@ orangutan.unilever.com
 orca.unilever.com
 orcadev.unilever.com
 order2cashapp-dev.unilever.com
+order2cashapp-qa.unilever.com
 order2cashapp.unilever.com
 order2shortpay-dev.unilever.com
 order2shortpay-qa.unilever.com
@@ -4277,6 +4285,7 @@ qa-axon.unilever.com
 qa-ddp-int.unilever.com
 qa-ddp.unilever.com
 qa-edc.unilever.com
+qa-eddgie-gcp.unilever.com
 qa-eddgie.unilever.com
 qa-globalidq.unilever.com
 qa-netlify.unilever.com
@@ -4738,6 +4747,7 @@ sausage.d1.dz.unilever.com
 sausageb.d1.dz.unilever.com
 sausaged.d1.dz.unilever.com
 sausagee.d1.dz.unilever.com
+saviynt-adsi-preprod-test.unilever.com
 saviynt-adsi-preprod.unilever.com
 saviynt-winps-prod.unilever.com
 savory.d1.dz.unilever.com
@@ -4866,6 +4876,7 @@ sheexternal.unilever.com
 shereporting-d.unilever.com
 shereporting-q.unilever.com
 shereporting.unilever.com
+shine.unilever.com
 shinra.d1.dz.unilever.com
 shipsmart.unilever.com
 shop-tr.unilever.com
@@ -4940,6 +4951,7 @@ smartroi.unilever.com
 smetrics.nylaarp.cotccfdev.unilever.com
 smtp-in.unilever.com
 sn.dms-offline.unilever.com
+snow-automation-dev.unilever.com
 snowball.d1.dz.unilever.com
 snql.dms-offline.unilever.com
 socs-ghb.unilever.com

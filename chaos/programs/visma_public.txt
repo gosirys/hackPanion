@@ -12707,6 +12707,8 @@ insights.barnehage.stagaws.visma.com
 insights.barnehage.testaws.visma.com
 insights.beat.barnehage.stagaws.visma.com
 insights.beat.barnehage.testaws.visma.com
+insights.connect.identity.stagaws.visma.com
+insights.connect.int.identity.testaws.visma.com
 insights.connect.visma.com
 insights.learn.visma.com
 insights.worker.barnehage.stagaws.visma.com
@@ -13504,6 +13506,7 @@ superofficeaws.visma.com
 supplier.visma.com
 support.connect.identity.stagaws.visma.com
 support.connect.int.identity.testaws.visma.com
+support.connect.visma.com
 support.consulting.visma.com
 support.visma.com
 supporttool-sandbox.internaltest.vismaonline.com

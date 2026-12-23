@@ -1857,6 +1857,7 @@ dashboard.jenkinsx.dmxleo.com
 dashboards.dm.gg
 data-ad-pressure-infeed.data.dailymotion.com
 data-ad-pressure-infeed.stg.data.dailymotion.com
+data-ads-recommender-infeed.data.dailymotion.com
 data-ads-recommender-infeed.stg.data.dailymotion.com
 data-adtech-serving-222.ci.dailymotion.com
 data-adtech-serving-257.ci.dailymotion.com
@@ -1921,6 +1922,7 @@ data-dailyfender-ml-v2-82.ci.dailymotion.com
 data-dailyfender-ml-v2-83.ci.dailymotion.com
 data-dailyfender-ml-v2-86.ci.dailymotion.com
 data-dailyfender-v2-api-us-east-2.k8s.dm.gg
+data-dailyfender-v2-eu-west-1.k8s.dm.gg
 data-dailyfender-v2-staging.k8s.dm.gg
 data-dev.gcp.dailymotion.com
 data-dyn-ads-pressure-api-ap-south-1.k8s.dm.gg
@@ -2747,6 +2749,7 @@ data-westeros-recommender-2009.ci.dailymotion.com
 data-westeros-recommender-2013.ci.dailymotion.com
 data-westeros-recommender-2022.ci.dailymotion.com
 data-westeros-recommender-2023.ci.dailymotion.com
+data-westeros-recommender-2024.ci.dailymotion.com
 data.gcp.dailymotion.com
 databus-01.dc3.dailymotion.com
 databus-01.ix7.dailymotion.com
@@ -8055,6 +8058,7 @@ public-staging-dsp-cookie-matching-dmxleo-com-europewest1.dmxleo.com
 public-staging-dsp-cookie-matching-dmxleo-com-useast1.dmxleo.com
 public-staging-dsp-cookie-matching-dmxleo-com.dmxleo.com
 public-staging-dspcookiematching-europewest1.dmxleo.com
+public-staging-dspcookiematching-latency.dmxleo.com
 public-staging-dspcookiematching-useast1.dmxleo.com
 public-staging-dspcookiematching.dmxleo.com
 public-staging-europewest1.dmxleo.com
@@ -8519,6 +8523,7 @@ spfa.dailymotion.com
 spfb.dailymotion.com
 spine-a12.vty.dailymotion.com
 spine-b12.vty.dailymotion.com
+splunk-mcp.dailymotion.com
 spread.dailymotion.com
 spring.stage-32.dailymotion.com
 spring.style.stage-23.dailymotion.com

@@ -2021,6 +2021,7 @@ adxmlops-stg.corp.adobe.com
 adxmlops.corp.adobe.com
 ae-author.prod.corp.adobe.com
 ae-author.stage.corp.adobe.com
+ae-intelligence.corp.adobe.com
 ae.groups.adobe.com
 ae.ssl.sc.omtrdc.net
 aeaf2fdc-07dd-4e83-804b-69f5081aec26.dmu.cm-verify.adobe.com
@@ -12713,6 +12714,7 @@ content-compass-scoring.adobe.com
 content-compass-summit.adobe.com
 content-policies.adobe.com
 content-policies.stage.adobe.com
+content-storage.genstudio.adobe.com
 content-storage.genstudio.stage.adobe.com
 content.adobe.com
 content.corp.adobe.com
@@ -13714,6 +13716,7 @@ cv2ys4tjt9x.prod.cloud.adobe.io
 cv2zmzna8xs.stage.cloud.adobe.io
 cv2zp87w2eo.prod.cloud.adobe.io
 cv323423v23c.stone.adobecqms.net
+cva.corp.adobe.com
 cvag.d3.sc.omtrdc.net
 cvapi.corp.ethos506-prod-or2.prod.ethos.corp.adobe.com
 cvc.adobeconnect.com
@@ -35089,6 +35092,7 @@ mujerhoy.com.ssl.sc.omtrdc.net
 muji.d2.sc.omtrdc.net
 muji.net.ssl.d2.sc.omtrdc.net
 muji.sc.omtrdc.net
+multica.services.adobe.com
 multicore4t5500.corp.adobe.com
 multikino.pl.ssl.sc.omtrdc.net
 multimedia.adobeconnect.com
@@ -45174,6 +45178,7 @@ pnw.intsvcs.an.adobe.com
 pnw.omniture.com
 pnw.social.omniture.com
 poc-crashplan.adobe.com
+poc.amswarroom.adobecqms.net
 poc.ausdod.adobecqms.net
 poc.corp.adobe.com
 poc.dta.adobecqms.net
@@ -59080,6 +59085,7 @@ sg1.p7.documentsawsperf.adobe.com
 sg1.p8.documentsawsperf.adobe.com
 sg1.umg.documentsawsperf.adobe.com
 sg2024-sfprod.corp.adobe.com
+sg2026-sfprod.corp.adobe.com
 sgad1.adobecqms.net
 sgad2.adobecqms.net
 sgad3.adobecqms.net
@@ -60525,6 +60531,7 @@ sj1010010253070.corp.adobe.com
 sj1010010253108.corp.adobe.com
 sj1010010254199.corp.adobe.com
 sj10100108i78be.corp.adobe.com
+sj10100109xwn5u.corp.adobe.com
 sj1010010a5mz7v.corp.adobe.com
 sj1010010c86fxh.corp.adobe.com
 sj1010010c9j270.corp.adobe.com
@@ -61301,6 +61308,7 @@ skydeutschlandag.tt.omtrdc.net
 skyitalia.hb.omtrdc.net
 skykingscasino.com.ssl.d3.sc.omtrdc.net
 skyline-inventory.corp.adobe.com
+skyline-oncall.adobe.com
 skynet.marketo.com
 skynetisking.adobecqms.net
 skynewsarabia.d1.sc.omtrdc.net

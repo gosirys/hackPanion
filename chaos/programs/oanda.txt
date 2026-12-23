@@ -487,6 +487,7 @@ gocd-server.oanda-ri-test-cluster-3.gcp.oanda.com
 goto.oanda.com
 grafana-cloudwatch.k8s-dev-usc1.d.gcp.oanda.com
 grafana-omd-uat.apps.p.gcp.oanda.com
+grafana-omd.apps.p.gcp.oanda.com
 grafana-reload.oanda-nonprod-observability-cluster-1.i.gcp.oanda.com
 grafana.k8s-dev-usc1.d.gcp.oanda.com
 grafana.live.oanda.com
@@ -1835,6 +1836,7 @@ tick-blender-service-fxds.k8s-prod-use4.p.gcp.oanda.com
 tick-blender-service-fxds.k8s-stg-usc1.s.gcp.oanda.com
 tick-blender-service-fxds.k8s-uat-usc1.u.gcp.oanda.com
 tick-omd-uat.apps.p.gcp.oanda.com
+tick-omd.apps.p.gcp.oanda.com
 timely-bridge-preview.k8s-dev-usc1.d.gcp.oanda.com
 timely-bridge.k8s-dev-usc1.d.gcp.oanda.com
 tms-activationservice.k8s-uat-euw3.u.gcp.oanda.com
@@ -1901,6 +1903,7 @@ tmsbrokers.k8s-stg-euw3.s.gcp.oanda.com
 tmsbrokers.k8s-uat-euw3.u.gcp.oanda.com
 tmsengage.oanda.com
 tomcat-omd-uat.apps.p.gcp.oanda.com
+tomcat-omd.apps.p.gcp.oanda.com
 toronto.oanda.com
 tr2.oanda.com
 trade.oanda.com

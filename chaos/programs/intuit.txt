@@ -13606,6 +13606,7 @@ cluster-4baa9f92-19fe-4.idps.intuit.com
 cluster-4bafaec0-c572-4.idps.intuit.com
 cluster-4bd70e50-5528-4.idps.intuit.com
 cluster-4bfee2f9-571e-4.idps.intuit.com
+cluster-4c07277a-2368-4.idps.intuit.com
 cluster-4c212a83-a90b-4.idps.intuit.com
 cluster-4c3e398c-a862-4.idps.intuit.com
 cluster-4c48935f-7a2b-4.idps.intuit.com
@@ -14495,6 +14496,7 @@ cluster-8d23383c-ee56-4.idps.intuit.com
 cluster-8d2575f5-bf6b-4.idps.intuit.com
 cluster-8d4d267d-19a6-4.idps.intuit.com
 cluster-8d7ba2c9-49d3-4.idps.intuit.com
+cluster-8d9893d7-a1de-4.idps.intuit.com
 cluster-8da5a0dc-ca30-4.idps.intuit.com
 cluster-8de04bde-b66b-4.idps.intuit.com
 cluster-8de593ea-c139-4.idps.intuit.com
@@ -15633,6 +15635,7 @@ cluster-ec9cacfd-ba75-4.idps.intuit.com
 cluster-eca574a0-76c0-4.idps.intuit.com
 cluster-ecaae270-ab6c-4.idps.intuit.com
 cluster-ecb10d18-1457-4.idps.intuit.com
+cluster-ecbcd44f-9e2e-4.idps.intuit.com
 cluster-eccb1e04-4c07-4.idps.intuit.com
 cluster-ed067519-89e5-4.idps.intuit.com
 cluster-ed0c5173-a71e-4.idps.intuit.com
@@ -98626,8 +98629,12 @@ vkm-arena.ps.idps.a.intuit.com
 vkm-arena2.ps.idps.a.intuit.com
 vkm-daily-ephemeral1.ds.idps.a.intuit.com
 vkm-daily-gmaman.ds.idps.a.intuit.com
+vkm-daily-us-east-2.ds.idps.a.intuit.com
+vkm-daily-us-west-2.ds.idps.a.intuit.com
 vkm-daily.ds.idps.a.intuit.com
 vkm-daily.ps.idps.a.intuit.com
+vkm-dev-us-east-2.ds.idps.a.intuit.com
+vkm-dev-us-west-2.ds.idps.a.intuit.com
 vkm-dev.ds.idps.a.intuit.com
 vkm-dev.intuit.com
 vkm-dev.ps.idps.a.intuit.com

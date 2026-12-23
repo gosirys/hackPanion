@@ -1124,6 +1124,7 @@ api.internal.dev.curator.gov.sg
 api.internal.enf.fscopilot.htx.gov.sg
 api.internal.intranet.search.gov.sg
 api.internal.pet-dev.mof.gov.sg
+api.internal.pet-uat.mof.gov.sg
 api.internal.platform.wise.gov.sg
 api.internal.prodlite.curator.gov.sg
 api.internal.safeentry.gov.sg
@@ -1151,6 +1152,7 @@ api.marvellousatlas.hdb.gov.sg
 api.mash.tech.gov.sg
 api.masprd.bmms2.lta.gov.sg
 api.masuat.bmms2-uat.lta.gov.sg
+api.mc.gov.sg
 api.media.panoptic-dev.ai.tech.gov.sg
 api.media.panoptic-uat.ai.tech.gov.sg
 api.medicalclaims-dev.raid.gov.sg
@@ -1197,6 +1199,7 @@ api.paas.mddi.gov.sg
 api.paas.tech.gov.sg
 api.pacommunityportal.gov.sg
 api.pango.gov.sg
+api.parking-enforcement-dev.nicehomes.gov.sg
 api.parking-enforcement-sit.nicehomes.gov.sg
 api.parking-management-uat.nicehomes.gov.sg
 api.parking-operations-sit.nicehomes.gov.sg
@@ -1772,6 +1775,7 @@ app.paas.tech.gov.sg
 app.peb.gov.sg
 app.pep.mom.gov.sg
 app.pet-dev.mof.gov.sg
+app.pet-uat.mof.gov.sg
 app.picos.mfa.gov.sg
 app.pinpoint.gov.sg
 app.pmoevents.gov.sg
@@ -3921,6 +3925,7 @@ cms.multitenancy.app.optical.gov.sg
 cms.multitenancy.staging.optical.gov.sg
 cms.myenterprise.gov.sg
 cms.myenv.staging.optical.gov.sg
+cms.mysf.staging.optical.gov.sg
 cms.nainglin.staging.optical.gov.sg
 cms.ncssdms.staging.optical.gov.sg
 cms.nea.gov.sg
@@ -4023,6 +4028,7 @@ cms.sfb.gobusiness.prd.optical.gov.sg
 cms.sgcp.staging.optical.gov.sg
 cms.sgds.staging.optical.gov.sg
 cms.sgn-events.staging.optical.gov.sg
+cms.sgpc.staging.optical.gov.sg
 cms.sgttpoc.staging.optical.gov.sg
 cms.sgw.staging.optical.gov.sg
 cms.shared.staging.optical.gov.sg
@@ -4053,6 +4059,8 @@ cms.stg-profamilyleave.msf.gov.sg
 cms.stg.ceremonies.pa.gov.sg
 cms.stg.cleanenvirosummit.gov.sg
 cms.stg.csit.gov.sg
+cms.stg.dev.langheritage.nhb.gov.sg
+cms.stg.dev.nhb.gov.sg
 cms.stg.digitalaccess.imda.gov.sg
 cms.stg.digitalforlife.gov.sg
 cms.stg.dsta.gov.sg
@@ -4954,6 +4962,7 @@ demo.auth.singpass.gov.sg
 demo.corppass.gov.sg
 demo.dev-auth.singpass.gov.sg
 demo.dev-id.singpass.gov.sg
+demo.dev.cft.stack.gov.sg
 demo.dev.internal.platform.wise.gov.sg
 demo.dev.platform.wise.gov.sg
 demo.gov.sg
@@ -5048,6 +5057,7 @@ dev-inter-app.eld.gov.sg
 dev-inter-web.eld.gov.sg
 dev-internet-api.camp.mlaw.gov.sg
 dev-internet.camp.mlaw.gov.sg
+dev-intra-app.eld.gov.sg
 dev-intra-web.eld.gov.sg
 dev-intranet-api.camp.mlaw.gov.sg
 dev-intranet.camp.mlaw.gov.sg
@@ -7171,14 +7181,18 @@ gccdev-apielearn.eld.gov.sg
 gccdev-app-eld.eld.gov.sg
 gccdev-app.eservice.eld.gov.sg
 gccdev-appintrasvc.eld.gov.sg
+gccdev-camvoter-app.eld.gov.sg
 gccdev-camvoter.eld.gov.sg
 gccdev-datastats.eld.gov.sg
 gccdev-ecand-app.eld.gov.sg
+gccdev-ecandidate-app.eld.gov.sg
 gccdev-elearn.eld.gov.sg
 gccdev-eows-app.eld.gov.sg
 gccdev-eows.eld.gov.sg
 gccdev-esen-cats.eld.gov.sg
 gccdev-esvc-app.eld.gov.sg
+gccdev-esvc-appintra.eld.gov.sg
+gccdev-gcs-app.eld.gov.sg
 gccdev-gcs.eld.gov.sg
 gccdev-gis.eld.gov.sg
 gccdev-icons.eld.gov.sg
@@ -7186,6 +7200,7 @@ gccdev-icsdbs-app.eld.gov.sg
 gccdev-inter.marriage.gov.sg
 gccdev-intra.marriage.gov.sg
 gccdev-kibana.marriage.gov.sg
+gccdev-nom-appintra.eld.gov.sg
 gccdev-re.eld.gov.sg
 gccdev-repollcardapi-app.eld.gov.sg
 gccdev-repollcardapi.eld.gov.sg
@@ -7910,6 +7925,7 @@ gvt-scg-cda-platform.stg.paas.sandbox.gov.sg
 gvt-scg-ia.prd.paas.sandbox.gov.sg
 gvt-scg-ia.stg.paas.sandbox.gov.sg
 gvt-scg-industryportal.stg.paas.sandbox.gov.sg
+gvt-tis-aie.prd.paas.sandbox.gov.sg
 gvt-tis-govm.prd.paas.sandbox.gov.sg
 gvt-tis-govm.stg.paas.sandbox.gov.sg
 gvt-tis-gpe-dwe.stg.paas.sandbox.gov.sg
@@ -8308,6 +8324,7 @@ hub-api.idsem.uat.seab.gov.sg
 hub-uat.edb.gov.sg
 hub.edb.gov.sg
 hub.nebula-cc-dev.lta.gov.sg
+hub.nebula-cc-uat.lta.gov.sg
 hub.security.internal-dev.ndi.gov.sg
 hydra.gov.sg
 hyperdx.gto.tech.gov.sg
@@ -8324,6 +8341,7 @@ i.safeentry.gov.sg
 iac-prod.vas.gov.sg
 iac.book.health.gov.sg
 iac.gov.sg
+iac.mc.gov.sg
 iacollab.gov.sg
 iacqm01.iacollab.gov.sg
 iactesting1.pa.gov.sg
@@ -8893,6 +8911,7 @@ internal.govtext.gov.sg
 internal.gvt-pic-dev.dedicated.container.stack.gov.sg
 internal.ogre.gov.sg
 internal.pet-dev.mof.gov.sg
+internal.pet-uat.mof.gov.sg
 internal.safeentry.gov.sg
 internal.stg-api.businessgrants.gov.sg
 internal.stg.govtext.gov.sg
@@ -9010,6 +9029,7 @@ intranet-appdev.hdb.gov.sg
 intranet-apps.hpb.gov.sg
 intranet-appsit.hdb.gov.sg
 intranet-appuat.hdb.gov.sg
+intranet-cpo-dsr-moh-gov-sg-cd65f4.origin.paas.tech.gov.sg
 intranet-cprms-uat.hpb.gov.sg
 intranet-cprms.hpb.gov.sg
 intranet-datahub.moh.gov.sg
@@ -11524,7 +11544,15 @@ ogre.gov.sg
 ohm.onemap.gov.sg
 ohno-isomer-gov-sg.hostedon.isomer.gov.sg
 ohno.isomer.gov.sg
+oidc-discovery.apps.app.aws.nonprd.infra.singpass.tech.gov.sg
+oidc-discovery.apps.app.aws.prd.infra.singpass.tech.gov.sg
 oidc-discovery.apps.app.aws.sbx.infra.singpass.tech.gov.sg
+oidc-discovery.apps.hub.aws.nonprd.infra.singpass.tech.gov.sg
+oidc-discovery.apps.hub.aws.prd.infra.singpass.tech.gov.sg
+oidc-discovery.apps.hub.aws.sbx.infra.singpass.tech.gov.sg
+oidc-discovery.apps.infra.aws.nonprd.infra.singpass.tech.gov.sg
+oidc-discovery.apps.infra.aws.prd.infra.singpass.tech.gov.sg
+oidc-discovery.apps.infra.aws.sbx.infra.singpass.tech.gov.sg
 oidc-enc.icms.judiciary.gov.sg
 oidc-mock.eld.gov.sg
 oidc-sign.icms.judiciary.gov.sg
@@ -12412,6 +12440,7 @@ pod-prod.sally-open.stack.gov.sg
 pod-stg-temp.sally-dev.stack.gov.sg
 pod-stg.sally-dev.stack.gov.sg
 pod-uat.sally-dev.stack.gov.sg
+poe-auth.uat-smp.eld.gov.sg
 poeapp.smp.eld.gov.sg
 poeapp.uat-smp.eld.gov.sg
 poeapp1.uat-smp.eld.gov.sg
@@ -12687,6 +12716,7 @@ preapproval-guide.imda.gov.sg
 prec01.crest.gov.sg
 prec11.crest.gov.sg
 prefect.internal.pet-dev.mof.gov.sg
+prefect.internal.pet-uat.mof.gov.sg
 prelaunch.sgculturepass.gov.sg
 prelive.singstat.gov.sg
 prelogin-skillsfuture-cms-files.gobusiness.gov.sg
@@ -15042,6 +15072,7 @@ smp-app.gccdev-icons.eld.gov.sg
 smp-app.gccstg-icons.eld.gov.sg
 smp-app.gccuat-icons.eld.gov.sg
 smp-app.icons.eld.gov.sg
+smp-auth.uat-smp.eld.gov.sg
 smp.eld.gov.sg
 smp.icons.eld.gov.sg
 smp.prd-icons.eld.gov.sg
@@ -17303,6 +17334,7 @@ tp-dsa.moe.gov.sg
 tp-launchpad.staging.optical.gov.sg
 tp.dev.sfc.myskillsfuture.gov.sg
 tp.oa.gov.sg
+tp.sfc.myskillsfuture.gov.sg
 tp.uat.sfc.myskillsfuture.gov.sg
 tpa2-uat.lta.gov.sg
 tpc.moe.gov.sg
@@ -17731,6 +17763,7 @@ uat-oidc.eld.gov.sg
 uat-oos.muis.gov.sg
 uat-osm.idsem.seab.gov.sg
 uat-pace.mnd.gov.sg
+uat-pack.prism.psd.gov.sg
 uat-parentingforwellness.hpb.gov.sg
 uat-partner.casecentral.gov.sg
 uat-pas.wda.gov.sg

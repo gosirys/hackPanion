@@ -17,6 +17,7 @@ connect.securityscorecard.com
 connectors.securityscorecard.io
 demo-cdn.securityscorecard.io
 demo.app.securityscorecard.io
+demo.mcp.securityscorecard.io
 demo.titanapi.securityscorecard.io
 dev.securityscorecard.com
 dev.trust.securityscorecard.com
@@ -72,6 +73,7 @@ stage-cdn.securityscorecard.io
 stage-scdr.securityscorecard.io
 stage.app.securityscorecard.io
 stage.connectors.securityscorecard.io
+stage.mcp.securityscorecard.io
 stage.titanapi.securityscorecard.io
 static.securityscorecard.io
 status.securityscorecard.com

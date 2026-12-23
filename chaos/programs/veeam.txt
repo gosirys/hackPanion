@@ -3417,6 +3417,10 @@ gateway.prd-sea.internal.cloud.veeam.com
 gateway.qa-cus.internal.qa.cloud.veeam.com
 gateway.qa-jpw.internal.qa.cloud.veeam.com
 gateway.qa-sdc.internal.qa.cloud.veeam.com
+gateway.stg-cus.internal.stage.cloud.veeam.com
+gateway.stg-jpe.internal.stage.cloud.veeam.com
+gateway.stg-jpw.internal.stage.cloud.veeam.com
+gateway.stg-sdc.internal.stage.cloud.veeam.com
 generic-block-mode-restore-chaitali-1.dev.do.kasten.io
 generic-block-mode-restore-chaitali.dev.do.kasten.io
 gi.congratulation.veeam.com

@@ -20,6 +20,7 @@ apis-dev.offensive-security.com
 apis-devops.offensive-security.com
 apis-preprod.offensive-security.com
 apollo.kali.org
+approval.exploit-db.com
 approval.staging.exploit-db.com
 ar.docs.kali.org
 archive-10.kali.org
@@ -214,6 +215,7 @@ portal.offensive-security.com
 poseidon.kali.org
 preprod-v2.offensive-security.com
 preprod-worker-redis.offensive-security.com
+preprod.exploit-db.com
 proctoring-uat.offensive-security.com
 proctoring.offensive-security.com
 proctoringapi-uat.offensive-security.com
@@ -250,6 +252,8 @@ status-staging.kali.org
 status.kali.org
 status.offensive-security.com
 statustest11.offensive-security.com
+submit-preprod.exploit-db.com
+submit.staging.exploit-db.com
 sun.backtrack-linux.org
 support.offensive-security.com
 svn.exploit-db.com

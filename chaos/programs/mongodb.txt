@@ -1365,6 +1365,7 @@ customer-portal-uat-task-16662.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-16900.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-18015-refresh.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-18016-refresh.ts-tools.staging.corp.mongodb.com
+customer-portal-uat-task-18825.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-19042-key-por.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-de-dupe-deps.ts-tools.staging.corp.mongodb.com
 customer-portal-uat-task-fe-as-mr-p2.ts-tools.staging.corp.mongodb.com
@@ -1926,10 +1927,15 @@ field-notes-pr-60.abx.staging.corp.mongodb.com
 field-notes-pr-61.abx.staging.corp.mongodb.com
 field-notes-pr-67.abx.staging.corp.mongodb.com
 field-notes-pr-68.abx.staging.corp.mongodb.com
+field-notes-pr-70.abx.staging.corp.mongodb.com
+field-notes-pr-71.abx.staging.corp.mongodb.com
+field-notes-pr-73.abx.staging.corp.mongodb.com
+field-notes-pr-75.abx.staging.corp.mongodb.com
 field-notes.abx.prod.corp.mongodb.com
 field-notes.abx.staging.corp.mongodb.com
 fieldaihelp.sa.staging.corp.mongodb.com
 fieldkit-demos.sa.staging.corp.mongodb.com
+fieldkit-pruebas-demos.sa.staging.corp.mongodb.com
 fieldkit-pruebas.sa.staging.corp.mongodb.com
 fieldkit.sa.staging.corp.mongodb.com
 files.pft.entsec.mongodb.com
@@ -5900,8 +5906,11 @@ mars-e2e-26719.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26720.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26721.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26722.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26724.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26726.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26728.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26729.dataplatform-dev.staging.corp.mongodb.com
+mars-e2e-26730.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26733.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26736.dataplatform-dev.staging.corp.mongodb.com
 mars-e2e-26739.dataplatform-dev.staging.corp.mongodb.com
@@ -6641,6 +6650,8 @@ realm-dev.mongodb.com
 realm-qa.mongodb.com
 realm-staging.mongodb.com
 realm.mongodb.com
+reca.aix.prod.corp.mongodb.com
+reca.aix.staging.corp.mongodb.com
 reddit-stats-api.buildrel.staging.corp.mongodb.com
 reddit-team.buildrel.staging.corp.mongodb.com
 redditbrain.buildrel.staging.corp.mongodb.com
@@ -6749,6 +6760,7 @@ risk-assessor-ui.industrysolutions.staging.corp.mongodb.com
 risk-assessor.industrysolutions.prod.corp.mongodb.com
 risk-assessor.industrysolutions.staging.corp.mongodb.com
 rm-amp-test-1776446697.app-mod-rnd.staging.corp.mongodb.com
+roadmap-studio.skunkworks.staging.corp.mongodb.com
 roguelite-docs.skunkworks.staging.corp.mongodb.com
 roguelite-web.skunkworks.staging.corp.mongodb.com
 rojan-kanopy.devops.test.corp.mongodb.com
@@ -7156,6 +7168,7 @@ support-ops-agent-stage.ts-apac.staging.corp.mongodb.com
 support-portal-pre-prod.ts-tools.prod.corp.mongodb.com
 support-portal-uat-bug-kanopy-version.ts-tools.staging.corp.mongodb.com
 support-portal-uat-prod.ts-tools.prod.corp.mongodb.com
+support-portal-uat-task-18825.ts-tools.staging.corp.mongodb.com
 support-portal-uat-task-19042-key-por.ts-tools.staging.corp.mongodb.com
 support-portal-uat-task-de-dupe-deps.ts-tools.staging.corp.mongodb.com
 support-portal-uat-task-fe-as-mr-p2.ts-tools.staging.corp.mongodb.com
@@ -7171,6 +7184,7 @@ support-wallboard.corp.mongodb.com
 support-wallboard2.corp.mongodb.com
 support.mongodb.com
 support.staging.corp.mongodb.com
+survey-voting.pt-platform.staging.corp.mongodb.com
 syd-conf-navigator.officeit.staging.corp.mongodb.com
 symbolizer-service-celery.server-tig.prod.corp.mongodb.com
 symbolizer-service-celery.server-tig.staging.corp.mongodb.com
@@ -7340,6 +7354,7 @@ trino-oauth-gateway.prod.corp.mongodb.com
 trino-oauth-gateway.staging.corp.mongodb.com
 trino.devprod-platform.staging.corp.mongodb.com
 trust.mongodb.com
+ts-aae-insights.ts-apac.staging.corp.mongodb.com
 ts-ai-insights-dashboard.analytics.staging.corp.mongodb.com
 ts-amer.prod.corp.mongodb.com
 ts-amer.staging.corp.mongodb.com

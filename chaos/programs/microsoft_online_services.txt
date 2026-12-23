@@ -32191,6 +32191,7 @@ aldryngton.sharepoint.com
 aldysweblog.spaces.live.com
 ale-ppe.torus.internal.eval-platform.coep.microsoft.com
 ale-prod.torus.internal.eval-platform.coep.microsoft.com
+ale-produsdp.torus.internal.eval-platform.coep.microsoft.com
 ale-topolina.spaces.live.com
 ale.edm.dataclassification.office.com
 ale.ruiz.live.com
@@ -40180,6 +40181,7 @@ apps.messenger.live.com
 apps.microsoft.com
 apps.office.com
 apps.ppe-ciao-enterprise-agents.microsoft.com
+apps.prod-ciao-enterprise-agents.microsoft.com
 apps.projectdenali.microsoft.com
 apps.sharepoint.com
 apps.skype.com
@@ -44617,6 +44619,8 @@ aueadf.sdh.sdg.teams.microsoft.com
 aueadf2.sbcmainipp.sdg.teams.microsoft.com
 aueadf2.sbcmainmgmt.sdg.teams.microsoft.com
 aueadf2.sbcteams.sdg.teams.microsoft.com
+aueax.sbcobipp.sdg.teams.microsoft.com
+aueax.sbcobmgmt.sdg.teams.microsoft.com
 auedukw-my.sharepoint.com
 auedukw.sharepoint.com
 auensiedlung.sharepoint.com
@@ -136206,6 +136210,7 @@ caoyaogui.spaces.live.com
 caoyuwangjilexiaoran.spaces.live.com
 cap-appserver-secure.corp.microsoft.com
 cap-explorer-secure.corp.microsoft.com
+cap-services.microsoft.com
 cap-survey-deleteagent-staging.cap.microsoft.com
 cap-survey-deleteagent.cap.microsoft.com
 cap.microsoft.com
@@ -184013,6 +184018,7 @@ clmarcherqa.redmond.corp.microsoft.com
 clmarcherqa2.redmond.corp.microsoft.com
 clmcaa.sharepoint.com
 clmclean08.live.com
+clmecho-dev.microsoft.com
 clmn-public.sharepoint.com
 clmn.sharepoint.com
 clmrestclient.spocerts.microsoft.com
@@ -191260,6 +191266,7 @@ cpiccol.sharepoint.com
 cpilake.microsoft.com
 cpilakedev.microsoft.com
 cpilakeuat.microsoft.com
+cpintel-ppe.microsoft.com
 cpintel.microsoft.com
 cpipenang-my.sharepoint.com
 cpipenang.sharepoint.com
@@ -206879,9 +206886,11 @@ docs.opensource-dev.microsoft.com
 docs.opensource.microsoft.com
 docs.payments.microsoft.com
 docs.ppe.supplychain.microsoft.com
+docs.ppe.trip.microsoft.com
 docs.qdocs-df.live.net
 docs.staging.yammer.com
 docs.standards.microsoft.com
+docs.trip.microsoft.com
 docs.watson.microsoft.com
 docs.xpert.microsoft.com
 docs.yammer.com
@@ -208179,6 +208188,7 @@ dpssoftwarepl-my.sharepoint.com
 dpssoftwarepl.sharepoint.com
 dpsstrategicdeals.microsoft.com
 dpsstrategicdealsmain.microsoft.com
+dpsstrategicdealsmainstaging.microsoft.com
 dpsstrategicdealsppe.microsoft.com
 dpsstrategicdealsship.microsoft.com
 dpstexas.sharepoint.com
@@ -214693,6 +214703,7 @@ elevateglobal.sharepoint.com
 elevateskills.microsoft.com
 elevatetextiles.sharepoint.com
 eleveehesp.sharepoint.com
+eleven.microsoft.com
 eleven10ltd.sharepoint.com
 elevenpaths-my.sharepoint.com
 elevenpaths.sharepoint.com
@@ -237068,6 +237079,7 @@ grcgroup-my.sharepoint.com
 grcgroup.sharepoint.com
 grchurch-my.sharepoint.com
 grchurch.sharepoint.com
+grcsit.redmond.corp.microsoft.com
 grcsolutions1.sharepoint.com
 grctst2.redmond.corp.microsoft.com
 grdesign.live.com
@@ -300385,6 +300397,7 @@ msfintl.sharepoint.com
 msfpgatools.geneva.keyvault.corp.microsoft.com
 msfsip-prod-corp-fed-servicetreeaccess.microsoft.com
 msft-net.ucm.ads.microsoft.com
+msft-oncall-tool-npedev.microsoft.com
 msft-oncall-tool-sdf.microsoft.com
 msft-oncall-tool-test.microsoft.com
 msft-oncall-tool.microsoft.com
@@ -316968,6 +316981,7 @@ observability.onlinectsdev.speech-test.microsoft.com
 observability.ppeint.cts.speech-test.microsoft.com
 observability.prd.ai.defender.microsoft.com
 observancias.spaces.live.com
+observe-dev.fit.microsoft.com
 observe.fit.microsoft.com
 observer.sharepoint.com
 observer.spaces.live.com
@@ -345161,6 +345175,7 @@ regardingthetoys.spaces.live.com
 regbakercpa.sharepoint.com
 regcdn.event.microsoft.com
 regdocportal-uat.ms.microsoft.com
+regdocportal.ms.microsoft.com
 regei.spaces.live.com
 regenbogen.sharepoint.com
 regenbooggorinchem.sharepoint.com
@@ -349907,7 +349922,9 @@ rozhovice.sharepoint.com
 rozoload.spaces.live.com
 rozsa1982.spaces.live.com
 rozwijanka-my.sharepoint.com
+rp-api-ame-ring2.dk8s.microsoft.com
 rp-api-corp-ring1.dk8s.microsoft.com
+rp-api-prod-ring3.dk8s.microsoft.com
 rp-api-stg.dk8s.microsoft.com
 rp.adu.microsoft.com
 rp.asr.everett.azurestack.corp.microsoft.com
@@ -352272,6 +352289,8 @@ saardata1.sharepoint.com
 saarkatech-my.sharepoint.com
 saarteliinid-my.sharepoint.com
 saarteliinid.sharepoint.com
+saas-apippe.microsoft.com
+saas-apiprod.microsoft.com
 saas.sharepoint.com
 saasapi.commerce.microsoft.com
 saasapimain.corp.microsoft.com
@@ -356628,6 +356647,8 @@ scoutsvictoria-my.sharepoint.com
 scoutsvictoria.sharepoint.com
 scoutswales-my.sharepoint.com
 scoutswales.sharepoint.com
+scp-test-wus2.dev.copilotlumina.microsoft.com
+scp-wus2.dev.copilotlumina.microsoft.com
 scp.dev.collab.mixedreality.microsoft.com
 scp.partners.extranet.microsoft.com
 scp.ppe.collab.mixedreality.microsoft.com
@@ -417713,6 +417734,7 @@ y65y-my.sharepoint.com
 y8573252.spaces.live.com
 y8bgx-my.sharepoint.com
 y8kbf-my.sharepoint.com
+y99sslclientstandard.redmond.corp.microsoft.com
 y_89_tub.live.com
 ya133king.spaces.live.com
 yaager.sharepoint.com

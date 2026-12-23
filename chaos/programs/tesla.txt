@@ -7364,6 +7364,10 @@ gateway-public-hermes-eng5x-hermes.eng.vn.cloud.tesla.com
 gateway-public-hermes-prd5x-hermes.prd.cn.vn.cloud.tesla.cn
 gateway-public-hermes-prd5x-hermes.prd.vn.cloud.tesla.com
 gateway-public-navigation-eng5x-nav.eng.vn.cloud.tesla.com
+gateway-public-navigation-prd5a-nav.prd.vn.cloud.tesla.com
+gateway-public-navigation-prd5b-nav.prd.vn.cloud.tesla.com
+gateway-public-navigation-prd5c-nav.prd.vn.cloud.tesla.com
+gateway-public-navigation-prd5d-nav.prd.vn.cloud.tesla.com
 gateway-public-ops5x-sentry.ops.vn.cloud.tesla.com
 gateway-public-prd5a-fleet.prd.vn.cloud.tesla.com
 gateway-public-prd5b-fleet.prd.vn.cloud.tesla.com

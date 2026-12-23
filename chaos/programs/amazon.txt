@@ -35842,6 +35842,13 @@ audienceplanning-fe.corp.amazon.com
 audienceplanning-na.corp.amazon.com
 audienceplanning-na.integ.amazon.com
 audio-alg-weekly-reports.corp.amazon.com
+audio-rating-feedback.aka.corp.amazon.com
+audio-rating-ops.aka.corp.amazon.com
+audio-rating-qualityops.aka.corp.amazon.com
+audio-rating-shared.aka.corp.amazon.com
+audio-rating-spotqc.aka.corp.amazon.com
+audio-rating-verify.aka.corp.amazon.com
+audio-rating.aka.corp.amazon.com
 audio.s3.amazon.com
 audioalg-brt-gamma.corp.amazon.com
 audioalg-brt.corp.amazon.com
@@ -69071,6 +69078,7 @@ obtfintech-2anew-m5-4xl-a47900ae.us-west-2.amazon.com
 occentral-alpha-jlb.integ.amazon.com
 occentral-beta-jlb.integ.amazon.com
 occentral-jlb.corp.amazon.com
+occentral-onebox.corp.amazon.com
 occentral-preprod-jlb.integ.amazon.com
 occentral-preprod.integ.amazon.com
 occentral.corp.amazon.com
@@ -69904,6 +69912,7 @@ origin-betafrontend-fe.amazon.com
 origin-betafrontend-na.amazon.com
 origin-borealis-ags-fe.amazon.com
 origin-borealis-ags-rabbitqa-fe.amazon.com
+origin-business-agents.amazon.co.jp
 origin-business-integrations-eu.amazon.com
 origin-business-integrations-fe.amazon.com
 origin-business-integrations-na.amazon.com
@@ -70212,6 +70221,7 @@ origin-solutions-na.amazon.com
 origin-solutions-za.amazon.com
 origin-spcentral.amazon.in
 origin-ssofaast-aftx.04f01a85e.jobs.amazon.in
+origin-supplychain-ai.amazon.com
 origin-supplychainconnect.amazon.ca
 origin-supplychainconnect.amazon.cn
 origin-supplychainconnect.amazon.co.jp
@@ -71752,6 +71762,7 @@ paystation-frontend-na.amazon.com
 paystation-frontend.amazon.cn
 paystation.04f01a85e.jobs.amazon.in
 paystation.integ.amazon.com
+payto-nab-au-devo-jwe.amazon.com
 payto-nab-au-devo-jws-oauth.amazon.com
 payto-nab-au-devo-jws.amazon.com
 payto-nab-au-devo.amazon.com
@@ -83223,6 +83234,7 @@ supply.amazon.es
 supply.amazon.fr
 supply.amazon.it
 supply.amazon.nl
+supplychain-ai.amazon.com
 supplychain-us.amazon.com
 supplychain.amazon.ca
 supplychain.amazon.co.jp
@@ -86944,6 +86956,7 @@ us-east-1.intern2.console-alpha.aws-dev.amazon.com
 us-east-1.internal-ryanyhu.beta.mcp.music.amazon.com
 us-east-1.item.elements.boost.aws.amazon.com
 us-east-1.jlunamol.console-alpha.aws-dev.amazon.com
+us-east-1.jordymg.beta.api.music.amazon.com
 us-east-1.kaanbk.console-alpha.aws-dev.amazon.com
 us-east-1.lightsail-devo.aws.amazon.com
 us-east-1.lightsail-preprod.aws.amazon.com

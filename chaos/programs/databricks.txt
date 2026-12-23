@@ -88,7 +88,10 @@ affirm-prod-us.cloud.databricks.com
 aia-data-academy.databricks.com
 aip.dev.databricks.com
 albertsons-academy.databricks.com
+alertmanager-azure-brazilsouth.cloud.databricks.com
+alertmanager-azure-koreacentral.cloud.databricks.com
 alertmanager-azure-koreacentralc2.dev.databricks.com
+alertmanager-azure-northcentralusc2.cloud.databricks.com
 amgen-academy.databricks.com
 ams.cloud.databricks.com
 ams.dev.databricks.com
@@ -501,6 +504,7 @@ gds.databricks.com
 gemini.databricks.com
 generalmotors-academy.databricks.com
 genesis-academy.databricks.com
+genie-desktop-release-tests.cloud.databricks.com
 genie-desktop.cloud.databricks.com
 gevernova-acadamy.databricks.com
 gevernova-academy.databricks.com

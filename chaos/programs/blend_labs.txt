@@ -304,6 +304,8 @@ blend-borrower-bbva.beta.blendlabs.com
 blend-borrower-bchao.beta.blendlabs.com
 blend-borrower-becu-poc.beta.blendlabs.com
 blend-borrower-benchmark.beta.blendlabs.com
+blend-borrower-beta-dd-docusing.beta.blendlabs.com
+blend-borrower-beta-dd-onespan.beta.blendlabs.com
 blend-borrower-beta-mcp.beta.blendlabs.com
 blend-borrower-billp.beta.blendlabs.com
 blend-borrower-bk96.beta.blendlabs.com
@@ -2972,6 +2974,7 @@ wellsfargopilot-check.beta.blendlabs.com
 wellsfargopilot.beta.blendlabs.com
 wellsfargopilot.blendlabs.com
 wf-homeloans-ctb-sit.beta.blendlabs.com
+wf-homeloans-sit.beta.blendlabs.com
 wf-lending-beta.blendlabs.com
 wf-lending-check.blendlabs.com
 wfm-service.k8s.prod.blend.com

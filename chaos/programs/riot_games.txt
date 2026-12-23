@@ -717,6 +717,7 @@ ghrestore.riotgames.com
 ghstage.riotgames.com
 ghtest.riotgames.com
 ghtestrepocache.riotgames.com
+gims-dev.krpub.riotgames.com
 gims.krpub.riotgames.com
 github.riotgames.com
 githubextended.riotgames.com
@@ -1436,6 +1437,7 @@ preprod.gg.riotgames.com
 preprod.login.accounts.riotgames.com
 preprod.management.accounts.riotgames.com
 preprod.parents.accounts.riotgames.com
+preprod.permissions.int.accounts.riotgames.com
 preprod.psstool.riotgames.com
 preprod.qrlogin.riotgames.com
 preprod.rama.riotgames.com

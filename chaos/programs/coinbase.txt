@@ -128,6 +128,7 @@ assets.cloud.coinbase.com
 assets.coinbase.com
 assets.prime.coinbase.com
 avacchain-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+avacchain-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 avacchain-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 avapchain-canary-k8s-dev.cbhq.net
 avapchain-mainnet-k8-prod.cbhq.net
@@ -245,6 +246,7 @@ c3-chainproxy-aptos-mainnet-dev.cbhq.net
 c3-chainproxy-arbitrum-mainnet-dev.cbhq.net
 c3-chainproxy-arbitrum-mainnet.cbhq.net
 c3-chainproxy-avacchain-mainnet-dev.cbhq.net
+c3-chainproxy-avacchain-mainnet.cbhq.net
 c3-chainproxy-avacchain-testnet-dev.cbhq.net
 c3-chainproxy-avapchain-mainnet-dev.cbhq.net
 c3-chainproxy-avapchain-testnet-dev.cbhq.net
@@ -562,6 +564,10 @@ injective-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 injective-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 injective-testnet-k8s-dev.cbhq.net
 injective-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
+ink-mainnet-k8s-prod.cbhq.net
+ink-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+ink-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
+ink-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 institutional.coinbase.com
 internal-api.pro.coinbase.com
 internal-ws-feed.pro.coinbase.com
@@ -799,6 +805,7 @@ production.au10tix.coinbase.com
 profile.coinbase.com
 proxy.cdp.coinbase.com
 public-sandbox.exchange.coinbase.com
+public-users.cbhq.net
 public.sandbox.exchange.coinbase.com
 public.sandbox.prime.coinbase.com
 public.sandbox.pro.coinbase.com

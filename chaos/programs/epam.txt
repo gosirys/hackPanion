@@ -203,6 +203,7 @@ ai4p-app.epm-pcp.projects.epam.com
 aia-nonprd-chat.hca.azure.epmc-stc.projects.epam.com
 aia-nonprd-dial-admin.hca.azure.epmc-stc.projects.epam.com
 aia-nonprd-grafana.hca.azure.epmc-stc.projects.epam.com
+aia-nonprd-phoenix.hca.azure.epmc-stc.projects.epam.com
 aia-nonprd.hca.azure.epmc-stc.projects.epam.com
 aia-test-dial-admin.hca.azure.epmc-stc.projects.epam.com
 aiautomation-aiiatestingindia.epm-ease.projects.epam.com
@@ -1839,6 +1840,7 @@ corpsite3.aws.infongen.com
 corpsite4.aws.infongen.com
 council.lab.epam.com
 courses.epam.com
+cpe.epm-bwf.projects.epam.com
 cpmsq.epam.com
 crm.epam.com
 crm.stage16.epm-crm.projects.epam.com
@@ -1868,6 +1870,7 @@ ctcapp.epam.com
 ctcmonitor.epam.com
 ctco-tria.projects.epam.com
 cti-dev.mdr.epam.com
+cti.mdr.epam.com
 cues-next.projects.epam.com
 custom-hostname-fallback.epam.com
 custom-hostname-fallback.time.epam.com
@@ -3385,6 +3388,7 @@ es-web-dev.aemcloud.epam.com
 es-web-stage.aemcloud.epam.com
 esg.epam.com
 esign.epam.com
+esmc-automation.greenhouse.lab.epam.com
 esmc-backlog.greenhouse.lab.epam.com
 esmc-ops-agent-board.greenhouse.lab.epam.com
 esmc-roadmap.greenhouse.lab.epam.com
@@ -4119,6 +4123,7 @@ graph.epam.com
 graylog.epm-fss.projects.epam.com
 graylog.rd.cloud.epam.com
 graylog2.infongen.com
+green-demo.greenhouse.lab.epam.com
 greenhouse-ui-app-template.greenhouse.lab.epam.com
 greenhouse.epm-aldo.projects.epam.com
 greenhouse.lab.epam.com
@@ -4363,6 +4368,7 @@ in.stg-people.epm-dce.projects.epam.com
 in.stg-people.epm-pcp.projects.epam.com
 in.time.epam.com
 inbox.sap.epam.com
+india-email-review.greenhouse.lab.epam.com
 india-pilot-v2.greenhouse.lab.epam.com
 india-pilot.greenhouse.lab.epam.com
 indigo-eln-dev.test.lifescience.opensource.epam.com
@@ -4478,6 +4484,7 @@ internal-ai-dev2.amdd-azd.projects.epam.com
 internal-ai-test.amdd-azd.projects.epam.com
 internal-ai.amdd-azd.projects.epam.com
 internal-api-vacation.epam.com
+internal-exa-sourcing.greenhouse.lab.epam.com
 internal.amdd-azd.projects.epam.com
 internal.anywhere.epam.com
 internal.aws.epm-plx.projects.epam.com
@@ -4673,6 +4680,7 @@ kibana.epm-psai.projects.epam.com
 kibana.prod.supernova.telescope.epam.com
 kibana.qa.supernova.telescope.epam.com
 kibana.test.wm.lab.epam.com
+kinky-notes.greenhouse.lab.epam.com
 kiwi.epmd-weai.projects.epam.com
 km.epam.com
 knowledge-webhook-edu.future.lab.epam.com
@@ -5605,6 +5613,7 @@ opensearch-v6-498.aws.radar.stage.epam.com
 opensearch-v6-499.aws.radar.stage.epam.com
 opensearch-v6-500.aws.radar.stage.epam.com
 opensearch-v6-501.aws.radar.stage.epam.com
+opensearch-v6-502.aws.radar.stage.epam.com
 opensearch-v6-503.aws.radar.stage.epam.com
 opensearch-v6-504.aws.radar.stage.epam.com
 opensearch-v6-505.aws.radar.stage.epam.com
@@ -5612,6 +5621,7 @@ opensearch-v6-506.aws.radar.stage.epam.com
 opensearch-v6-507.aws.radar.stage.epam.com
 opensearch-v6-508.aws.radar.stage.epam.com
 opensearch-v6-509.aws.radar.stage.epam.com
+opensearch-v6-510.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com
@@ -8663,6 +8673,7 @@ zipkin-edp.dev.norn-city.projects.epam.com
 ztna-ci.gitbud.epam.com
 ztna-integration.epm-iga.projects.epam.com
 ztna-microfrontend.stage.epam.com
+ztna-onboarding-mcp.epm-aloa.projects.epam.com
 ztna-session-api.stage.epam.com
 ztna-staging.epm-iga.projects.epam.com
 ztna.app.epam.com

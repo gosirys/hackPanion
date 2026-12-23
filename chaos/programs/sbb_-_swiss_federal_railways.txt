@@ -342,6 +342,7 @@ api.miraculix.otc.sbb.ch
 api.nokia01p.otc.sbb.ch
 api.nokia01t.otc-test.sbb.ch
 api.nokia02d.otc-dev.sbb.ch
+api.nokia02p.otc.sbb.ch
 api.nokia02t.otc-test.sbb.ch
 api.nova01d.otc-dev.sbb.ch
 api.nova01p.otc.sbb.ch
@@ -1980,6 +1981,7 @@ forum-du-rail-romand-ateliers3.event.sbb.ch
 forum-du-rail-romand.event.sbb.ch
 forum-epfl.event.sbb.ch
 forum-mobilite.event.sbb.ch
+forumdurailromand26.event.sbb.ch
 forumdurailromand27.event.sbb.ch
 forumoevplanung.event.sbb.ch
 fotos.sbb.ch
@@ -2081,6 +2083,7 @@ fzf-dev.app.sbb.ch
 fzf-p.app.sbb.ch
 fzf.app.sbb.ch
 g9j2-e2u9.event.sbb.ch
+g9z8-b2l8.event.sbb.ch
 galleria26.event.sbb.ch
 gallery.event.sbb.ch
 gapokms161225.event.sbb.ch
@@ -2748,6 +2751,7 @@ kaderinfo-uhr-22.event.sbb.ch
 kaderinfoanlasszfr.event.sbb.ch
 kaderkonferenz-2025.event.sbb.ch
 kaderkonferenz-2026.event.sbb.ch
+kaderkonferenz-2027.event.sbb.ch
 kaderkonferenz-bp.event.sbb.ch
 kaderroundtables.event.sbb.ch
 kadertag-uhr-2025.event.sbb.ch
@@ -3714,6 +3718,7 @@ politdialog2022.event.sbb.ch
 politdialog2023.event.sbb.ch
 politdialog2024.event.sbb.ch
 polsmi-swc2-p02.sbb.ch
+pooling-gemeinsam-unterwegs.event.sbb.ch
 pop.sbb.ch
 portaildesgares.sbb.ch
 portal-i.nap.sbb.ch
@@ -3858,6 +3863,7 @@ pvlt08-swc1-p01.sbb.ch
 pw-resolver.bbs-kib.sbb.ch
 pw.cdc-dmz.sbb.ch
 pwdepot-dev.sbb.ch
+pwdepot.sbb.ch
 pwfqpluf.event.sbb.ch
 q04-ssl-client.sbb.ch
 qa-kb.event.sbb.ch
@@ -5851,6 +5857,7 @@ www.forschunginnovation171123.event.sbb.ch
 www.forum-de-rail-romand.event.sbb.ch
 www.forum-du-rail-romand-ateliers2.event.sbb.ch
 www.forum-epfl.event.sbb.ch
+www.forumdurailromand26.event.sbb.ch
 www.forumdurailromand27.event.sbb.ch
 www.forumoevplanung.event.sbb.ch
 www.fotos.sbb.ch
@@ -5886,6 +5893,7 @@ www.fvqxlalm.event.sbb.ch
 www.fwsuyria.event.sbb.ch
 www.fylwztpy.event.sbb.ch
 www.g9j2-e2u9.event.sbb.ch
+www.g9z8-b2l8.event.sbb.ch
 www.galleria26.event.sbb.ch
 www.gallery.event.sbb.ch
 www.gapokms161225.event.sbb.ch
@@ -6057,6 +6065,7 @@ www.kaderfrauen.mp.event.sbb.ch
 www.kaderinfoanlasszfr.event.sbb.ch
 www.kaderkonferenz-2025.event.sbb.ch
 www.kaderkonferenz-2026.event.sbb.ch
+www.kaderkonferenz-2027.event.sbb.ch
 www.kaderkonferenz-bp.event.sbb.ch
 www.kadertag-uhr-2025.event.sbb.ch
 www.kadertag-uhr-2026.event.sbb.ch
@@ -6324,6 +6333,7 @@ www.pokga2025.event.sbb.ch
 www.polarion-t.sbb.ch
 www.polarion.sbb.ch
 www.politdialog-2026.event.sbb.ch
+www.pooling-gemeinsam-unterwegs.event.sbb.ch
 www.portesouvertes2026.event.sbb.ch
 www.pos2026.event.sbb.ch
 www.prail.sbb.ch

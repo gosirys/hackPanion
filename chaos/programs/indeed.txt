@@ -3956,6 +3956,7 @@ excite.indeed.com
 expenses.indeed.com
 experiment-decisions.awscmh5.k8s.indeed.tech
 experiment-decisions.awscmh6.k8s.indeed.tech
+experiment-decisions.awscmh7.k8s.indeed.tech
 experiment-decisions.indeed.tech
 experiment-decisions.qa.awscmhqa4.k8s.indeed.tech
 experiment-decisions.qa.awscmhqa5.k8s.indeed.tech
@@ -9481,6 +9482,7 @@ processengine-services.cmhprod1.k8s.indeed.tech
 processengine-services.cmhprod2.k8s.indeed.tech
 processengine-services.cmhprod3.k8s.indeed.tech
 proctor-api.awscmh5.k8s.indeed.tech
+proctor-api.awscmh6.k8s.indeed.tech
 proctor-api.indeed.tech
 proctor-api.qa.awscmhqa4.k8s.indeed.tech
 proctor-api.qa.awscmhqa5.k8s.indeed.tech

@@ -3667,6 +3667,7 @@ api-selfscan.staging.autobahn.comcast.com
 api-sgagal691.pravah.comcast.com
 api-simulator-poc.internal.dev.np.api-business.comcast.com
 api-stacktracer-qa.rdkops.comcast.com
+api-stacktracer.rdkops.comcast.com
 api-stage.ccp-dev.comcast.com
 api-stage.ch.ccp-dev.comcast.com
 api-stage.dh.comcast.com
@@ -4693,6 +4694,7 @@ atl-dpet.cable.comcast.com
 atl-xgl.cable.comcast.com
 atlanta.comcast.com
 atlantahomesondemand.cable.comcast.com
+atlas-agent.ebi.comcast.com
 atlas-as-1d.slb.comcast.com
 atlas-ccp-as-1p.slb.comcast.com
 atlas-ccp-ch2-1p.slb.comcast.com
@@ -23729,6 +23731,7 @@ fabric-ui-int.comcast.com
 fabric-ui-int.gslb4.comcast.com
 fabric-ui.gslb4.comcast.com
 fabric.comcast.com
+fabric360-stg.agent-fabric.comcast.com
 fabric360.agent-fabric.comcast.com
 fabtest-vinyl-as-1p.slb.comcast.com
 fabtest01-as-2p.slb.comcast.com
@@ -51612,6 +51615,8 @@ perf.xfinity.com
 performance-portal-p.gslb4.comcast.com
 perfvts-po-s01.cable.comcast.com
 pericles.cable.comcast.com
+periscope-cf.comcast.com
+periscope.comcast.com
 perseus.home.xfinity.com
 perseus.rex.comcast.com
 person-eu-int.dh.comcast.com
@@ -63461,6 +63466,7 @@ st2webmw-p.gslb4.comcast.com
 st2webmw-q.gslb4.comcast.com
 st2webmw-s.gslb4.comcast.com
 stacktracer-qa.rdkops.comcast.com
+stacktracer.rdkops.comcast.com
 stadinstudio.comcast.com
 stage-admin-comcastcom.cable.comcast.com
 stage-admin.comcast.com
@@ -64599,6 +64605,7 @@ stg-tech360-supdb-os-hoa-1.techtools.xfinity.com
 stg-va.cbm.np.api-business.comcast.com
 stg.ac-gateway.np.api-business.comcast.com
 stg.activecore.mobileapp.np.digital.business.comcast.com
+stg.agent-fabric.comcast.com
 stg.api-business.comcast.com
 stg.bff-primary-reg.np.api-business.comcast.com
 stg.bff-quick-pay.np.api-business.comcast.com
@@ -78353,7 +78360,9 @@ xrmcsgadapter-as-1p.slb.comcast.com
 xrmcsgadapter-wc-1p.slb.comcast.com
 xrmetvbulkcim-p.gslb4.comcast.com
 xrmhsd-dev.slb.comcast.com
+xrmhsd-prod.slb.comcast.com
 xrmhsd-qa.slb.comcast.com
+xrmhsd-stg.slb.comcast.com
 xrmhsdelk-as-1p.slb.comcast.com
 xrmhsdelk-ch2-1p.slb.comcast.com
 xrmhsdels-1s.gslb4.comcast.com

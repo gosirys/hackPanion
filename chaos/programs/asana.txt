@@ -932,6 +932,9 @@ canary-us1-asana-cell07-824cfb05.cell.asana.biz
 canary-us1-asana-cell07-876553e0.app.asana.com
 canary-us1-asana-cell07-876553e0.asana.argocd.app.asana.com
 canary-us1-asana-cell07-876553e0.cell.asana.biz
+canary-us1-asana-cell07-8dea7d61.app.asana.com
+canary-us1-asana-cell07-8dea7d61.asana.argocd.app.asana.com
+canary-us1-asana-cell07-8dea7d61.cell.asana.biz
 canary-us1-asana-cell07-932fccb4.app.asana.com
 canary-us1-asana-cell07-932fccb4.asana.argocd.app.asana.com
 canary-us1-asana-cell07-932fccb4.cell.asana.biz
@@ -1118,6 +1121,7 @@ cell-router.canary-us1-asana-cell07-6d760055.cell.asana.biz
 cell-router.canary-us1-asana-cell07-7d2d38c0.cell.asana.biz
 cell-router.canary-us1-asana-cell07-7f3e8e26.cell.asana.biz
 cell-router.canary-us1-asana-cell07-824cfb05.cell.asana.biz
+cell-router.canary-us1-asana-cell07-8dea7d61.cell.asana.biz
 cell-router.canary-us1-asana-cell07-9516d547.cell.asana.biz
 cell-router.canary-us1-asana-cell07-9716d037.cell.asana.biz
 cell-router.canary-us1-asana-cell07-9db29b5d.cell.asana.biz

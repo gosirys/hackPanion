@@ -162,6 +162,7 @@ amcogiffen-pw-ws.bentley.com
 amcogiffen-pw.bentley.com
 amecfw-aus-pw-tmp-ws.bentley.com
 amecfw-aus-pw-tmp.bentley.com
+amecfw-aus-pw-ws.bentley.com
 amecfw-aus-pw.bentley.com
 amecfw-cac-pw-tmp-ws.bentley.com
 amecfw-cac-pw-tmp.bentley.com
@@ -1903,6 +1904,8 @@ des-pw-tmp-ws.bentley.com
 des-pw-tmp.bentley.com
 des-pw-ws.bentley.com
 des-pw.bentley.com
+designintelligenceplatform-api-eus-staging.bentley.com
+designintelligenceplatform-api-eus.bentley.com
 desmet-qa-aw.bentley.com
 desmet-uat-aw.bentley.com
 dev-4danalytics-tasks.bentley.com
@@ -1989,6 +1992,7 @@ dev-checkoutservicelabday-staging.bentley.com
 dev-checkoutservicelabday.bentley.com
 dev-cloudsqlitedatabaseservice.bentley.com
 dev-codeless-proxy.bentley.com
+dev-collaborate.bentley.com
 dev-collaboration-eus.bentley.com
 dev-connect-acs-ai-eus-staging.bentley.com
 dev-connect-acs-ai-eus-staging0101.bentley.com
@@ -2834,6 +2838,7 @@ dev-infrastructurecloud-eus-staging.bentley.com
 dev-infrastructurecloud-eus.bentley.com
 dev-infrastructurecloud.bentley.com
 dev-insights-service-staging.bentley.com
+dev-insights-service.bentley.com
 dev-insightsdataingestion-staging.bentley.com
 dev-insightsdataingestion.bentley.com
 dev-insightsservice-staging.bentley.com
@@ -5859,6 +5864,9 @@ pr-1093-dev-api-eus.bentley.com
 pr-1095-dev-api-eus.bentley.com
 pr-1097-dev-api-eus.bentley.com
 pr-1098-dev-api-eus.bentley.com
+pr-1105-dev-api-eus.bentley.com
+pr-1106-dev-api-eus.bentley.com
+pr-1110-dev-api-eus.bentley.com
 pr-2-collaboration-eus.bentley.com
 pr-2-correspondence-eus.bentley.com
 pr-3-collaboration-eus.bentley.com
@@ -6019,6 +6027,9 @@ pr-958-dev-api-eus.bentley.com
 pr-961-dev-api-eus.bentley.com
 pr-962-dev-api-eus.bentley.com
 pr-966-dev-api-eus.bentley.com
+pr-967-dev-api-eus.bentley.com
+pr-968-dev-api-eus.bentley.com
+pr-980-dev-api-eus.bentley.com
 pr-981-dev-api-eus.bentley.com
 pr-982-dev-api-eus.bentley.com
 pr-985-dev-api-eus.bentley.com
@@ -8193,6 +8204,7 @@ rt-poc-apm.bentley.com
 rta-dev-aw.bentley.com
 rta-me-pw-tmp-ws.bentley.com
 rta-me-pw-tmp.bentley.com
+rta-me-pw-ws.bentley.com
 rta-me-pw.bentley.com
 rta-qa-aw.bentley.com
 rtd-pw-tmp.bentley.com
