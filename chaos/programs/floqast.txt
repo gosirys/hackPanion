@@ -1,5 +1,6 @@
 api-eu.floqast.app
 api.floqast.app
+au.admin-portal-api.floqast.app
 au.floqast.app
 audit-log-v2.system.au.floqast.app
 audit-log-v2.system.eu.floqast.app
@@ -19,6 +20,7 @@ blackline-downloads.eu.floqast.app
 blackline-downloads.floqast.app
 dashboard.floqast.app
 developer.floqast.app
+eu.admin-portal-api.floqast.app
 eu.floqast.app
 events-mgmt-internal.system.au.floqast.app
 events-mgmt-internal.system.eu.floqast.app

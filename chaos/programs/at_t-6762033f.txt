@@ -47939,6 +47939,7 @@ defender-tools-uat.web.att.com
 defender-tools-v2.dev.att.com
 defender-tools-v3.dev.att.com
 defender-tools.dev.att.com
+defender-tools.stage.att.com
 defender-tools.web.att.com
 defender-training-apis.web.att.com
 defender-training-v1.web.att.com
@@ -89433,6 +89434,7 @@ i978.att.com
 i984.att.com
 i9t.e-access.att.com
 ia2678-develop-dap-gateway-nprd-pls.azprv.3pc.att.com
+ia2678-idc-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-pc-test-ilay-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-pc-trigger-dn-w-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-pc10-updated-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -170189,6 +170191,7 @@ lad.web.att.com
 laebill.intl.att.com
 laebilltst.intl.att.com
 lai.vcs.att.com
+lakefs.dev.att.com
 lamb.security.att.com
 lambda.myvehicle.stage.att.com
 lanai.lno.att.com
@@ -179022,6 +179025,9 @@ mowfm-westus2-drnprd-app-vm.az.3pc.att.com
 mowfm.idns.cci.att.com
 mowfm.poc1.web.att.com
 mowfm.web.att.com
+mowfmapp-e2e.web.att.com
+mowfmapp-ist.web.att.com
+mowfmapp-qa.web.att.com
 mowglidservice-dev-eastus2.az.3pc.att.com
 mowglidservice-perf-eastus2.az.3pc.att.com
 mowglidservice-prod-eastus2.az.3pc.att.com
@@ -212292,6 +212298,7 @@ ra816qdn-wit-presit-dap-gateway-nprd-pls.azprv.3pc.att.com
 raaft.it.att.com
 raaft.test.att.com
 raats-useast1-kmdc-dev-app-vm-01.aecaf803.o-02.kmdc.op.att.com
+raats-useast2-aldc-prod-app-vm-01.add2eeb2.o-02.aldc.op.att.com
 rabbitmq-aic.mtn1.cci.att.com
 rabbitmq-collect-fie2.ecolabs.cloud.att.com
 rabbitmq-collect-labs-a.ecolabs.cloud.att.com
@@ -213094,6 +213101,8 @@ rapidui.dev.att.com
 rapidui.stage.att.com
 rapidui.test.att.com
 rapidui.web.att.com
+raps-stage.att.com
+raps.att.com
 raptor-alt.pr.labs.voicetone.att.com
 raptor.dev.att.com
 raptor.stage.att.com
@@ -239295,9 +239304,11 @@ tst48.stage.att.com
 tst49-sales-author.stage.att.com
 tst49-shop-author.stage.att.com
 tst49.stage.att.com
+tst5-idp-az.lbdel.dev.att.com
 tst50-sales-author.stage.att.com
 tst50-shop-author.stage.att.com
 tst50.stage.att.com
+tst6-idp-az.lbdel.dev.att.com
 tst6-idp-az.lbdel.web.att.com
 tstagedl.stage.att.com
 tstdmgr01.vci.att.com

@@ -103,6 +103,9 @@ purevpn-stripe-webhooks.purevpn.com
 qa-staging-api-sd.purevpn.com
 qa-staging-billing.purevpn.com
 qa-staging-webhook-sd.purevpn.com
+rabbitmq-bi.purevpn.com
+rabbitmq-fr.purevpn.com
+rabbitmq-oh.purevpn.com
 recurly-warehouse-webhooks.purevpn.com
 recurly-webhooks.purevpn.com
 referral-scheduler.purevpn.com
@@ -134,6 +137,7 @@ staging-pure-ai-be.purevpn.com
 staging-pure-ai.purevpn.com
 staging-pure-openai-sdk.purevpn.com
 staging-qa.billing.purevpn.com
+staging-rabbitmq.purevpn.com
 staging-spnodejs-api.purevpn.com
 staging-spnodejs-web.purevpn.com
 staging-spnodejs-webhk.purevpn.com

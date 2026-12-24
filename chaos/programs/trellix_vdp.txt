@@ -814,6 +814,7 @@ docs.cloud.fireeye.com
 docs.darwin.apps.fireeye.com
 docs.eng.fireeye.com
 docs.fireeye.com
+docs.labs-k8s.eng.fireeye.com
 docs.search.fireeye.com
 docs.sre-prod01.apps.fireeye.com
 docs.trellix.com
@@ -3983,6 +3984,7 @@ ui.apps.fireeye.com
 ui.apps.helix.trellix.com
 ui.edrpreprod.trellix.com
 ui.mdr.trellix.com
+ui.qa.tif.trellix.com
 ui.soc.ap-south-1.trellix.com
 ui.soc.ap-southeast-2.trellix.com
 ui.soc.ca-central-1.trellix.com
@@ -4480,6 +4482,7 @@ www.docs-be.trellix.com
 www.docs.darwin.apps.fireeye.com
 www.docs.eng.fireeye.com
 www.docs.fireeye.com
+www.docs.labs-k8s.eng.fireeye.com
 www.docs.trellix.com
 www.drop.fireeye.com
 www.dryfire.eng.fireeye.com

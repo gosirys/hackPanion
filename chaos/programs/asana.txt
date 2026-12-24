@@ -96,6 +96,9 @@ beta-us1-asana-cell01-11f9673a.cell.asana.biz
 beta-us1-asana-cell01-146da49d.app.asana.com
 beta-us1-asana-cell01-146da49d.asana.argocd.app.asana.com
 beta-us1-asana-cell01-146da49d.cell.asana.biz
+beta-us1-asana-cell01-148095ee.app.asana.com
+beta-us1-asana-cell01-148095ee.asana.argocd.app.asana.com
+beta-us1-asana-cell01-148095ee.cell.asana.biz
 beta-us1-asana-cell01-1540779c.app.asana.com
 beta-us1-asana-cell01-1540779c.asana.argocd.app.asana.com
 beta-us1-asana-cell01-1540779c.cell.asana.biz
@@ -1048,6 +1051,7 @@ cell-router.au1.cell.asana.biz
 cell-router.beta-us1-asana-cell01-0a931608.cell.asana.biz
 cell-router.beta-us1-asana-cell01-0e8a3440.cell.asana.biz
 cell-router.beta-us1-asana-cell01-0eba8064.cell.asana.biz
+cell-router.beta-us1-asana-cell01-148095ee.cell.asana.biz
 cell-router.beta-us1-asana-cell01-1540779c.cell.asana.biz
 cell-router.beta-us1-asana-cell01-1c7a8378.cell.asana.biz
 cell-router.beta-us1-asana-cell01-2045dde0.cell.asana.biz

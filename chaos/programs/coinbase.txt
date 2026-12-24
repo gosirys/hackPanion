@@ -64,7 +64,9 @@ api.exchange.coinbase.com
 api.keyautomation.development-ec2.aws-dev.cbhq.net
 api.keyautomation.development-ec2.cbhq.net
 api.keyautomation.production-ec2.aws.cbhq.net
+api.keyautomation.production-ec2.cbhq.net
 api.keyautomation.us-east-1.development-ec2.cbhq.net
+api.keyautomation.us-east-1.production-ec2.cbhq.net
 api.prime.coinbase.com
 api.pro.coinbase.com
 api.sandbox.coinbase.com

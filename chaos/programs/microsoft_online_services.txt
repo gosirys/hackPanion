@@ -122341,6 +122341,7 @@ bccr.sharepoint.com
 bccroch.sharepoint.com
 bcdr.informa.microsoft.com
 bcdr.tme.supplychainplatform.microsoft.com
+bcdrtrimsqlprd1.redmond.corp.microsoft.com
 bcechurch.sharepoint.com
 bced.sharepoint.com
 bceda-my.sharepoint.com
@@ -195458,6 +195459,8 @@ cusred017m1002.network.microsoft.com
 cusred017m1091.network.microsoft.com
 cusred017m1092.network.microsoft.com
 cusred017m1093.network.microsoft.com
+cusred018ac702.network.microsoft.com
+cusred018ac703.network.microsoft.com
 cusred018c9408.rotortest.microsoft.com
 cusred018cn36a.network.microsoft.com
 cusred018p226a.network.microsoft.com
@@ -220760,6 +220763,7 @@ eval.sharepoint.com
 eval12.sharepoint.com
 evaleeinha.spaces.live.com
 evalplatform.microsoft.com
+evalrunner.cces.microsoft.com
 evals-api.mai.microsoft.com
 evals.mai.microsoft.com
 evaluation-dashboard.microsoft.com
@@ -230005,7 +230009,9 @@ fts-dast.microsoft.com
 ftsaedu-my.sharepoint.com
 ftsap-aigrader-dev-ftstg.microsoft.com
 ftsap-aigrader-dev.microsoft.com
+ftsap-aigrader-prod.microsoft.com
 ftsap-aigrader-test.microsoft.com
+ftsap-aigrader-uat.microsoft.com
 ftsap-aigrader.microsoft.com
 ftsgonline.sharepoint.com
 ftsit.sharepoint.com
@@ -250442,6 +250448,7 @@ imathrad.spaces.live.com
 imatrainingcenter-my.sharepoint.com
 imattari.live.com
 imawcf.sharepoint.com
+imax.microsoft.com
 imayday-new.spaces.live.com
 imbearlythere.spaces.live.com
 imbeto.spaces.live.com
@@ -331820,6 +331827,7 @@ posture-api.dewc.ai.defender.microsoft.com
 posture-api.eus.ai.defender.microsoft.com
 posture-api.eus2.ai.defender.microsoft.com
 posture-api.neu.ai.defender.microsoft.com
+posture-api.ppe.ai.defender.microsoft.com
 posture-api.weu.dev.ai.defender.microsoft.com
 posture-api.wus2.ai.defender.microsoft.com
 postworks.sharepoint.com
@@ -349925,6 +349933,7 @@ rozwijanka-my.sharepoint.com
 rp-api-ame-ring2.dk8s.microsoft.com
 rp-api-corp-ring1.dk8s.microsoft.com
 rp-api-prod-ring3.dk8s.microsoft.com
+rp-api-prod-ring4.dk8s.microsoft.com
 rp-api-stg.dk8s.microsoft.com
 rp.adu.microsoft.com
 rp.asr.everett.azurestack.corp.microsoft.com
@@ -393726,6 +393735,7 @@ tusred122m1082.network.microsoft.com
 tusred122m1091.network.microsoft.com
 tusred122m2001.network.microsoft.com
 tusred122m2002.network.microsoft.com
+tusredrt3ac701.network.microsoft.com
 tusredrwea3201.network.microsoft.com
 tusredrwea7201.network.microsoft.com
 tusredrwea7210.network.microsoft.com

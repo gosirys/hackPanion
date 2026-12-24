@@ -189,6 +189,7 @@ albert.rsc.staging.corp.mongodb.com
 alberttest.skunkworks.staging.corp.mongodb.com
 alertmanager-dev.corp.mongodb.com
 alertmanager-healthcheck.corp.mongodb.com
+alertmanager-healthcheck.prod.corp.mongodb.com
 alertmanager-healthcheck.staging.corp.mongodb.com
 alertmanager-internal.corp.mongodb.com
 alertmanager-meta.corp.mongodb.com
@@ -216,6 +217,7 @@ alertmanager-notifier.cloud.mongodb.com
 alertmanager-qa.corp.mongodb.com
 alertmanager.corp.mongodb.com
 alertmanager.devprod-infra.prod.corp.mongodb.com
+alertmanager.prod.corp.mongodb.com
 alertmanager.staging.corp.mongodb.com
 alexandria.ts-amer.prod.corp.mongodb.com
 alexandria.ts-amer.staging.corp.mongodb.com
@@ -2392,6 +2394,7 @@ iteng-jira-oncall-server.officeit.staging.corp.mongodb.com
 iteng-officeips.officeit.prod.corp.mongodb.com
 iteng-officeips.officeit.staging.corp.mongodb.com
 jaeger-collector.corp.mongodb.com
+jaeger-collector.staging.corp.mongodb.com
 jaeger.corp.mongodb.com
 jaeger.staging.corp.mongodb.com
 jarvis-preprod.dsplatform.prod.corp.mongodb.com
@@ -7037,6 +7040,7 @@ smt.devops.test.corp.mongodb.com
 smtp.mongodb.com
 snacks.corp.mongodb.com
 snapshot-intelligence.skunkworks.staging.corp.mongodb.com
+sng-lab.skunkworks.staging.corp.mongodb.com
 sno-insights.core-server.staging.corp.mongodb.com
 snomed-mongodb.industrysolutions.prod.corp.mongodb.com
 snomed-mongodb.industrysolutions.staging.corp.mongodb.com
@@ -7592,6 +7596,7 @@ use1-az4.us-east-1.lb-e.r53.aws.cloud.mongodb.com
 use1-az5.us-east-1.lb-e.r53.aws.cloud.mongodb.com
 use1-az6.us-east-1.lb-e.r53.aws.cloud.mongodb.com
 usemdb.buildrel.staging.corp.mongodb.com
+user-testing-mongodb-slack-app.abx.staging.corp.mongodb.com
 usw2-az1.us-west-2.lb-e.r53.aws.cloud.mongodb.com
 usw2-az2.us-west-2.lb-e.r53.aws.cloud.mongodb.com
 usw2-az3.us-west-2.lb-e.r53.aws.cloud.mongodb.com
@@ -8327,6 +8332,7 @@ zeus-app-api.cloud-ops.prod.corp.mongodb.com
 zeus-app-api.cloud-ops.staging.corp.mongodb.com
 zeus-app-olympus-testing.cloud-ops.staging.corp.mongodb.com
 zeus-app-olympus.cloud-ops.prod.corp.mongodb.com
+zeus-app-olympus.cloud-ops.staging.corp.mongodb.com
 zeus-app-qed-testing.cloud-ops.staging.corp.mongodb.com
 zeus-app-qed.cloud-ops.prod.corp.mongodb.com
 zeus-app-qed.cloud-ops.staging.corp.mongodb.com

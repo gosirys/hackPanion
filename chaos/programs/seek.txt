@@ -2389,6 +2389,8 @@ dns-test.pavedroadlabs.test.outfra.xyz
 dns.onlineauth.prod.outfra.xyz
 dns1.onlineauth.prod.outfra.xyz
 dns2.onlineauth.prod.outfra.xyz
+dobby-dd.monitoring.dev.outfra.xyz
+dobby-otel.monitoring.dev.outfra.xyz
 docker.onlineauth.prod.outfra.xyz
 docs-dev.certsynonprod.com
 docs.certsy.com

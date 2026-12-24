@@ -989,6 +989,7 @@ api.tulip-global.mdtu-ddm.projects.epam.com
 api.tulip.mdtu-ddm.projects.epam.com
 api.twinpeaks.mdtu-ddm.projects.epam.com
 api.ua-latest-1-9-10.mdtu-ddm.projects.epam.com
+api.uat.dial.epam.com
 api.uat.mdtu-ddm.projects.epam.com
 api.udp-cluster3.mdtu-ddm.projects.epam.com
 api.union-upd.mdtu-ddm.projects.epam.com
@@ -1342,6 +1343,7 @@ at.epm-prl-anthos.eu.gcp.cloudapp.epam.com
 attu-milvus-dev.llm.lab.epam.com
 attu-milvus-prod.llm.lab.epam.com
 aura.epam.com
+auth-probe.greenhouse.lab.epam.com
 auth-spike.next.lab.epam.com
 auth.asm2-tier.projects.epam.com
 auth.codemie.lab.epam.com
@@ -1432,6 +1434,11 @@ azu-gateway.dbnk.lab.epam.com
 azure.epm-dce.projects.epam.com
 azure.epmc-stc.projects.epam.com
 azure.tmna-part.projects.epam.com
+b1-dev-hana.test-env.pypl-hbfc.projects.epam.com
+b1-dev-mssql.test-env.pypl-hbfc.projects.epam.com
+b1-qa-hana.test-env.pypl-hbfc.projects.epam.com
+b1-qa-mssql.test-env.pypl-hbfc.projects.epam.com
+b1-stage-hana.test-env.pypl-hbfc.projects.epam.com
 b4acb6bfedc3.resources.epm-ddl.projects.epam.com
 b6b53f23dc02.resources.epm-ddl.projects.epam.com
 b80dc519.stage-jamstack.canvas.jaj-can.projects.epam.com
@@ -1799,6 +1806,7 @@ console.datahub.epam.com
 consumer.dev.epm-ccms.projects.epam.com
 consumer.devrc.epm-ccms.projects.epam.com
 consumer.qa.epm-ccms.projects.epam.com
+consumer.stage.epm-ccms.projects.epam.com
 consumer.stage2.epm-ccms.projects.epam.com
 continuity.epam.com
 continuity.lab.epam.com
@@ -1816,6 +1824,7 @@ continuuminnovation.staging.epm-iass.projects.epam.com
 contract.dev.epm-ccms.projects.epam.com
 contract.devrc.epm-ccms.projects.epam.com
 contract.qa.epm-ccms.projects.epam.com
+contract.stage.epm-ccms.projects.epam.com
 contract.stage2.epm-ccms.projects.epam.com
 contracts.epam.com
 contribute.epam.com
@@ -1916,6 +1925,7 @@ dashboard-api.connect.epm-plx.projects.epam.com
 dashboard-api.prod.connect.epm-plx.projects.epam.com
 dashboard-api.qa-01.connect.epm-plx.projects.epam.com
 dashboard-api.stage.connect.epm-plx.projects.epam.com
+dashboard-claro.greenhouse.lab.epam.com
 dashboard.connect.epm-plx.projects.epam.com
 dashboard.dev.epm-dmtm.projects.epam.com
 dashboard.prod.connect.epm-plx.projects.epam.com
@@ -4013,6 +4023,7 @@ gcp.epmd-weai.projects.epam.com
 gcp.time.epam.com
 gdpr.health.epam.com
 gdpr2.health.epam.com
+gemini-ecosystem.epam.com
 genai-api.pgus-pim.projects.epam.com
 genai-demo-hub.lab.epam.com
 genaihub-media.llm.lab.epam.com
@@ -4187,6 +4198,7 @@ healthcare.settlement-d.lab.epam.com
 healthcare.settlement.epam.com
 healthcare.settlement.lab.epam.com
 heavy.epm-deps.projects.epam.com
+hello-greenhouse.greenhouse.lab.epam.com
 hello-outreach.epam.com
 hello-user-app.greenhouse.lab.epam.com
 hello.intappap.t1251scld.azure.epm-scld.projects.epam.com
@@ -5443,6 +5455,7 @@ notification-service.qa.epm-msrv.projects.epam.com
 notification.dev.epm-ccms.projects.epam.com
 notification.devrc.epm-ccms.projects.epam.com
 notification.qa.epm-ccms.projects.epam.com
+notification.stage.epm-ccms.projects.epam.com
 notification.stage2.epm-ccms.projects.epam.com
 notifications-hub.connect.epm-plx.projects.epam.com
 notifications-hub.qa-01.connect.epm-plx.projects.epam.com
@@ -5831,6 +5844,7 @@ permissions.epam.com
 permissions.poc-perf.stage.pipeline.epam.com
 permissions.qa.pipeline.epam.com
 permissions.stage.pipeline.epam.com
+permissions.stage2.pipeline.epam.com
 pes-atg-dev.sche-conv.projects.epam.com
 petstore.epm-ddl.projects.epam.com
 pexmcu-eu.epm-ucrd.projects.epam.com
@@ -6497,6 +6511,7 @@ prodauthor.infoportal-aws.epm-iass.projects.epam.com
 producer.dev.epm-ccms.projects.epam.com
 producer.devrc.epm-ccms.projects.epam.com
 producer.qa.epm-ccms.projects.epam.com
+producer.stage.epm-ccms.projects.epam.com
 producer.stage2.epm-ccms.projects.epam.com
 professionals-api.dev.settlement.epam.com
 professionals-api.settlement-d.lab.epam.com
@@ -6864,6 +6879,7 @@ renat.debug.okr-msteams.epm-dmtm.projects.epam.com
 renting.itsec.epam.com
 reporting-service.dev.epm-msrv.projects.epam.com
 reporting-service.qa.epm-msrv.projects.epam.com
+reportkit.greenhouse.lab.epam.com
 reportportal.epam.com
 reports-adtp.epm-ppa.projects.epam.com
 reports-sa-dev.hca.azure.epmc-stc.projects.epam.com
@@ -6961,6 +6977,7 @@ sapa-sbs.minsk.epam.com
 sapsupport.epam.com
 satisfaction.epam.com
 saturn.epm-dce.projects.epam.com
+saul.epam.com
 sbccnhkg.epam.com
 sbcrumos.epam.com
 sc-93-int-authoring.hca.azure.epmc-stc.projects.epam.com
@@ -7048,6 +7065,7 @@ sharepoint.dev.epm-ccms.projects.epam.com
 sharepoint.devrc.epm-ccms.projects.epam.com
 sharepoint.epam.com
 sharepoint.qa.epm-ccms.projects.epam.com
+sharepoint.stage.epm-ccms.projects.epam.com
 sharepoint.stage2.epm-ccms.projects.epam.com
 ship.lab.epam.com
 shipment-dev.lab.epam.com

@@ -71615,6 +71615,7 @@ ccai2.emted.disney.com
 ccconnect-dev.disid.disney.com
 ccconnect.disid.disney.com
 cclient.abc.com
+ccn-case-management.wdprapps.disney.com
 ccpa.disney.com
 ccpos.abc.com
 ccreachengine03.disid.disney.com
@@ -71910,6 +71911,10 @@ chdlvsswa0344.wdw.disney.com
 chdlvsswa0345.wdw.disney.com
 checkout-express-dlr.wdprapps.disney.com
 checkout-express-wdw.wdprapps.disney.com
+checkout-orchestration-svc-use1.aws.latest.wdprapps.disney.com
+checkout-orchestration-svc-use1.latest.wdprapps.disney.com
+checkout-orchestration-svc-usw2.aws.latest.wdprapps.disney.com
+checkout-orchestration-svc-usw2.latest.wdprapps.disney.com
 checkout-session-svc-use1.aws.latest.wdprapps.disney.com
 checkout-session-svc-use1.latest.wdprapps.disney.com
 checkout-session-svc-usw2.aws.latest.wdprapps.disney.com
@@ -72318,6 +72323,8 @@ cmcagapv0001.swna.wdpr.disney.com
 cmcagapv0002.swna.wdpr.disney.com
 cme-admin-dlp.wdprapps.disney.com
 cme-admin-dlr-uplift.wdprapps.disney.com
+cme-admin-dlr.aws.latest.wdprapps.disney.com
+cme-admin-dlr.latest.wdprapps.disney.com
 cme-admin-dlr.wdprapps.disney.com
 cme-admin-ui-dlr.wdprapps.disney.com
 cme-admin-ui-wdw.wdprapps.disney.com
@@ -77259,6 +77266,8 @@ dcpai-la-product-identification-fe.latest.wdprapps.disney.com
 dcpai-pa-core.aws.latest.wdprapps.disney.com
 dcpai-pa-core.gcp.latest.wdprapps.disney.com
 dcpai-pa-core.latest.wdprapps.disney.com
+dcpai-pa-frontend.gcp.latest.wdprapps.disney.com
+dcpai-pa-frontend.latest.wdprapps.disney.com
 dcpai-pa-platform.latest.use1.internal.droid-aws.wdprapps.disney.com
 dcpassets.dcpvault.disney.com
 dcpclm.disney.com
@@ -80994,6 +81003,8 @@ dxt-ai-analytics.latest.aws.wdprapps.disney.com
 dxt-ai-analytics.stage.aws.wdprapps.disney.com
 dxt-ciao.wdprapps.disney.com
 dxt-finops.wdprapps.disney.com
+dxt-security-readiness.aws.latest.wdprapps.disney.com
+dxt-security-readiness.latest.wdprapps.disney.com
 dxtcatalyst.wdprapps.disney.com
 dyn.fa.disney.com
 dynamic-diagrams.aws.latest.wdprapps.disney.com
@@ -90558,6 +90569,7 @@ kanvas.new.int.photogrammetry.disney.com
 kanvas.photogrammetry.disney.com
 kanvas.stg.photogrammetry.disney.com
 kas.gitlab.disney.com
+kas.prod-east.gitlab.disney.com
 kas.staging.gitlab.disney.com
 kas.test.gitlab.disney.com
 katoli.abc.com
@@ -92274,6 +92286,8 @@ latest.cov-wdpr.wdprapps.disney.com
 latest.cow-wdpr.wdprapps.disney.com
 latest.cp-fbm-mtls-auth.wdprapps.disney.com
 latest.cp.kafka.dcl.wdpr.disney.com
+latest.cp.policy-reporter-kyverno.dcl.wdpr.disney.com
+latest.cp.policy-reporter.dcl.wdpr.disney.com
 latest.cpa-dlr.wdprapps.disney.com
 latest.cpa-fipay-svc.wdpr.disney.com
 latest.cpa-fipay.wdprapps.disney.com
@@ -94429,6 +94443,8 @@ latest.guest.keycloak.dcl.wdpr.disney.com
 latest.guest.nonprod.minio-console.dcl.wdpr.disney.com
 latest.guest.nonprod.minio-operator.dcl.wdpr.disney.com
 latest.guest.nonprod.minio.dcl.wdpr.disney.com
+latest.guest.policy-reporter-kyverno.dcl.wdpr.disney.com
+latest.guest.policy-reporter.dcl.wdpr.disney.com
 latest.guestarrival.wdprapps.disney.com
 latest.guestblock-ha-use1.gam-dev.wdprapps.disney.com
 latest.guestblock-ha-usw2.gam-dev.wdprapps.disney.com
@@ -96386,6 +96402,8 @@ latest.ship.dcl-symmetricds.dcl.wdpr.disney.com
 latest.ship.dcl-vdim.dcl.wdpr.disney.com
 latest.ship.dpi.dcl.wdpr.disney.com
 latest.ship.dss.dcl.wdpr.disney.com
+latest.ship.policy-reporter-kyverno.dcl.wdpr.disney.com
+latest.ship.policy-reporter.dcl.wdpr.disney.com
 latest.shopagent.gcp.wdprapps.disney.com
 latest.shoptest.demo.disney.com
 latest.shore.crewtraining.wdprapps.disney.com
@@ -105449,6 +105467,8 @@ omegasvc-stage.etools.nap7.wdpro.disney.com
 omegasvc.wdprapps.disney.com
 omni-cart-svc-use1.aws.latest.wdprapps.disney.com
 omni-cart-svc-use1.latest.wdprapps.disney.com
+omni-cart-svc-usw2.aws.latest.wdprapps.disney.com
+omni-cart-svc-usw2.latest.wdprapps.disney.com
 omni.disneyanimation.com
 omni.fas.fa.disney.com
 omp.newsletters.fxnetworks.com
@@ -107852,6 +107872,7 @@ origin.stage.cecap.wdprapps.disney.com
 origin.stage.checkoutvas-dlp.wdprapps.disney.com
 origin.stage.checkoutvas-wdw.wdprapps.disney.com
 origin.stage.child-auth-svc.wdprapps.disney.com
+origin.stage.clu-builder.wdprapps.disney.com
 origin.stage.cme-avail-dlp.wdprapps.disney.com
 origin.stage.cme-avail-dlr-uplift.wdprapps.disney.com
 origin.stage.cme-avail-dlr.wdprapps.disney.com
@@ -108817,6 +108838,7 @@ pages.gitlab-qa01.disney.com
 pages.gitlab-qa02.disney.com
 pages.gitlab.disney.com
 pages.lucasfilm.com
+pages.prod-east.gitlab.disney.com
 pages.staging.gitlab.disney.com
 pages.test.gitlab.disney.com
 paid-dev.dlr.wdprapps.disney.com
@@ -110042,6 +110064,7 @@ prod-dr.admin-ui-wdw.wdprapps.disney.com
 prod-dr.affiliations-wdw.wdprapps.disney.com
 prod-dr.cns-processor-wdw.wdprapps.disney.com
 prod-dr.selfie-wdw.wdprapps.disney.com
+prod-east.gitlab.disney.com
 prod-gomaster-https-50404.proxy.wdpr.disney.com
 prod-gomaster-https-60200.proxy.wdpr.disney.com
 prod-gomaster-https-60300.proxy.wdpr.disney.com
@@ -111669,6 +111692,7 @@ registry.gitlab.disney.com
 registry.gitlab.wdi.disney.com
 registry.latest.dpepautomationsuite.wdprapps.disney.com
 registry.latest.gitlab.wdi.disney.com
+registry.prod-east.gitlab.disney.com
 registry.stage.dpepautomationsuite.wdprapps.disney.com
 registry.staging.gitlab.disney.com
 registry.test.gitlab.disney.com
@@ -116713,6 +116737,7 @@ stage.clm.wdprapps.disney.com
 stage.clmspadlr-dlr.wdprapps.disney.com
 stage.cloud-platform.wdprapps.disney.com
 stage.cloud.disney.com
+stage.clu-builder.wdprapps.disney.com
 stage.cma-berthing.dcl.wdpr.disney.com
 stage.cma-dcl.wdprapps.disney.com
 stage.cma.dcl.wdpr.disney.com
@@ -119222,6 +119247,7 @@ stage.origin.ressvc-wdpr.wdprapps.disney.com
 stage.origin.rundisres-wdw.wdprapps.disney.com
 stage.origin.sslautoui-api.wdprapps.disney.com
 stage.origin.tetra2-gw.wdprapps.disney.com
+stage.origin.tgrv5-api-west.wdprapps.disney.com
 stage.origin.tgrv5-api.wdprapps.disney.com
 stage.origin.tokensfile-api-dlr.wdprapps.disney.com
 stage.origin.tokensfile-api.wdprapps.disney.com
@@ -128144,6 +128170,10 @@ wdpr-sps-kafka-1.aws.latest.wdprapps.disney.com
 wdpr-sps-kafka-2.aws.latest.wdprapps.disney.com
 wdpr-sps-kafka-3.aws.latest.wdprapps.disney.com
 wdpr-sps-kafka-4.aws.latest.wdprapps.disney.com
+wdpr-sps-kafka-monitor-ui.aws.latest.wdprapps.disney.com
+wdpr-sps-kafka-monitor-ui.latest.wdprapps.disney.com
+wdpr-sps-kafka-monitor.aws.latest.wdprapps.disney.com
+wdpr-sps-kafka-monitor.latest.wdprapps.disney.com
 wdpr-sps-kafka.aws.latest.wdprapps.disney.com
 wdpr-sps-notifications.aws.latest.wdprapps.disney.com
 wdpr-sps-notifications.latest.wdprapps.disney.com
@@ -128151,6 +128181,7 @@ wdpr-sps-orchestrator.aws.latest.wdprapps.disney.com
 wdpr-sps-orchestrator.latest.wdprapps.disney.com
 wdpr-sps-plan-api.aws.latest.wdprapps.disney.com
 wdpr-sps-plan-api.latest.wdprapps.disney.com
+wdpr-sps-schedule-materializer.aws.latest.wdprapps.disney.com
 wdpr-sps-schedule-materializer.latest.wdprapps.disney.com
 wdpr-sps-ticketing-adapter.aws.latest.wdprapps.disney.com
 wdpr-sps-ticketing-adapter.latest.wdprapps.disney.com

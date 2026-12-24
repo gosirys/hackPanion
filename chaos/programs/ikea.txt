@@ -83,6 +83,7 @@ api.arc.ikea.com
 api.botperformanceteam.spitzer.dev.nebula.ikea.com
 api.commerce.ikea.com
 api.designsearch.ikea.com
+api.dev.nbp.ikea.com
 api.dexf.ikea.com
 api.escore.spitzer.dev.nebula.ikea.com
 api.food.inter.ikea.com
@@ -373,6 +374,7 @@ designsearch.ikea.com
 deufrasbc01.ikea.com
 dev-biz.ikea.com
 dev.accounts.ikea.com
+dev.api.nbp.ikea.com
 dev.applink.ikea.com
 dev.arassetimages.ikea.com
 dev.cmpdt.inter.ikea.com
@@ -940,6 +942,7 @@ mypassword.apps.ikea.com
 mypassword.ikea.com
 myprinters.ikea.com
 na.centiro.ikea.com
+nbp.ikea.com
 nebula-probe.dh3-1.nebula.ikea.com
 nebula.ikea.com
 nebulademo.spitzer.dev.nebula.ikea.com

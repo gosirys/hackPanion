@@ -1324,6 +1324,7 @@ dphpapmqa.ual.com
 dresstechops.ual.com
 drm.ual.com
 drreports.ual.com
+drvoice.united.com
 ds-dev.united.com
 ds-qa.united.com
 ds-stage.united.com
@@ -1624,6 +1625,7 @@ gateway.dev.fcm.aws.ual.com
 gateway.dev.ffv.aws.ual.com
 gateway.dev.fgl.aws.ual.com
 gateway.dev.fka.aws.ual.com
+gateway.dev.foo.aws.ual.com
 gateway.dev.foq.aws.ual.com
 gateway.dev.ucd.aws.ual.com
 gateway.prd.eyh.aws.ual.com
@@ -3627,6 +3629,7 @@ tulvdi.ual.com
 tulvdi.united.com
 tulxway1.united.com
 tulxway2.united.com
+tulxwaycl.united.com
 turnmetrics-dp-qa.ual.com
 turnmetrics-dp.ual.com
 turnmetrics-dpapi-qa.ual.com
@@ -4082,6 +4085,7 @@ us-east-1.gateway.dev.fcm.aws.ual.com
 us-east-1.gateway.dev.ffv.aws.ual.com
 us-east-1.gateway.dev.fgl.aws.ual.com
 us-east-1.gateway.dev.fka.aws.ual.com
+us-east-1.gateway.dev.foo.aws.ual.com
 us-east-1.gateway.dev.foq.aws.ual.com
 us-east-1.gateway.dev.ucd.aws.ual.com
 us-east-1.gateway.prd.eyh.aws.ual.com
@@ -4111,6 +4115,7 @@ us-east-2.gateway.dev.fcm.aws.ual.com
 us-east-2.gateway.dev.ffv.aws.ual.com
 us-east-2.gateway.dev.fgl.aws.ual.com
 us-east-2.gateway.dev.fka.aws.ual.com
+us-east-2.gateway.dev.foo.aws.ual.com
 us-east-2.gateway.dev.foq.aws.ual.com
 us-east-2.gateway.dev.ucd.aws.ual.com
 us-east-2.gateway.prd.eyh.aws.ual.com

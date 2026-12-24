@@ -682,6 +682,7 @@ brokerhub-uat.cbre.com
 brokerhub.cbre.com
 bsolutions-dev.cbre.com
 bsolutions-test.cbre.com
+bsolutions.cbre.com
 bt.locator.cbre.com
 btuat.locator.cbre.com
 build-internal.cbre.com
@@ -1845,6 +1846,9 @@ es-tops2.cbre.com
 es-uat.nonprod.cbre.com
 es.vas-core-platform-uat.cbre.com
 es.vas-core-platform.cbre.com
+esguk-dev.cbre.com
+esguk-test.cbre.com
+esguk.cbre.com
 esi-uat.cbre.com
 esi.cbre.com
 esmdrsbcp002.cbre.com
@@ -3480,6 +3484,7 @@ perf-auth-si.cbre.com
 perf-ccc.serviceinsight.cbre.com
 perf-cmms-auth.serviceinsight.cbre.com
 perf-cmms.serviceinsight.cbre.com
+perf-experienceinsights.cbre.com
 perf-gateway-si.cbre.com
 perf-gateway-use2.serviceinsight.cbre.com
 perf-gateway.serviceinsight.cbre.com
@@ -3875,6 +3880,7 @@ qa-enterprise.serviceinsight.cbre.com
 qa-ereg-gateway.ifmhub.cbre.com
 qa-ereg.ifmhub.cbre.com
 qa-eregistry.ifmhub.cbre.com
+qa-experienceinsights.cbre.com
 qa-facilitysource.cbre.com
 qa-gateway.serviceinsight.cbre.com
 qa-graphdb.ifmhub.cbre.com
@@ -4184,6 +4190,9 @@ sdlc-agents.devx.cbre.com
 sdlc-agents.internal.devx.cbre.com
 sdlc-agents.uat.devx.cbre.com
 sdlc-garden-dummy.internal.devx.cbre.com
+sds-dev.cbre.com
+sds-test.cbre.com
+sds.cbre.com
 se-dev.intrepid.cbre.com
 se-preprod.nonprod.cbre.com
 se-qa.nonprod.cbre.com

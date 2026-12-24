@@ -8,6 +8,7 @@
 17.0-31.141.187.200.in-addr.arpa.unilever.com
 18.0-31.141.187.200.in-addr.arpa.unilever.com
 19.0-31.141.187.200.in-addr.arpa.unilever.com
+1eq.bwz.unilever.com
 1pay-dev.unilever.com
 1pay-qa.unilever.com
 1pay-sb.unilever.com
@@ -1744,6 +1745,8 @@ deheimdp03.unilever.com
 dehepmdp01.unilever.com
 dehepmdp02.unilever.com
 delphi-dev.unilever.com
+delphi-qa.unilever.com
+delphi.unilever.com
 delphiai-dev.unilever.com
 demanmdp01.unilever.com
 demanmdp02.unilever.com
@@ -4726,6 +4729,10 @@ san11.kona.unilever.com
 sandi.unilever.com
 sangam-ai-qa-int.unilever.com
 sangam-ai-qa.unilever.com
+sangam-data-qa.unilever.com
+sangam-data.unilever.com
+sangam-qa.unilever.com
+sangam.unilever.com
 sanity.formula1.stage.unilever.com
 sanity.formula1.unilever.com
 sas-algeria-dr.unilever.com

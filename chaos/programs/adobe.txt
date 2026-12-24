@@ -11595,6 +11595,7 @@ cmi-airflow-dev.corp.adobe.com
 cmi-airflow-prod.corp.adobe.com
 cmi-airflow-stage.corp.adobe.com
 cmi-relay-mailbox-reader.corp.adobe.com
+cmi-sp-dashboard.corp.adobe.com
 cmi-tools.cloud-automation.corp.adobe.com
 cmmccatest.corp.adobe.com
 cmmccatestauthor.corp.adobe.com
@@ -18478,6 +18479,7 @@ dva-teamcity-ha.corp.adobe.com
 dva-teamcity-stage.corp.adobe.com
 dva-teamcity.corp.adobe.com
 dva-va-license.corp.adobe.com
+dva.codecoverage.corp.adobe.com
 dva.tam.corp.adobe.com
 dvadash.corp.adobe.com
 dvadsaprd1.corp.adobe.com
@@ -27745,6 +27747,7 @@ knockout-mkt-prod1-cus.campaign.adobe.com
 knovel.com.ssl.d1.sc.omtrdc.net
 knowhere.corp.adobe.com
 knowhow.adobe.com
+knowledge-bot-dev.corp.adobe.com
 knowledge-builder-dev.corp.adobe.com
 knowledge-builder-mct-stg.corp.adobe.com
 knowledge-builder-mct.corp.adobe.com
@@ -36897,6 +36900,7 @@ no10100427srpug.corp.adobe.com
 no1010042cm4xvp.corp.adobe.com
 no1010042dy3nwm.corp.adobe.com
 no1010042ez1pz1.corp.adobe.com
+no1010042guvdbc.corp.adobe.com
 no1010042hqwn7o.corp.adobe.com
 no1010042qolzpi.corp.adobe.com
 no1010042vjjmj6.corp.adobe.com
@@ -57604,11 +57608,15 @@ sanctifiedtrust.adobeconnect.com
 sand-65.grundfos.adobecqms.net
 sand.bizible.com
 sandbox-65b.americaneagle.adobecqms.net
+sandbox-o11y.corp.adobe.com
 sandbox-resource.marketo.com
 sandbox-sgad1.adobecqms.net
 sandbox-sites.mattel.adobecqms.net
+sandbox-stage-o11y.corp.adobe.com
+sandbox-stage-va6-o11y.corp.adobe.com
 sandbox-stage-va6.corp.adobe.com
 sandbox-stage.corp.adobe.com
+sandbox-va6-o11y.corp.adobe.com
 sandbox-va6.corp.adobe.com
 sandbox.abbvie.adobecqms.net
 sandbox.acsorg.adobecqms.net
@@ -73366,6 +73374,10 @@ yellowpages.com.sc.omtrdc.net
 yellowpages.com.ssl.sc.omtrdc.net
 yellowpages.sc.omtrdc.net
 yellspain.d3.sc.omtrdc.net
+yente-self-screening-api-dev.corp.adobe.com
+yente-self-screening-api-stage.corp.adobe.com
+yente-self-screening-dev.corp.adobe.com
+yente-self-screening-stage.corp.adobe.com
 yeonjaek.corp.adobe.com
 yesbank.adobecqms.net
 yesbank.sc.omtrdc.net

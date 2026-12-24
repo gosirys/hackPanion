@@ -69761,6 +69761,11 @@ orbit.corp.amazon.com
 orc-es-eu.corp.amazon.com
 orc-es.corp.amazon.com
 orca-bak.amazon.com
+orca-mcp-gateway-eu-central-1.aka.amazon.com
+orca-mcp-gateway-eu-south-2.aka.amazon.com
+orca-mcp-gateway-service-beta.integ.amazon.com
+orca-mcp-gateway-us-east-1.aka.amazon.com
+orca-mcp-gateway-us-west-2.aka.amazon.com
 orca.amazon.com
 orcas-service-ui.amazon.com
 orcas-service-ui.integ.amazon.com
@@ -69985,6 +69990,7 @@ origin-eu-track.amazon.com
 origin-eu-transparency.amazon.com
 origin-eu.account.amazon.com
 origin-eu.amazon.com
+origin-eu.track.amazon.com
 origin-eu2-widgets-projectkuiper.amazon.com
 origin-eucentral1-defaultroutetest.amazon.ca
 origin-eucentral1-www.amazon.de

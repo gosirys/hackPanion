@@ -10968,6 +10968,7 @@ internal-argocd-prod.ret-prod-ciim-dr-gke.cvshealth.com
 internal-argocd-prod.ret-prod-ciim-gke.cvshealth.com
 internal-argocd-prod.ret-prod-fmf-dr-gke.cvshealth.com
 internal-argocd-prod.ret-prod-fmf-gke.cvshealth.com
+internal-argocd-prod.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-argocd-prod.ret-prod-sclfr-gke.cvshealth.com
 internal-argocd-prod.retail-prode-rocm.cvshealth.com
 internal-argocd-prod.retail-prodw-rocm.cvshealth.com
@@ -12590,6 +12591,7 @@ internal-grafana-prod.ret-prod-ciim-dr-gke.cvshealth.com
 internal-grafana-prod.ret-prod-ciim-gke.cvshealth.com
 internal-grafana-prod.ret-prod-fmf-dr-gke.cvshealth.com
 internal-grafana-prod.ret-prod-fmf-gke.cvshealth.com
+internal-grafana-prod.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-grafana-prod.ret-prod-sclfr-gke.cvshealth.com
 internal-grafana-prod.retail-prode-rocm.cvshealth.com
 internal-grafana-prod.retail-prodw-rocm.cvshealth.com
@@ -13590,6 +13592,7 @@ internal-kiali-prod.ret-prod-ciim-dr-gke.cvshealth.com
 internal-kiali-prod.ret-prod-ciim-gke.cvshealth.com
 internal-kiali-prod.ret-prod-fmf-dr-gke.cvshealth.com
 internal-kiali-prod.ret-prod-fmf-gke.cvshealth.com
+internal-kiali-prod.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-kiali-prod.ret-prod-sclfr-gke.cvshealth.com
 internal-kiali-prod.retail-prode-rocm.cvshealth.com
 internal-kiali-prod.retail-prodw-rocm.cvshealth.com
@@ -15109,6 +15112,7 @@ internal-prod.ret-prod-ciim-dr-gke.cvshealth.com
 internal-prod.ret-prod-ciim-gke.cvshealth.com
 internal-prod.ret-prod-fmf-dr-gke.cvshealth.com
 internal-prod.ret-prod-fmf-gke.cvshealth.com
+internal-prod.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-prod.ret-prod-sclfr-gke.cvshealth.com
 internal-prod.retail-prode-rocm.cvshealth.com
 internal-prod.retail-prodw-rocm.cvshealth.com
@@ -15971,6 +15975,7 @@ internal-prometheus-kubemetrics.ret-prod-ciim-dr-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-prod-ciim-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-prod-fmf-dr-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-prod-fmf-gke.cvshealth.com
+internal-prometheus-kubemetrics.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-prod-sclfr-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-pt-ciim-gke.cvshealth.com
 internal-prometheus-kubemetrics.ret-pt-fmf-gke.cvshealth.com
@@ -17289,6 +17294,7 @@ internal-tracing-prod.ret-prod-ciim-dr-gke.cvshealth.com
 internal-tracing-prod.ret-prod-ciim-gke.cvshealth.com
 internal-tracing-prod.ret-prod-fmf-dr-gke.cvshealth.com
 internal-tracing-prod.ret-prod-fmf-gke.cvshealth.com
+internal-tracing-prod.ret-prod-sclfr-dr-gke.cvshealth.com
 internal-tracing-prod.ret-prod-sclfr-gke.cvshealth.com
 internal-tracing-prod.retail-prode-rocm.cvshealth.com
 internal-tracing-prod.retail-prodw-rocm.cvshealth.com
@@ -17636,6 +17642,7 @@ internal.spl-qa2-rx-nextgen.cvshealth.com
 internal.spl-uat1-rx-nextgen.cvshealth.com
 internal.spl-uat2-rx-nextgen.cvshealth.com
 internal.synthetic.cvshealth.com
+internal.tms-qa.cvshealth.com
 internal.tracing.digital-subscription-dr.cvs.com
 internal.tracing.digital-subscription.cvs.com
 internal.uat-wine.rxeds.cvshealth.com
@@ -19879,6 +19886,7 @@ opencost-api.digital-dfp-qa.cvshealth.com
 opencost-api.gke-devex-qa.cvshealth.com
 opencost-api.gpl-lab-gcp-use4-general-001.cvshealth.com
 opencost-api.ists-dev-orion.cvshealth.com
+opencost-api.skip-lab-rke-useast-gen1.cvshealth.com
 opencost-ui-east.cvshealth.com
 opencost-ui-west.cvshealth.com
 opencost-ui.aks-corp-0009-dev-usc.cvshealth.com
@@ -19949,6 +19957,7 @@ opencost-ui.digital-dfp-qa.cvshealth.com
 opencost-ui.gke-devex-qa.cvshealth.com
 opencost-ui.gpl-lab-gcp-use4-general-001.cvshealth.com
 opencost-ui.ists-dev-orion.cvshealth.com
+opencost-ui.skip-lab-rke-useast-gen1.cvshealth.com
 openstack-east.cic.cvshealth.com
 openstack-pt1.cic.cvshealth.com
 openstack-pt2.cic.cvshealth.com

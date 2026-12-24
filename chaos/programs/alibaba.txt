@@ -65313,6 +65313,7 @@ ats-webdata.oss-cn-beijing.aliyuncs.com
 ats.1688.com
 ats.alibaba-inc.com
 ats.aliyun.com
+ats.aliyuncs.com
 ats.dms.cainiao.com
 ats.taobao.com
 ats.tmall.com
@@ -69782,6 +69783,7 @@ b112.oss-cn-guangzhou.aliyuncs.com
 b117.1688.com
 b117.taobao.com
 b117.tmall.com
+b12-spanfb-29035413-test.alipay.com
 b12.1688.com
 b12.taobao.com
 b12.tmall.com
@@ -148813,6 +148815,7 @@ ctx.1688.com
 ctx.taobao.com
 ctx.tmall.com
 ctx3688.1688.com
+ctxdb.rds.aliyuncs.com
 ctxdboot.oss-cn-hangzhou.aliyuncs.com
 ctxf.en.alibaba.com
 ctxl.tmall.com
@@ -175570,6 +175573,7 @@ domain.alibaba-inc.com
 domain.aliyun.com
 domain.aliyuncs.com
 domain.console.aliyun.com
+domain.iot.cainiao.com
 domain.taobao.com
 domain.tmall.com
 domain0fcn.oss-cn-hongkong.aliyuncs.com
@@ -191109,6 +191113,7 @@ elara.tmall.com
 elarve.en.alibaba.com
 elasic1999.en.alibaba.com
 elasmart.en.alibaba.com
+elastic-agent.elasticsearch.aliyuncs.com
 elastic.advertisement.taobao.com
 elastic.alibaba-clould.taobao.com
 elastic.alibaba-inc.com
@@ -234351,6 +234356,7 @@ global-address.eu.gfn.cainiao.com
 global-aebridge.aliexpress.com
 global-aimyskin.oss-cn-hongkong.aliyuncs.com
 global-apps-legal.oss-us-west-1.aliyuncs.com
+global-architecture-data-subscribe-gm-daily.alibaba-inc.com
 global-aserver-ingress-core-es-country.alibaba.com
 global-aserver-ingress-core-fr-country.alibaba.com
 global-assets.oss-cn-hangzhou.aliyuncs.com
@@ -284910,6 +284916,7 @@ http-bpbj-vivijk-com.oss-cn-hongkong.aliyuncs.com
 http-bwbj-vivijk-com.oss-cn-hongkong.aliyuncs.com
 http-file-vivijk-com.oss-cn-hongkong.aliyuncs.com
 http-frontend.cn-shanghai.iot-remote-tunnel.aliyuncs.com
+http-iot.cainiao.com
 http-jianfei-vivijk-com.oss-cn-hongkong.aliyuncs.com
 http-liangxing-vivijk-com.oss-cn-hongkong.aliyuncs.com
 http-luanchao-vivijk-com.oss-cn-hongkong.aliyuncs.com

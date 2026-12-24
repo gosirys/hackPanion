@@ -3523,6 +3523,7 @@ data-compliance-pr16.aw143.c.fidelity.com
 data-compliance-pr17.aw143.c.fidelity.com
 data-compliance-pr18.aw143.c.fidelity.com
 data-compliance-pr2.aw143.c.fidelity.com
+data-compliance-pr20.aw143.c.fidelity.com
 data-compliance-pr9.aw143.c.fidelity.com
 data-compliance-prod.aw061.c.fidelity.com
 data-compliance-varsha-86e165-copy-poc.aw143.c.fidelity.com
@@ -4882,6 +4883,7 @@ esfs-2928.foundations.aw185.c.fidelity.com
 esfs-2934.foundations.aw185.c.fidelity.com
 esfs-2944.foundations.aw185.c.fidelity.com
 esfs-2955.foundations.aw185.c.fidelity.com
+esfs-2959.foundations.aw185.c.fidelity.com
 esfs-2975.foundations.aw185.c.fidelity.com
 esfs-2988.foundations.aw185.c.fidelity.com
 esfs-2998.foundations.aw185.c.fidelity.com
@@ -4928,6 +4930,7 @@ esfs-3336.foundations.aw185.c.fidelity.com
 esfs-3345.foundations.aw185.c.fidelity.com
 esfs-3368.foundations.aw185.c.fidelity.com
 esfs-3421.foundations.aw185.c.fidelity.com
+esfs-3472.foundations.aw185.c.fidelity.com
 esfs-348.foundations.aw185.c.fidelity.com
 esfs-3557.foundations.aw185.c.fidelity.com
 esfs-521.foundations.aw185.c.fidelity.com
@@ -12367,7 +12370,9 @@ pr34.api.referrals.aw143.c.fidelity.com
 pr34.ingestion.dev.aw177.c.fidelity.com
 pr34.internal.api.referrals.aw143.c.fidelity.com
 pr35-partner.aw143.c.fidelity.com
+pr35.api.referrals.aw143.c.fidelity.com
 pr35.ingestion.dev.aw177.c.fidelity.com
+pr35.internal.api.referrals.aw143.c.fidelity.com
 pr36.api.integrations-service.aw143.c.fidelity.com
 pr36.ingestion.dev.aw177.c.fidelity.com
 pr37.alb.enterprise-api.dev.aw177.c.fidelity.com
