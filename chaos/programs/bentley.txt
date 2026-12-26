@@ -2837,6 +2837,8 @@ dev-imval-schemaextractlisten.bentley.com
 dev-infrastructurecloud-eus-staging.bentley.com
 dev-infrastructurecloud-eus.bentley.com
 dev-infrastructurecloud.bentley.com
+dev-insights-service-eus-staging.bentley.com
+dev-insights-service-eus.bentley.com
 dev-insights-service-staging.bentley.com
 dev-insights-service.bentley.com
 dev-insightsdataingestion-staging.bentley.com
@@ -2941,6 +2943,7 @@ dev-markup-wvs.bentley.com
 dev-materialassignment-eus-staging.bentley.com
 dev-materialassignment-eus.bentley.com
 dev-materialassignment.bentley.com
+dev-mcp-eus.bentley.com
 dev-mcp.bentley.com
 dev-mcpserver.bentley.com
 dev-medixai-eus.bentley.com
@@ -7433,6 +7436,8 @@ qa-infrastructurecloud-eus.bentley.com
 qa-infrastructurecloud-uks-staging.bentley.com
 qa-infrastructurecloud-uks.bentley.com
 qa-infrastructurecloud.bentley.com
+qa-insights-service-eus-staging.bentley.com
+qa-insights-service-eus.bentley.com
 qa-insights-service-staging.bentley.com
 qa-insights-service.bentley.com
 qa-insightsdataingestion-staging.bentley.com

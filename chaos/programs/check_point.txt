@@ -937,6 +937,7 @@ artcdtest.ap.cloudinfra.kube1.iaas.checkpoint.com
 artemis.us.checkpoint.com
 artemisbk.us.checkpoint.com
 artifactory-dev.checkpoint.com
+artifactory-edge.gitlab-aws.checkpoint.com
 artifactory-npm.checkpoint.com
 artifactory-product.checkpoint.com
 artifactory-remote.checkpoint.com
@@ -7692,6 +7693,7 @@ garret.us.checkpoint.com
 gator.ts.checkpoint.com
 gecko.ts.checkpoint.com
 genai-protect-clients-supply-stg.portal.checkpoint.com
+geo-repro-20261224.dev.i2.checkpoint.com
 getsecure.checkpoint.com
 gibson.us.checkpoint.com
 gitlab-aws.checkpoint.com

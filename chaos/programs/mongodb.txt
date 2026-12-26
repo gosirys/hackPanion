@@ -7255,6 +7255,7 @@ telco-network-gateway.industrysolutions.prod.corp.mongodb.com
 telco-network-gateway.industrysolutions.staging.corp.mongodb.com
 teleport-test-1.corp.mongodb.com
 telex.dataplatform.staging.corp.mongodb.com
+template-cicd-version2-smoke-test.industrysolutions.prod.corp.mongodb.com
 template-cicd-version2-smoke-test.industrysolutions.staging.corp.mongodb.com
 tempo-dev.corp.mongodb.com
 temporal-frontend.cloud-ops.prod.corp.mongodb.com

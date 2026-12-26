@@ -72076,6 +72076,10 @@ mailgate13.gsa.gov
 mailgate14.gsa.gov
 mailhog.fleet-dev.fcs.gsa.gov
 mailhost.fss.gsa.gov
+mailpit.tools.fleet-dev.fcs.gsa.gov
+mailpit.tools.fleet-mgmt.fcs.gsa.gov
+mailpit.tools.fleet-stg.fcs.gsa.gov
+mailpit.tools.fleet-test.fcs.gsa.gov
 mailserver.account.fr.cloud.gov
 mailserver.admin.fr.cloud.gov
 mailserver.alertmanager.fr.cloud.gov

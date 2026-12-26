@@ -1865,6 +1865,7 @@ digitallab-cluster-ws-sbx.unilever.com
 digitallab-cluster-ws.unilever.com
 digitallab-cluster.unilever.com
 digitallab-dev.unilever.com
+digitallab-model-cluster-dev.unilever.com
 digitallab-qa.unilever.com
 digitallab-sbx.unilever.com
 digitallab.unilever.com
@@ -3221,6 +3222,7 @@ lakmelumi-prod.unilever.com
 lakmelumi-qa.unilever.com
 latam.blue.unilever.com
 lb-1test.unilever.com
+lbssltest.unilever.com
 lct-q.unilever.com
 lct.unilever.com
 leap-dev-temp.unilever.com
@@ -4230,7 +4232,9 @@ predator.unilever.com
 preferencecentre.unilever.com
 preferences.unilever.com
 preprod-panel1-samadhanportal.unilever.com
+preprod-panel1-warewiz.unilever.com
 preprod-panel2-samadhanportal.unilever.com
+preprod-panel2-warewiz.unilever.com
 preprod-samadhanportal.unilever.com
 preprod-setu-samadhanportal.unilever.com
 preprod-setu-warewiz.unilever.com
@@ -5409,7 +5413,9 @@ uascc-uno.unilever.com
 uat-eddie.unilever.com
 uat-mobiledms.unilever.com
 uat-panel1-samadhanportal.unilever.com
+uat-panel1-warewiz.unilever.com
 uat-panel2-samadhanportal.unilever.com
+uat-panel2-warewiz.unilever.com
 uat-samadhanportal.unilever.com
 uat-setu-samadhanportal.unilever.com
 uat-setu-warewiz.unilever.com
@@ -5419,9 +5425,12 @@ uat.mobile.dms.unilever.com
 uat.products.unilever.com
 uat.sclivewire.unilever.com
 uat2-panel1-samadhanportal.unilever.com
+uat2-panel1-warewiz.unilever.com
 uat2-panel2-samadhanportal.unilever.com
+uat2-panel2-warewiz.unilever.com
 uat2-samadhanportal.unilever.com
 uat2-setu-samadhanportal.unilever.com
+uat2-setu-warewiz.unilever.com
 uat2-warewiz.unilever.com
 uatmediareports.unilever.com
 uatshipsmart.unilever.com

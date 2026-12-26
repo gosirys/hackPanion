@@ -12759,6 +12759,7 @@ dev.exp.ford.com
 dev.falcon-services.ford.com
 dev.fcsd-checksheets-frontend.app.gcp.ford.com
 dev.fcsd-dcm-frontend.app.gcp.ford.com
+dev.fcsd-dsr-frontend.app.gcp.ford.com
 dev.fcsd-dta-frontend.app.gcp.ford.com
 dev.fe-search.ford.com
 dev.fleet.ford.com
@@ -22921,6 +22922,7 @@ ito133356.hosts.cloud.ford.com
 ito133366.hosts.cloud.ford.com
 ito133445.app.ford.com
 ito133469.hosts.cloud.ford.com
+ito133530.niehl.ford.com
 ito133785.hosts.cloud.ford.com
 ito134008.boc.ford.com
 ito134147.hosts.cloud.ford.com
@@ -33103,6 +33105,7 @@ smart-auth-qa-api.app.gcp.ford.com
 smart-auth-ui.app.gcp.ford.com
 smart-auth.app.gcp.ford.com
 smart-home.app.gcp.ford.com
+smart.tpc.niehl.ford.com
 smartcostcap.ford.com
 smartdata-viztool.adv2gcp.mobilityresearch.ford.com
 smartdataviztool.adv2gcp.mobilityresearch.ford.com

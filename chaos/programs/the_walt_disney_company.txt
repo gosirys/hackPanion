@@ -90209,6 +90209,7 @@ job-manager-rafay-aws-d07-sbx-1-use1-ioet14041-c1.sandbox.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet14085-c1.sandbox.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet14306-c1.sandbox.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet14312-c1.sandbox.wdprapps.disney.com
+job-manager-rafay-aws-d07-sbx-1-use1-ioet15369-c2.sandbox.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet8205-c1.internal.latest.aws.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet8205-c2.internal.latest.aws.wdprapps.disney.com
 job-manager-rafay-aws-d07-sbx-1-use1-ioet8337-c1.sandbox.wdprapps.disney.com
@@ -92924,6 +92925,7 @@ latest.dlp-is-operations-tms-park-entry-tickets.wdprapps.disney.com
 latest.dlp-is-operations-tms-park-entry.wdprapps.disney.com
 latest.dlp-is-operations-virtual-queue-m.wdprapps.disney.com
 latest.dlp-is-operations-virtual-queue.wdprapps.disney.com
+latest.dlp-is-ops-pea-attraction-v2-pt.wdprapps.disney.com
 latest.dlp-is-payment-ebms-web-backend.wdprapps.disney.com
 latest.dlp-is-payment-mpg-service-m.wdprapps.disney.com
 latest.dlp-is-payment-mpg-service-pci-m.wdprapps.disney.com
@@ -111314,6 +111316,8 @@ r.marvel.com
 r.uk.espn.com
 r1.abc.com
 r122.ec.fxnetworks.com
+r1517-default.gcp.sandbox.wdprapps.disney.com
+r1517-upgrade.gcp.sandbox.wdprapps.disney.com
 r2.abc.com
 r2d2.marvel.com
 r3.abc.com
@@ -128262,6 +128266,8 @@ wdprsvcwdwslpy.wdw.disney.com
 wdprt-automation-prod-oo.wdw.disney.com
 wdprt-automation-qa-oo.wdw.disney.com
 wdprt-automation-sandbox-oo.wdw.disney.com
+wdprt-clarity-mcp.aws.latest.wdprapps.disney.com
+wdprt-clarity-mcp.latest.wdprapps.disney.com
 wdprt-dxcp-idp.aws.latest.wdprapps.disney.com
 wdprt-dxcp-test-application.aws.latest.wdprapps.disney.com
 wdprt-dxcp-test-application.latest.wdprapps.disney.com

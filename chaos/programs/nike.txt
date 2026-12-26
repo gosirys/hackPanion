@@ -68225,6 +68225,7 @@ product-data-uat.sandbox.dbt.svs.nike.com
 product-data.dbt.svs.nike.com
 product-lib.flow-dev.nike.com
 product-line-plan.flow-dev.nike.com
+product-line-plan1.flow-dev.nike.com
 product-plan.flow-dev.nike.com
 product-preprd.api.nike.net
 product-private.cddev.nmp.nike.com
@@ -85150,6 +85151,7 @@ searcher.new-prd.nike.net
 searcher.nike.net
 searcher.prd.nike.net
 searcher.vprdev.nike.net
+seasonal-line-plan.flow-dev.nike.com
 sec-api-ctm-qa.nike.com
 sec-ctm-qa.nike.com
 sec-dsm-pur-nifi-registry.registry.us-west-2.nifi.nike.com

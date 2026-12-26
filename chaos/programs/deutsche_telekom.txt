@@ -334,6 +334,7 @@ accessprovisioning-blw-msa-vaservice-prod.caas-t14.telekom.de
 accessprovisioning-blw-msa-vaservice-test.caas-t14.telekom.de
 accomp-service-dev.caas-t41.telekom.de
 accomp-service-sit.caas-t41.telekom.de
+account-management-dev.caas-t41.telekom.de
 account-management.dev.asf.telekom.de
 account-test.idm.telekom.com
 account.acceptance.p5x.telekom.net
@@ -3906,6 +3907,7 @@ bap-bestellweb-fp-08401-net10-dz.caas-t527.telekom.de
 bap-bestellweb-fp-08913-1to1ex-jg.caas-t527.telekom.de
 bap-bestellweb-fp-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-bestellweb-fp-09251-locdate-rx.caas-t527.telekom.de
+bap-bestellweb-fp-09512-modulemigr-dk.caas-t527.telekom.de
 bap-bestellweb-fp-10075-rbincstate-dk.caas-t527.telekom.de
 bap-bestellweb-fp-26386-ms-search.caas-t527.telekom.de
 bap-bestellweb-fp-46106-newattr-rx.caas-t527.telekom.de
@@ -3915,6 +3917,7 @@ bap-ctdiservice-08401-net10-dz.caas-t527.telekom.de
 bap-ctdiservice-08913-1to1ex-jg.caas-t527.telekom.de
 bap-ctdiservice-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-ctdiservice-09251-locdate-rx.caas-t527.telekom.de
+bap-ctdiservice-09512-modulemigr-dk.caas-t527.telekom.de
 bap-ctdiservice-10075-rbincstate-dk.caas-t527.telekom.de
 bap-ctdiservice-26386-ms-search.caas-t527.telekom.de
 bap-ctdiservice-46106-newattr-rx.caas-t527.telekom.de
@@ -3929,6 +3932,7 @@ bap-inventoryservice-08401-net10-dz.caas-t527.telekom.de
 bap-inventoryservice-08913-1to1ex-jg.caas-t527.telekom.de
 bap-inventoryservice-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-inventoryservice-09251-locdate-rx.caas-t527.telekom.de
+bap-inventoryservice-09512-modulemigr-dk.caas-t527.telekom.de
 bap-inventoryservice-10075-rbincstate-dk.caas-t527.telekom.de
 bap-inventoryservice-26386-ms-search.caas-t527.telekom.de
 bap-inventoryservice-46106-newattr-rx.caas-t527.telekom.de
@@ -3936,6 +3940,7 @@ bap-mystoreservice-08401-net10-dz.caas-t527.telekom.de
 bap-mystoreservice-08913-1to1ex-jg.caas-t527.telekom.de
 bap-mystoreservice-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-mystoreservice-09251-locdate-rx.caas-t527.telekom.de
+bap-mystoreservice-09512-modulemigr-dk.caas-t527.telekom.de
 bap-mystoreservice-10075-rbincstate-dk.caas-t527.telekom.de
 bap-mystoreservice-26386-ms-search.caas-t527.telekom.de
 bap-mystoreservice-46106-newattr-rx.caas-t527.telekom.de
@@ -3948,6 +3953,7 @@ bap-notificationservice-08401-net10-dz.caas-t527.telekom.de
 bap-notificationservice-08913-1to1ex-jg.caas-t527.telekom.de
 bap-notificationservice-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-notificationservice-09251-locdate-rx.caas-t527.telekom.de
+bap-notificationservice-09512-modulemigr-dk.caas-t527.telekom.de
 bap-notificationservice-10075-rbincstate-dk.caas-t527.telekom.de
 bap-notificationservice-26386-ms-search.caas-t527.telekom.de
 bap-notificationservice-46106-newattr-rx.caas-t527.telekom.de
@@ -3962,6 +3968,7 @@ bap-resourceservice-08401-net10-dz.caas-t527.telekom.de
 bap-resourceservice-08913-1to1ex-jg.caas-t527.telekom.de
 bap-resourceservice-08994-fixfapreqs-dk.caas-t527.telekom.de
 bap-resourceservice-09251-locdate-rx.caas-t527.telekom.de
+bap-resourceservice-09512-modulemigr-dk.caas-t527.telekom.de
 bap-resourceservice-10075-rbincstate-dk.caas-t527.telekom.de
 bap-resourceservice-26386-ms-search.caas-t527.telekom.de
 bap-resourceservice-46106-newattr-rx.caas-t527.telekom.de
@@ -7502,6 +7509,7 @@ communication-bepapc-prod.caas-p13.telekom.de
 communication-bepapc-test01.caas-t13.telekom.de
 communication-bepapc-test02.caas-t13.telekom.de
 communication-dev.caas-t13.telekom.de
+communication-management-dev.caas-t41.telekom.de
 communication-management-service-modultest-atk.caas-t41.telekom.de
 communication-management-service-preinttest-atk.caas-t41.telekom.de
 communication-management-service-preprod-atk.caas-p41.telekom.de
@@ -30145,6 +30153,15 @@ itsm-pp-restapi.caas-t2913.telekom.de
 itsm-pp-smartit.caas-t2913.telekom.de
 itsm-pp-vchat.caas-t2913.telekom.de
 itsm-pp.caas-t2913.telekom.de
+itsm-sit-atws.caas-t2913.telekom.de
+itsm-sit-chat.caas-t2913.telekom.de
+itsm-sit-int.caas-t2913.telekom.de
+itsm-sit-is.caas-t2913.telekom.de
+itsm-sit-reporting.caas-t2913.telekom.de
+itsm-sit-restapi.caas-t2913.telekom.de
+itsm-sit-smartit.caas-t2913.telekom.de
+itsm-sit-vchat.caas-t2913.telekom.de
+itsm-sit.caas-t2913.telekom.de
 itsm-test.api.sits.telekom.de
 itsm.api.sits.telekom.de
 itsm.telekom.de
@@ -46507,6 +46524,7 @@ rf-approval-renovate-pip-compile-refresh-crslwwiu.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-dqxplbkb.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-dujvxnum.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ebycnltm.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-enixnfwj.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-eoxlrjiw.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-erypwjnw.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-etzrwlyu.aws.telekom.de
@@ -46534,6 +46552,7 @@ rf-approval-renovate-pip-compile-refresh-kdjryflt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-kgpigkbh.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-kttkzcku.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ljfjbmjs.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-lmwjrpyf.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lophytkp.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lteevkfx.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-lwxywlbt.aws.telekom.de

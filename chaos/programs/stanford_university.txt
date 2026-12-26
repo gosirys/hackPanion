@@ -39300,6 +39300,7 @@ cnscad.stanford.edu
 cnslab-certbot.stanford.edu
 cnslab-docker-repo.stanford.edu
 cnslab-graylog.stanford.edu
+cnslab-ldap01.stanford.edu
 cnslab.stanford.edu
 cnsvp.stanford.edu
 cntbf07258.stanford.edu
@@ -295959,6 +295960,7 @@ suite-core-sbx.infra.stanford.edu
 suite-core-uat.infra.stanford.edu
 suite-dev.infra.stanford.edu
 suite-dev.stanford.edu
+suite-prod.stanford.edu
 suite-stage.infra.stanford.edu
 suite-uat.stanford.edu
 suite-ui-nextjs-dev.infra.stanford.edu
