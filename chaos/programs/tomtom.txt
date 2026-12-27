@@ -17085,6 +17085,8 @@ fn8bdc-westeurope-prom.ngs-dev.tomtomgroup.com
 fn8ce9-westeurope-alert.ngs-dev.tomtomgroup.com
 fn8ce9-westeurope-grafana.ngs-dev.tomtomgroup.com
 fn8ce9-westeurope-prom.ngs-dev.tomtomgroup.com
+fn8d91-koreacentral.ngs-dev.tomtomgroup.com
+fn8d91-westeurope.ngs-dev.tomtomgroup.com
 fn8dbc-koreacentral-alert.ngs-dev.tomtomgroup.com
 fn8dbc-koreacentral-grafana.ngs-dev.tomtomgroup.com
 fn8dbc-koreacentral-prom.ngs-dev.tomtomgroup.com
@@ -33591,6 +33593,7 @@ state-reader-16882.16882.discos.orbis.tomtom.com
 state-reader-16909.16909.discos.orbis.tomtom.com
 state-reader-16918.16918.discos.orbis.tomtom.com
 state-reader-16971.11442.discos.orbis.tomtom.com
+state-reader-16971.13649.discos.orbis.tomtom.com
 state-reader-16971.16971.discos.orbis.tomtom.com
 state-reader-16971.21263.discos.orbis.tomtom.com
 state-reader-16971.21591.discos.orbis.tomtom.com
@@ -35264,6 +35267,7 @@ state-reader-29124.29124.discos.orbis.tomtom.com
 state-reader-29125.10623.discos.orbis.tomtom.com
 state-reader-29125.10919.discos.orbis.tomtom.com
 state-reader-29125.11442.discos.orbis.tomtom.com
+state-reader-29125.13649.discos.orbis.tomtom.com
 state-reader-29125.21263.discos.orbis.tomtom.com
 state-reader-29125.21591.discos.orbis.tomtom.com
 state-reader-29125.26874.discos.orbis.tomtom.com
