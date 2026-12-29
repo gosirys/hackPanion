@@ -697,6 +697,7 @@ cld-cdn-qa-res.cloudinary.com
 cld-cdn-qa-ressh.cloudinary.com
 cld-cdn-qa.cloudinary.com
 cld-create-service.cloudinary.com
+cld-highlights.mis.cloudinary.com
 cld-media.t-y.co.san.cloudinary.com
 cleartrip.multicdn.cloudinary.com
 click.api.cloudinary.com
@@ -1511,6 +1512,7 @@ gw.com.multicdn.cloudinary.com
 gw.com.san.cloudinary.com
 gw.console-eod4cldakita.cloudinary.com
 gw.console-eod4cldalpaca.cloudinary.com
+gw.console-eod4cldant.cloudinary.com
 gw.console-eod4cldape.cloudinary.com
 gw.console-eod4cldaphid.cloudinary.com
 gw.console-eod4cldautomation.cloudinary.com
@@ -1525,16 +1527,19 @@ gw.console-eod4cldbream.cloudinary.com
 gw.console-eod4cldbuck.cloudinary.com
 gw.console-eod4cldbull.cloudinary.com
 gw.console-eod4cldbunny.cloudinary.com
+gw.console-eod4cldcalf.cloudinary.com
 gw.console-eod4cldcamel.cloudinary.com
 gw.console-eod4cldchow.cloudinary.com
 gw.console-eod4cldcod.cloudinary.com
 gw.console-eod4cldcollie.cloudinary.com
+gw.console-eod4cldcondor.cloudinary.com
 gw.console-eod4cldcoral.cloudinary.com
 gw.console-eod4cldcougar.cloudinary.com
 gw.console-eod4cldcrab.cloudinary.com
 gw.console-eod4cldcrow.cloudinary.com
 gw.console-eod4cldcub.cloudinary.com
 gw.console-eod4clddassie.cloudinary.com
+gw.console-eod4clddodo.cloudinary.com
 gw.console-eod4clddoe.cloudinary.com
 gw.console-eod4clddog.cloudinary.com
 gw.console-eod4clddonkey.cloudinary.com
@@ -1561,8 +1566,10 @@ gw.console-eod4cldgrouse.cloudinary.com
 gw.console-eod4cldguinea.cloudinary.com
 gw.console-eod4cldhawk.cloudinary.com
 gw.console-eod4cldheron.cloudinary.com
+gw.console-eod4cldhog.cloudinary.com
 gw.console-eod4cldhornet.cloudinary.com
 gw.console-eod4cldhyena.cloudinary.com
+gw.console-eod4cldinsect.cloudinary.com
 gw.console-eod4cldjaguar.cloudinary.com
 gw.console-eod4cldjoey.cloudinary.com
 gw.console-eod4cldkite.cloudinary.com
@@ -1584,6 +1591,7 @@ gw.console-eod4cldmarlin.cloudinary.com
 gw.console-eod4cldmarmot.cloudinary.com
 gw.console-eod4cldmartin.cloudinary.com
 gw.console-eod4cldmayfly.cloudinary.com
+gw.console-eod4cldmole.cloudinary.com
 gw.console-eod4cldmolly.cloudinary.com
 gw.console-eod4cldmoray.cloudinary.com
 gw.console-eod4cldmoth.cloudinary.com
@@ -1614,6 +1622,7 @@ gw.console-eod4cldshad.cloudinary.com
 gw.console-eod4cldsheep.cloudinary.com
 gw.console-eod4cldshrew.cloudinary.com
 gw.console-eod4cldsnail.cloudinary.com
+gw.console-eod4cldsole.cloudinary.com
 gw.console-eod4cldsponge.cloudinary.com
 gw.console-eod4cldsquid.cloudinary.com
 gw.console-eod4cldstag.cloudinary.com
@@ -1621,7 +1630,9 @@ gw.console-eod4cldstud.cloudinary.com
 gw.console-eod4cldswift.cloudinary.com
 gw.console-eod4cldtapir.cloudinary.com
 gw.console-eod4cldtetra.cloudinary.com
+gw.console-eod4cldtick.cloudinary.com
 gw.console-eod4cldtiger.cloudinary.com
+gw.console-eod4cldtoad.cloudinary.com
 gw.console-eod4cldtomcat.cloudinary.com
 gw.console-eod4cldtoucan.cloudinary.com
 gw.console-eod4cldtuna.cloudinary.com
@@ -1629,6 +1640,7 @@ gw.console-eod4cldturtle.cloudinary.com
 gw.console-eod4cldurchin.cloudinary.com
 gw.console-eod4cldvervet.cloudinary.com
 gw.console-eod4cldwahoo.cloudinary.com
+gw.console-eod4cldwalrus.cloudinary.com
 gw.console-eod4cldwhale.cloudinary.com
 gw.console-eod4cldworm.cloudinary.com
 gw.console-eod4cldwren.cloudinary.com
@@ -3373,6 +3385,10 @@ stage.widget.cloudinary.com
 staging-.cloudinary.com
 staging-.san.cloudinary.com
 staging-agent-detection.cloudinary.com
+staging-agents-gateway-go-us-east-1.cloudinary.com
+staging-agents-gateway-go-us.cloudinary.com
+staging-agents-gateway-go.cloudinary.com
+staging-agents-gateway-go.console-staging.cloudinary.com
 staging-agents-gateway-us-east-1.cloudinary.com
 staging-agents-gateway-us.cloudinary.com
 staging-agents-gateway.cloudinary.com

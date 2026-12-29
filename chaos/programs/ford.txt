@@ -4118,6 +4118,7 @@ api.pd01i.uscentral1.gcp.ford.com
 api.pd01i.useast4.apiorg2.gcp.ford.com
 api.pd01i.useast4.gcp.ford.com
 api.pd02.azinsouth01.caas.ford.com
+api.pd02.caas.edc.ford.com
 api.pd02.edc.caas.ford.com
 api.pd03.azinsouth01.caas.ford.com
 api.pd03.azuseast01.caas.ford.com
@@ -10166,6 +10167,7 @@ corptest-sts-ext.app.ford.com
 corptest-sts-ext.pp.cf.app.ford.com
 corptest.sts.ford.com
 cortesefordofrochester.comaccessories.ford.com
+cosmo-prod.app.gcp.ford.com
 cost-dev.gcp.ford.com
 cost-dev.sca.gcp.ford.com
 cost-gcp-vip-ashadc07-cf-rprxy1-19.ash.ford.com
@@ -44012,6 +44014,7 @@ www-earlyaccess.prod.cf.app.ford.com
 www-eblesscapswe-qa-ext-dlr.pp.cf.app.ford.com
 www-eblesswav-api.cf.app.ford.com
 www-eblesswav-api.prod.cf.app.ford.com
+www-ecar-ui.app.gcp.ford.com
 www-ecar.cf.app.ford.com
 www-ecar.prod.cf.app.ford.com
 www-ecat-dlr.prod.cf.app.ford.com
@@ -52530,6 +52533,7 @@ wwwdev-dyf.pp.cf.app.ford.com
 wwwdev-dyfca.pp.cf.app.ford.com
 wwwdev-dyl.pp.cf.app.ford.com
 wwwdev-dylca.pp.cf.app.ford.com
+wwwdev-ecar-ui.app.gcp.ford.com
 wwwdev-edms.app.ford.com
 wwwdev-edmsfas.app.gcp.ford.com
 wwwdev-edtcost-cr.app.gcp.ford.com
@@ -62755,6 +62759,7 @@ wwwqa-dyl.pp.cf.app.ford.com
 wwwqa-dylca.cf.app.ford.com
 wwwqa-dylca.pp.cf.app.ford.com
 wwwqa-ebcmpcf-dlr.pp.cf.app.ford.com
+wwwqa-ecar-ui.app.gcp.ford.com
 wwwqa-ecar.cf.app.ford.com
 wwwqa-ecar.pp.cf.app.ford.com
 wwwqa-ecat-dlr.pp.cf.app.ford.com

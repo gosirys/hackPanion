@@ -160,10 +160,12 @@ airbyte.devprod-platform.staging.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.prod.corp.mongodb.com
 aircraft-ground-ops.industrysolutions.staging.corp.mongodb.com
 airflow.sales-analytics.staging.corp.mongodb.com
+airflow3-dev-adam-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-akankshim-airflow3.analytics.staging.corp.mongodb.com
 airflow3-dev-ankit.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-krt.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-lynne-sdw.dw-sensitive.staging.corp.mongodb.com
+airflow3-dev-lynne.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-michael-sdw.dw-sensitive.staging.corp.mongodb.com
 airflow3-dev-ng.datawarehouse.staging.corp.mongodb.com
 airflow3-dev-pinaak.datawarehouse.staging.corp.mongodb.com
@@ -1410,6 +1412,7 @@ dataplatform.staging.corp.mongodb.com
 datapulse.data-governance.staging.corp.mongodb.com
 datascience.prod.corp.mongodb.com
 datascience.staging.corp.mongodb.com
+datavouch.dataplatform.staging.corp.mongodb.com
 datawarehouse.prod.corp.mongodb.com
 datawarehouse.staging.corp.mongodb.com
 db.gateway.test.corp.mongodb.com
@@ -6358,6 +6361,7 @@ oyr-dev-preprod.dsplatform.prod.corp.mongodb.com
 oyr-serverless-dev-prod.dsplatform.prod.corp.mongodb.com
 oyr-serverless-prod-prod.dsplatform.prod.corp.mongodb.com
 oyr-serverless-staging-prod.dsplatform.prod.corp.mongodb.com
+p2ptracker.ps.prod.corp.mongodb.com
 p2ptracker.ps.staging.corp.mongodb.com
 pac.pna.prod.corp.mongodb.com
 pac.pna.staging.corp.mongodb.com
@@ -7662,6 +7666,8 @@ vuln-vitals.cloud-security.prod.corp.mongodb.com
 vuln-vitals.cloud-security.staging.corp.mongodb.com
 walltv.corp.mongodb.com
 wap.mongodb.com
+warehouse-management.industrysolutions.prod.corp.mongodb.com
+warehouse-management.industrysolutions.staging.corp.mongodb.com
 watchtower.ts-apac.staging.corp.mongodb.com
 web-app-example.mf-assistant-kb.staging.corp.mongodb.com
 web-app-example.sa.staging.corp.mongodb.com

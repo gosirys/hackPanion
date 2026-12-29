@@ -196,6 +196,7 @@ ai-helper.epmc-mob.projects.epam.com
 ai-ibc.dial-demo.lab.epam.com
 ai-proxy.lab.epam.com
 ai-test.amdd-azd.projects.epam.com
+ai-tracker-mcp.greenhouse.lab.epam.com
 ai.amdd-azd.projects.epam.com
 ai.dev.supernova.telescope.epam.com
 ai.lab.epam.com
@@ -4503,6 +4504,9 @@ internal.amdd-azd.projects.epam.com
 internal.anywhere.epam.com
 internal.aws.epm-plx.projects.epam.com
 internal.tad.lab.epam.com
+interview-ai-api.greenhouse.lab.epam.com
+interview-ai-backend.greenhouse.lab.epam.com
+interview-ai-piper.greenhouse.lab.epam.com
 interview-app-v2.greenhouse.lab.epam.com
 interview-app.greenhouse.lab.epam.com
 interview-dev.39.paas.epm-eco.projects.epam.com
@@ -4517,6 +4521,7 @@ interview-qa1.epm-hire.projects.epam.com
 interview-stress.39.paas.epm-eco.projects.epam.com
 interview.epam.com
 interview.staging.epm-hire.projects.epam.com
+interviewai-backend.greenhouse.lab.epam.com
 intg.tkm-fbb.projects.epam.com
 intranet.sapa-002.projects.epam.com
 investors.epam.com
@@ -4691,6 +4696,7 @@ kibana.app.epam.com
 kibana.aws.sche-digi.projects.epam.com
 kibana.dev.supernova.telescope.epam.com
 kibana.epm-psai.projects.epam.com
+kibana.llm.lab.epam.com
 kibana.prod.supernova.telescope.epam.com
 kibana.qa.supernova.telescope.epam.com
 kibana.test.wm.lab.epam.com
@@ -5637,6 +5643,7 @@ opensearch-v6-507.aws.radar.stage.epam.com
 opensearch-v6-508.aws.radar.stage.epam.com
 opensearch-v6-509.aws.radar.stage.epam.com
 opensearch-v6-510.aws.radar.stage.epam.com
+opensearch-v6-511.aws.radar.stage.epam.com
 opensearch-v6-562.aws.radar.epam.com
 opensearch-v6-563.aws.radar.epam.com
 opensearch-v6-564.aws.radar.epam.com

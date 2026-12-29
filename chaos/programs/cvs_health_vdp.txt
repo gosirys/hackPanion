@@ -657,6 +657,7 @@ aipo2.corp.cvs.com
 aipos-east.cvs.com
 aipos-test.cvs.com
 aipos-uat.cvs.com
+aira-fintech.dev.cvshealth.com
 aira.cvshealth.com
 aira.fintechdev.cvshealth.com
 aira.qa.cvshealth.com
@@ -29266,6 +29267,10 @@ rxdw-prescription-data-provider.rxdw-wdev.corp.cvs.com
 rxdw-prescription-portal.rxdw-wdev.corp.cvs.com
 rxdw-prod-support-agent-shared.dev.cvshealth.com
 rxdw-prod-support-agent-shared.prod.cvshealth.com
+rxdw-rcc-portal.ret-rst-dev.edp.cvshealth.com
+rxdw-rcc-portal.ret-rst-qa.edp.cvshealth.com
+rxdw-rcc-service.ret-rst-dev.edp.cvshealth.com
+rxdw-rcc-service.ret-rst-qa.edp.cvshealth.com
 rxdw-rcdm-ingestion-automation-dev.cvshealth.com
 rxdw-rcdm-ingestion-automation-dev.enp.corp.cvs.com
 rxdw-rcdm-ingestion-automation-prod.cvshealth.com

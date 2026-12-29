@@ -5722,6 +5722,7 @@ batteryreplacement.nokia.com
 batteryreporting.nokia.com
 bbd-dhbm-ct.int.net.nokia.com
 bbd-dhbm-ctps.int.net.nokia.com
+bbd-dhbm-rb.int.net.nokia.com
 bbd-dhbm.int.net.nokia.com
 bbe.networks.nokia.com
 bbt.ext.net.nokia.com
@@ -13710,6 +13711,7 @@ keycloak-lyntia-qa.ext.net.nokia.com
 keycloak-lyntia-qa.int.net.nokia.com
 keycloak-orange-rip-qa.ext.net.nokia.com
 keycloak-orange-rip-qa.int.net.nokia.com
+keycloak-test3.deliveryplatform.int.net.nokia.com
 keycloak-tnps.ext.net.nokia.com
 keycloak.174c1c40.ice.dev.software.nokia.com
 keycloak.2088e415.ice.dev.software.nokia.com
@@ -17317,14 +17319,22 @@ nokiaosdp-cmf-dev.ext.net.nokia.com
 nokiaosdp-cmf.ext.net.nokia.com
 nokiaosdp-cndp.ext.net.nokia.com
 nokiaosdp-cpd.ext.net.nokia.com
+nokiaosdp-cron-gsd-asia-prod.ext.net.nokia.com
+nokiaosdp-cron-gsd-commonrbc-prod.ext.net.nokia.com
+nokiaosdp-cron-gsd-commonrbc-stag.ext.net.nokia.com
+nokiaosdp-cron-gsd-eur-res-prod.ext.net.nokia.com
+nokiaosdp-cron-gsd-eur-res-stag.ext.net.nokia.com
 nokiaosdp-cron-gsd-nam-prod.ext.net.nokia.com
 nokiaosdp-cron-gsd-nam-stag.ext.net.nokia.com
 nokiaosdp-design-studio.ext.net.nokia.com
 nokiaosdp-execute-ppr.ext.net.nokia.com
 nokiaosdp-fpr-tss-prod.ext.net.nokia.com
 nokiaosdp-genbi-poc.ext.net.nokia.com
+nokiaosdp-gsd-asia-prod.ext.net.nokia.com
 nokiaosdp-gsd-commonrbc-prod.ext.net.nokia.com
+nokiaosdp-gsd-commonrbc-stag.ext.net.nokia.com
 nokiaosdp-gsd-eur-res-prod.ext.net.nokia.com
+nokiaosdp-gsd-eur-res-stag.ext.net.nokia.com
 nokiaosdp-gsd-nam-prod.ext.net.nokia.com
 nokiaosdp-gsd-nam-stag.ext.net.nokia.com
 nokiaosdp-mdm.ext.net.nokia.com
@@ -25416,6 +25426,7 @@ ws99.nokia.com
 wscoach.nokia.com
 wse.dev.nokia.com
 wse.develop.nokia.com
+wso2-test3.deliveryplatform.int.net.nokia.com
 wtr-nsn.nokia.com
 ww0.cbrs.iot.nokia.com
 ww2.sas1.iot.nokia.com

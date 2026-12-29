@@ -119298,6 +119298,7 @@ azwus2ndecimnt1.corp.microsoft.com
 azwus2ndecips1.corp.microsoft.com
 azwus2ndecips2.corp.microsoft.com
 azwus2ndecipst1.corp.microsoft.com
+azwus2ndeconf.corp.microsoft.com
 azwus2ndejump.redmond.corp.microsoft.com
 azwus2ndejumpgw.redmond.corp.microsoft.com
 azwus2ndersap01.corp.microsoft.com
@@ -294857,8 +294858,10 @@ middletier.dev.teams.live.com
 middletier.dewc.ai.defender.microsoft.com
 middletier.eus.ai.defender.microsoft.com
 middletier.eus2.ai.defender.microsoft.com
+middletier.eus2.ppe.ai.defender.microsoft.com
 middletier.gcc.teams.microsoft.com
 middletier.neu.ai.defender.microsoft.com
+middletier.neu.ppe.ai.defender.microsoft.com
 middletier.nonprod.teams.live.com
 middletier.prod.teams.live.com
 middletier.teams-nonprod.microsoft.com
@@ -331826,7 +331829,9 @@ posture-api.dev.ai.defender.microsoft.com
 posture-api.dewc.ai.defender.microsoft.com
 posture-api.eus.ai.defender.microsoft.com
 posture-api.eus2.ai.defender.microsoft.com
+posture-api.eus2.ppe.ai.defender.microsoft.com
 posture-api.neu.ai.defender.microsoft.com
+posture-api.neu.ppe.ai.defender.microsoft.com
 posture-api.ppe.ai.defender.microsoft.com
 posture-api.weu.dev.ai.defender.microsoft.com
 posture-api.wus2.ai.defender.microsoft.com
@@ -333991,6 +333996,11 @@ prevalentinc.sharepoint.com
 prevasonline.sharepoint.com
 preventchildabuse-public.sharepoint.com
 preventchildabuse.sharepoint.com
+prevention-neu.a365.stg.ai.defender.microsoft.com
+prevention-neu.copilotstudio.stg.ai.defender.microsoft.com
+prevention-neu.eu.copilotstudio.stg.ai.defender.microsoft.com
+prevention-neu.foundry.stg.ai.defender.microsoft.com
+prevention-neu.lcnc.stg.ai.defender.microsoft.com
 prevention-tm.copilotstudio.dev.ai.defender.microsoft.com
 prevention-weu.a365.dev.ai.defender.microsoft.com
 prevention-weu.copilotstudio.dev.ai.defender.microsoft.com
@@ -349937,6 +349947,7 @@ rp-api-prod-ring3.dk8s.microsoft.com
 rp-api-prod-ring4.dk8s.microsoft.com
 rp-api-prod-ring5.dk8s.microsoft.com
 rp-api-prod-ring6.dk8s.microsoft.com
+rp-api-prod-ring7.dk8s.microsoft.com
 rp-api-stg.dk8s.microsoft.com
 rp.adu.microsoft.com
 rp.asr.everett.azurestack.corp.microsoft.com
@@ -359313,6 +359324,7 @@ senri-823-w.spaces.live.com
 sensata2com-my.sharepoint.com
 sensata2com.sharepoint.com
 senscapeventures.sharepoint.com
+sensconfig.can.canc.cwp.opt.securitycenter.microsoft.com
 sensconfig.can.cane.cwp.opt.securitycenter.microsoft.com
 sensconfig.prd.cus.cwp.opt.securitycenter.microsoft.com
 sensconfig.prd.eus2.cwp.opt.securitycenter.microsoft.com

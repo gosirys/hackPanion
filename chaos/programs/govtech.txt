@@ -571,6 +571,7 @@ analytics.cpf.gov.sg
 analytics.form.gov.sg
 analytics.gov.sg
 analytics.hr.moe.gov.sg
+analytics.itpt.tech.lta.gov.sg
 analytics.mof.gov.sg
 analytics.sport.gov.sg
 analytics.staging.startupsg.gov.sg
@@ -2322,6 +2323,7 @@ auth.intranet-sam.hpb.gov.sg
 auth.intranet-samportal-stg.hpb.gov.sg
 auth.intranet-samportal.hpb.gov.sg
 auth.intranet.momnec.gov.sg
+auth.itpt.tech.lta.gov.sg
 auth.labs.ai.tech.gov.sg
 auth.masprd.bmms2.lta.gov.sg
 auth.masuat.bmms2-uat.lta.gov.sg
@@ -4027,6 +4029,7 @@ cms.sfa.gov.sg
 cms.sfaisub.app.optical.gov.sg
 cms.sfb.gobusiness.prd.optical.gov.sg
 cms.sgcp.staging.optical.gov.sg
+cms.sgdipoc.staging.optical.gov.sg
 cms.sgds.staging.optical.gov.sg
 cms.sgn-events.staging.optical.gov.sg
 cms.sgpc.staging.optical.gov.sg
@@ -7774,6 +7777,7 @@ gtm3.uat.ntp.gov.sg
 gtm3.uat.trade.gov.sg
 gtm4.ntp.gov.sg
 gtm4.uat.ntp.gov.sg
+gtnfe.stg.ptnr.gov.sg
 gto-swe.prd.paas.sandbox.gov.sg
 gto-swe.stg.paas.sandbox.gov.sg
 gto.stack.gov.sg
@@ -8316,6 +8320,7 @@ httpbin.console.dev.developer.tech.gov.sg
 httpbin.play.techpass.suite.gov.sg
 htv.gov.sg
 htvn.mha.gov.sg
+htx-gdt-dspmc-weaver.prd.paas.sandbox.gov.sg
 htx-gdt-dspmc-weaver.stg.paas.sandbox.gov.sg
 htx.gov.sg
 htxdif-intranet.genexis.gov.sg
@@ -13328,6 +13333,7 @@ pulau-ubin-nparks-gov-sg.hostedon.isomer.gov.sg
 pulau-ubin.nparks.gov.sg
 pulley-lta-gov-sg-2fdac0.origin.paas.tech.gov.sg
 pulsar.apps.gdc3-stg-infra.gvc3.stg.cloud.sandbox.gov.sg
+pulsar.stg.cloud.tech.gov.sg
 pulse.crowdtask.gov.sg
 pulse.gov.sg
 pulse.tech.lta.gov.sg
@@ -13704,6 +13710,7 @@ report-mom-shn.homer.gov.sg
 report.armoury.gov.sg
 report.idsem.seab.gov.sg
 report.idsem.uat.seab.gov.sg
+report.itpt.tech.lta.gov.sg
 report.osc.gov.sg
 reporter.nhb.gov.sg
 reports.app-dev.oobee.tech.gov.sg
@@ -15879,6 +15886,7 @@ start.open.gov.sg
 startbiz-fargate.gobusiness.gov.sg
 startbiz.gobusiness.gov.sg
 starter-kit-example-pre.testsubdomain.hack2025.gov.sg
+starter-kit.native.gov.sg
 starter.app.optical.gov.sg
 starter.staging.optical.gov.sg
 starterkit.hack2025.gov.sg
@@ -16727,6 +16735,7 @@ tableau-uat.in.imda.gov.sg
 tableau.data.tech.gov.sg
 tableau.dawn-uat.csc.gov.sg
 tableau.in.imda.gov.sg
+tableau.itpt.tech.lta.gov.sg
 tableau.personalise.gov.sg
 tablebuilder-stg.singstat.gov.sg
 tablebuilder.singstat.gov.sg
@@ -18581,6 +18590,7 @@ vitas.lta.gov.sg
 vivr-uat.lta.gov.sg
 vivr.lta.gov.sg
 vl.iras.gov.sg
+vlan1000-app-certtest.apps-internet.gdc3-stg-infra.gvc3.stg.cloud.sandbox.gov.sg
 vlib.sgmfa.gov.sg
 vm.dev01.gto.tech.gov.sg
 vm.dev02.gto.tech.gov.sg

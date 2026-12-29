@@ -158,6 +158,9 @@ azuan-prd01-apps-aks01.varonis.io
 azuan-prd01-monitoring.varonis.io
 azuan-prd01-vm.varonis.io
 azuan-prd01.metrics.varonis.io
+azuan-prd99-apps-aks01.varonis.io
+azuan-prd99-vm.varonis.io
+azuan-prd99.metrics.varonis.io
 azuks-mng-devops-aks01.varonis.io
 azuks-mng-monitoring.varonis.io
 azuks-mng-vm.varonis.io

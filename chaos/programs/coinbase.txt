@@ -665,6 +665,8 @@ mint.base.org
 mobile-cli.aws.cbhq.net
 mobile-cli.cbhq.net
 mockapi.coinbase.com
+monad-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+monad-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 mvl-explorer.appchain.base.org
 n5e1.coinbase.com
 n5e2.coinbase.com
@@ -864,6 +866,7 @@ sei-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 sei-testnet-k8s-dev.cbhq.net
 sei-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 seievm-mainnet-k8s-dev.cbhq.net
+seievm-mainnet-k8s-prod.cbhq.net
 seievm-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 seievm-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 seievm-testnet-k8s-dev.cbhq.net
