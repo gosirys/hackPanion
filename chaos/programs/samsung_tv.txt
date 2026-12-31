@@ -37,6 +37,7 @@ am.qa.shopmail.samsung.com
 am.shopmail.samsung.com
 am.stg.shopmail.samsung.com
 americas.business.samsung.com
+ams.semiconductor.samsung.com
 analytics-gcp.mpay.samsung.com
 analytics.bigdata.samsung.com
 analytics.dev.mpay.samsung.com
@@ -194,6 +195,7 @@ blog.samsung.com
 blogs.samsung.com
 bo.hvachub-adm-dev.samsung.com
 bo.hvachub-adm-stg.samsung.com
+bo.hvachub-adm.samsung.com
 bot.self-scheduling.di.atlas.samsung.com
 boxform.ssi.samsung.com
 bp-gcp-dev.di.atlas.samsung.com
@@ -799,6 +801,7 @@ dc.di.atlas.samsung.com
 dc.di.runestone.samsung.com
 dc.dqa.samsung.com
 dcn.dive.ecom.samsung.com
+dcs-ax.samsung.com
 ddf-stg.di.atlas.samsung.com
 ddf.di.atlas.samsung.com
 de.samsung.com
@@ -2018,6 +2021,7 @@ p6-qaweb-sa.samsung.com
 p6-us-author.samsung.com
 pa.hvachub-adm-dev.samsung.com
 pa.hvachub-adm-stg.samsung.com
+pa.hvachub-adm.samsung.com
 pager.sas.samsung.com
 pager1.sas.samsung.com
 pager2.sas.samsung.com

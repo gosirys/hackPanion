@@ -35244,6 +35244,7 @@ aiot.ele.me
 aiot123-com.oss-cn-shanghai.aliyuncs.com
 aiot5.oss-cn-zhangjiakou.aliyuncs.com
 aiotek.en.alibaba.com
+aiotgw.dingtalk.com
 aiou.tmall.com
 aioubao.en.alibaba.com
 aioudry.taobao.com
@@ -429578,6 +429579,7 @@ moss-aipc-vpc-prod.aliyuncs.com
 moss-aipc-vpc-test.aliyuncs.com
 moss-cyber.oss-cn-shanghai.aliyuncs.com
 moss-fastapi-oss.oss-cn-hangzhou.aliyuncs.com
+moss-make-studio.alibaba-inc.com
 moss-resource-api-tisplus-online.aliyun.com
 moss-resource.oss-cn-shanghai.aliyuncs.com
 moss-web.oss-cn-beijing.aliyuncs.com
@@ -502127,6 +502129,7 @@ pre-aidesign.aliyun.com
 pre-aigw-main-amap-common.alibaba.com
 pre-aigw-main-hema-common.alibaba-inc.com
 pre-aimp.alibaba-inc.com
+pre-aiotgw.dingtalk.com
 pre-air-er.taobao.com
 pre-ali-open-source.alibaba-inc.com
 pre-ali-open-source2.alibaba-inc.com
@@ -526415,6 +526418,10 @@ registro.taobao.com
 registro.tmall.com
 registry-1-docker-io.oss-cn-beijing.aliyuncs.com
 registry-ap-southeast-1.apsaradb-cr.aliyuncs.com
+registry-clickhouse-cn-shanghai-pre-oxs.apsaradb-cr.aliyuncs.com
+registry-clickhouse-oxs-cn-hangzhou.apsaradb-cr.aliyuncs.com
+registry-clickhouse-oxs-cn-shanghai-pre.apsaradb-cr.aliyuncs.com
+registry-clickhouse-oxs-finance.apsaradb-cr.aliyuncs.com
 registry-cn-shanghai.apsaradb-test-cr.aliyuncs.com
 registry-cn-zhangjiakou.apsaradb-test-cr.aliyuncs.com
 registry-incu.oss-cn-beijing.aliyuncs.com
@@ -552924,6 +552931,8 @@ setaone-cert-auto-clean-1-179817663080114-test.alipay.com
 setaone-cert-auto-clean-1-179842779289730-test.alipay.com
 setaone-cert-auto-clean-1-179843991199046-test.alipay.com
 setaone-cert-auto-clean-1-179845622591162-test.alipay.com
+setaone-cert-auto-clean-1-179851539370478-test.alipay.com
+setaone-cert-auto-clean-1-179860434731494-test.alipay.com
 setaone-cert-auto-clean-2-1787903654586-test.alipay.com
 setaone-cert-auto-clean-2-1788145921963-test.alipay.com
 setaone-cert-auto-clean-2-1788332821768-test.alipay.com
@@ -553015,6 +553024,8 @@ setaone-cert-auto-clean-2-179817663080115-test.alipay.com
 setaone-cert-auto-clean-2-179842779289731-test.alipay.com
 setaone-cert-auto-clean-2-179843991199047-test.alipay.com
 setaone-cert-auto-clean-2-179845622591163-test.alipay.com
+setaone-cert-auto-clean-2-179851539370479-test.alipay.com
+setaone-cert-auto-clean-2-179860434731495-test.alipay.com
 setaone-cert-auto-clean-3-1787903654586-test.alipay.com
 setaone-cert-auto-clean-3-1788145921963-test.alipay.com
 setaone-cert-auto-clean-3-1788332821768-test.alipay.com
@@ -553106,6 +553117,8 @@ setaone-cert-auto-clean-3-179817663080116-test.alipay.com
 setaone-cert-auto-clean-3-179842779289732-test.alipay.com
 setaone-cert-auto-clean-3-179843991199048-test.alipay.com
 setaone-cert-auto-clean-3-179845622591164-test.alipay.com
+setaone-cert-auto-clean-3-179851539370480-test.alipay.com
+setaone-cert-auto-clean-3-179860434731496-test.alipay.com
 setaone-cert-auto-e01-dup-1787903654586-test.alipay.com
 setaone-cert-auto-e01-dup-1788332821768-test.alipay.com
 setaone-cert-auto-e01-dup-1788337545902-test.alipay.com
@@ -553189,6 +553202,8 @@ setaone-cert-auto-e01-dup-17981753266034-test.alipay.com
 setaone-cert-auto-e01-dup-179842650838620-test.alipay.com
 setaone-cert-auto-e01-dup-179843867900836-test.alipay.com
 setaone-cert-auto-e01-dup-179845479985452-test.alipay.com
+setaone-cert-auto-e01-dup-179851291285968-test.alipay.com
+setaone-cert-auto-e01-dup-179860140252784-test.alipay.com
 setaone-cert-auto-e02-1787903654586-test.alipay.com
 setaone-cert-auto-e02-1788145921963-test.alipay.com
 setaone-cert-auto-e02-1788332821768-test.alipay.com
@@ -553282,6 +553297,8 @@ setaone-cert-auto-e02-17981754459805-test.alipay.com
 setaone-cert-auto-e02-179842662400521-test.alipay.com
 setaone-cert-auto-e02-179843873009737-test.alipay.com
 setaone-cert-auto-e02-179845491618353-test.alipay.com
+setaone-cert-auto-e02-179851320279569-test.alipay.com
+setaone-cert-auto-e02-179860167450985-test.alipay.com
 setaone-cert-auto-e03-1787903654586-test.alipay.com
 setaone-cert-auto-e04-1787903654586-test.alipay.com
 setaone-cert-auto-e04-1788145921963-test.alipay.com
@@ -553374,6 +553391,8 @@ setaone-cert-auto-e04-17981756477656-test.alipay.com
 setaone-cert-auto-e04-179842682353222-test.alipay.com
 setaone-cert-auto-e04-179843892833438-test.alipay.com
 setaone-cert-auto-e04-179845515339254-test.alipay.com
+setaone-cert-auto-e04-179851346114670-test.alipay.com
+setaone-cert-auto-e04-179860226915586-test.alipay.com
 setaone-cert-auto-e05-1787903654586-test.alipay.com
 setaone-cert-auto-e05-1788332821768-test.alipay.com
 setaone-cert-auto-e05-1788337545902-test.alipay.com
@@ -553454,6 +553473,8 @@ setaone-cert-auto-e05-17981758523937-test.alipay.com
 setaone-cert-auto-e05-179842702066123-test.alipay.com
 setaone-cert-auto-e05-179843913285639-test.alipay.com
 setaone-cert-auto-e05-179845537515555-test.alipay.com
+setaone-cert-auto-e05-179851374918971-test.alipay.com
+setaone-cert-auto-e05-179860246415787-test.alipay.com
 setaone-cert-auto-e07-1787903654586-test.alipay.com
 setaone-cert-auto-e07-1788145921963-test.alipay.com
 setaone-cert-auto-e07-1788151767986-test.alipay.com
@@ -553547,6 +553568,8 @@ setaone-cert-auto-e07-17981759456968-test.alipay.com
 setaone-cert-auto-e07-179842711125924-test.alipay.com
 setaone-cert-auto-e07-179843923025540-test.alipay.com
 setaone-cert-auto-e07-179845546661456-test.alipay.com
+setaone-cert-auto-e07-179851389078972-test.alipay.com
+setaone-cert-auto-e07-179860296981288-test.alipay.com
 setaone-cert-auto-e08-1787903654586-test.alipay.com
 setaone-cert-auto-e08-1788332821768-test.alipay.com
 setaone-cert-auto-e08-1788337545902-test.alipay.com
@@ -553631,6 +553654,8 @@ setaone-cert-auto-e08-17981761479139-test.alipay.com
 setaone-cert-auto-e08-179842731451225-test.alipay.com
 setaone-cert-auto-e08-179843943885641-test.alipay.com
 setaone-cert-auto-e08-179845568883157-test.alipay.com
+setaone-cert-auto-e08-179851402809773-test.alipay.com
+setaone-cert-auto-e08-179860317281289-test.alipay.com
 setaone-cert-auto-e09-1787903654586-test.alipay.com
 setaone-cert-auto-e09-1788145921963-test.alipay.com
 setaone-cert-auto-e09-1788151767986-test.alipay.com
@@ -553727,6 +553752,8 @@ setaone-cert-auto-e09-179817635330610-test.alipay.com
 setaone-cert-auto-e09-179842751327026-test.alipay.com
 setaone-cert-auto-e09-179843963694742-test.alipay.com
 setaone-cert-auto-e09-179845588411658-test.alipay.com
+setaone-cert-auto-e09-179851432703474-test.alipay.com
+setaone-cert-auto-e09-179860347864390-test.alipay.com
 setaone-cert-auto-e10-1787903654586-test.alipay.com
 setaone-cert-auto-e10-1788332821768-test.alipay.com
 setaone-cert-auto-e10-1788337545902-test.alipay.com
@@ -553806,6 +553833,8 @@ setaone-cert-auto-e10-179817645205812-test.alipay.com
 setaone-cert-auto-e10-179842761075828-test.alipay.com
 setaone-cert-auto-e10-179843973190944-test.alipay.com
 setaone-cert-auto-e10-179845600211160-test.alipay.com
+setaone-cert-auto-e10-179851457499276-test.alipay.com
+setaone-cert-auto-e10-179860386368992-test.alipay.com
 setaone-cert-auto-e11-1787903654586-test.alipay.com
 setaone-cert-auto-e11-1788145921963-test.alipay.com
 setaone-cert-auto-e11-1788151767986-test.alipay.com
@@ -553887,6 +553916,8 @@ setaone-cert-auto-e11-179817654281413-test.alipay.com
 setaone-cert-auto-e11-179842770238529-test.alipay.com
 setaone-cert-auto-e11-179843982465645-test.alipay.com
 setaone-cert-auto-e11-179845611279861-test.alipay.com
+setaone-cert-auto-e11-179851488867977-test.alipay.com
+setaone-cert-auto-e11-179860410871293-test.alipay.com
 setaone-cert-auto-l01-1787903654586-test.alipay.com
 setaone-cert-auto-l01-1788332821768-test.alipay.com
 setaone-cert-auto-l01-1788337545902-test.alipay.com
@@ -554231,6 +554262,8 @@ setaone-cert-auto-l04-17981751236641-test.alipay.com
 setaone-cert-auto-l04-179842631036717-test.alipay.com
 setaone-cert-auto-l04-179843848179633-test.alipay.com
 setaone-cert-auto-l04-179845457866449-test.alipay.com
+setaone-cert-auto-l04-179851261269165-test.alipay.com
+setaone-cert-auto-l04-179860108373881-test.alipay.com
 setaone-cert-auto-l04-order-1787903654586-test.alipay.com
 setaone-cert-auto-l04-order-1788332821768-test.alipay.com
 setaone-cert-auto-l04-order-1788337545902-test.alipay.com
@@ -554308,6 +554341,8 @@ setaone-cert-auto-l04-order-17981751783712-test.alipay.com
 setaone-cert-auto-l04-order-179842636490118-test.alipay.com
 setaone-cert-auto-l04-order-179843853549534-test.alipay.com
 setaone-cert-auto-l04-order-179845465460950-test.alipay.com
+setaone-cert-auto-l04-order-179851267384266-test.alipay.com
+setaone-cert-auto-l04-order-179860137143882-test.alipay.com
 setaone-cert-auto-l05-1787903654586-test.alipay.com
 setaone-cert-auto-l05-1788332821768-test.alipay.com
 setaone-cert-auto-l05-1788337545902-test.alipay.com
@@ -847958,6 +847993,10 @@ www.reg.1688.com
 www.reg.tmall.com
 www.register.1688.com
 www.register.taobao.com
+www.registry-clickhouse-cn-shanghai-pre-oxs.apsaradb-cr.aliyuncs.com
+www.registry-clickhouse-oxs-cn-hangzhou.apsaradb-cr.aliyuncs.com
+www.registry-clickhouse-oxs-cn-shanghai-pre.apsaradb-cr.aliyuncs.com
+www.registry-clickhouse-oxs-finance.apsaradb-cr.aliyuncs.com
 www.reklama.1688.com
 www.reklama.taobao.com
 www.reklama.tmall.com

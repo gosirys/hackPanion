@@ -2428,6 +2428,8 @@ walutylive.tms.pl
 weave-scope.k8s-dev-usc1.d.gcp.oanda.com
 weave-scope.k8s-dev-usc1.gcp.oanda.com
 weave-scope.oanda-sre-dev-cluster-1.gcp.oanda.com
+web-agentic-release-demo-app.k8s-stg-usc1.s.gcp.oanda.com
+web-agentic-release-demo-app.k8s-uat-usc1.u.gcp.oanda.com
 web-kiwi.k8s-uat-usc1.u.gcp.oanda.com
 web-kiwi.oanda-uat-web-cluster-1.gcp.oanda.com
 web-services.oanda.com

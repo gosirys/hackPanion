@@ -25,6 +25,7 @@ api.rossum.flexport.com
 api.sb.flexport.com
 api.test.rossum.flexport.com
 apibeta.flexport.com
+apidocs-staging.engprod03.flexport.com
 apidocs.flexport.com
 apidocsold.flexport.com
 app-beta.flexport.com
@@ -237,6 +238,8 @@ http-echo.cus-dev.flexport.com
 id.flexport.com
 identity-cd-n00aetx59jzkmjvz.edge.identity.flexport.com
 identity-dev.flexport.com
+identity-proxy-dev.flexport.com
+identity-proxy-stage.flexport.com
 identity-stage-cd-y4c4xe0xwhw41ohp.edge.identity-dev.flexport.com
 identity.flexport.com
 info.flexport.com
@@ -272,6 +275,7 @@ login.flexport.com
 login.portal.flexport.com
 logistics-api-staging.flexport.com
 logistics-api.flexport.com
+logistics-apidocs-staging.engprod03.flexport.com
 logisticsapp.flexport.com
 manage.ag.flexport.com
 mcp.beta.flexport.com

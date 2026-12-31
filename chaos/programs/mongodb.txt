@@ -41,6 +41,7 @@ accounts.corp.mongodb.com
 accounts.deet.prod.corp.mongodb.com
 accounts.deet.staging.corp.mongodb.com
 accounts.mongodb.com
+acm.cloud-security.prod.corp.mongodb.com
 acm.cloud-security.staging.corp.mongodb.com
 acme-test-1.test.corp.mongodb.com
 acme.test.corp.mongodb.com
@@ -616,6 +617,7 @@ ascend.css.staging.corp.mongodb.com
 asia-south1.gcp.realm.mongodb.com
 asia-south1.lb-b.r53.gcp.cloud.mongodb.com
 asia-south1.lb-i.r53.gcp.cloud.mongodb.com
+asp-pluggable-connectors-docs.atlas-streams.staging.corp.mongodb.com
 asp-private-networking-docs.atlas-streams.staging.corp.mongodb.com
 asst-api.dsplatform.prod.corp.mongodb.com
 asst-api.dsplatform.staging.corp.mongodb.com
@@ -1937,6 +1939,7 @@ field-notes-pr-70.abx.staging.corp.mongodb.com
 field-notes-pr-71.abx.staging.corp.mongodb.com
 field-notes-pr-73.abx.staging.corp.mongodb.com
 field-notes-pr-75.abx.staging.corp.mongodb.com
+field-notes-pr-83.abx.staging.corp.mongodb.com
 field-notes.abx.prod.corp.mongodb.com
 field-notes.abx.staging.corp.mongodb.com
 fieldaihelp.sa.staging.corp.mongodb.com
@@ -2078,8 +2081,10 @@ godoc.corp.mongodb.com
 gpt.rsc.prod.corp.mongodb.com
 gpt.rsc.staging.corp.mongodb.com
 grafana-api.helix.corp.mongodb.com
+grafana-api.prod.corp.mongodb.com
 grafana-api.staging.corp.mongodb.com
 grafana-healthcheck.corp.mongodb.com
+grafana-healthcheck.prod.corp.mongodb.com
 grafana-healthcheck.staging.corp.mongodb.com
 grafana-staging-api.helix.corp.mongodb.com
 grafana-staging.helix.corp.mongodb.com
@@ -2434,6 +2439,7 @@ k8s-prodglobal.aws.ws.services.cloud-dev.mongodb.com
 k8s.mongodb.com
 kanopy-docs-uat-copy-markdown.devops.staging.corp.mongodb.com
 kanopy-docs-uat-deprecate-traefik.devops.staging.corp.mongodb.com
+kanopy-docs-uat-drone.devops.staging.corp.mongodb.com
 kanopy-docs-uat-dyn-ns.devops.staging.corp.mongodb.com
 kanopy-docs-uat-gha.devops.staging.corp.mongodb.com
 kanopy-docs-uat-istio-mesh4.devops.staging.corp.mongodb.com
@@ -6768,6 +6774,7 @@ risk-assessor-ui.industrysolutions.staging.corp.mongodb.com
 risk-assessor.industrysolutions.prod.corp.mongodb.com
 risk-assessor.industrysolutions.staging.corp.mongodb.com
 rm-amp-test-1776446697.app-mod-rnd.staging.corp.mongodb.com
+roadmap-studio.atlas-clusters-security.staging.corp.mongodb.com
 roadmap-studio.skunkworks.staging.corp.mongodb.com
 roguelite-docs.skunkworks.staging.corp.mongodb.com
 roguelite-web.skunkworks.staging.corp.mongodb.com
@@ -7315,6 +7322,8 @@ thing-tcp.gateway.test.corp.mongodb.com
 ti-api.learn.mongodb.com
 time-tracking-charts.partners.prod.corp.mongodb.com
 time-tracking-charts.partners.staging.corp.mongodb.com
+timeline.core-server.prod.corp.mongodb.com
+timeline.core-server.staging.corp.mongodb.com
 tines.mongodb.com
 tls.test.corp.mongodb.com
 todo.examples.stitch.mongodb.com
@@ -7438,6 +7447,7 @@ urp-dev.staging.corp.mongodb.com
 urp-integration-prod.devprod-infra.prod.corp.mongodb.com
 urp-integration-staging.devprod-infra.staging.corp.mongodb.com
 urp-joe-dipilato.devprod-infra.staging.corp.mongodb.com
+urp-jslider-mdb.devprod-infra.staging.corp.mongodb.com
 urp-kyleburgess2025.devprod-infra.staging.corp.mongodb.com
 urp-main.devprod-infra.staging.corp.mongodb.com
 urp-matt-meisinger.devprod-infra.staging.corp.mongodb.com
@@ -7446,6 +7456,7 @@ urp-turalf.devprod-infra.staging.corp.mongodb.com
 urp-ui-bsamek.devprod-infra.staging.corp.mongodb.com
 urp-ui-canzhen.devprod-infra.staging.corp.mongodb.com
 urp-ui-joe-dipilato.devprod-infra.staging.corp.mongodb.com
+urp-ui-jslider-mdb.devprod-infra.staging.corp.mongodb.com
 urp-ui-matt-meisinger.devprod-infra.staging.corp.mongodb.com
 urp-ui-turalf.devprod-infra.staging.corp.mongodb.com
 urp-ui.devprod-infra.prod.corp.mongodb.com
@@ -8150,6 +8161,7 @@ wonka.corp.mongodb.com
 wordpress.mongodb.com
 workflow-scanner.infosec.prod.corp.mongodb.com
 workflow-scanner.infosec.staging.corp.mongodb.com
+workflows.prod.corp.mongodb.com
 workflows.staging.corp.mongodb.com
 workload-health.corp.mongodb.com
 workshops.deet.prod.corp.mongodb.com

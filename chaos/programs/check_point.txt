@@ -836,6 +836,7 @@ agony-meter-stg.checkpoint.com
 agony-meter.checkpoint.com
 ai-gateway.az.iaas.checkpoint.com
 ai-gw.checkpoint.com
+ai-market.checkpoint.com
 ai-shopping-assistant.dev.i2.checkpoint.com
 aiguard-agent-test-shopperai.dev.i2.checkpoint.com
 aiguard-agent-test.dev.i2.checkpoint.com
@@ -999,6 +1000,10 @@ bitwarden.dev.i2.checkpoint.com
 bladesusagemanager.checkpoint.com
 blast.checkpoint.com
 blast.iaas.checkpoint.com
+blockpage-template.au.sase.checkpoint.com
+blockpage-template.ca.sase.checkpoint.com
+blockpage-template.eu.sase.checkpoint.com
+blockpage-template.in.sase.checkpoint.com
 blog-stg.checkpoint.com
 blog.checkpoint.com
 boadicea.us.checkpoint.com

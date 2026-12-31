@@ -6220,6 +6220,8 @@ aidsinfo-api.nlm.nih.gov
 aidsinfo.nih.gov
 aidsinfo.nlm.nih.gov
 aidv-nccd-bdep.cdc.gov
+aidv-nhsn-lnktx.cdc.gov
+aidv-nhsn-lnktx.hce.cdc.gov
 aidv-ofr-orpa.cdc.gov
 aidv-ofr-wapps.cdc.gov
 aidv-phc-wide.cdc.gov
@@ -6240,6 +6242,8 @@ aipv-env-10.cdc.gov
 aipv-env-2.cdc.gov
 aipv-epix-10.cdc.gov
 aipv-inff-plg.cdc.gov
+aipv-nhsn-lnktx.cdc.gov
+aipv-nhsn-lnktx.hce.cdc.gov
 aipv-ofr-orpa.cdc.gov
 aipv-ofr-wapps.cdc.gov
 aipv-wsms-zmgmt.cdc.gov
@@ -7301,6 +7305,7 @@ appraise-azure-dev.niaid.nih.gov
 appraise.niaid.nih.gov
 appretirement.nhlbi.nih.gov
 approbo.n3c.ncats.nih.gov
+apps-asap.niehs.nih.gov
 apps-dr.nhlbi.nih.gov
 apps-drtst.nida.nih.gov
 apps-nofo.niehs.nih.gov
@@ -21128,6 +21133,7 @@ cofensereporter7.cdc.gov
 cofund-azure-dev.niaid.nih.gov
 cofund-azure.niaid.nih.gov
 cofund-qa.niaid.nih.gov
+cofund-uat.niaid.nih.gov
 cofund.niaid.nih.gov
 cogancollection.nei.nih.gov
 coganpix.nei.nih.gov
@@ -33767,6 +33773,7 @@ fait-preprod.internal.cms.gov
 fait.cms.gov
 falcon-azure-dev.niaid.nih.gov
 falcon-azure.niaid.nih.gov
+falcon-uat.niaid.nih.gov
 falcon.cit.nih.gov
 falcon.nhlbi.nih.gov
 falcon.niaid.nih.gov
@@ -36371,6 +36378,7 @@ gtransfer01.be-md.ncbi.nlm.nih.gov
 gts-azure-dev.niaid.nih.gov
 gts-azure.niaid.nih.gov
 gts-qa.niaid.nih.gov
+gts-uat.niaid.nih.gov
 gts.niaid.nih.gov
 gtssdata.cdc.gov
 gtvold.nichd.nih.gov
@@ -36417,6 +36425,7 @@ gullit.ninds.nih.gov
 gum-azure-dev.niaid.nih.gov
 gum-azure.niaid.nih.gov
 gum-qa.niaid.nih.gov
+gum-uat.niaid.nih.gov
 gum.niaid.nih.gov
 gumby.cit.nih.gov
 gumby.niams.nih.gov
@@ -60895,9 +60904,11 @@ npals2024.cdc.gov
 npars-azure-dev.niaid.nih.gov
 npars-azure.niaid.nih.gov
 npars-qa.niaid.nih.gov
+npars-uat.niaid.nih.gov
 npars.niaid.nih.gov
 nparsdbservice-azure-dev.niaid.nih.gov
 nparsdbservice-azure.niaid.nih.gov
+nparsdbservice-uat.niaid.nih.gov
 nparsdbservice.niaid.nih.gov
 npbserver.nimh.nih.gov
 npbspotfiredev.nci.nih.gov
@@ -65486,6 +65497,7 @@ phpponist.forum.cdc.gov
 phpreparedness.nlm.nih.gov
 phprguides.cdc.gov
 phprsurveys.cdc.gov
+phptest2.nci.nih.gov
 phr-demo-dev.nlm.nih.gov
 phr-demo-swap.nlm.nih.gov
 phr-demo.nlm.nih.gov
@@ -67755,6 +67767,7 @@ rad2.cc.nih.gov
 radagast-xscf.era.nih.gov
 radagast.era.nih.gov
 radar.foh.hhs.gov
+radar.niehs.nih.gov
 radar.nih.gov
 radaws.cc.nih.gov
 raddvd.cc.nih.gov
@@ -68259,6 +68272,7 @@ redcap.ncats.nih.gov
 redcap.nhlbi.nih.gov
 redcap.niehs.nih.gov
 redcap.nih.gov
+redcap.od.nih.gov
 redcap11.nih.gov
 redcaplink.cc.nih.gov
 redcaplinksurvey.cc.nih.gov
@@ -87424,6 +87438,7 @@ wolverine.niehs.nih.gov
 wombat-azure-dev.niaid.nih.gov
 wombat-azure.niaid.nih.gov
 wombat-qa.niaid.nih.gov
+wombat-uat.niaid.nih.gov
 wombat.niaid.nih.gov
 wombat.ocio.nih.gov
 women-smokefreegov-prd.nci.nih.gov

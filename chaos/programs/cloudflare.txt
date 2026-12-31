@@ -24,6 +24,7 @@
 0e23.cloudflareworkers.com
 0f46c90535b0427d7bfc332e4a4e1029.cloudflareworkers.com
 0link.cloudflareaccess.com
+0security.cloudflareaccess.com
 0x31337.cloudflareaccess.com
 0x6c59.cloudflareaccess.com
 0xaaaa.cloudflareaccess.com
@@ -9979,8 +9980,10 @@ destiny.ns.cloudflare.com
 detaly.cloudflareaccess.com
 detection-synthesis-worker.dlp.teams.cloudflare.com
 detour.cloudflareaccess.com
+dev-admin.partners.cloudflare.com
 dev-devel.realtime.cloudflare.com
 dev-foryouandyourcustomers.cloudflareaccess.com
+dev-new-portal.partners.cloudflare.com
 dev.ai-worker.dlp.teams.cloudflare.com
 dev.akd-auditor.cloudflare.com
 dev.cloudflareaccess.com
@@ -14095,6 +14098,7 @@ ppvnx.cloudflareaccess.com
 pr-415.mcp.cloudflare.com
 pr-558.mcp.cloudflare.com
 pr-571.mcp.cloudflare.com
+pr-590.mcp.cloudflare.com
 praetorianlabs.cloudflareaccess.com
 pragmasec.cloudflareaccess.com
 prajwaldatahub.cloudflareaccess.com

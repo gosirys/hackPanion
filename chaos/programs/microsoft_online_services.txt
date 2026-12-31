@@ -238649,6 +238649,7 @@ guardian-eval-dev.microsoft.com
 guardian-eval-staging.microsoft.com
 guardian-eval.microsoft.com
 guardian-kusto-proxy.microsoft.com
+guardian-llm-policy.substrate-hostedagency-controlplane.ppe.hostedagency.microsoft.com
 guardian-policy-foundation.substrate-hostedagency-controlplane.npe.hostedagency.microsoft.com
 guardian-policy-foundation.substrate-hostedagency-controlplane.ppe.hostedagency.microsoft.com
 guardian-policy-foundation.substrate-hostedagency-controlplane.test.hostedagency.microsoft.com
@@ -275701,6 +275702,7 @@ lobster-promise-tracker.motehub.microsoft.com
 lobster-review-radar.motehub.microsoft.com
 lobster-software-factory.motehub.microsoft.com
 lobster-splice.motehub.microsoft.com
+lobster-support.motehub.microsoft.com
 lobster-tenants.motehub.microsoft.com
 lobster-triage.motehub.microsoft.com
 lobster.motehub.microsoft.com
@@ -291053,6 +291055,7 @@ mcp.hits-uat.microsoft.com
 mcp.hits.microsoft.com
 mcp.juno.microsoft.com
 mcp.microsoft.com
+mcp.motehub.microsoft.com
 mcp.p01.eus.titles.sdf.mos.microsoft.com
 mcp.p01.wus2.titles.testtse.mos.microsoft.com
 mcp.partners.extranet.microsoft.com
@@ -297735,13 +297738,19 @@ moderationfeedback.mediaservices.microsoft.com
 moderationmanagement-ppe.mediaservices.microsoft.com
 moderationmanagement.mediaservices.microsoft.com
 modern-to-legacy-drsclientauth.cp.microsoft.com
+modern.aad-einvoicing-callback.aircapi.cp.microsoft.com
 modern.aad-einvoicing-callback.cp.microsoft.com
 modern.activate.microsoft.com
+modern.einvoicing-callback.aircapi.cp.microsoft.com
 modern.einvoicing-callback.cp.microsoft.com
 modern.einvoicing-dashboard-int.cp.microsoft.com
+modern.einvoicing-dashboard.aircapi.cp.microsoft.com
 modern.einvoicing-dashboard.cp.microsoft.com
+modern.einvoicing.adminservice.aircapi.cp.microsoft.com
 modern.einvoicing.adminservice.cp.microsoft.com
+modern.einvoicing.aircapi.cp.microsoft.com
 modern.einvoicing.cp.microsoft.com
+modern.einvoicing.eventservice.aircapi.cp.microsoft.com
 modern.einvoicing.eventservice.cp.microsoft.com
 modern.prediction.risk.microsoft.com
 modernagreement.client.azure.microsoft.com
@@ -315485,6 +315494,7 @@ nspriscila.spaces.live.com
 nspromo-my.sharepoint.com
 nspromo.sharepoint.com
 nsptamp.spaces.live.com
+nsptest.cregenie-manualsmoke.microsoft.com
 nsrac.sharepoint.com
 nsrrcmail.sharepoint.com
 nss-dogfood.teams.microsoft.com
@@ -317426,6 +317436,7 @@ ocv-slots-ppe.microsoft.com
 ocv-slots-test.microsoft.com
 ocv-slots.microsoft.com
 ocv-test.microsoft.com
+ocv-triage.motehub.microsoft.com
 ocv.geneva.keyvault.ppe.microsoft.com
 ocv.geneva.keyvault.prod.microsoft.com
 ocv.geneva.keyvault.test.microsoft.com
@@ -371342,6 +371353,7 @@ spo-gates-desk.motehub.microsoft.com
 spo-icm-alertswebapi.spocerts.microsoft.com
 spo-killswitch-radar.motehub.microsoft.com
 spo-package-skew.motehub.microsoft.com
+spo-pr-explainer.motehub.microsoft.com
 spo-probe-guide.motehub.microsoft.com
 spo-prod-odweb-o365shell.onedrive.com
 spo-reenable.motehub.microsoft.com
@@ -404340,6 +404352,7 @@ voggenreiter.sharepoint.com
 vogliocredereallefate.spaces.live.com
 vohrer.sharepoint.com
 voice-of-hina-mizusawa.spaces.live.com
+voice-widget.speech-test.microsoft.com
 voice.edog.officeapps.live.com
 voice.ha-autod.office.com
 voice.ha.office365.com

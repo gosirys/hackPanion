@@ -1337,6 +1337,9 @@ cloudprem-cloudflare-staging.k8s.dm.gg
 cloudprem-cloudflare.k8s.dm.gg
 cloudprem-ein-workers-staging.k8s.dm.gg
 cloudprem-ein-workers.k8s.dm.gg
+cloudprem-gcp-priv-staging.k8s.dm.gg
+cloudprem-gcp-pulse-staging.k8s.dm.gg
+cloudprem-gcp-staging.k8s.dm.gg
 cloudprem-priv.k8s.dm.gg
 cloudprem-staging.k8s.dm.gg
 cloudprem.k8s.dm.gg

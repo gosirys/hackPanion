@@ -4258,6 +4258,7 @@ actionapipp.test.att.com
 actionapiv.dev.att.com
 actionapiv.test.att.com
 actionaz-dr.az.3pc.att.com
+actionaz-phptest.test.att.com
 actionaz.dev.att.com
 actionaz.test.att.com
 actionaz.web.att.com
@@ -5028,6 +5029,7 @@ adi-beni-linkdelete2-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-linklagdelete-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-linkmalka-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-olga-team-presi-dap-gateway-nprd-pls.azprv.3pc.att.com
+adi-beni-perhop-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-saslsecret-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-topic-clean-db-dap-gateway-nprd-pls.azprv.3pc.att.com
 adi-beni-topic-develop-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -6671,6 +6673,7 @@ aksingress-prod-2n-dr.westus2.ampwp.tnet.att.com
 aksnprd33012pls.azprv.3pc.att.com
 aktivate.it.att.com
 aktivatesit1.it.att.com
+akv3-observation-test.att.com
 al-bmt.noc.att.com
 al-icoreweb.noc.att.com
 al-instarbatch.noc.att.com
@@ -10144,6 +10147,7 @@ altermanager.east.eco.cloud.att.com
 altermanager.eco.cloud.att.com
 altermanager.west.eco.cloud.att.com
 alternatechannels.web.att.com
+altery-aws.inside.att.com
 alteryx-stage.att.com
 alteryx.web.att.com
 alth009.aldc.att.com
@@ -29179,6 +29183,8 @@ bravo-eastus2-poc-app-vm-01.az.3pc.att.com
 bravo-eastus2-poc-db-vm-jump-01.az.3pc.att.com
 bravo.dev.att.com
 bravodev.research.att.com
+bravose-useast1-bhdc-prod-app-vm.d391e5ae.o-02.bhdc.op.att.com
+bravose-useast2-aldc-test-app-vm.50d6b62a.o-02.aldc.op.att.com
 bravoserver.att.com
 brc-az.dev.att.com
 brc-az.test.att.com
@@ -34293,6 +34299,7 @@ cdo-gpustack.stage.att.com
 cdo-inference-blue.dev.att.com
 cdo-inference-blue.stage.att.com
 cdo-inference-bluegreen.nprd.att.com
+cdo-inference-eastus2.dev.att.com
 cdo-inference-eastus2.web.att.com
 cdo-inference-eval.dev.att.com
 cdo-inference-eval.stage.att.com
@@ -34314,6 +34321,7 @@ cdo-inference-preview.stage.att.com
 cdo-inference-preview.test.att.com
 cdo-inference-reporting.dev.att.com
 cdo-inference-reporting.stage.att.com
+cdo-inference-scentus.dev.att.com
 cdo-inference-scentus.web.att.com
 cdo-inference-v2-eastus2.dev.att.com
 cdo-inference-v2-scentus.dev.att.com
@@ -89456,6 +89464,7 @@ i978.att.com
 i984.att.com
 i9t.e-access.att.com
 ia2678-develop-dap-gateway-nprd-pls.azprv.3pc.att.com
+ia2678-errstore1-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-idc-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-idc2-dap-gateway-nprd-pls.azprv.3pc.att.com
 ia2678-pc-test-ilay-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -90737,7 +90746,9 @@ iceans-uswest1-ffdc-dev-app-vm-01.f0091d5f.o-01.ffdc.op.att.com
 iceans-uswest1-ffdc-nprd-app-vm-01.f0091d5f.o-01.ffdc.op.att.com
 iceans.dev.att.com
 iceans.test.att.com
+iceansdaop101.it.att.com
 iceansprod.it.att.com
+iceanstaop101.it.att.com
 iceberg-eastus2-dev-app-vm-01.az.3pc.att.com
 iceberg-eastus2-dev-gen-vm-01.az.3pc.att.com
 iceberg-eastus2-nprd-app-vm-01.az.3pc.att.com
@@ -169054,7 +169065,9 @@ kube-api-udas.dev.att.com
 kube-dashboard-eastus2-udas.dev.att.com
 kube-dashboard-udas.dev.att.com
 kube-dashboard-westus2-udas.dev.att.com
+kube-ninja-fintrans-backend.cdo.att.com
 kube-ninja-fintrans.cdo.att.com
+kube-ninja-taxai.cdo.att.com
 kube-nprd-dashboard-eastus2-ecm.dev.att.com
 kube-nprd-dashboard-eastus2-ecm.perf.att.com
 kube-nprd-dashboard-eastus2-udas.dev.att.com
@@ -172075,6 +172088,7 @@ lion2.research.att.com
 lion5.research.att.com
 liorpedn-daps14-dap-gateway-nprd-pls.azprv.3pc.att.com
 liorpedn-fallout-test-dap-gateway-nprd-pls.azprv.3pc.att.com
+liorpedn-fbbsshowcase-dap-gateway-nprd-pls.azprv.3pc.att.com
 liorpedn-kafkas16env-dap-gateway-nprd-pls.azprv.3pc.att.com
 liorpedn-s16-dap-gateway-nprd-pls.azprv.3pc.att.com
 liorpedn-tests14-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -173112,6 +173126,9 @@ lsrv-prod-order.it.att.com
 lsrv-prod-pre-order.it.att.com
 lsrv-s.test.att.com
 lsrv-uat.test.att.com
+lsrv-useast1-dadc-dev-app-vm.ad9690b3.o-02.dadc.op.att.com
+lsrv-useast1-dadc-prod-app-vm.bab7bfe7.o-02.dadc.op.att.com
+lsrv-uswest2-sldc-dr-app-vm.7cfbb9cd.o-03.sldc.op.att.com
 lsrv.web.att.com
 lsrvdev3.test.att.com
 lsrvfie.test.att.com
@@ -179061,6 +179078,7 @@ mowfm.web.att.com
 mowfmapp-e2e.web.att.com
 mowfmapp-ist.web.att.com
 mowfmapp-qa.web.att.com
+mowfmapp.test.att.com
 mowglidservice-dev-eastus2.az.3pc.att.com
 mowglidservice-perf-eastus2.az.3pc.att.com
 mowglidservice-prod-eastus2.az.3pc.att.com
@@ -185297,6 +185315,7 @@ nadavros-dyn-panel-28549-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-ed-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-l1l2-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-olt-pr-test-dap-gateway-nprd-pls.azprv.3pc.att.com
+nadavros-olt-wiring-test-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-red-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-test-dap-gateway-nprd-pls.azprv.3pc.att.com
 nadavros-test1-dap-gateway-nprd-pls.azprv.3pc.att.com
@@ -217533,6 +217552,7 @@ rih.web.att.com
 rim.dev.att.com
 rim.test.att.com
 rim.web.att.com
+rimdb-devops-oncall.web.att.com
 rimdb-staging.aldc.att.com
 rimdb-test.dev.att.com
 rimrt-alp.aldc.att.com
@@ -223039,6 +223059,7 @@ scmb2bintegration-kgp.att.com
 scmb2bintegration-sagemcom.att.com
 scmb2bintegration-telamon.att.com
 scmb2bintegration-us.att.com
+scmb2bintegration.att.com
 scmbip-t0.stage.att.com
 scmbip.it.att.com
 scmbipdll.it.att.com
@@ -223413,7 +223434,9 @@ sd1element.it.att.com
 sd1tng.att.com
 sd2ca103is.ipcoe.att.com
 sd2ca601asc.att.com
+sd3-eastus2-ingress-vts.web.att.com
 sd3-ms.dev.att.com
+sd3-westus2-ingress-vts.web.att.com
 sd3.dev.att.com
 sd7241.cids.att.com
 sd8ca01wphnic1.ncs.att.com
@@ -230304,6 +230327,7 @@ sprsazure.dev.att.com
 sprsazure.it.att.com
 sprsazure.tnet.att.com
 sprspoc.test.att.com
+sps-mf-nprod.it.att.com
 spsf04.web.att.com
 spsf05.web.att.com
 spsf06.web.att.com
@@ -285855,7 +285879,20 @@ vgw1-01.760.dil.attwifi.com.att.com
 vgw1-01.761.dil.attwifi.com.att.com
 vgw1-01.762.dil.attwifi.com.att.com
 vgw1-01.764.dil.attwifi.com.att.com
+vgw1-01.765.dil.attwifi.com.att.com
+vgw1-01.766.dil.attwifi.com.att.com
+vgw1-01.767.dil.attwifi.com.att.com
+vgw1-01.768.dil.attwifi.com.att.com
+vgw1-01.770.dil.attwifi.com.att.com
+vgw1-01.771.dil.attwifi.com.att.com
+vgw1-01.774.dil.attwifi.com.att.com
+vgw1-01.775.dil.attwifi.com.att.com
+vgw1-01.777.dil.attwifi.com.att.com
+vgw1-01.778.dil.attwifi.com.att.com
+vgw1-01.779.dil.attwifi.com.att.com
+vgw1-01.780.dil.attwifi.com.att.com
 vgw1-01.aci-pon.mdu.attwifi.com.att.com
+vgw1-01.dev-rxglab1.attwifi.com.att.com
 vgw1-01.her-psuhersheymed.lpv.attwifi.com.att.com
 vgw1-01.nokia-gponlab2.mdu.attwifi.com.att.com
 vgw1-01.pas-coloradoblvd.chz.attwifi.com.att.com

@@ -765,9 +765,14 @@ admin.wins-ng-search.aws.telekom.de
 admin.za01.t-systems.com
 admin2.cs.telekom.de
 admin2.staging.developer.telekom.com
+adminer-dev.caas-t13.telekom.de
 adminer-fib-prod-p13.caas-p13.telekom.de
+adminer-int.caas-t13.telekom.de
 adminer-panda-dev-t13.caas-t13.telekom.de
 adminer-panda-eat-t13.caas-t13.telekom.de
+adminer-ri-connect-dev.caas-t13.telekom.de
+adminer-ri-connect-int.caas-t13.telekom.de
+adminer-tms-dev.caas-t13.telekom.de
 adminer.idm-dev.telekom.de
 adminer.tmagic-dev.telekom.de
 admingest.dmm.sgp.telekom.de
@@ -2808,6 +2813,7 @@ argocd.kioba-dev-dev.gc.telekom.de
 argocd.kioba-prod.gc.telekom.de
 argocd.kioba-stg.gc.telekom.de
 argocd.kioba-test-dev.gc.telekom.de
+argocd.non-prod.aws.telekom.de
 argocd.oc.telekom.net
 argocd.ops.dev-agentplatform.telekom.net
 argocd.ops.test-agentplatform.telekom.net
@@ -4663,6 +4669,8 @@ bpp-pu-m2m.telekom.de
 bpp-pu.telekom.de
 bpp-st1-m2m.telekom.de
 bpp-st1.telekom.de
+bpp-st2-m2m.caas-t27.telekom.de
+bpp-st2.caas-t27.telekom.de
 bpp-test-kibana.telekom.de
 bpp-test-kubetest.telekom.de
 bpp-test-pgadmin.telekom.de
@@ -6822,6 +6830,7 @@ cl03-logging.tmagic-dev.telekom.de
 cla.otel.test.devops.telekom.de
 clab.automation.telekom.net
 clamdb.caas-p2427.telekom.de
+clamdb.caas-t2427.telekom.de
 clara-app-ref.infracloud.telekom.de
 clara-app-ref.telekom.de
 clara-app-test.infracloud.telekom.de
@@ -7250,6 +7259,7 @@ cockpit-oreo-qa-core.telekom.de
 cockpit-oreo-qa-mod.caas-t41.telekom.de
 cockpit-oreo-qa-mod.telekom.de
 cockpit-oreo-sdh.telekom.de
+cockpit-vibecoding-demo.caas-t14.telekom.de
 cockpit.dcpo.telekom.net
 cockpit.dev.dcpo.telekom.net
 cockpit.marketplace.otc.t-systems.com
@@ -9062,6 +9072,7 @@ csipg-backend-mr-62-csipg-dev.caas-t41.telekom.de
 csipg-backend-mr-63-csipg-dev.caas-t41.telekom.de
 csipg-backend-mr-64-csipg-dev.caas-t41.telekom.de
 csipg-backend-mr-67-csipg-dev.caas-t41.telekom.de
+csipg-backend-mr-71-csipg-dev.caas-t41.telekom.de
 csipg-backend-rel-csipg-test.caas-t41.telekom.de
 csipg-cit2-csipg-test.caas-t41.telekom.de
 csipg-dev.caas-t41.telekom.de
@@ -9151,6 +9162,7 @@ ctrlit-kafka-ui.caas-p41.telekom.de
 ctrlit-kafka-ui.caas-t41.telekom.de
 ctrlit-kuma.caas-p41.telekom.de
 ctrlit-kuma.caas-t41.telekom.de
+ctrlit-nimbus-ticketing.caas-t41.telekom.de
 ctrlit-stage.telekom.de
 ctrlit-telemetry.caas-t41.telekom.de
 ctrlit-test.telekom.de
@@ -12366,6 +12378,7 @@ dev-1738910623201.swag-api.trap.prod.tap.telekom.de
 dev-1738918528001.swag-api.trap.prod.tap.telekom.de
 dev-1741116670821.qwe.trap.dev.tap.telekom.de
 dev-1741116910542.qwe.trap.dev.tap.telekom.de
+dev-8692-elasticsearch.caas-p41.telekom.de
 dev-8692-elasticsearch.caas-s41.telekom.de
 dev-a4u-selfservice.telekom.de
 dev-academy.dev.tap.telekom.de
@@ -18045,6 +18058,7 @@ director-lab.sdn.telekom.net
 director-lab01.sdn.telekom.net
 director01-1.sdn.telekom.net
 director01.sdn.telekom.net
+direktdraht.caas-t14.telekom.de
 dis.obs.eu-de.otc.t-systems.com
 dis.obs.eu-de.otctest.t-systems.com
 discourse.kube.devops.telekom.de
@@ -19867,6 +19881,7 @@ emf-mock.caas-t27.telekom.de
 emf-preprod.caas-t27.telekom.de
 emf-review-bui-0-63ha4g.caas-t27.telekom.de
 emf-review-bui-0-726q0u.caas-t27.telekom.de
+emf-review-bui-0-od6ju6.caas-t27.telekom.de
 emf-review-bui-17-0lyg9y.caas-t27.telekom.de
 emf-review-bui-17-21wvpp.caas-t27.telekom.de
 emf-review-bui-17-7mji0i.caas-t27.telekom.de
@@ -22607,6 +22622,7 @@ fxp-th03.caas-t613.telekom.de
 fxp-tperf1.caas-t613.telekom.de
 fxp-tperf2.caas-t613.telekom.de
 fxp-tperf3.caas-t613.telekom.de
+fxp-tperf3.ssp-t2613.telekom.de
 fxp-train.caas-p641.telekom.de
 fxp-uevtresourcemanagementservice-av.caas-t613.telekom.de
 fxp-uevtresourcemanagementservice-cit2.caas-t613.telekom.de
@@ -24118,6 +24134,7 @@ grafana.test2.tap-2597.dev.tap.telekom.de
 grafana.testupd.dev.tap.telekom.de
 grafana.thip-ref.telekom.de
 grafana.thip-test.telekom.de
+grafana.thip.telekom.de
 grafana.tmdc.b.das-schiff.telekom.de
 grafana.tmdc.hb.das-schiff.telekom.de
 grafana.trap-self-service.dev.tap.telekom.de
@@ -24978,6 +24995,7 @@ grpc-816c01d5-53bf-4d3d-baa9-ebc84dcb3759.caas-t3413.telekom.de
 grpc-81a5fe59-9130-46fd-9410-a0b5ccfd3809.caas-p3413.telekom.de
 grpc-81e31a65-6dba-4980-a327-5533e7f60e76.caas-t3413.telekom.de
 grpc-81ecd886-c790-4450-9391-531dc4b44c6f.caas-p3413.telekom.de
+grpc-81ff22fb-729c-417f-9435-f7572bddacdb.caas-t3413.telekom.de
 grpc-821ac666-2c1b-40cd-9a60-f8dd2baa484f.caas-t3413.telekom.de
 grpc-823cf9a8-c081-4b8f-9105-da6412ad7f48.caas-t3413.telekom.de
 grpc-8241db9c-ea7f-43da-8400-a10c57abfe46.caas-p3413.telekom.de
@@ -27588,6 +27606,7 @@ http-816c01d5-53bf-4d3d-baa9-ebc84dcb3759.caas-t3413.telekom.de
 http-81a5fe59-9130-46fd-9410-a0b5ccfd3809.caas-p3413.telekom.de
 http-81e31a65-6dba-4980-a327-5533e7f60e76.caas-t3413.telekom.de
 http-81ecd886-c790-4450-9391-531dc4b44c6f.caas-p3413.telekom.de
+http-81ff22fb-729c-417f-9435-f7572bddacdb.caas-t3413.telekom.de
 http-821ac666-2c1b-40cd-9a60-f8dd2baa484f.caas-t3413.telekom.de
 http-823cf9a8-c081-4b8f-9105-da6412ad7f48.caas-t3413.telekom.de
 http-8241db9c-ea7f-43da-8400-a10c57abfe46.caas-p3413.telekom.de
@@ -28512,6 +28531,7 @@ iad-dtw724va.telekom.de
 iad-dtwsmart3va.telekom.de
 iam-br-iot.hub.iot.telekom.com
 iam-ip.hub.iot.telekom.com
+iam-vibecoding-demo.caas-t14.telekom.de
 iam.dih.telekom.com
 iam.eu-de.otc.t-systems.com
 iam.misp.t-systems.com
@@ -30120,6 +30140,7 @@ itn-was-ein.telekom.de
 itn-was-pin.telekom.de
 itn-was-tin.telekom.de
 itoohm.telekom.de
+itpulse-vibecoding-demo.caas-t14.telekom.de
 its-prod.telekom.de
 its-ref.telekom.de
 its-test1.telekom.de
@@ -32405,6 +32426,7 @@ lux.roaming.telekom.net
 lw-sentry.mdm.telekom.de
 lwa.telekom.de
 lwatest.telekom.de
+lwl-elasticsearch-dev.caas-p41.telekom.de
 lwl-handler.dev.gkv-som.telekom.de
 lwl-handler.gkv-som.telekom.de
 lwl-handler.test.gkv-som.telekom.de
@@ -33063,6 +33085,7 @@ mara-developer.trap.ng.telekom.net
 mara-developer.trap.prod.tap.telekom.de
 mara-foresight.np.dot.telekom.de
 mara-foresight.telekom.de
+mara-hitnet.test.gcw.ng.telekom.net
 mara-pl.test.gcw.ng.telekom.net
 mara-ux-test.test.gcw.ng.telekom.net
 mara.telekom.de
@@ -36247,6 +36270,9 @@ oa20639mlgweb1.oam.oasis.telekom.de
 oa20639mlgweb2.int.oasis.telekom.de
 oa20639mlgweb2.oam.oasis.telekom.de
 oa46439emcon03.ext.oasis.telekom.de
+oa46439redis01.oam.oasis.telekom.de
+oa46439redis02.oam.oasis.telekom.de
+oa46439redis03.oam.oasis.telekom.de
 oa78437tmonweb.int.oasis.telekom.de
 oa78437tmonweb.oam.oasis.telekom.de
 oa84856dmm01.sgp.telekom.de
@@ -37966,6 +37992,7 @@ opendesk.aigs.telekom.net
 opendomain-dev.svhproducts.telekom.net
 opendomain-prod.svhproducts.telekom.net
 openfaas-cluster.dev.asf.telekom.de
+openfga-operator.caas-t1027.telekom.de
 openfga-proxy-service.wow-dev.telekom.de
 openfga-proxy-service.wow-preprod.telekom.de
 openfga-proxy-service.wow-prod.telekom.de
@@ -38267,6 +38294,7 @@ oscar-cit2.telekom.de
 oscar-service-cit2.telekom.de
 oscar-sit.telekom.de
 osd-cbill-playground.caas-t41.telekom.de
+osd-cbill-prod.caas-p41.telekom.de
 osdash.aicc-dev.pix.telekom.net
 osdash.chai-dev.ihub.telekom.net
 osdash.chai.ihub.telekom.net
@@ -39120,6 +39148,7 @@ pfr-prototype.ng.telekom.net
 pfr-review-bui-0-eu6665.caas-t27.telekom.de
 pfr-review-bui-0-gtx6wk.caas-t27.telekom.de
 pfr-review-bui-0-sw3a1n.caas-t27.telekom.de
+pfr-review-bui-0-ud5qkp.caas-t27.telekom.de
 pfr-review-bui-0-vyu6pq.caas-t27.telekom.de
 pfr-review-bui-17-2q27r9.caas-t27.telekom.de
 pfr-review-bui-17-c9wk5z.caas-t27.telekom.de
@@ -39205,6 +39234,7 @@ pgadmin2.jira.telekom.de
 pgadmin4.caas-p1021.telekom.de
 pgadmin4.caas-p1041.telekom.de
 pgadmin4.caas-t1027.telekom.de
+pgadmin4.caas-t2427.telekom.de
 pgadmin4.caas-t2913.telekom.de
 pgweb-customerbill-playground.caas-t41.telekom.de
 pgweb-customerbill-preprod.caas-t41.telekom.de
@@ -46604,10 +46634,12 @@ rf-approval-renovate-pip-compile-refresh-veswcufl.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-vjtgrqzf.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-vpylgrwa.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-vrtbgldc.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-weqwbwrp.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-wkjfsaxq.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-wmillqpx.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-wyviersc.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-xghhxvfb.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-xxgodqga.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ybsxvqzr.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-yjsofhjv.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ykutmmmd.aws.telekom.de
@@ -50508,6 +50540,7 @@ status.mt.telekom.de
 status.test.devops.telekom.de
 status.via.telekom.de
 statusmanager-preprod.caas-t02.telekom.de
+statusmanager-preprod.caas-t12.telekom.de
 statusmanager-prod.caas-p02.telekom.de
 statusmanager.caas-t02.telekom.de
 statusmanager.caas-t12.telekom.de

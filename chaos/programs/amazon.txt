@@ -41409,6 +41409,7 @@ capsdashboard.dub.corp.amazon.com
 capssupporttools.corp.amazon.com
 captcha-proxy.aws.amazon.com
 captcha.chime.aws.amazon.com
+captivate.amazon.in
 carbonaut.corp.amazon.com
 carbonaut.integ.amazon.com
 carbrodine-eu.amazon.com
@@ -70154,6 +70155,7 @@ origin-predepart.amazon.com
 origin-preview-mercury.amazon.com
 origin-preview-shopping-mcp.amazon.com
 origin-prime-dock.amazon.com
+origin-privacy.amazon.com
 origin-product-scan-fe.amazon.com
 origin-product-scan-gamma-fe.amazon.com
 origin-propolis-eu-central-1.amazon.com
@@ -82547,6 +82549,7 @@ ssh-bah-lpttest.corp.amazon.com
 ssh-corp.aea.amazon.com
 ssh-dub-corp.aea.amazon.com
 ssh-dub.corp.amazon.com
+ssh-gamma.bjs.amazon.com
 ssh-gamma.cgk.amazon.com
 ssh-gamma.cmh.amazon.com
 ssh-iad-corp.aea.amazon.com

@@ -61606,6 +61606,7 @@ flink-session-cluster-1.cn-northwest-1.test.nifi.nike.com
 flow-dev.nike.com
 flow-iq.flow-dev.nike.com
 flow-test.nike.com
+flow-value-page.flow-dev.nike.com
 flow.nike.com
 foo.psikor.euc1.nmk-test.platforms.nike.com
 footballverse.nike.com
@@ -86493,6 +86494,10 @@ testc3-df90a2e2.mredla.w2.nmk-test.platforms.nike.com
 testc3-f0d17f8c.mredla.w2.nmk-test.platforms.nike.com
 testcert.nike.com
 testcli4.carrierint.non.thecommons.nike.com
+testconfirmationemail.nike.com
+testconfirmationemail2.nike.com
+testconfirmationemail3.nike.com
+testconfirmationemail4.nike.com
 testcontent.nike.com
 testdc.sbx.cn.thecommons.nike.com
 testdoc.artifactory-global.nike.com

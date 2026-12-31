@@ -274,6 +274,7 @@ admin.mlaw.gov.sg
 admin.mover.workercare.gov.sg
 admin.myskillsfuture.gov.sg
 admin.navi.defence.gov.sg
+admin.nuggets.ai.gov.sg
 admin.p2l.gccaws.hdb.gov.sg
 admin.pacommunityportal.gov.sg
 admin.payment.gobusiness.gov.sg
@@ -370,6 +371,7 @@ agency.uat.file.gov.sg
 agencyos.staging.optical.gov.sg
 agencyportal.gobusiness.gov.sg
 agent.bizsg.gobusiness.gov.sg
+agent.defence.gov.sg
 agent.dev-bizsg.gobusiness.gov.sg
 agent.stg-bizsg.gobusiness.gov.sg
 agentbase-relay.cioapps.tech.gov.sg
@@ -1481,6 +1483,7 @@ apigw.gccplus.sla.gov.sg
 apigw.jtc.gov.sg
 apigw.nparks.gov.sg
 apigw.ssnet.gov.sg
+apigw.stg.ptnr.gov.sg
 apigwprd-internet.nparks.gov.sg
 apigwprd-intranet.nparks.gov.sg
 apigwuat-internet.nparks.gov.sg
@@ -1881,6 +1884,7 @@ app1.gochat.gov.sg
 app1.ipd.gov.sg
 app1.mcys.gov.sg
 app1.mfa.gov.sg
+app1.prd-smp.eld.gov.sg
 app1.sandbox-dev.raid.gov.sg
 app1.singaporecitizenshipjourney.gov.sg
 app1.sla.gov.sg
@@ -3716,6 +3720,7 @@ cms.digitalaccess.imda.gov.sg
 cms.digitalforlife.gov.sg
 cms.directus12.staging.optical.gov.sg
 cms.discover.nyc.gov.sg
+cms.dm2websg.staging.optical.gov.sg
 cms.dsta.gov.sg
 cms.dsta.staging.optical.gov.sg
 cms.ease-private.gov.sg
@@ -3948,6 +3953,7 @@ cms.npcet.staging.optical.gov.sg
 cms.nrfrgp.staging.optical.gov.sg
 cms.nsg.staging.optical.gov.sg
 cms.nycdev.staging.optical.gov.sg
+cms.nyp.staging.optical.gov.sg
 cms.optical.ecda.gov.sg
 cms.optical.jobsandskills.skillsfuture.gov.sg
 cms.optical.jobsandskills.swda.gov.sg
@@ -4125,6 +4131,7 @@ cms.testing.staging.optical.gov.sg
 cms.tgst-proto.staging.optical.gov.sg
 cms.thedigitalacademy.tech.gov.sg
 cms.tmocrm.staging.optical.gov.sg
+cms.topmsci.staging.optical.gov.sg
 cms.toppan.staging.optical.gov.sg
 cms.tp-launchpad.staging.optical.gov.sg
 cms.tpgreat.staging.optical.gov.sg
@@ -4727,6 +4734,7 @@ customs.staging.optical.gov.sg
 customsacademy.gov.sg
 customscms.gov.sg
 cv.security.internal-dev.ndi.gov.sg
+cve-verify-20261229.techu.lta.gov.sg
 cvx-dev.vas.gov.sg
 cvx-stag.vas.gov.sg
 cvx-stg.vas.gov.sg
@@ -5566,6 +5574,7 @@ docs.rewards.gov.sg
 docs.sign.singpass.gov.sg
 docs.skillsfuture.gov.sg
 docs.standards.tech.gov.sg
+docs.starter-kit.native.gov.sg
 docs.stg.ai.gov.sg
 docs.stg.fdp.gov.sg
 docs.tally.native.gov.sg
@@ -5599,6 +5608,7 @@ donotcallregistry.gov.sg
 dop.defence.gov.sg
 dorm-care.gov.sg
 dos-dice.stg.paas.sandbox.gov.sg
+dos-others-dpid.stg.paas.sandbox.gov.sg
 dos.gov.sg
 dotc.gov.sg
 download-analytics.mof.gov.sg
@@ -8532,6 +8542,7 @@ iep-atm-met.caas.gov.sg
 iep-conan.caas.gov.sg
 iep-csp-uat.caas.gov.sg
 iep-dsp.caas.gov.sg
+iep-kronoslytics.caas.gov.sg
 iep-pce.caas.gov.sg
 iep-swimfe.caas.gov.sg
 iep-tableau.caas.gov.sg
@@ -9087,6 +9098,7 @@ intranet-stg.homes.gov.sg
 intranet-stg.ils.nea.gov.sg
 intranet-tableau-uat.medinet.gov.sg
 intranet-uat-api.enterprisesg.gov.sg
+intranet-uat-api.judiciary.gov.sg
 intranet-uat-haj.muis.gov.sg
 intranet-uat-icrs.judiciary.gov.sg
 intranet-uat.homes.gov.sg
@@ -9781,6 +9793,7 @@ lionguard-stg.aip.gov.sg
 lisbon.mfa.gov.sg
 list.ncss.gov.sg
 listingcode-dev.cea.gov.sg
+listingcode-uat.cea.gov.sg
 litellm-public-alb.stg.maia.tech.gov.sg
 litellm-stg.aip.gov.sg
 litellm.codeguard.csg.tech.gov.sg
@@ -10488,6 +10501,7 @@ mhcp-uat.moh.gov.sg
 mhcp.moh.gov.sg
 mhcpapi-uat.moh.gov.sg
 mhcpapi.moh.gov.sg
+mhub.stg.ptnr.gov.sg
 mi-uat.caas.gov.sg
 mi.caas.gov.sg
 miami.mfa.gov.sg
@@ -12447,14 +12461,17 @@ pod-prod.sally-open.stack.gov.sg
 pod-stg-temp.sally-dev.stack.gov.sg
 pod-stg.sally-dev.stack.gov.sg
 pod-uat.sally-dev.stack.gov.sg
+poe-auth.prd-smp.eld.gov.sg
 poe-auth.uat-smp.eld.gov.sg
 poeapp.smp.eld.gov.sg
 poeapp.uat-smp.eld.gov.sg
+poeapp1.prd-smp.eld.gov.sg
 poeapp1.uat-smp.eld.gov.sg
 poenquiry.eld.gov.sg
 poevents.gov.sg
 poeweb.smp.eld.gov.sg
 poeweb.uat-smp.eld.gov.sg
+poeweb1.prd-smp.eld.gov.sg
 poeweb1.uat-smp.eld.gov.sg
 pofmaoffice.gov.sg
 polaris-test.test.e01.container.stack.gov.sg
@@ -12684,6 +12701,7 @@ prd-palmpass.sandbox.gov.sg
 prd-re.eld.gov.sg
 prd-sign-1.apply.gov.sg
 prd-site-aut.apps.cpfb.gov.sg
+prd-smp.eld.gov.sg
 prd-smtp.eld.gov.sg
 prd-tmp.api.gowhere.gov.sg
 prd-tmp.cdn.gowhere.gov.sg
@@ -13201,6 +13219,7 @@ psdlbl.gov.sg
 psdservicesg.staging.optical.gov.sg
 psdsg.engagement.gov.sg
 psdsguat.engagement.gov.sg
+pse.placement.moe.gov.sg
 psea-applb.moe.gov.sg
 psea.moe.gov.sg
 psepportal.pub.gov.sg
@@ -15082,6 +15101,7 @@ smp-app.gccdev-icons.eld.gov.sg
 smp-app.gccstg-icons.eld.gov.sg
 smp-app.gccuat-icons.eld.gov.sg
 smp-app.icons.eld.gov.sg
+smp-auth.prd-smp.eld.gov.sg
 smp-auth.uat-smp.eld.gov.sg
 smp.eld.gov.sg
 smp.icons.eld.gov.sg
@@ -15900,6 +15920,8 @@ statepoint-build.tech.lta.gov.sg
 statepoint-build.techu.lta.gov.sg
 statepoint-operate.tech.lta.gov.sg
 statepoint-operate.techu.lta.gov.sg
+statepoint.tech.lta.gov.sg
+statepoint.techu.lta.gov.sg
 static.app.sign.singpass.gov.sg
 static.dev.sign.gov.sg
 static.dev.sign.singpass.gov.sg
@@ -17837,6 +17859,7 @@ uat.admin.qms.syariahcourt.gov.sg
 uat.admin.web.gov.sg
 uat.aep.nac.gov.sg
 uat.afterlifesg.gov.sg
+uat.agent.defence.gov.sg
 uat.aibots.gov.sg
 uat.aperture.ai.tech.gov.sg
 uat.api.access.gov.sg
@@ -18824,6 +18847,7 @@ web.uat-smp.eld.gov.sg
 web.www.gov.sg
 web1.env.gov.sg
 web1.internet.gov.sg
+web1.prd-smp.eld.gov.sg
 web1.uat-smp.eld.gov.sg
 web2.internet.gov.sg
 web2.proxy.gov.sg

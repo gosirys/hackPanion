@@ -235,6 +235,7 @@ airuntime.lab.epam.com
 aist-wca-training.epm-esp.projects.epam.com
 aitestmate.epm-eag.projects.epam.com
 aixa.lab.epam.com
+ak2-hello-greenhouse.greenhouse.lab.epam.com
 alb-hr-dev.aws.sche-digi.projects.epam.com
 alb-hr-dev.sche-conv.projects.epam.com
 alb-hr-qa.aws.sche-digi.projects.epam.com
@@ -1734,6 +1735,7 @@ cloudflare-public-qa.epm-hire.projects.epam.com
 cloudflare-qa.epm-hire.projects.epam.com
 cloudflare.epm-osm.projects.epam.com
 cloudforge-agent.epm-paas.projects.epam.com
+cloudforge-mcp-dev.epm-paas.projects.epam.com
 cloudforge.epam.com
 cloudforge.lab.epam.com
 cluster12.status.epam.com
@@ -1774,6 +1776,7 @@ comp-api.qa-01.connect.epm-plx.projects.epam.com
 comp-api.stage.connect.epm-plx.projects.epam.com
 comp-background.qa-01.connect.epm-plx.projects.epam.com
 comp-bg.qa-01.connect.epm-plx.projects.epam.com
+company-research.greenhouse.lab.epam.com
 comparator.qa.supernova.telescope.epam.com
 compensation.epam.com
 competency.epam.com
@@ -4507,6 +4510,7 @@ internal.tad.lab.epam.com
 interview-ai-api.greenhouse.lab.epam.com
 interview-ai-backend.greenhouse.lab.epam.com
 interview-ai-piper.greenhouse.lab.epam.com
+interview-ai.greenhouse.lab.epam.com
 interview-app-v2.greenhouse.lab.epam.com
 interview-app.greenhouse.lab.epam.com
 interview-dev.39.paas.epm-eco.projects.epam.com
@@ -5714,6 +5718,7 @@ opensearch-v6-630.aws.radar.epam.com
 opensearch-v6-631.aws.radar.epam.com
 opensearch-v6-632.aws.radar.epam.com
 opensearch-v6-633.aws.radar.epam.com
+opensearch-v6-634.aws.radar.epam.com
 opensearch-vtest.aws.radar.stage.epam.com
 opensearch.dev.epm-scld.projects.epam.com
 opensearch.etl-latest-test.aws.radar.stage.epam.com
@@ -6260,6 +6265,8 @@ poc.stage.pipeline.epam.com
 poc.time.epam.com
 poc1env.epm-staf.projects.epam.com
 poker.lab.epam.com
+poland-metrics-staging.greenhouse.lab.epam.com
+poland-metrics.greenhouse.lab.epam.com
 polaris-qa.pol-dev.projects.epam.com
 policy-qa.epm-palx.projects.epam.com
 policy-staging.epm-palx.projects.epam.com
@@ -6761,6 +6768,7 @@ query-stage.epm-bot.projects.epam.com
 query.lab.epam.com
 questionnaires.epam.com
 questions.tkmi-repl.projects.epam.com
+quickapps-stage-dial.secure.epam.com
 qwen-32b-api.llm.lab.epam.com
 qwen-qwq-32b-api.llm.lab.epam.com
 qwen2-5-14b-api.llm.lab.epam.com
@@ -7746,6 +7754,7 @@ testofront.mgm-svod.projects.epam.com
 testrail.luxt-ecom.projects.epam.com
 tests.wmpr.test.wm.lab.epam.com
 tfs.pol-dev.projects.epam.com
+tgla.lab.epam.com
 th-intake.greenhouse.lab.epam.com
 themes.aione.lab.epam.com
 themes.dial-demo.lab.epam.com
@@ -8093,6 +8102,7 @@ watchtower-unified.greenhouse.lab.epam.com
 watchtower.epm-thm.projects.epam.com
 wave-eu.test.wm.lab.epam.com
 wca-feedback-check.greenhouse.lab.epam.com
+wca-feedback-english.greenhouse.lab.epam.com
 wca-feedback-integrity.greenhouse.lab.epam.com
 wca-feedback-prod.greenhouse.lab.epam.com
 wca-feedback-test.greenhouse.lab.epam.com

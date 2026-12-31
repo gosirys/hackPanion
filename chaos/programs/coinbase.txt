@@ -968,6 +968,12 @@ support.prime.coinbase.com
 support.pro.coinbase.com
 taxform.coinbase.com
 taxforms.coinbase.com
+tempo-mainnet-k8s-dev.cbhq.net
+tempo-mainnet-k8s-prod.cbhq.net
+tempo-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
+tempo-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
+tempo-testnet-k8s-dev.cbhq.net
+tempo-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 terraform-enterprise-poc.cbhq.net
 test-api.coinbase.com
 test.base.org

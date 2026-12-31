@@ -4999,6 +4999,7 @@ appdat-examples-vuejs.staging.appdat.jsc.nasa.gov
 appdat-users-forum.minio.luna.nasa.gov
 appdat.jsc.nasa.gov
 appdat.redirects.appdat.nasa.gov
+appdatops.hqmce.nasa.gov
 appdev.nis.nasa.gov
 appdevldap-202005.jpl.nasa.gov
 appdevldap-202007.jpl.nasa.gov
@@ -26825,6 +26826,7 @@ git.earthdata.nasa.gov
 git.ivv.nasa.gov
 git.jpl.nasa.gov
 git.luna.nasa.gov
+git.nmc.nasa.gov
 git.sewp.nasa.gov
 git.sit.earthdata.nasa.gov
 git.smce.nasa.gov
@@ -78551,6 +78553,7 @@ registry.code.staging.luna.nasa.gov
 registry.development.appdat.nasa.gov
 registry.development.luna.nasa.gov
 registry.git.luna.nasa.gov
+registry.git.nmc.nasa.gov
 registry.hackathon.appdat.jsc.nasa.gov
 registry.jpl.nasa.gov
 registry.luna.nasa.gov
@@ -126127,6 +126130,7 @@ www.3dmaggs.larc.nasa.gov
 www.academy.nasa.gov
 www.access.vmmoc.gsfc.nasa.gov
 www.ace-server1.hst.nasa.gov
+www.ace-server2.hst.nasa.gov
 www.ace-server4.hst.nasa.gov
 www.achilles.nascom.nasa.gov
 www.acqp2.nasa.gov
