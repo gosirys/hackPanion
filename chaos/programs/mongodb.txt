@@ -1940,6 +1940,7 @@ field-notes-pr-71.abx.staging.corp.mongodb.com
 field-notes-pr-73.abx.staging.corp.mongodb.com
 field-notes-pr-75.abx.staging.corp.mongodb.com
 field-notes-pr-83.abx.staging.corp.mongodb.com
+field-notes-pr-89.abx.staging.corp.mongodb.com
 field-notes.abx.prod.corp.mongodb.com
 field-notes.abx.staging.corp.mongodb.com
 fieldaihelp.sa.staging.corp.mongodb.com
@@ -6022,6 +6023,7 @@ mide-staging.corp.mongodb.com
 mide.mongodb.com
 midl-demo.cloud-atlas-search.staging.corp.mongodb.com
 midl-docs.cloud-atlas-search.staging.corp.mongodb.com
+migfac-ramp-up.amp-delivery.staging.corp.mongodb.com
 migration-pct.analytics.staging.corp.mongodb.com
 migration-scoping-auth-check.mf-assistant-kb.staging.corp.mongodb.com
 migration-scoping-records-check.mf-assistant-kb.staging.corp.mongodb.com
@@ -6670,6 +6672,7 @@ reddit-stats-api.buildrel.staging.corp.mongodb.com
 reddit-team.buildrel.staging.corp.mongodb.com
 redditbrain.buildrel.staging.corp.mongodb.com
 redirect.devops.test.corp.mongodb.com
+redpen.agentic-platform.staging.corp.mongodb.com
 registry.ai-dev.mongodb.com
 release-infrastructure-replicator.devprod-infra.prod.corp.mongodb.com
 release-readiness-dashboard.server-release.prod.corp.mongodb.com
@@ -7094,6 +7097,7 @@ spark-history-server.datawarehouse.prod.corp.mongodb.com
 spark-history-server.datawarehouse.staging.corp.mongodb.com
 specialists-ai-api.sa.prod.corp.mongodb.com
 specialists-ai-api.sa.staging.corp.mongodb.com
+specialists-api.aix.staging.corp.mongodb.com
 specialists-bot.sa.prod.corp.mongodb.com
 specialists-bot.sa.staging.corp.mongodb.com
 specialists.sa.prod.corp.mongodb.com

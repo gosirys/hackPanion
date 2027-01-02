@@ -1754,6 +1754,8 @@ eg-lb-front2-02pp.eg.orbitz.com
 eg-mc-rogers-saml-assertion-prod.expedia.com
 eg-nab-jwt-encryption-prod.expedia.com
 eg-nab-jwt-encryption-test.expedia.com
+eg-odysseus-cibc-jwt-encryption-prod.expedia.com
+eg-odysseus-cibc-jwt-encryption-test.expedia.com
 eg-odysseus-jwt-encryption-prod.expedia.com
 eg-odysseus-jwt-encryption-test.expedia.com
 eg-odysseus-scene-jwt-encryption-prod.expedia.com
@@ -1779,6 +1781,7 @@ egc-payment-web.us-west-2.test.egcommercetech.expedia.com
 eglabcheckprinter.expediagroup.com
 egldapadm01pp.eg.orbitz.com
 eglocal.expedia.com
+egprdcheckprinter.expediagroup.com
 egscc.expediagroup.com
 egshadcheckprinter.expediagroup.com
 egtypeahead-compute.test.expsuggestservice.expedia.com

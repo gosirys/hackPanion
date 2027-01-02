@@ -73810,6 +73810,7 @@ dark.latest.tbx-hazelcast-roomrate-dlr.wdprapps.disney.com
 dark.latest.tbx-hz-cache-mgmt-wdw.wdprapps.disney.com
 dark.latest.tbx-rest-avail-wdw-ext.wdprapps.disney.com
 dark.latest.tbx-rest-finance-setup-wdw.wdprapps.disney.com
+dark.latest.tbx-rest-generics-wdw.wdprapps.disney.com
 dark.latest.tbx-rest-group-master-wdw.wdprapps.disney.com
 dark.latest.tbx-rest-search-dlp.wdprapps.disney.com
 dark.latest.tbx-rest-standalone-product-dlp.wdprapps.disney.com
@@ -75798,6 +75799,8 @@ dclfatelsoap.dcl.wdpr.disney.com
 dclfatraindxpcore.dcl.wdpr.disney.com
 dclfatraindxpcorewp.dcl.wdpr.disney.com
 dclfatraindxpinfra.dcl.wdpr.disney.com
+dclfavcfdark.dcl.wdpr.disney.com
+dclfavcfdark01.dcl.wdpr.disney.com
 dclfavlm.dcl.wdpr.disney.com
 dclfavlm01.dcl.wdpr.disney.com
 dclfavrlog.dcl.wdpr.disney.com
@@ -89055,6 +89058,7 @@ infqab.swna.wdpr.disney.com
 infqsaws.ebs.disney.com
 infrastructuresupplierdelivery-stage.disney.com
 infrastructuresupplierdelivery.disney.com
+infrstaws.ebs.disney.com
 infsbx.swna.wdpr.disney.com
 infsbx.wdw.disney.com
 infycoin.venuivery.disney.com
@@ -93362,6 +93366,8 @@ latest.dnxressvc.f3.dlr.use1.eks.wdprapps.disney.com
 latest.dnxressvc.f3.wdw.use1.eks.wdprapps.disney.com
 latest.dnxressvc.wdw.use1.eks.wdprapps.disney.com
 latest.dnxressvc.wdw.usw2.eks.wdprapps.disney.com
+latest.dnxrexpvas.dlr.use1.eks.wdprapps.disney.com
+latest.dnxrexpvas.wdw.use1.eks.wdprapps.disney.com
 latest.dnxrlimsvc.dlr.use1.eks.wdprapps.disney.com
 latest.dnxrlimsvc.wdw.use1.eks.wdprapps.disney.com
 latest.dnxtuosvc.dlr.use1.eks.wdprapps.disney.com

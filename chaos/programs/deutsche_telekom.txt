@@ -31093,6 +31093,7 @@ kommunalcampus-production-public.obs.eu-de.otc.t-systems.com
 komoplane-00-marketplace-vc-crossplane.idp-moc-orange.dev.tap.telekom.de
 komoplane-00-marketplace-vc-crossplane.idp-moc-orange.sslpt.dev.tap.telekom.de
 komoplane-00-marketplace-vc-zz-crossplane-consumer-1.idp-moc-orange.dev.tap.telekom.de
+kompass-vibecoding-demo.caas-t14.telekom.de
 kompetenzguide.telekom.de
 komsa.b2b.telekom.de
 komsa.prd.b2b.telekom.de
@@ -32107,6 +32108,7 @@ llm-gateway.magenta-mind-otc-dev.telekom.net
 llm-gateway.magenta-mind-otc.telekom.net
 llm-gateway.magenta-mind-uat.telekom.de
 llm-gateway.magenta-mind.telekom.de
+llm-poc.caas-t313.telekom.de
 llm-proxy-test.magenta-mind-uat.telekom.de
 llm-proxy-test.magenta-mind.telekom.de
 llm-proxy-test2.magenta-mind.telekom.de
@@ -46572,6 +46574,7 @@ rf-approval-renovate-pip-compile-refresh-fdphgqyl.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-fhkgmlsu.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-flkmiynt.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-gdbnccxu.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-ghjrnvld.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-gonppnlp.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-gozibwot.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-guutrwif.aws.telekom.de
@@ -46605,6 +46608,7 @@ rf-approval-renovate-pip-compile-refresh-mluoxnuo.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mmfevvbg.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-mnqmeuru.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-nczulazm.aws.telekom.de
+rf-approval-renovate-pip-compile-refresh-nhhjreze.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-odxiehrc.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-olcfrmnj.aws.telekom.de
 rf-approval-renovate-pip-compile-refresh-ovbzivrg.aws.telekom.de
@@ -47311,6 +47315,8 @@ s23.tv.telekom.net
 s24.tv.telekom.net
 s25.tv.telekom.net
 s2k-static-media.obs.eu-de.otc.t-systems.com
+s2prod-rpa-ssl.telekom.de
+s2prod-rpa1.telekom.de
 s2swdepot.telekom.de
 s2test-rpa-ssl.telekom.de
 s2test-rpa1.telekom.de
@@ -47388,6 +47394,8 @@ saasaras-docker.sbs.t-systems.com
 saasaras-wbench-reg.devops.telekom.de
 saasaras-wbench.devops.telekom.de
 saat-3f73c248-de-zfnov.shared.dih.telekom.com
+saat-prod-st1.telekom.de
+saat-prod-st2.telekom.de
 saat-test-st1.telekom.de
 saat-test-swdepot.telekom.de
 saat-test.telekom.de
@@ -62177,6 +62185,7 @@ wiremock-service-sdsb-playground.caas-t41.telekom.de
 wiremock-service-sdsb-preprod.caas-t41.telekom.de
 wiremock-service-sdsb-sit.caas-t41.telekom.de
 wiremock-simulator-dev.caas-t41.telekom.de
+wiremock-skill-management-sit.caas-t313.telekom.de
 wiremock-uat.sdp.telekom.net
 wiremockpool-beesp-dev.caas-t41.telekom.de
 wireshark.dev.a4.telekom.de

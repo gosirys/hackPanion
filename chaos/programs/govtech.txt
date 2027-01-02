@@ -421,6 +421,7 @@ ai.uat2.idsem.seab.gov.sg
 ai2.eplanner.gov.sg
 ai3.eplanner.gov.sg
 aiaas.poc.api.gov.sg
+aiaccelerator.tech.lta.gov.sg
 aiap.status.ai.tech.gov.sg
 aibots-api.private.data.tech.gov.sg
 aibots-api.uat.private.data.tech.gov.sg
@@ -4247,6 +4248,7 @@ cognito.auth.common-services.gov.sg
 cognito.aws.notarise.gov.sg
 cognito.dev.glisten.gov.sg
 cognizant.staging.optical.gov.sg
+coic.hack2027.gov.sg
 coinnovation.gov.sg
 collate.form.gov.sg
 collect.wallet.gov.sg
@@ -5390,11 +5392,17 @@ devtregister2.ura.gov.sg
 dex.i.gvt-cstack-test5.dedicated.container.stack.gov.sg
 dexter.activesg-staging.gov.sg
 dgp2.tech.gov.sg
+dgs-admin.data.gov.sg
+dgs-admin.staging.data.gov.sg
+dgs-admin.uat.data.gov.sg
 dgs-agents.uat.data.gov.sg
 dgs-api.data.gov.sg
 dgs-api.staging.data.gov.sg
 dgs-api.uat.data.gov.sg
 dgs-events.data.gov.sg
+dgs-open-data.data.gov.sg
+dgs-open-data.staging.data.gov.sg
+dgs-open-data.uat.data.gov.sg
 dh.apps.ace.gov.sg
 dha1h7cyqivhv.mims.moe.gov.sg
 dhaka-mfa-gov-sg.hostedon.isomer.gov.sg
@@ -5607,6 +5615,7 @@ donotcall.gov.sg
 donotcallregistry.gov.sg
 dop.defence.gov.sg
 dorm-care.gov.sg
+dos-app.stg.paas.sandbox.gov.sg
 dos-dice.stg.paas.sandbox.gov.sg
 dos-others-dpid.stg.paas.sandbox.gov.sg
 dos.gov.sg
@@ -7932,6 +7941,7 @@ gvt-gto-pmp.stg.paas.sandbox.gov.sg
 gvt-gto-seed-fleetdm.stg.paas.sandbox.gov.sg
 gvt-gto-swe-practice-omnigent.prd.paas.sandbox.gov.sg
 gvt-gto-swe-practice-omnigent.stg.paas.sandbox.gov.sg
+gvt-gto-swep-backstage.stg.paas.sandbox.gov.sg
 gvt-ndi-data-science-ai.stg.paas.sandbox.gov.sg
 gvt-pim-aws-prd.gcc.gov.sg
 gvt-pim-aws-qa.gcc.gov.sg
@@ -16220,6 +16230,7 @@ stg.ava.gov.sg
 stg.aws.apex.gov.sg
 stg.backoffice.payflow.gov.sg
 stg.bizsg.gov.sg
+stg.bo.socialgrants.gov.sg
 stg.booking.gov.sg
 stg.businessgrants.gov.sg
 stg.butler.tech.gov.sg
@@ -18360,6 +18371,7 @@ unclaimedmonies.iras.gov.sg
 undercover.gov.sg
 undercover.hack2025.gov.sg
 undercover.hack2026.gov.sg
+understandingcoe.lta.gov.sg
 unioncatalogue.gov.sg
 unionlink.mom.gov.sg
 unpacked.gov.sg

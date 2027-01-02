@@ -192821,6 +192821,7 @@ cscp.microsoft.com
 cscp.prometheus.microsoft.com
 cscp.prometheusppe.microsoft.com
 cscpdataquality-sit-eus.aks-supplychain.microsoft.com
+cscpdataquality-uat-eus.aks-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01-ppe.ame-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01-uat.ame-supplychain.microsoft.com
 cscpe-inbounddelivery-cus01.ame-supplychain.microsoft.com
@@ -231717,6 +231718,7 @@ gateway.teams.live.com
 gateway.teams.microsoft.com
 gateway.transform.office.com
 gateway1.sharepoint.com
+gatewayapipoc.securitysignals-staging.microsoft.com
 gatewaychildrensservices-public.sharepoint.com
 gatewaychildrensservices.sharepoint.com
 gatewaycollegesl.sharepoint.com
@@ -248884,6 +248886,7 @@ identity.ship.microsoft.com
 identity.ship2.scdev.microsoft.com
 identity.supplychain.microsoft.com
 identity.walkietalkie-ppe.teams.microsoft.com
+identitybindingpoc.securitysignals-staging.microsoft.com
 identitycomputing.sharepoint.com
 identitycxpdata.microsoft.com
 identityextensions.microsoft.com
@@ -317574,6 +317577,7 @@ odos-canada.spaces.live.com
 odos-switzerland.spaces.live.com
 odourpro.sharepoint.com
 odourunit.sharepoint.com
+odp-outwcu.prod.titanenterprise.microsoft.com
 odp-outwu.geneva.keyvault.prod.titanenterprise.microsoft.com
 odp-outwu.prod.titanenterprise.microsoft.com
 odp.sharepoint.com
@@ -329755,6 +329759,8 @@ pocsolrauthnode3.ship2.scdev.microsoft.com
 pocsolrhadr.ship2.scdev.microsoft.com
 poctest.fairfax.personnel.microsoft.com
 pocus.geneva.keyvault.prod.titanenterprise.microsoft.com
+pocweb1.securitysignals-staging.microsoft.com
+pocweb2.securitysignals-staging.microsoft.com
 pocwww.ppeint.cts.speech.microsoft.com
 poczta.sharepoint.com
 pod.sharepoint.com
@@ -334007,6 +334013,7 @@ prevalentinc.sharepoint.com
 prevasonline.sharepoint.com
 preventchildabuse-public.sharepoint.com
 preventchildabuse.sharepoint.com
+prevention-api.weu.dev.ai.defender.microsoft.com
 prevention-neu.a365.stg.ai.defender.microsoft.com
 prevention-neu.copilotstudio.stg.ai.defender.microsoft.com
 prevention-neu.eu.copilotstudio.stg.ai.defender.microsoft.com
@@ -370294,6 +370301,7 @@ southeastasia.tts.speech.microsoft.com
 southeastasia.userdiscovery.permission.teams.microsoft.com
 southeastasia.userdiscovery.teams.microsoft.com
 southeastasia.vnet.powerplatform.microsoft.com
+southeastasia3.onelake.fabric.microsoft.com
 southeastern-my.sharepoint.com
 southeastern.sharepoint.com
 southeasternregional-my.sharepoint.com

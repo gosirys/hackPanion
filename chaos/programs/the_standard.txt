@@ -132,6 +132,8 @@ appplayground.enter.standard.com
 apps.itcat.standard.com
 appsacc.standard.com
 appssys.standard.com
+as06.standard.com
+as07.standard.com
 as10.standard.com
 as11.standard.com
 asbca.standard.com
@@ -305,6 +307,7 @@ desktoptest.standard.com
 dev-acaapps.itcat.standard.com
 dev-api.ai.standard.com
 dev-api.dcx.standard.com
+dev-api.standard.com
 dev-apps.itcat.standard.com
 dev-clone.nsot.standard.com
 dev-funcapps.itcat.standard.com
@@ -945,6 +948,10 @@ vdciseriestls2026-03-as10.standard.com
 vdciseriestls2026-04-as10.standard.com
 vdciseriestls2026-05-as11.standard.com
 vdciseriestls2026-06-as11.standard.com
+vdciseriestls2027-01-as06.standard.com
+vdciseriestls2027-01-as07.standard.com
+vdciseriestls2027-01-as10.standard.com
+vdciseriestls2027-01-as11.standard.com
 video.standard.com
 view.message.standard.com
 vnext.itcat.standard.com

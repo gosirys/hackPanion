@@ -1663,6 +1663,7 @@ ci-1131-monitoring.dev.sdp.surf.nl
 ci-1131-moris.dev.sdp.surf.nl
 ci-1131-preview.dev.cxp.surf.nl
 ci-1132-bundle.dev.cxp.surf.nl
+ci-1132-monitoring.dev.sdp.surf.nl
 ci-1132-moris.dev.sdp.surf.nl
 ci-1132-preview.dev.cxp.surf.nl
 ci-1133-bundle.dev.cxp.surf.nl
@@ -2664,15 +2665,21 @@ ci-1372-record-harvester.dev.sdp.surf.nl
 ci-1372-search.dev.cxp.surf.nl
 ci-1373-moris.dev.sdp.surf.nl
 ci-1373-record-harvester.dev.sdp.surf.nl
+ci-1374-moris.dev.sdp.surf.nl
 ci-1374-record-harvester.dev.sdp.surf.nl
 ci-1374-search.dev.cxp.surf.nl
+ci-1375-moris.dev.sdp.surf.nl
 ci-1375-record-harvester.dev.sdp.surf.nl
 ci-1375-search.dev.cxp.surf.nl
+ci-1376-moris.dev.sdp.surf.nl
 ci-1376-record-harvester.dev.sdp.surf.nl
+ci-1377-moris.dev.sdp.surf.nl
 ci-1377-record-harvester.dev.cxp.surf.nl
 ci-1377-search.dev.cxp.surf.nl
+ci-1378-moris.dev.sdp.surf.nl
 ci-1378-record-harvester.dev.cxp.surf.nl
 ci-1378-search.dev.cxp.surf.nl
+ci-1379-moris.dev.sdp.surf.nl
 ci-1379-record-harvester.dev.cxp.surf.nl
 ci-1379-search.dev.cxp.surf.nl
 ci-13799fa5fef76aca-monitoring.dev.sdp.surf.nl
@@ -2689,8 +2696,10 @@ ci-138-svaii-authenticatie.dev-int.sdp.surf.nl
 ci-138-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-138-svaii-verzoeken.dev-int.sdp.surf.nl
 ci-138-use-edusources.dev.cxp.surf.nl
+ci-1380-moris.dev.sdp.surf.nl
 ci-1380-record-harvester.dev.cxp.surf.nl
 ci-1380-search.dev.cxp.surf.nl
+ci-1381-moris.dev.sdp.surf.nl
 ci-1381-record-harvester.dev.cxp.surf.nl
 ci-1381-search.dev.cxp.surf.nl
 ci-1382-record-harvester.dev.cxp.surf.nl
@@ -3469,6 +3478,7 @@ ci-163-prompt-library.dev.sdp.surf.nl
 ci-163-retrieve.dev.cxp.surf.nl
 ci-163-svaii-authenticatie.dev-int.sdp.surf.nl
 ci-163-svaii-configuratie.dev-int.sdp.surf.nl
+ci-163-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-163-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-163-svaii-verblijfsvergunning.dev-int.sdp.surf.nl
 ci-163-use.edusources.dev.cxp.surf.nl
@@ -3488,6 +3498,7 @@ ci-164-ori-dashboards.dev.sdp.surf.nl
 ci-164-prompt-library.dev.sdp.surf.nl
 ci-164-retrieve.dev.cxp.surf.nl
 ci-164-svaii-authenticatie.dev-int.sdp.surf.nl
+ci-164-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-164-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-164-svaii-verblijfsvergunning.dev-int.sdp.surf.nl
 ci-1640-record-harvester.dev.cxp.surf.nl
@@ -3508,6 +3519,7 @@ ci-165-prompt-library.dev.sdp.surf.nl
 ci-165-retrieve.dev.cxp.surf.nl
 ci-165-svaii-authenticatie.dev-int.sdp.surf.nl
 ci-165-svaii-configuratie.dev-int.sdp.surf.nl
+ci-165-svaii-portaal-beheer.dev-int.sdp.surf.nl
 ci-165-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-165-svaii-verblijfsvergunning.dev-int.sdp.surf.nl
 ci-165-use.edusources.dev.cxp.surf.nl
@@ -4358,6 +4370,7 @@ ci-227-crc-frontend.dev.sdp.surf.nl
 ci-227-ori-dashboards.dev.sdp.surf.nl
 ci-227-prompt-library.dev.sdp.surf.nl
 ci-227-retrieve.dev.cxp.surf.nl
+ci-227-svaii-configuratie.dev-int.sdp.surf.nl
 ci-227-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-228-admin.dev.cxp.surf.nl
 ci-228-anatomytool.dev.sdp.surf.nl
@@ -4545,12 +4558,14 @@ ci-246-crc-frontend.dev.sdp.surf.nl
 ci-246-ori-dashboards.dev.sdp.surf.nl
 ci-246-prompt-library.dev.sdp.surf.nl
 ci-246-svaii-formulier.dev-int.sdp.surf.nl
+ci-246-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-2464ebd13e725244-monitoring.dev.sdp.surf.nl
 ci-247-admin.dev.cxp.surf.nl
 ci-247-anatomytool.dev.sdp.surf.nl
 ci-247-ori-dashboards.dev.sdp.surf.nl
 ci-247-prompt-library.dev.sdp.surf.nl
 ci-247-svaii-formulier.dev-int.sdp.surf.nl
+ci-247-svaii-portaal-lerende.dev-int.sdp.surf.nl
 ci-248-admin.dev.cxp.surf.nl
 ci-248-anatomytool.dev.sdp.surf.nl
 ci-248-crc-frontend.dev.sdp.surf.nl
@@ -4796,6 +4811,7 @@ ci-281-anatomytool.dev.sdp.surf.nl
 ci-281-collaboration.dev.cxp.surf.nl
 ci-281-crc-frontend.dev.sdp.surf.nl
 ci-281-macroscope-dab.dev.sdp.surf.nl
+ci-281-ori-dashboards.dev.sdp.surf.nl
 ci-281-pmhify.dev-int.sdp.surf.nl
 ci-281-pmhify.dev.sdp.surf.nl
 ci-281-prompt-library.dev.sdp.surf.nl
@@ -4803,6 +4819,7 @@ ci-2816ea43cfe55f28-monitoring.dev.sdp.surf.nl
 ci-282-admin.dev.cxp.surf.nl
 ci-282-collaboration.dev.cxp.surf.nl
 ci-282-crc-frontend.dev.sdp.surf.nl
+ci-282-ori-dashboards.dev.sdp.surf.nl
 ci-282-pmhify.dev-int.sdp.surf.nl
 ci-282-pmhify.dev.sdp.surf.nl
 ci-282-prompt-library.dev.sdp.surf.nl
@@ -9044,6 +9061,10 @@ ci-871-edugenai-user-manual.dev.sdp.surf.nl
 ci-871-monitoring.dev.sdp.surf.nl
 ci-872-monitoring.dev.sdp.surf.nl
 ci-873-monitoring.dev.sdp.surf.nl
+ci-874-edugenai-ai-validation.dev.sdp.surf.nl
+ci-874-edugenai-api.dev.sdp.surf.nl
+ci-874-edugenai-chat.dev.sdp.surf.nl
+ci-874-edugenai-user-manual.dev.sdp.surf.nl
 ci-874-monitoring.dev.sdp.surf.nl
 ci-875-monitoring.dev.sdp.surf.nl
 ci-876-monitoring.dev.sdp.surf.nl

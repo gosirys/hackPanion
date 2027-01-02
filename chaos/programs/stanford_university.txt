@@ -4734,6 +4734,8 @@ aclfile-prod.infra.stanford.edu
 acltool.stanford.edu
 aclu.stanford.edu
 acm3-pc.stanford.edu
+acme-dns-dev.stanford.edu
+acme-dns.stanford.edu
 acme-e-1.green.stanford.edu
 acme-e-2a.green.stanford.edu
 acme-e-2b.green.stanford.edu
@@ -7503,8 +7505,14 @@ android-mini2018-wifi.stanford.edu
 android-mini2018.stanford.edu
 android-mini2023.stanford.edu
 android-pa5250-test-net2.stanford.edu
+android-test-advanced.stanford.edu
 android-test.stanford.edu
 android-test1.stanford.edu
+android-testing1.stanford.edu
+android-testing2.stanford.edu
+android-testing3.stanford.edu
+android-testing4.stanford.edu
+android-testing5.stanford.edu
 android-thunderbolt.stanford.edu
 android-ubuntu.stanford.edu
 android-ubuntu2.stanford.edu
@@ -22317,6 +22325,10 @@ bhpc.slac.stanford.edu
 bhq01n2.stanford.edu
 bhutanilab.stanford.edu
 bhxb4q2.stanford.edu
+bi-adaptclass.stanford.edu
+bi-adaptgsb.stanford.edu
+bi-adaptlaw.stanford.edu
+bi-adaptood.stanford.edu
 bi-humsci.stanford.edu
 bi-sftp.slac.stanford.edu
 bi.stanford.edu
@@ -24095,6 +24107,10 @@ biuat1.stanford.edu
 biuat2.stanford.edu
 biuat3.stanford.edu
 biuat4.stanford.edu
+biupin-adaptclass.stanford.edu
+biupin-adaptgsb.stanford.edu
+biupin-adaptlaw.stanford.edu
+biupin-adaptood.stanford.edu
 biupin.stanford.edu
 biuprj.stanford.edu
 bix-10g.stanford.edu
@@ -99925,6 +99941,7 @@ eprotocolfix.stanford.edu
 eprotocolint.stanford.edu
 eprotocolprd.stanford.edu
 eprotocoluat.stanford.edu
+eprotocolws.stanford.edu
 eps-1114zv1.stanford.edu
 eps-16gsfs1.stanford.edu
 eps-17f1zw1.stanford.edu
@@ -169092,6 +169109,8 @@ nazu.stanford.edu
 nb-178-79-175-45.london.nodebalancer.lina.stanford.edu
 nb-ai.stanford.edu
 nb-pad-01.slac.stanford.edu
+nb-relay1.ee.stanford.edu
+nb-relay2.ee.stanford.edu
 nb901jluthra.stanford.edu
 nbalboa.stanford.edu
 nbc-printer.stanford.edu
@@ -170515,6 +170534,7 @@ netadapt-17a9-ciw.stanford.edu
 netappeval-1.stanford.edu
 netappeval-2.stanford.edu
 netarchive-dev.stanford.edu
+netbird.ee.stanford.edu
 netbotz-b063.stanford.edu
 netbox-dev.stanford.edu
 netdb-api.stanford.edu
@@ -322294,6 +322314,7 @@ yinghuo-eal-lathrop-3rdfl-351.stanford.edu
 yingui.stanford.edu
 yingyu.stanford.edu
 yinhe.stanford.edu
+yinn.stanford.edu
 yinwen.stanford.edu
 yippee43.stanford.edu
 yiquan-hpz440lab.stanford.edu

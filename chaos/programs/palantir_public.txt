@@ -40,6 +40,7 @@ aaa-deprecated.palantirfoundry.com
 aaa.palantirfoundry.com
 aaambition.palantirfoundry.com
 aafes.palantirfoundry.com
+aai.palantirfoundry.com
 aarenas-mojito.palantirfoundry.com
 aarenas-test-mojito.palantirfoundry.com
 aarp.palantirfoundry.com
@@ -486,6 +487,7 @@ apollo-management.palantircloud.com
 apollo-publish.palantircloud.com
 apollo-registration.palantircloud.com
 apollo.palantircloud.com
+apolloatomics.palantirfoundry.com
 app.brg.sec.palantir.tech
 app.circle-dr-sec.washington.palantircloud.com
 app.circle-dr.palantir.build
@@ -2236,6 +2238,7 @@ coral.palantircloud.com
 core4ce.palantirgov.com
 coregroup.palantirfoundry.com
 corelogicdataextraction.palantirfoundry.com
+corinc.palantirfoundry.com
 cork-compute.palantirfoundry.com
 cork-container-registry-staging.palantirfoundry.com
 cork-container-registry.palantirfoundry.com
@@ -7154,6 +7157,7 @@ rsft.palantirfoundry.co.uk
 rsg.palantirfoundry.com
 rtfm.palantir.build
 rtfm.staging.palantir.build
+rtinc.palantirfoundry.com
 rubb.palantirfoundry.com
 rubicon.palantirfoundry.com
 rubix.teleport.palantir.tech
@@ -8319,6 +8323,7 @@ telus.palantirfoundry.com
 telusbootcamp.palantirfoundry.com
 telushealth.palantirfoundry.com
 telwise.palantirfoundry.de
+temerity.palantirfoundry.com
 temp-migration.farms.palantirgov.com
 temp-migration.landmark-dev.palantirgov.com
 temus.palantirfoundry.com
@@ -8413,6 +8418,7 @@ theremin.washington.palantircloud.com
 therme.palantirfoundry.com
 thh.palantirfoundry.co.uk
 thinkdata.palantirfoundry.com
+thinkingmachines.palantirfoundry.com
 thinkonward.palantirfoundry.com
 third-danube-staging.palantircloud.com
 thompsonmachinery.palantirfoundry.com
@@ -8480,6 +8486,7 @@ torch-ad.palantir.com
 torch-boston.palantir.com
 torch-me.palantir.com
 torch.palantir.com
+torchcommunications.palantirfoundry.com
 toromontindustriespoc.palantirfoundry.com
 tortellini-compute.palantirfoundry.com
 tortellini-container-registry.palantirfoundry.com
